@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>La libreria IFC 4.3 · I manuali di BIM News</title>
-<meta name="description" content="Tutte le classi IFC 4.3 del ramo IfcProduct con i loro PredefinedType: ricerca, mappa mentale apribile, descrizioni in italiano e inglese, Excel e JSON da scaricare gratis.">
+<title>La libreria IFC 2x3, 4 e 4.3 · I manuali di BIM News</title>
+<meta name="description" content="Tutte le classi IFC del ramo IfcProduct in IFC 2x3, IFC 4 e IFC 4.3, con PredefinedType, tipi e Property Set: ricerca, mappa mentale apribile, descrizioni in italiano e inglese, Excel e JSON da scaricare gratis.">
 <link rel="stylesheet" href="manuale.css">
 <script>try{var t=localStorage.getItem("tema-2026");if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
 <style>
@@ -38,6 +38,11 @@
 .lf-kv dd{margin:0;font-family:var(--mono);font-size:.84rem;word-break:break-all}
 .lf-cp{font-family:var(--mono);font-size:.7rem;border:1px solid var(--line);background:var(--bg);color:var(--accent);border-radius:999px;padding:.1rem .55rem;cursor:pointer}
 .lf-dep{background:var(--a3s);color:var(--ink);border-left:4px solid var(--a3);border-radius:8px;padding:.45rem .7rem;font-size:.9rem;margin:.6rem 0}
+.lf-ver{display:flex;flex-wrap:wrap;gap:.4rem;margin:0 0 .8rem}
+.lf-ver a{font-family:var(--mono);font-size:.8rem;border:1px solid var(--line);border-radius:999px;padding:.25rem .8rem;text-decoration:none;color:var(--ink)}
+.lf-ver a[aria-current="true"]{border-color:var(--accent);background:var(--accent);color:var(--surface)}
+.lf-ps{margin:.2rem 0;font-size:.86rem}.lf-ps summary{cursor:pointer;font-family:var(--mono);font-size:.8rem}
+.lf-ps ul{margin:.3rem 0 .5rem 1rem;padding:0;columns:2 16rem}.lf-ps li{font-family:var(--mono);font-size:.74rem;break-inside:avoid}.lf-ps li small{color:var(--muted)}
 .lf-vals{display:flex;flex-wrap:wrap;gap:.3rem;margin:.4rem 0 .8rem}
 .lf-vals button{font-family:var(--mono);font-size:.72rem;border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:999px;padding:.15rem .55rem;cursor:pointer}
 .lf-vals button:hover,.lf-vals button[aria-pressed="true"]{border-color:var(--a4);color:var(--a4)}
@@ -86,7 +91,7 @@
 </style>
 </head>
 <body>
-<div class="topbar"><div class="in"><a class="back" href="../#studio">← BIM News · Nello studio</a><span class="sp"></span><a class="btn ghost noprint" href="#c2">Mappa mentale</a><a class="btn noprint" href="libreria-ifc/IFC-4.3-library.xlsx" download>Scarica l'Excel</a></div></div>
+<div class="topbar"><div class="in"><a class="back" href="../#studio">← BIM News · Nello studio</a><span class="sp"></span><a class="btn ghost noprint" href="#c2">Mappa mentale</a><a class="btn noprint" id="dl-top" href="libreria-ifc/IFC-4.3-library.xlsx" download>Scarica l'Excel</a></div></div>
 <div class="layout">
 <nav class="toc" aria-label="Indice">
   <b>Indice</b>
@@ -103,9 +108,9 @@
 <header class="cover">
   <div>
     <span class="kick">I manuali di BIM News · Nello studio</span>
-    <h1>La libreria IFC 4.3</h1>
-    <p>Tutte le classi IFC degli oggetti di un modello, con i loro sottotipi (PredefinedType), spiegate in parole semplici in italiano e in inglese. Si cerca, si esplora come una mappa mentale e si scarica in Excel o JSON, gratis.</p>
-    <div class="meta"><span class="pill">IFC 4.3 ADD2 · ISO 16739-1:2024</span><span class="pill" id="pill-n">214 classi · 1422 righe</span><span class="pill">Excel · JSON</span><span class="pill">Edizione novembre 2026</span></div>
+    <h1>La libreria IFC</h1>
+    <p>Tutte le classi IFC degli oggetti di un modello, con i loro sottotipi (PredefinedType), i tipi e i Property Set, in IFC 2x3, IFC 4 e IFC 4.3, spiegate in parole semplici in italiano e in inglese. Si cerca, si esplora come una mappa mentale e si scarica in Excel o JSON, gratis.</p>
+    <div class="meta"><span class="pill" id="pill-s">IFC 4.3 ADD2 · ISO 16739-1:2024</span><span class="pill" id="pill-n">214 classi · 1422 righe</span><span class="pill">Excel · JSON</span><span class="pill">Edizione novembre 2026</span></div>
   </div>
   <svg viewBox="0 0 360 240" role="img" aria-label="Un albero di classi: IfcProduct si divide in IfcElement e IfcSpatialElement, poi in IfcWall e IfcSpace">
     <rect x="10" y="10" width="340" height="220" rx="22" style="fill:var(--surface);stroke:var(--line)"/>
@@ -126,7 +131,8 @@
 
 <section class="ch" id="c1">
   <div class="ch-h"><span class="ch-n">1</span><h2>Cerca una classe</h2></div>
-  <p class="lead">Scrivi che cosa stai modellando, in italiano o in inglese, oppure il nome IFC: la ricerca guarda nomi, sottotipi e descrizioni.</p>
+  <p class="lead">Scrivi che cosa stai modellando, in italiano o in inglese, oppure il nome IFC: la ricerca guarda nomi, sottotipi e descrizioni. Sopra scegli la versione di IFC che userai per la consegna.</p>
+  <div class="lf-ver" role="group" aria-label="Versione IFC"><a href="?v=4.3" data-v="4.3">IFC 4.3</a><a href="?v=4" data-v="4">IFC 4</a><a href="?v=2x3" data-v="2x3">IFC 2x3</a></div>
   <form class="lf-search" role="search" id="lf-form">
     <label for="q" class="sr" style="position:absolute;left:-9999px">Cerca nella libreria IFC</label>
     <input id="q" type="search" placeholder="es. muro di sostegno, damper, IfcSlab, sprinkler…" autocomplete="off" spellcheck="false">
@@ -166,31 +172,39 @@
   <p>Nella figura ogni classe è un cassetto e ogni PredefinedType una scheda: il conteggio delle schede è quello della libreria, USERDEFINED e NOTDEFINED compresi.</p>
   <div class="fig-embed noprint" data-fig="schedario" data-title="classe e PredefinedType"></div>
   <p><b>Deprecazioni.</b> Una classe o un valore deprecato esiste ancora nello schema per compatibilità, ma non va usato nei modelli nuovi: la scheda indica che cosa usare al suo posto quando lo standard lo dice. Esempi: IfcWallStandardCase (usare IfcWall) e IfcElectricDistributionBoard (usare IfcDistributionBoard).</p>
+  <p><b>Tipi e Property Set.</b> Accanto all'oggetto (IfcWall) c'è il suo tipo (IfcWallType), che raccoglie ciò che più oggetti hanno in comune. In IFC 2x3 il PredefinedType sta quasi sempre sul tipo: un diffusore è un IfcFlowTerminal con un IfcAirTerminalType di valore DIFFUSER. La scheda mostra anche i Property Set (Pset_…) e i Quantity Set (Qto_…) che lo standard prevede per la classe, con i nomi delle proprietà.</p>
   <p><b>IfcBuildingElementProxy.</b> È la classe di riserva, per gli elementi che non trovano posto altrove. Un modello pieno di proxy perde gran parte del valore dell'IFC: prima di usarla conviene cercare qui.</p>
 </section>
 
 <section class="ch" id="c5">
   <div class="ch-h"><span class="ch-n">5</span><h2>Scarica la libreria</h2></div>
   <p>I file sono in inglese, come i nomi dello schema, con nomi e descrizioni anche in italiano. Sono gratuiti e si possono usare liberamente.</p>
-  <div class="dl"><a class="btn" href="libreria-ifc/IFC-4.3-library.xlsx" download>Excel · IFC-4.3-library.xlsx</a><a class="btn ghost" href="libreria-ifc/ifc-4.3-map.json" download>JSON · ifc-4.3-map.json</a></div>
+  <div class="dl"><a class="btn" href="libreria-ifc/IFC-4.3-library.xlsx" download>Excel · IFC 4.3</a><a class="btn ghost" href="libreria-ifc/ifc-4.3-map.json" download>JSON · IFC 4.3</a></div>
+  <div class="dl"><a class="btn" href="libreria-ifc/IFC-4-library.xlsx" download>Excel · IFC 4</a><a class="btn ghost" href="libreria-ifc/ifc-4-map.json" download>JSON · IFC 4</a></div>
+  <div class="dl"><a class="btn" href="libreria-ifc/IFC-2x3-library.xlsx" download>Excel · IFC 2x3</a><a class="btn ghost" href="libreria-ifc/ifc-2x3-map.json" download>JSON · IFC 2x3</a></div>
   <div class="tbl"><table>
     <tr><th>Foglio o campo</th><th>Che cosa contiene</th></tr>
     <tr><td>Read me</td><td>Che cos'è il file, da quale schema viene, come leggere le colonne.</td></tr>
-    <tr><td>Library</td><td>Una riga per classe + PredefinedType: livelli 1–4 della gerarchia, classe, nomi e descrizioni EN/IT, IfcExportAs/IfcExportType, deprecazione, link alla documentazione ufficiale. È una tabella Excel: si filtra dalle intestazioni.</td></tr>
-    <tr><td>Classes</td><td>Tutte le 214 classi del ramo, astratte comprese, con supertipo, gerarchia completa, enumerazione e numero di valori.</td></tr>
-    <tr><td>JSON</td><td>La stessa mappa per chi scrive script (Dynamo, Python, pyRevit): <code>classes[]</code> con <code>n</code> nome, <code>s</code> supertipo, <code>a</code> astratta, <code>it</code>/<code>en</code> nomi, <code>di</code>/<code>de</code> descrizioni, <code>e</code> enumerazione, <code>p[]</code> PredefinedType con <code>v</code>, nomi, descrizioni e <code>x</code> se deprecato.</td></tr>
+    <tr><td>Library</td><td>Una riga per classe + PredefinedType: livelli 1–4 della gerarchia, classe, classe del tipo (quando il valore sta sul tipo, come in IFC 2x3), nomi e descrizioni EN/IT, deprecazione, IfcExportAs/IfcExportType (IFC 4 e 4.3), link alla documentazione ufficiale. È una tabella Excel: si filtra dalle intestazioni.</td></tr>
+    <tr><td>Types</td><td>Le classi dei tipi (IfcWallType…) con la classe dell'oggetto che definiscono e i loro Property Set.</td></tr>
+    <tr><td>Property sets</td><td>Una riga per proprietà: Pset o Qto, nome della proprietà, tipo di misura e classi a cui si applica. Solo i nomi: le definizioni ufficiali sono nella documentazione di buildingSMART.</td></tr>
+    <tr><td>Classes</td><td>Tutte le classi del ramo, astratte comprese (214 in IFC 4.3, 173 in IFC 4, 90 in IFC 2x3), con supertipo, gerarchia completa, enumerazione, tipo e Property Set.</td></tr>
+    <tr><td>JSON</td><td>La stessa mappa per chi scrive script (Dynamo, Python, pyRevit): <code>classes[]</code> con <code>n</code> nome, <code>s</code> supertipo, <code>a</code> astratta, <code>it</code>/<code>en</code> nomi, <code>di</code>/<code>de</code> descrizioni, <code>e</code> enumerazione, <code>p[]</code> PredefinedType con <code>v</code>, nomi, descrizioni e <code>x</code> se deprecato, <code>ty[]</code> tipi (con i loro <code>p[]</code> in IFC 2x3), <code>ps[]</code> Property Set; <code>psets</code> elenca le proprietà di ogni Pset.</td></tr>
   </table></div>
 </section>
 
 <section class="ch" id="c6">
   <div class="ch-h"><span class="ch-n">6</span><h2>Fonti, testi e lingue</h2></div>
-  <p><b>Lo schema.</b> Classi, gerarchia, classi astratte ed elenchi dei PredefinedType vengono dallo schema IFC 4.3 ADD2 (IFC4X3_ADD2), pubblicato come ISO 16739-1:2024. Sono stati confrontati riga per riga con lo schema EXPRESS distribuito con IfcOpenShell 0.9.0: 214 classi, 192 utilizzabili, 1422 combinazioni di classe e sottotipo, nessuna differenza.</p>
+  <p><b>Lo schema.</b> Classi, gerarchia, classi astratte ed elenchi dei PredefinedType vengono dagli schemi ufficiali: IFC 4.3 ADD2 (IFC4X3_ADD2, ISO 16739-1:2024), IFC 4 ADD2 TC1 (ISO 16739-1:2018) e IFC 2x3 TC1. Per IFC 4.3 sono stati confrontati riga per riga con lo schema EXPRESS distribuito con IfcOpenShell 0.9.0: 214 classi, 192 utilizzabili, 1422 combinazioni di classe e sottotipo, nessuna differenza. Per IFC 4 e IFC 2x3, classi, tipi, Property Set e collegamenti alla documentazione vengono dagli schemi e dai modelli dei Pset distribuiti con IfcOpenShell 0.9.</p>
   <p><b>I testi.</b> Nomi e descrizioni sono scritti da BIM News in parole semplici, per aiutare a scegliere la classe giusta: non sono le definizioni ufficiali, che restano di buildingSMART International e sono a un clic, nella scheda di ogni classe. In caso di dubbio vale la definizione ufficiale.</p>
-  <p><b>Il perimetro.</b> C'è il ramo IfcProduct, cioè tutto ciò che si posiziona in un modello. Non ci sono le classi dei tipi (IfcWallType…), le relazioni, le risorse geometriche e i Property Set.</p>
+  <p><b>Il perimetro.</b> C'è il ramo IfcProduct, cioè tutto ciò che si posiziona in un modello, con le classi dei tipi (IfcWallType…) e i nomi dei Property Set e delle loro proprietà. Non ci sono le relazioni, le risorse geometriche e le definizioni ufficiali delle proprietà.</p>
+  <p><b>Le versioni.</b> I testi delle classi e dei valori comuni sono gli stessi nelle tre versioni; le classi e i valori che in IFC 4.3 non esistono più (per esempio IfcElectricDistributionPoint o i radiatori SECTIONALRADIATOR di IFC 2x3) hanno testi propri.</p>
   <div class="contact"><b>Descrizioni in italiano e inglese.</b> Ti servono in un'altra lingua? <a href="https://www.linkedin.com/in/marco-scigliuolo/" rel="noopener">Scrivimi su LinkedIn</a> e chiedimelo.</div>
   <ul class="src">
     <li><a href="https://ifc43-docs.standards.buildingsmart.org/" rel="noopener">buildingSMART International, documentazione IFC 4.3</a></li>
     <li><a href="https://github.com/buildingSMART/IFC4.3.x-development" rel="noopener">buildingSMART, repository IFC4.3.x-development</a></li>
+    <li><a href="https://standards.buildingsmart.org/IFC/RELEASE/IFC4/ADD2_TC1/HTML/" rel="noopener">buildingSMART International, documentazione IFC 4 ADD2 TC1</a></li>
+    <li><a href="https://standards.buildingsmart.org/IFC/RELEASE/IFC2x3/TC1/HTML/" rel="noopener">buildingSMART International, documentazione IFC 2x3 TC1</a></li>
     <li><a href="https://ifcopenshell.org/" rel="noopener">IfcOpenShell</a>, usato per il controllo dello schema</li>
   </ul>
   <p class="foot">IFC è uno standard di buildingSMART International. Questa libreria non è una pubblicazione ufficiale di buildingSMART.</p>
@@ -199,23 +213,30 @@
 </div>
 <script>
 (function(){
-var DATA,BY={},KIDS={},ROWS=[],DOC;
+var DATA,BY={},KIDS={},ROWS=[],DOC,V=(new URLSearchParams(location.search).get("v")||"4.3");if(["4.3","4","2x3"].indexOf(V)<0)V="4.3";
+var LBL={"4.3":"IFC 4.3 ADD2 · ISO 16739-1:2024","4":"IFC 4 ADD2 TC1 · ISO 16739-1:2018","2x3":"IFC 2x3 TC1"};
+function docu(c){return c.u||DOC+c.n+".htm"}function edoc(c){return c.eu||DOC+c.e+".htm"}
+function tyOf(c,t){return (c.ty||[]).filter(function(x){return x.n===t})[0]}
+function allv(c){var o=(c.p||[]).map(function(p){return {p:p,t:""}});(c.ty||[]).forEach(function(t){(t.p||[]).forEach(function(p){o.push({p:p,t:t.n})})});return o}
 function $(i){return document.getElementById(i)}
 function esc(t){return String(t==null?"":t).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;"}[c]})}
 function norm(t){return String(t||"").toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g,"")}
 function chain(n){var o=[];while(n){o.unshift(n);n=BY[n].s}return o}
-fetch("libreria-ifc/ifc-4.3-map.json",{cache:"no-cache"}).then(function(r){return r.json()}).then(function(d){
+document.querySelectorAll(".lf-ver a").forEach(function(a){a.setAttribute("aria-current",a.dataset.v===V);a.href="?v="+a.dataset.v});
+$("pill-s").textContent=LBL[V];$("dl-top").href="libreria-ifc/IFC-"+V+"-library.xlsx";
+fetch("libreria-ifc/ifc-"+V+"-map.json",{cache:"no-cache"}).then(function(r){return r.json()}).then(function(d){
   DATA=d;DOC=d.doc;d.classes.forEach(function(c){BY[c.n]=c;KIDS[c.n]=[];});
   d.classes.forEach(function(c){if(c.s)KIDS[c.s].push(c.n)});
   d.classes.forEach(function(c){
     ROWS.push({c:c.n,v:"",k:norm([c.n,c.it,c.en,c.di,c.de,c.xi,c.xe].join(" "))});
-    (c.p||[]).forEach(function(p){ROWS.push({c:c.n,v:p.v,k:norm([c.n,p.v,p.it,p.en,p.di,p.de,c.it,c.en,p.x?"deprecato deprecated":""].join(" "))})});
+    allv(c).forEach(function(o){var p=o.p,t=o.t?tyOf(c,o.t):null;ROWS.push({c:c.n,v:p.v,t:o.t,k:norm([c.n,o.t,p.v,p.it,p.en,p.di,p.de,c.it,c.en,t?t.it:"",t?t.en:"",p.x?"deprecato deprecated":""].join(" "))})});
+    (c.ty||[]).forEach(function(t){ROWS.push({c:c.n,v:"",t:t.n,k:norm([t.n,c.n,t.it,t.en,t.di,t.de].join(" "))})});
   });
-  var n=d.classes.length,u=d.classes.filter(function(c){return!c.a}).length;
+  var n=d.classes.length,nr=d.classes.reduce(function(a,c){if(c.a)return a;var k=allv(c).length;return a+(k||1)},0);$("pill-n").textContent=n+" classi · "+nr+" righe";
   buildMap();
   var q=new URLSearchParams(location.search).get("q");
   if(q){$("q").value=q;search(q)}else{$("lf-list").innerHTML='<li class="lf-empty">Scrivi una parola: per esempio «parete», «valve», «IfcBeam».</li>'}
-  var h=location.hash.match(/^#ifc=(\w+)(?:\.(\w+))?/);if(h&&BY[h[1]])show(h[1],h[2]||"");
+  var h=location.hash.match(/^#ifc=(\w+)(?:\.(\w+))?(?:~(\w+))?/);if(h&&BY[h[1]])show(h[1],h[2]||"",false,h[3]||"");
 }).catch(function(){$("lf-list").innerHTML='<li class="lf-empty">La libreria non si è caricata. Ricarica la pagina.</li>'});
 
 /* ricerca */
@@ -223,55 +244,63 @@ function search(q){
   var t=norm(q).trim(),L=$("lf-list");if(!t){L.innerHTML="";return}
   var w=t.split(/\s+/),hit=[];
   ROWS.forEach(function(r){if(w.every(function(x){return r.k.indexOf(x)>=0})){
-    var s=0,c=norm(r.c),v=norm(r.v);if(c===t||c==="ifc"+t)s+=50;if(v===t)s+=30;if(c.indexOf(t)>=0)s+=10;if(!r.v)s+=5;if(BY[r.c].a)s-=8;hit.push([s,r])}});
+    var s=0,c=norm(r.c),v=norm(r.v);if(r.t&&norm(r.t)===t)s+=45;if(c===t||c==="ifc"+t)s+=50;if(v===t)s+=30;if(c.indexOf(t)>=0)s+=10;if(!r.v)s+=5;if(BY[r.c].a)s-=8;hit.push([s,r])}});
   hit.sort(function(a,b){return b[0]-a[0]});
   if(!hit.length){L.innerHTML='<li class="lf-empty">Nessun risultato per «'+esc(q)+'». Prova con un sinonimo o in inglese.</li>';return}
-  L.innerHTML=hit.slice(0,60).map(function(h){var r=h[1],c=BY[r.c],p=r.v?c.p.filter(function(x){return x.v===r.v})[0]:null;
-    return '<li><button type="button" data-c="'+r.c+'" data-v="'+esc(r.v)+'"><b>'+r.c+'</b>'+(r.v?'<span class="pt">'+esc(r.v)+'</span>':'')+'<small>'+esc(p?(p.it+" · "+p.en):(c.it+" · "+c.en))+'</small></button></li>'}).join("")+
+  L.innerHTML=hit.slice(0,60).map(function(h){var r=h[1],c=BY[r.c],ty=r.t?tyOf(c,r.t):null,p=r.v?((ty&&ty.p)||c.p||[]).filter(function(x){return x.v===r.v})[0]:null,nm=p||ty&&ty.it&&ty||c;
+    return '<li><button type="button" data-c="'+r.c+'" data-v="'+esc(r.v)+'" data-t="'+esc(r.t||"")+'"><b>'+(r.t&&(!r.v||ty.p)?r.t:r.c)+'</b>'+(r.v?'<span class="pt">'+esc(r.v)+'</span>':'')+'<small>'+esc(nm.it+" · "+nm.en)+(r.t&&ty.p?" · "+r.c:"")+'</small></button></li>'}).join("")+
     (hit.length>60?'<li class="lf-empty">Altri '+(hit.length-60)+' risultati: aggiungi una parola per restringere.</li>':'');
-  var f=L.querySelector("button");if(f)show(f.dataset.c,f.dataset.v,true);
+  var f=L.querySelector("button");if(f)show(f.dataset.c,f.dataset.v,true,f.dataset.t);
 }
 $("lf-form").addEventListener("submit",function(e){e.preventDefault();search($("q").value)});
 var tm;$("q").addEventListener("input",function(){clearTimeout(tm);tm=setTimeout(function(){search($("q").value)},180)});
 document.querySelectorAll(".lf-hint button").forEach(function(b){b.addEventListener("click",function(){$("q").value=b.dataset.q;search(b.dataset.q)})});
-$("lf-list").addEventListener("click",function(e){var b=e.target.closest("button[data-c]");if(b)show(b.dataset.c,b.dataset.v)});
+$("lf-list").addEventListener("click",function(e){var b=e.target.closest("button[data-c]");if(b)show(b.dataset.c,b.dataset.v,false,b.dataset.t)});
 
 /* scheda */
-function show(cn,v,quiet){
-  var c=BY[cn],p=v?(c.p||[]).filter(function(x){return x.v===v})[0]:null;
-  $("lf-list").querySelectorAll("button[data-c]").forEach(function(b){b.setAttribute("aria-current",b.dataset.c===cn&&b.dataset.v===(v||""))});
-  var it=p?p.it:c.it,en=p?p.en:c.en,di=p&&p.di?p.di:c.di,de=p&&p.de?p.de:c.de,dep=c.xi?[c.xi,c.xe]:(p&&p.x?["Valore deprecato nello standard: da evitare nei modelli nuovi.","Deprecated value in the standard: avoid it in new models."]:null);
-  var h='<h3>'+cn+(p?'<span class="pt" style="color:var(--a4)">.'+esc(p.v)+'</span>':'')+(c.a?'<span class="tag-a">astratta</span>':'')+'</h3>';
+function psHtml(names,lab){if(!names||!names.length)return"";return '<p style="margin:.6rem 0 .2rem;font-size:.86rem;color:var(--muted)">'+lab+' ('+names.length+'):</p>'+names.map(function(n){var pr=DATA.psets[n]||[];return '<details class="lf-ps"><summary>'+esc(n)+' <small>· '+pr.length+'</small></summary><ul>'+pr.map(function(x){return '<li>'+esc(x[0])+(x[1]?' <small>'+esc(x[1])+'</small>':'')+'</li>'}).join("")+'</ul></details>'}).join("")}
+function show(cn,v,quiet,t){
+  var c=BY[cn];t=t||"";var ty=t?tyOf(c,t):null;if(t&&!ty)t="";
+  var src=ty&&ty.p?ty.p:(c.p||[]),p=v?src.filter(function(x){return x.v===v})[0]:null;if(v&&!p)v="";
+  $("lf-list").querySelectorAll("button[data-c]").forEach(function(b){b.setAttribute("aria-current",b.dataset.c===cn&&b.dataset.v===(v||"")&&(b.dataset.t||"")===t)});
+  var spec=ty&&ty.it?ty:c,it=p?p.it:spec.it,en=p?p.en:spec.en,di=p&&p.di?p.di:spec.di,de=p&&p.de?p.de:spec.de,dep=c.xi?[c.xi,c.xe]:(p&&p.x?["Valore deprecato nello standard: da evitare nei modelli nuovi.","Deprecated value in the standard: avoid it in new models."]:null);
+  var h='<h3>'+(ty&&(ty.p||!v)?t:cn)+(p?'<span class="pt" style="color:var(--a4)">.'+esc(p.v)+'</span>':'')+(c.a?'<span class="tag-a">astratta</span>':'')+'</h3>';
   h+='<p class="names">'+esc(it)+' · <span lang="en">'+esc(en)+'</span></p>';
-  h+='<p class="lf-crumb">'+chain(cn).map(function(n,i,a){return i===a.length-1?'<b>'+n+'</b>':'<button type="button" data-c="'+n+'">'+n+'</button>'}).join(" › ")+'</p>';
-  if(p&&(p.v==="USERDEFINED"||p.v==="NOTDEFINED")){}
+  h+='<p class="lf-crumb">'+chain(cn).map(function(n,i,a){return i===a.length-1&&!ty?'<b>'+n+'</b>':'<button type="button" data-c="'+n+'">'+n+'</button>'}).join(" › ")+(ty?' › <b>'+t+'</b>':'')+'</p>';
   h+='<div class="lang"><p><span>IT</span>'+esc(di||"—")+'</p><p lang="en"><span>EN</span>'+esc(de||"—")+'</p></div>';
-  if(p&&p.di&&c.di)h+='<p style="font-size:.88rem;color:var(--muted);margin:0 0 .6rem"><b>'+cn+':</b> '+esc(c.di)+'</p>';
+  if(p&&p.di&&spec.di)h+='<p style="font-size:.88rem;color:var(--muted);margin:0 0 .6rem"><b>'+(ty&&ty.p?t:cn)+':</b> '+esc(spec.di)+'</p>';
   if(dep)h+='<div class="lf-dep"><b>Deprecato.</b> '+esc(dep[0])+'</div>';
-  if(!c.a){h+='<dl class="lf-kv"><dt>IfcExportAs</dt><dd>'+cn+'</dd><dd><button type="button" class="lf-cp" data-t="'+cn+'">Copia</button></dd>';
-    if(p)h+='<dt>IfcExportType</dt><dd>'+esc(p.v)+'</dd><dd><button type="button" class="lf-cp" data-t="'+esc(p.v)+'">Copia</button></dd>';h+='</dl>'}
-  if(c.p&&c.p.length)h+='<p style="margin:.4rem 0 0;font-size:.86rem;color:var(--muted)">PredefinedType ('+c.p.length+'):</p><div class="lf-vals">'+c.p.map(function(x){return '<button type="button" data-c="'+cn+'" data-v="'+esc(x.v)+'" aria-pressed="'+(p&&p.v===x.v)+'"'+(x.x?' class="x"':'')+' title="'+esc(x.it)+'">'+esc(x.v)+'</button>'}).join("")+'</div>';
+  if(!c.a){
+    if(V!=="2x3"&&!(ty&&ty.p)){h+='<dl class="lf-kv"><dt>IfcExportAs</dt><dd>'+cn+'</dd><dd><button type="button" class="lf-cp" data-t="'+cn+'">Copia</button></dd>';
+      if(p)h+='<dt>IfcExportType</dt><dd>'+esc(p.v)+'</dd><dd><button type="button" class="lf-cp" data-t="'+esc(p.v)+'">Copia</button></dd>';h+='</dl>'}
+    else{h+='<dl class="lf-kv"><dt>Oggetto</dt><dd>'+cn+'</dd><dd><button type="button" class="lf-cp" data-t="'+cn+'">Copia</button></dd>';
+      if(ty)h+='<dt>Tipo</dt><dd>'+t+'</dd><dd><button type="button" class="lf-cp" data-t="'+t+'">Copia</button></dd>';
+      if(p)h+='<dt>PredefinedType</dt><dd>'+esc(p.v)+'</dd><dd><button type="button" class="lf-cp" data-t="'+esc(p.v)+'">Copia</button></dd>';h+='</dl>'}}
+  if(src.length)h+='<p style="margin:.4rem 0 0;font-size:.86rem;color:var(--muted)">PredefinedType'+(ty&&ty.p?' di '+t:'')+' ('+src.length+'):</p><div class="lf-vals">'+src.map(function(x){return '<button type="button" data-c="'+cn+'" data-v="'+esc(x.v)+'" data-t="'+(ty&&ty.p?t:"")+'" aria-pressed="'+(p&&p.v===x.v)+'"'+(x.x?' class="x"':'')+' title="'+esc(x.it)+'">'+esc(x.v)+'</button>'}).join("")+'</div>';
+  var tys=c.ty||[];if(tys.length)h+='<p style="margin:.4rem 0 0;font-size:.86rem;color:var(--muted)">'+(tys.length>1?'Tipi ('+tys.length+')':'Tipo')+':</p><div class="lf-vals">'+tys.map(function(x){return '<button type="button" data-c="'+cn+'" data-v="" data-t="'+x.n+'" aria-pressed="'+(x.n===t)+'"'+(x.it?' title="'+esc(x.it)+'"':'')+'>'+x.n+(x.p?' · '+x.p.length:'')+'</button>'}).join("")+'</div>';
   var k=KIDS[cn];if(k.length)h+='<p style="margin:.4rem 0 0;font-size:.86rem;color:var(--muted)">Sottoclassi ('+k.length+'):</p><div class="lf-vals">'+k.map(function(n){return '<button type="button" data-c="'+n+'" data-v="">'+n+'</button>'}).join("")+'</div>';
-  h+='<div class="lf-links"><a class="btn ghost" href="'+DOC+cn+'.htm" rel="noopener" target="_blank">Definizione ufficiale ↗</a>'+(c.e?'<a class="btn ghost" href="'+DOC+c.e+'.htm" rel="noopener" target="_blank">Elenco '+esc(c.e)+' ↗</a>':'')+'<button type="button" class="btn ghost" data-map="'+cn+'" data-v="'+esc(v||"")+'">Mostra nella mappa</button></div>';
+  h+=psHtml(c.ps,"Property e Quantity Set dell'oggetto");if(ty)h+=psHtml(ty.ps,"Property e Quantity Set del tipo "+t);
+  var dl=ty?(ty.u||DOC+t+".htm"):docu(c),en2=ty&&ty.e?ty:c;
+  h+='<div class="lf-links"><a class="btn ghost" href="'+dl+'" rel="noopener" target="_blank">Definizione ufficiale ↗</a>'+(en2.e?'<a class="btn ghost" href="'+edoc(en2)+'" rel="noopener" target="_blank">Elenco '+esc(en2.e)+' ↗</a>':'')+'<button type="button" class="btn ghost" data-map="'+cn+'" data-v="'+esc(v||"")+'" data-t="'+esc(ty&&ty.p?t:"")+'">Mostra nella mappa</button></div>';
   $("lf-card").innerHTML=h;
-  if(!quiet)try{history.replaceState(null,"","#ifc="+cn+(v?"."+v:""))}catch(e){}
+  if(!quiet)try{history.replaceState(null,"","?v="+V+"#ifc="+cn+(v?"."+v:"")+(t?"~"+t:""))}catch(e){}
 }
 $("lf-card").addEventListener("click",function(e){
   var cp=e.target.closest(".lf-cp");if(cp){navigator.clipboard&&navigator.clipboard.writeText(cp.dataset.t).then(function(){cp.textContent="Copiato";setTimeout(function(){cp.textContent="Copia"},1200)});return}
-  var m=e.target.closest("[data-map]");if(m){reveal(m.dataset.map,m.dataset.v);return}
-  var b=e.target.closest("button[data-c]");if(b)show(b.dataset.c,b.dataset.v||"")});
+  var m=e.target.closest("[data-map]");if(m){reveal(m.dataset.map,m.dataset.v,m.dataset.t);return}
+  var b=e.target.closest("button[data-c]");if(b)show(b.dataset.c,b.dataset.v||"",false,b.dataset.t||"")});
 
 /* mappa mentale */
 var NODE={},root,svg,wrap;
 function li(cn,depth){
-  var c=BY[cn],el=document.createElement("li"),kids=KIDS[cn],vals=(c.p||[]),has=kids.length||vals.length;
+  var c=BY[cn],el=document.createElement("li"),kids=KIDS[cn],vals=allv(c),has=kids.length||vals.length;
   el.setAttribute("role","treeitem");el.dataset.c=cn;
   if(has){el.classList.add("closed");el.setAttribute("aria-expanded","false")}
   el.innerHTML='<div class="mm-node'+(c.a?' abs':'')+(c.xi?' dep':'')+'"><button type="button" class="nm" data-c="'+cn+'">'+cn+'</button>'+(has?'<button type="button" class="mm-tog" aria-label="Apri o chiudi '+cn+'">+</button>':'')+'<small>'+esc(c.it)+'</small></div>';
   NODE[cn]=el;
   if(has){var ul=document.createElement("ul");ul.setAttribute("role","group");
     kids.forEach(function(k){ul.appendChild(li(k,depth+1))});
-    vals.forEach(function(p){var v=document.createElement("li");v.setAttribute("role","treeitem");v.innerHTML='<div class="mm-node val'+(p.x?' dep':'')+'"><button type="button" class="nm" data-c="'+cn+'" data-v="'+esc(p.v)+'">'+esc(p.v)+'</button><small>'+esc(p.it)+'</small></div>';NODE[cn+"."+p.v]=v;ul.appendChild(v)});
+    vals.forEach(function(o){var p=o.p,v=document.createElement("li");v.setAttribute("role","treeitem");v.innerHTML='<div class="mm-node val'+(p.x?' dep':'')+'"><button type="button" class="nm" data-c="'+cn+'" data-v="'+esc(p.v)+'" data-t="'+o.t+'">'+(o.t?o.t.replace(/^Ifc|Type$|Style$/g,"")+".":"")+esc(p.v)+'</button><small>'+esc(p.it)+'</small></div>';NODE[cn+"."+p.v+(o.t?"~"+o.t:"")]=v;ul.appendChild(v)});
     el.appendChild(ul)}
   return el}
 function set(el,open){if(!el.hasAttribute("aria-expanded"))return;el.classList.toggle("closed",!open);el.setAttribute("aria-expanded",open);var b=el.querySelector(":scope>.mm-node>.mm-tog");if(b)b.textContent=open?"−":"+"}
@@ -283,14 +312,14 @@ function draw(){if(getComputedStyle(svg).display==="none")return;var W=wrap.scro
     h+='<path d="M'+x1+','+y1+' C'+mx+','+y1+' '+mx+','+y2+' '+x2+','+y2+'" stroke="'+(nd.classList.contains("val")?c4:col)+'"/>'});svg.innerHTML=h}
 function buildMap(){root=$("mm");svg=$("mm-lines");wrap=$("mm-wrap");root.appendChild(li("IfcProduct",0));set(NODE.IfcProduct,true);lines();
   root.addEventListener("click",function(e){var t=e.target.closest(".mm-tog");if(t){var el=t.closest("li");set(el,el.classList.contains("closed"));lines();return}
-    var b=e.target.closest("button.nm");if(b){show(b.dataset.c,b.dataset.v||"");document.querySelectorAll(".mm-node.hit").forEach(function(n){n.classList.remove("hit")});b.parentNode.classList.add("hit")}});
+    var b=e.target.closest("button.nm");if(b){show(b.dataset.c,b.dataset.v||"",false,b.dataset.t||"");document.querySelectorAll(".mm-node.hit").forEach(function(n){n.classList.remove("hit")});b.parentNode.classList.add("hit")}});
   $("mm-lv1").addEventListener("click",function(){root.querySelectorAll("li[aria-expanded]").forEach(function(el){set(el,el===NODE.IfcProduct)});lines()});
   $("mm-cls").addEventListener("click",function(){root.querySelectorAll("li[aria-expanded]").forEach(function(el){set(el,KIDS[el.dataset.c].length>0)});lines()});
   $("mm-all").addEventListener("click",function(){root.querySelectorAll("li[aria-expanded]").forEach(function(el){set(el,true)});lines()});
   addEventListener("resize",lines);wrap.addEventListener("scroll",lines);
   if("ResizeObserver"in window)new ResizeObserver(lines).observe(root)}
-function reveal(cn,v){chain(cn).forEach(function(n){set(NODE[n],true)});if(v)set(NODE[cn],true);
-  var t=NODE[v?cn+"."+v:cn];document.querySelectorAll(".mm-node.hit").forEach(function(n){n.classList.remove("hit")});
+function reveal(cn,v,ty){chain(cn).forEach(function(n){set(NODE[n],true)});if(v)set(NODE[cn],true);
+  var t=NODE[v?cn+"."+v+(ty?"~"+ty:""):cn]||NODE[cn];document.querySelectorAll(".mm-node.hit").forEach(function(n){n.classList.remove("hit")});
   var nd=t.querySelector(":scope>.mm-node");nd.classList.add("hit");lines();
   $("c2").scrollIntoView({behavior:"smooth",block:"start"});
   setTimeout(function(){var R=wrap.getBoundingClientRect(),b=nd.getBoundingClientRect();wrap.scrollTo({left:wrap.scrollLeft+b.left-R.left-R.width/2+b.width/2,top:wrap.scrollTop+b.top-R.top-R.height/2,behavior:"smooth"})},450)}

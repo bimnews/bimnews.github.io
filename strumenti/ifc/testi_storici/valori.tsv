@@ -1,0 +1,45 @@
+# classe	PredefinedType	nome IT	nome EN	descrizione IT	descrizione EN   (valori di IFC 2x3 e IFC 4 che in IFC 4.3 non esistono più; testi scritti da BIM News)
+IfcController	PROPORTIONALINTEGRAL	Proporzionale-integrale (PI)	Proportional-integral	Regolatore PI: corregge in base allo scarto dal valore voluto e alla sua somma nel tempo. In IFC 4 si usa PROPORTIONAL e il tipo di regolazione nei Pset.	PI controller: corrects according to the deviation from the set value and its sum over time. In IFC 4 use PROPORTIONAL and the control type in the Psets.
+IfcController	PROPORTIONALINTEGRALDERIVATIVE	Proporzionale-integrale-derivativo (PID)	Proportional-integral-derivative	Regolatore PID: aggiunge al PI anche la velocità con cui cambia lo scarto.	PID controller: adds to PI the rate at which the deviation changes.
+IfcController	TIMEDTWOPOSITION	Due posizioni a tempo	Timed two-position	Regolatore acceso/spento comandato da un temporizzatore.	On/off controller driven by a timer.
+IfcSpaceHeater	SECTIONALRADIATOR	Radiatore a elementi	Sectional radiator	Radiatore composto da elementi affiancati, in ghisa o alluminio. In IFC 4 diventa RADIATOR con i dettagli nei Pset.	Radiator made of sections side by side, in cast iron or aluminium. In IFC 4 it becomes RADIATOR with the details in the Psets.
+IfcSpaceHeater	PANELRADIATOR	Radiatore a piastra	Panel radiator	Radiatore piatto in lamiera d'acciaio, con una o più piastre.	Flat steel-sheet radiator with one or more panels.
+IfcSpaceHeater	TUBULARRADIATOR	Radiatore tubolare	Tubular radiator	Radiatore fatto di tubi verticali o orizzontali, come gli scaldasalviette.	Radiator made of vertical or horizontal tubes, such as towel warmers.
+IfcSpaceHeater	BASEBOARDHEATER	Battiscopa radiante	Baseboard heater	Terminale basso e lungo, montato lungo la parete a livello del pavimento.	Low, long terminal mounted along the wall at floor level.
+IfcSpaceHeater	FINNEDTUBEUNIT	Tubo alettato	Finned-tube unit	Tubo con alette che scambia calore con l'aria per convezione, spesso dentro un mobiletto.	Finned tube exchanging heat with air by convection, often inside a cabinet.
+IfcSpaceHeater	UNITHEATER	Aerotermo	Unit heater	Apparecchio con ventilatore che soffia aria su uno scambiatore caldo.	Device with a fan blowing air over a hot heat exchanger.
+IfcFlowMeter	ELECTRICMETER	Contatore elettrico	Electric meter	Misura l'energia elettrica consumata. In IFC 4 diventa ENERGYMETER.	Measures the electrical energy used. In IFC 4 it becomes ENERGYMETER.
+IfcFlowMeter	FLOWMETER	Misuratore di portata	Flow meter	Misura la portata di un fluido in una tubazione o in un canale.	Measures the flow rate of a fluid in a pipe or duct.
+IfcProtectiveDevice	EARTHFAILUREDEVICE	Dispositivo di guasto a terra	Earth failure device	Interrompe il circuito quando una corrente si disperde verso terra. In IFC 4 rientra in EARTHLEAKAGECIRCUITBREAKER e nei valori simili.	Breaks the circuit when current leaks to earth. In IFC 4 it falls under EARTHLEAKAGECIRCUITBREAKER and similar values.
+IfcTank	PREFORMED	Serbatoio preformato	Preformed tank	Serbatoio realizzato in un unico pezzo in fabbrica.	Tank made in one piece in the factory.
+IfcTank	SECTIONAL	Serbatoio a pannelli	Sectional tank	Serbatoio montato in opera unendo pannelli.	Tank assembled on site by joining panels.
+IfcAirTerminal	EYEBALL	Bocchetta orientabile a sfera	Eyeball	Bocchetta a sfera che si orienta per dirigere il getto d'aria.	Ball-shaped outlet that can be turned to aim the air jet.
+IfcAirTerminal	IRIS	Serranda a iride	Iris	Terminale con lamelle a iride che regolano la portata.	Terminal with iris blades that adjust the flow.
+IfcAirTerminal	LINEARGRILLE	Griglia lineare	Linear grille	Griglia lunga e stretta, a lamelle fisse.	Long, narrow grille with fixed blades.
+IfcAirTerminal	LINEARDIFFUSER	Diffusore lineare	Linear diffuser	Diffusore a feritoie lunghe e strette, spesso nei controsoffitti.	Diffuser with long, narrow slots, often in suspended ceilings.
+IfcElectricAppliance	COMPUTER	Computer	Computer	Computer come apparecchio che consuma energia. In IFC 4 rientra in valori più generali.	Computer as a device that uses power. In IFC 4 it falls under more general values.
+IfcElectricAppliance	DIRECTWATERHEATER	Scaldacqua istantaneo	Direct water heater	Riscalda l'acqua mentre passa, senza accumulo.	Heats water as it flows, without storage.
+IfcElectricAppliance	ELECTRICHEATER	Stufa elettrica	Electric heater	Apparecchio elettrico portatile o fisso che scalda l'ambiente.	Portable or fixed electrical device that heats the room.
+IfcElectricAppliance	FACSIMILE	Fax	Facsimile	Apparecchio fax.	Fax machine.
+IfcElectricAppliance	INDIRECTWATERHEATER	Scaldacqua ad accumulo	Indirect water heater	Riscalda l'acqua in un serbatoio di accumulo.	Heats water in a storage tank.
+IfcElectricAppliance	PRINTER	Stampante	Printer	Stampante come apparecchio che consuma energia.	Printer as a device that uses power.
+IfcElectricAppliance	RADIANTHEATER	Pannello radiante elettrico	Radiant heater	Scalda per irraggiamento, senza riscaldare l'aria.	Heats by radiation, without heating the air.
+IfcElectricAppliance	SCANNER	Scanner	Scanner	Scanner come apparecchio che consuma energia.	Scanner as a device that uses power.
+IfcElectricAppliance	TELEPHONE	Telefono	Telephone	Apparecchio telefonico.	Telephone set.
+IfcElectricAppliance	TV	Televisore	TV	Televisore.	Television set.
+IfcElectricAppliance	WATERHEATER	Scaldacqua	Water heater	Scaldacqua elettrico senza altra indicazione.	Electric water heater, not further specified.
+IfcElectricAppliance	WATERCOOLER	Refrigeratore d'acqua	Water cooler	Erogatore di acqua raffreddata.	Dispenser of chilled water.
+IfcElectricHeater	ELECTRICPOINTHEATER	Riscaldatore elettrico puntuale	Electric point heater	Riscaldatore elettrico concentrato in un punto, come una stufetta fissa.	Electric heater concentrated in one spot, such as a fixed heater.
+IfcElectricHeater	ELECTRICCABLEHEATER	Cavo scaldante	Electric cable heater	Cavo elettrico che scalda, per esempio contro il gelo nelle tubazioni o nelle grondaie.	Electric cable that heats, for example against frost in pipes or gutters.
+IfcElectricHeater	ELECTRICMATHEATER	Tappetino scaldante	Electric mat heater	Stuoia elettrica scaldante posata sotto il pavimento.	Electric heating mat laid under the floor.
+IfcGasTerminal	GASAPPLIANCE	Apparecchio a gas	Gas appliance	Apparecchio che usa il gas, come un piano cottura o una stufa.	Device that uses gas, such as a hob or a stove.
+IfcGasTerminal	GASBOOSTER	Pressurizzatore del gas	Gas booster	Aumenta la pressione del gas prima dell'utenza.	Raises gas pressure before the point of use.
+IfcGasTerminal	GASBURNER	Bruciatore a gas	Gas burner	Bruciatore che produce la fiamma. In IFC 4 diventa IfcBurner.	Burner that produces the flame. In IFC 4 it becomes IfcBurner.
+IfcWasteTerminal	GREASEINTERCEPTOR	Separatore di grassi	Grease interceptor	Trattiene grassi e oli alimentari prima della fognatura, per esempio nelle cucine.	Holds back cooking fats and oils before the sewer, for example in kitchens.
+IfcWasteTerminal	OILINTERCEPTOR	Separatore di oli	Oil interceptor	Trattiene gli oli minerali, per esempio dalle acque dei parcheggi.	Holds back mineral oils, for example from car park runoff.
+IfcWasteTerminal	PETROLINTERCEPTOR	Separatore di idrocarburi	Petrol interceptor	Trattiene benzina e altri idrocarburi leggeri.	Holds back petrol and other light hydrocarbons.
+IfcOpeningStandardCase	OPENING	Foro passante	Opening	Foro che attraversa tutto l'elemento.	Opening through the whole element.
+IfcOpeningStandardCase	RECESS	Nicchia	Recess	Incavo che non attraversa tutto l'elemento.	Recess that does not go through the whole element.
+IfcBuildingElementProxy	COMPLEX	Complesso	Complex	Proxy che raggruppa più elementi, come un insieme.	Proxy that groups several elements, as an assembly.
+IfcBuildingElementProxy	ELEMENT	Elemento	Element	Proxy che rappresenta un singolo elemento.	Proxy representing a single element.
+IfcBuildingElementProxy	PARTIAL	Parziale	Partial	Proxy che rappresenta una parte di un elemento.	Proxy representing part of an element.

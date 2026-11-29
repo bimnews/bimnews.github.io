@@ -10,3 +10,7 @@ Online dal	공개일:
 Sito aggiornato il	사이트 업데이트:
 Fonte indiretta	간접 출처
 Nessuna fonte istituzionale: la notizia viene da uno studio, dalla stampa o da un'azienda che parla del paese	공식 출처 없음: 연구, 언론 또는 해당 국가에 관해 쓴 기업의 정보입니다
+Serbia	세르비아
+Legge su pianificazione e costruzioni (2023): documentazione tecnica in BIM per gli edifici oltre 10.000 m² dal 1° gennaio 2028.	계획 및 건설법(2023): 2028년 1월 1일부터 10,000 m² 초과 건물의 기술 문서는 BIM으로 작성.
+La libreria IFC	IFC 라이브러리
+Tre versioni dello schema: IFC 4.3 ADD2 (214 classi, 1422 combinazioni di classe e sottotipo), IFC 4 e IFC 2x3, con la gerarchia, i tipi (IfcWallType…), i Property Set, le classi deprecate e i valori pronti per IfcExportAs e IfcExportType. Si esplorano come una mappa mentale apribile e si scaricano gratis in Excel o in JSON.	스키마의 세 가지 버전: IFC 4.3 ADD2(클래스 214개, 클래스와 하위 유형 조합 1422개), IFC 4, IFC 2x3. 계층, 타입(IfcWallType…), 속성 세트, 폐기된 클래스, IfcExportAs와 IfcExportType용 값을 담았습니다. 펼칠 수 있는 마인드맵으로 살펴보고 Excel 또는 JSON으로 무료 다운로드할 수 있습니다.

@@ -10,3 +10,7 @@ Online dal	Online since
 Sito aggiornato il	Site updated on
 Fonte indiretta	Indirect source
 Nessuna fonte istituzionale: la notizia viene da uno studio, dalla stampa o da un'azienda che parla del paese	No institutional source: the news comes from a study, the press or a company writing about the country
+Serbia	Serbia
+Legge su pianificazione e costruzioni (2023): documentazione tecnica in BIM per gli edifici oltre 10.000 m² dal 1° gennaio 2028.	Planning and Construction Act (2023): technical documentation in BIM for buildings over 10,000 m² from 1 January 2028.
+La libreria IFC	The IFC library
+Tre versioni dello schema: IFC 4.3 ADD2 (214 classi, 1422 combinazioni di classe e sottotipo), IFC 4 e IFC 2x3, con la gerarchia, i tipi (IfcWallType…), i Property Set, le classi deprecate e i valori pronti per IfcExportAs e IfcExportType. Si esplorano come una mappa mentale apribile e si scaricano gratis in Excel o in JSON.	Three versions of the schema: IFC 4.3 ADD2 (214 classes, 1422 class and subtype combinations), IFC 4 and IFC 2x3, with the hierarchy, the types (IfcWallType…), the property sets, the deprecated classes and the values ready for IfcExportAs and IfcExportType. Explore them as an expandable mind map and download them free in Excel or JSON.

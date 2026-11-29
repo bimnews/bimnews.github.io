@@ -10,3 +10,7 @@ Online dal	على الإنترنت منذ
 Sito aggiornato il	آخر تحديث للموقع
 Fonte indiretta	مصدر غير مباشر
 Nessuna fonte istituzionale: la notizia viene da uno studio, dalla stampa o da un'azienda che parla del paese	لا يوجد مصدر رسمي: الخبر مأخوذ من دراسة أو من الصحافة أو من شركة تتحدث عن البلد
+Serbia	صربيا
+Legge su pianificazione e costruzioni (2023): documentazione tecnica in BIM per gli edifici oltre 10.000 m² dal 1° gennaio 2028.	قانون التخطيط والبناء (2023): الوثائق الفنية بنمذجة معلومات البناء (BIM) للمباني التي تزيد مساحتها على 10000 م² اعتبارًا من 1 يناير 2028.
+La libreria IFC	مكتبة IFC
+Tre versioni dello schema: IFC 4.3 ADD2 (214 classi, 1422 combinazioni di classe e sottotipo), IFC 4 e IFC 2x3, con la gerarchia, i tipi (IfcWallType…), i Property Set, le classi deprecate e i valori pronti per IfcExportAs e IfcExportType. Si esplorano come una mappa mentale apribile e si scaricano gratis in Excel o in JSON.	ثلاثة إصدارات من المخطط: IFC 4.3 ADD2 (214 فئة و1422 تركيبة من الفئة والنوع الفرعي) وIFC 4 وIFC 2x3، مع التسلسل الهرمي والأنواع (IfcWallType…) ومجموعات الخصائص والفئات المهملة والقيم الجاهزة لـ IfcExportAs وIfcExportType. تُستكشف كخريطة ذهنية قابلة للفتح وتُنزَّل مجانًا بصيغة Excel أو JSON.

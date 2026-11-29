@@ -29,6 +29,7 @@ SI=[ # paese, anno di partenza, per che cosa, notizie
 ]
 ARR=[ # paese, quando, che cosa, notizie
 ('Unione europea','proposta',"Il nuovo regolamento appalti proposto dalla Commissione chiede il BIM nei lavori da 25 milioni di euro in su. Deve passare da Parlamento e Consiglio.",['n218']),
+('Serbia','2028',"Legge su pianificazione e costruzioni (2023): documentazione tecnica in BIM per gli edifici oltre 10.000 m² dal 1° gennaio 2028.",['n260']),
 ('Turchia','2029',"Regolamento del 2026: modello BIM in IFC per i permessi dei grandi edifici, a tappe dal 2029 al 2032 a partire dalle città più popolose.",['n227']),
 ('Repubblica Ceca','2027',"Legge sul BIM: progetti pubblici oltre 135 milioni di corone, per tutta la vita dell'opera. Era previsto prima, poi rinviato.",['n90','n133']),
 ('Kazakistan','2026-27',"Piano del governo: BIM obbligatorio per i nuovi edifici residenziali e commerciali.",['n38']),
