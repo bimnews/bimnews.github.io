@@ -211,6 +211,7 @@ Se non c'è tempo, segnalalo nel riepilogo.
   - in `#home` la striscia `#fc-strip` è visibile con almeno un evento e un webinar, e a 1280×650 sta tutta nello schermo;
   - in `#bim-accademia` il contatore `#ac-count` mostra il nuovo totale.
 - **Se le verifiche falliscono,** correggi; se non riesci, non pubblicare e spiegalo nel riepilogo.
+- **Pagine per lingua (dal 30/11/2026):** dopo OGNI modifica di `index.html` (agenda, scadenze, video, FAQ, revisione) rilancia `python3 strumenti/lingue/pagine.py`: rigenera `/en/`, `/fr/` … `/ko/` (copie di `index.html` con lingua, titolo, descrizione e `hreflang`) e la home in `sitemap.xml`. Fallo per ultimo, dopo aver aggiornato la revisione, e metti nel commit anche le cartelle delle lingue. Non modificare a mano i file `<lingua>/index.html`.
 - **Revisione:** aggiorna il tag `<meta name="revisione" content="N · GG/MM/AAAA">` nella testa di `index.html`: incrementa N e metti la data di oggi.
 - **`CLAUDE.md`:** aggiorna la sezione «Fatto di recente» con una riga sulla settimana.
 
