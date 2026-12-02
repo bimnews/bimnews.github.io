@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Proteggere l'acciaio, sigillare gli impianti, intervenire sull'esistente · I manuali di BIM News</title>
+<meta name="description" content="Vernici intumescenti, lastre e intonaci per l'acciaio e il fattore di sezione; tubi e canali che attraversano le pareti tagliafuoco; come si applicano le norme agli edifici esistenti; le accortezze per progettare meglio. Italia, Regno Unito, Germania, Austria. Valori di riferimento: non si progetta con queste indicazioni.">
+<link rel="stylesheet" href="manuale.css">
+<link rel="stylesheet" href="antincendio-mondo.css">
+<script>try{var t=localStorage.getItem("tema-2026");if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+</head>
+<body>
+<div class="topbar"><div class="in"><a class="back" href="../#mep">← BIM News · MEP</a><span class="sp"></span><a class="btn ghost noprint" href="#c2">Attraversamenti</a><a class="btn noprint" href="#c4">Le accortezze</a></div></div>
+<div class="layout">
+<nav class="toc" aria-label="Indice">
+  <b>Indice</b>
+  <ol><li><a href="#c1">1 · Proteggere l'acciaio</a></li><li><a href="#c2">2 · Tubi e canali che attraversano i muri</a></li><li><a href="#c3">3 · Edifici nuovi ed esistenti</a></li><li><a href="#c4">4 · Le accortezze per progettare meglio</a></li><li><a href="#c5">5 · Nel modello BIM</a></li><li><a href="#fonti">Fonti</a></li></ol>
+</nav>
+<main>
+<header class="cover">
+  <div>
+    <span class="kick">L'antincendio nel mondo: i punti in comune · 7</span>
+    <h1>Protezioni, attraversamenti, edifici esistenti</h1>
+    <p>Un edificio può avere muri REI 120 e lasciarli bucare da un tubo di plastica, o un pilastro d'acciaio che cede in venti minuti. Le protezioni passive sono fatte di dettagli: questo articolo raccoglie quelli che tutte le norme guardano, e come cambiano le regole quando l'edificio c'è già.</p>
+    <div class="series" aria-label="La serie"><a href="antincendio-mondo-01-esodo.html">1 Esodo</a><a href="antincendio-mondo-02-resistenza.html">2 Resistenza</a><a href="antincendio-mondo-03-estintori.html">3 Estintori</a><a href="antincendio-mondo-04-segnali-luci.html">4 Segnali e luci</a><a href="antincendio-mondo-05-stazioni.html">5 Stazioni</a><a href="antincendio-mondo-06-impianti.html">6 Impianti</a><span class="on">7 Protezioni ed esistente</span></div>
+  </div>
+  <svg viewBox="0 0 360 240" role="img" aria-label="Profilo d'acciaio a doppia T con il rivestimento protettivo"><path d="M110 40h140v22h-58v116h58v22H110v-22h58V62h-58z" fill="#8a96a8"/><path d="M100 30h160v42h-58v96h58v42H100v-42h58V72h-58z" fill="none" stroke="#d9822b" stroke-width="7" stroke-linejoin="round" opacity=".85"/><text x="180" y="230" text-anchor="middle" font-family="monospace" font-size="13" fill="currentColor" opacity=".7">rivestimento intumescente</text></svg>
+</header>
+
+<div class="box warn"><b>Da leggere prima</b><p><strong>I valori sono di riferimento: non si progetta con queste indicazioni.</strong> Gli spessori dei protettivi e i sistemi di sigillatura si scelgono sui certificati di prova dei prodotti e con le norme del luogo, nell'edizione in vigore. Testi consultati il 2 dicembre 2026.</p></div>
+
+<section class="ch" id="c1">
+  <div class="ch-h"><span class="ch-n">1</span><h2>Proteggere l'acciaio</h2></div>
+  <p class="lead">L'acciaio non brucia, ma si indebolisce: comincia a perdere resistenza sopra i 400 °C e a 550 °C ne conserva circa il 60%. Con la curva standard il forno supera gli 800 °C in mezz'ora (<a href="antincendio-mondo-02-resistenza.html#c2">articolo 2</a>): per questo i profili d'acciaio esposti si proteggono.</p>
+  <div class="tbl"><table>
+    <tr><th>Sistema</th><th>Come funziona</th><th>Quando si usa</th></tr>
+    <tr><td><b>Vernici intumescenti</b> (film sottile)</td><td>Reattive: col calore si gonfiano in una schiuma carbonizzata che isola. Si danno a spruzzo, rullo o pennello, in cantiere o in officina</td><td>Acciaio a vista, quando conta l'aspetto; in genere da 30 a 120 minuti</td></tr>
+    <tr><td><b>Lastre</b></td><td>Non reattive: isolano per la loro natura. Leggere (150–250 kg/m³) o pesanti (700–950 kg/m³), queste ultime finibili</td><td>Posa a secco, spessore garantito dalla fabbrica, aspetto a scatola</td></tr>
+    <tr><td><b>Intonaci a spruzzo</b></td><td>Non reattivi, a base di cemento, gesso, fibre minerali, vermiculite</td><td>Elementi nascosti (sopra i controsoffitti, nei cavedi), dove l'aspetto non conta</td></tr>
+    <tr><td><b>Calcestruzzo</b> e altri</td><td>Getto intorno al profilo, blocchi tra le ali, coperte flessibili</td><td>Casi particolari: forme complesse, travi reticolari</td></tr>
+  </table></div>
+  <p>Il Codice italiano usa lo stesso principio anche per le murature: con un intonaco protettivo antincendio gli spessori minimi delle pareti per una certa classe scendono (tab. S.2-41).</p>
+  <h3>Il fattore di sezione</h3>
+  <p>Quanto spessore serve dipende da quanto in fretta si scalda il profilo, e questo dipende dal <b>fattore di sezione A<sub>m</sub>/V</b>: la superficie esposta per metro diviso il volume per metro, in m<sup>−1</sup> (per un profilo costante equivale a perimetro scaldato diviso area della sezione). Un profilo sottile e «tutto superficie» si scalda prima di uno tozzo: a parità di minuti richiesti chiede più protettivo. I produttori danno lo spessore in funzione del fattore di sezione e dei minuti; per le vernici intumescenti si distingue anche il tipo di incendio, cellulosico (edifici) o da idrocarburi, molto più caldo.</p>
+  <div class="fig" role="img" aria-label="Profilo a doppia T protetto seguendo il profilo e protetto a scatola: il perimetro scaldato è diverso">
+    <svg viewBox="0 0 700 230">
+      <g transform="translate(60 20)"><path d="M0 0h160v20h-70v140h70v20H0v-20h70V20H0z" fill="#8a96a8"/><path d="M-6 -6h172v32h-70v128h70v32H-6v-32h70V26H-6z" fill="none" stroke="#d9822b" stroke-width="4"/><text x="0" y="208" font-size="13">a profilo: perimetro lungo</text></g>
+      <g transform="translate(400 20)"><path d="M0 0h160v20h-70v140h70v20H0v-20h70V20H0z" fill="#8a96a8"/><rect x="-8" y="-8" width="176" height="196" fill="none" stroke="#d9822b" stroke-width="4"/><text x="0" y="208" font-size="13">a scatola: perimetro 2h + 2b</text></g>
+    </svg>
+  </div>
+  <p class="figcap"><b>Fig. 1</b> · Lo stesso profilo protetto in due modi: la protezione a scatola espone un perimetro minore, quindi un fattore di sezione più basso.</p>
+  <h3>Prova: il fattore di sezione</h3>
+  <div class="calc noprint">
+    <label for="sh">Altezza h (mm) <input id="sh" type="number" min="50" max="1200" value="300"></label>
+    <label for="sb" style="margin-top:.4rem">Larghezza b (mm) <input id="sb" type="number" min="50" max="600" value="150"></label>
+    <label for="sw" style="margin-top:.4rem">Spessore anima t<sub>w</sub> (mm) <input id="sw" type="number" min="3" max="40" step="0.1" value="7.1"></label>
+    <label for="sa2" style="margin-top:.4rem">Area della sezione (cm²) <input id="sa2" type="number" min="5" max="1000" step="0.1" value="53.8"></label>
+    <table id="sres" aria-live="polite"></table>
+  </div>
+  <p class="figcap">Esposto su quattro lati. A profilo: perimetro ≈ 2h + 4b − 2t<sub>w</sub>; a scatola: 2h + 2b. I valori di esempio sono quelli di un IPE 300; quelli esatti dei profili commerciali si trovano nelle tabelle dei produttori e nelle guide di settore.</p>
+</section>
+
+<section class="ch" id="c2">
+  <div class="ch-h"><span class="ch-n">2</span><h2>Tubi e canali che attraversano i muri</h2></div>
+  <p class="lead">Un compartimento vale quanto il suo buco peggiore. Tutte le norme chiedono che ogni passaggio di impianti attraverso un elemento tagliafuoco mantenga la sua resistenza al fuoco.</p>
+  <div class="tbl"><table>
+    <tr><th>Norma</th><th>Regola</th></tr>
+    <tr><td>Regno Unito (Approved Document B, § 10.1–10.5)</td><td>Ogni giunto e apertura va sigillato (fire-stopping). Per i tubi tre strade: <b>A</b> un sistema di sigillatura provato, per qualsiasi diametro; <b>B</b> tubi di diametro limitato con sigillatura intorno (tab. 10.1: metallo ad alto punto di fusione fino a 160 mm, piombo, alluminio, PVC-U, fibrocemento fino a 110 mm dentro un cavedio protetto e 40 mm negli altri casi, altri materiali fino a 40 mm); <b>C</b> manicotto di metallo per alcuni tubi fino a 160 mm</td></tr>
+    <tr><td>Germania (MBO § 40)</td><td>Le condutture attraversano gli elementi resistenti al fuoco solo se non c'è da temere la propagazione dell'incendio o se si prendono precauzioni; nelle scale e nei corridoi d'esodo gli impianti sono ammessi solo se la via resta utilizzabile. Esenzioni per le classi di edificio 1 e 2, dentro gli alloggi e nelle unità fino a 400 m² su due piani</td></tr>
+    <tr><td>Italia (Codice, S.2)</td><td>Classificazione europea EN 13501-2 anche per i prodotti degli impianti: per esempio le condotte di ventilazione EI 15–240 provate secondo la EN 1366-1 (§ S.2.12.5)</td></tr>
+    <tr><td>Europa</td><td>Le sigillature degli attraversamenti si provano con la EN 1366-3 e si classificano con la EN 13501-2, come le pareti</td></tr>
+  </table></div>
+  <div class="fig" role="img" aria-label="Sezione di una parete tagliafuoco attraversata da tre tubi: metallico con sigillante, plastico con collare intumescente, con manicotto metallico">
+    <svg viewBox="0 0 480 300">
+      <rect x="215" y="40" width="50" height="250" fill="#8a96a8" opacity=".45"/>
+      <text x="240" y="26" text-anchor="middle" font-size="15" opacity=".75">parete EI</text>
+      <rect x="20" y="75" width="440" height="20" fill="#5b6678"/><rect x="213" y="70" width="54" height="30" fill="none" stroke="#d9822b" stroke-width="3" stroke-dasharray="4 3"/>
+      <text x="20" y="64" font-size="15">1 · metallo: sigillante provato</text>
+      <rect x="20" y="155" width="440" height="20" fill="#14857a" opacity=".7"/><rect x="265" y="145" width="18" height="40" rx="4" fill="#d9822b"/>
+      <text x="20" y="144" font-size="15">2 · plastica: collare intumescente</text>
+      <rect x="20" y="240" width="440" height="20" fill="#2a6fc9" opacity=".6"/><rect x="120" y="234" width="240" height="32" fill="none" stroke="#5b6678" stroke-width="5"/>
+      <text x="20" y="224" font-size="15">3 · manicotto metallico (tab. 10.1, C)</text>
+    </svg>
+  </div>
+  <p class="figcap"><b>Fig. 2</b> · Tre soluzioni per un attraversamento (schema). Il tubo di plastica fonde: il collare intumescente si gonfia e chiude il foro che resta.</p>
+  <div class="box tip"><b>Il punto di fusione</b><p>L'Approved Document B chiama «ad alto punto di fusione» un metallo, come ghisa, rame o acciaio, che a 800 °C non si ammorbidisce né si rompe al punto da lasciar passare fiamme o gas caldi (note della tab. 10.1). È il motivo per cui un tubo metallico grande può attraversare un muro con una semplice sigillatura, mentre per la plastica oltre i 40 mm (110 mm dentro un cavedio protetto) serve un sistema provato.</p></div>
+</section>
+
+<section class="ch" id="c3">
+  <div class="ch-h"><span class="ch-n">3</span><h2>Edifici nuovi ed esistenti</h2></div>
+  <p>Nessuna norma chiede di demolire un edificio esistente per adeguarlo da capo. Tutte chiedono di <strong>non peggiorare</strong> e di applicare le regole nuove alla parte su cui si interviene, purché il resto sia compatibile:</p>
+  <div class="tbl"><table>
+    <tr><th>Norma</th><th>Regola per l'esistente</th></tr>
+    <tr><td>Italia (DM 3/8/2015, art. 2)</td><td>Il Codice si applica alle attività nuove; per modifiche e ampliamenti di attività esistenti si applica se le misure antincendio della parte non toccata sono compatibili con l'intervento; altrimenti si continuano ad applicare le regole tecniche specifiche (commi 2–4). Per gli edifici tutelati ci sono regole tecniche apposite (capitoli V.10 e V.12)</td></tr>
+    <tr><td>Austria (OIB-Richtlinie 2, punto 12)</td><td>Negli interventi su edifici esistenti, per le parti esistenti sono ammesse deroghe ai requisiti attuali se il livello di sicurezza originario, legittimamente autorizzato, non peggiora</td></tr>
+    <tr><td>Regno Unito (Approved Document B, § 0.17–0.18)</td><td>Per gli edifici storici o di pregio si può variare la guida valutando rischio e insieme delle misure; l'ingegneria della sicurezza antincendio può essere l'unica strada nei casi complessi. Le guide pensate per valutare l'esistente sono meno severe e non vanno usate per i lavori nuovi</td></tr>
+  </table></div>
+  <div class="box bim"><b>Nella riqualificazione, il rilievo antincendio</b><p>In un edificio esistente il primo lavoro è capire che cosa c'è davvero: compartimenti, classi delle porte, attraversamenti già sigillati (o no), vie d'esodo. Un modello BIM del rilievo con <code>FireRating</code> sugli elementi permette di confrontare lo stato di fatto con il progetto e di dimostrare che l'intervento non peggiora la situazione, che è proprio ciò che chiedono le norme.</p></div>
+</section>
+
+<section class="ch" id="c4">
+  <div class="ch-h"><span class="ch-n">4</span><h2>Le accortezze per progettare meglio</h2></div>
+  <p>Mettendo insieme i sette articoli, alcune regole valgono in ogni paese. Non sono prescrizioni di una norma: sono i punti in cui le norme concordano e in cui i progetti più spesso sbagliano.</p>
+  <ol class="steps">
+    <li><b>Due vie davvero indipendenti</b>, a 45° o separate da elementi resistenti al fuoco, e corridoi ciechi corti (<a href="antincendio-mondo-01-esodo.html#c3">articolo 1</a>).</li>
+    <li><b>I presidi stanno sulle vie d'esodo</b>, vicino alle uscite e all'altezza giusta (circa 110 cm in Italia): estintori, pulsanti, naspi (<a href="antincendio-mondo-03-estintori.html#cdove">articolo 3</a>, <a href="antincendio-mondo-06-impianti.html#c4">articolo 6</a>).</li>
+    <li><b>Ogni buco nei muri tagliafuoco ha una soluzione provata</b>, scelta prima che arrivino gli impiantisti in cantiere (capitolo 2).</li>
+    <li><b>Il filtro davanti alla scala</b> con porte E 30-S<sub>a</sub> e, dove serve, in sovrappressione (<a href="antincendio-mondo-02-resistenza.html#c6">articolo 2</a>).</li>
+    <li><b>Lo sprinkler si decide presto</b>: cambia i minuti di resistenza al fuoco, la grandezza dei compartimenti e a volte i percorsi d'esodo (<a href="antincendio-mondo-06-impianti.html#c2">articolo 6</a>).</li>
+    <li><b>1 lux sulle vie d'esodo e segnali visibili da ogni punto</b>, con un pittogramma, non solo testo (<a href="antincendio-mondo-04-segnali-luci.html#c4">articolo 4</a>).</li>
+    <li><b>Lo spazio per chi non può scendere</b>: uno spazio calmo o un rifugio, con un modo per chiamare aiuto (<a href="antincendio-mondo-01-esodo.html#cluogo">articolo 1</a>).</li>
+    <li><b>La manutenzione è parte del progetto</b>: presidi e impianti si controllano periodicamente secondo le norme richiamate dalla regola del paese (in Italia, per gli estintori, la UNI 9994-1 indicata dal Codice nel capitolo S.5).</li>
+  </ol>
+</section>
+
+<section class="ch" id="c5">
+  <div class="ch-h"><span class="ch-n">5</span><h2>Nel modello BIM</h2></div>
+  <div class="tbl"><table>
+    <tr><th>Dato</th><th>Dove sta in IFC 4.3</th></tr>
+    <tr><td>Protettivo dell'acciaio (vernice, lastre)</td><td><code>IfcCovering</code> con PredefinedType <code>COATING</code> non c'è: si usano <code>WRAPPING</code> o <code>CLADDING</code> (o <code>USERDEFINED</code>) e <code>FireRating</code> in <code>Pset_CoveringCommon</code></td></tr>
+    <tr><td>Manicotto di un attraversamento</td><td><code>IfcCovering</code> con PredefinedType <code>SLEEVING</code></td></tr>
+    <tr><td>Interferenza tra un tubo e una parete tagliafuoco</td><td><code>IfcRelInterferesElements</code> collega i due elementi che si intersecano</td></tr>
+  </table></div>
+  <p>Il controllo più utile è semplice: trovare ogni <code>IfcPipeSegment</code> o <code>IfcDuctSegment</code> che interseca una parete con <code>FireRating</code> e chiedere, per ciascuno, la soluzione di sigillatura. È il controllo che evita il buco peggiore del compartimento (controllato con IfcOpenShell 0.9).</p>
+</section>
+
+<section class="ch" id="fonti">
+  <div class="ch-h"><span class="ch-n">≡</span><h2>Fonti</h2></div>
+  <ul class="src">
+    <li>Acciaio: <a href="https://steelconstruction.info/topics/fire-and-steel-construction/fire-protecting-structural-steelwork" target="_blank" rel="noopener">SteelConstruction.info, «Fire protecting structural steelwork»</a> e <a href="https://steelconstruction.info/Fire_and_steel_construction" target="_blank" rel="noopener">«Fire and steel construction»</a> (fattore di sezione, tipi di protettivo); <a href="https://www.steelconstruction.info/images/8/81/Building_CPD-Steel_Structures_Fire_Performance.pdf" target="_blank" rel="noopener">«Steel structures fire performance», CPD</a> (perdita di resistenza, lastre, incendi cellulosici e da idrocarburi). Le prove dei protettivi sono quelle della serie EN 13381.</li>
+    <li>Regno Unito: <a href="https://www.gov.uk/government/publications/fire-safety-approved-document-b" target="_blank" rel="noopener">Approved Document B, volume 2 (GOV.UK)</a>, § 0.17–0.18 e § 10.1–10.5, tab. 10.1.</li>
+    <li>Germania: <a href="https://www.bauministerkonferenz.de/verzeichnis.aspx?id=991&amp;o=759O986O991" target="_blank" rel="noopener">Musterbauordnung 2024</a>, § 40.</li>
+    <li>Austria: <a href="https://www.ris.bka.gv.at/Dokumente/Landesnormen/LTI40055259/Anlage_2.pdf" target="_blank" rel="noopener">OIB-Richtlinie 2, edizione 2023 (RIS)</a>, punto 12.</li>
+    <li>Italia: <a href="https://www.vigilfuoco.it/sites/default/files/2023-05/ARTICOLATO_DM_03_08_2015_0.pdf" target="_blank" rel="noopener">DM 3 agosto 2015, articoli (Vigili del fuoco)</a>, art. 2; <a href="https://www.vigilfuoco.it/sites/default/files/2024-07/COORD_DM_03_08_2015_Codice_Prevenzione_Incendi.pdf" target="_blank" rel="noopener">Codice di prevenzione incendi, testo coordinato</a>, S.2 (§ S.2.12.5, tab. S.2-41), S.5, V.10, V.12.</li>
+    <li>IFC 4.3: enumerazioni, relazioni e Property Set controllati con IfcOpenShell 0.9 sullo schema IFC4X3.</li>
+  </ul>
+  <div class="box idea"><b>Come è nato questo articolo</b><p>È uno dei «manuali di Claude»: l'ha scritto Claude, l'assistente di intelligenza artificiale di Anthropic, seguendo le indicazioni del curatore. I valori sono stati letti sulle fonti indicate; le norme cambiano, quindi prima di usarle va controllata l'edizione in vigore.</p></div>
+</section>
+
+<nav class="pn noprint" aria-label="Articoli della serie"><a class="btn ghost" href="antincendio-mondo-06-impianti.html">← 6 · Impianti</a><a class="btn" href="antincendio-mondo-01-esodo.html">Torna all'inizio: 1 · Esodo</a></nav>
+<p class="foot">BIM News · L'antincendio nel mondo: i punti in comune · 7 · Protezioni, attraversamenti, edifici esistenti · edizione dicembre 2026</p>
+</main>
+</div>
+<script>
+(function(){var h=document.getElementById("sh"),b=document.getElementById("sb"),w=document.getElementById("sw"),a=document.getElementById("sa2"),o=document.getElementById("sres");if(!h)return;
+  function f(x){return isFinite(x)?Math.round(x).toLocaleString("it-IT")+" m⁻¹":"—"}
+  function d(){var H=+h.value/1000,B=+b.value/1000,T=+w.value/1000,A=+a.value/10000;
+    var p1=2*H+4*B-2*T,p2=2*H+2*B;
+    o.innerHTML="<tr><td>Protezione a profilo</td><td>"+f(p1/A)+"</td><td>perimetro "+(p1*1000).toFixed(0)+" mm</td></tr><tr><td>Protezione a scatola</td><td>"+f(p2/A)+"</td><td>perimetro "+(p2*1000).toFixed(0)+" mm</td></tr>"}
+  [h,b,w,a].forEach(function(e){e.addEventListener("input",d)});d()})();
+</script>
+</body>
+</html>

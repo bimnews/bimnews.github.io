@@ -1,0 +1,8 @@
+v1757	Sieben Artikel, die Brandschutzvorschriften verschiedener Länder vergleichen: Flucht und Rettung, Feuerwiderstand und Brandabschnitte, Feuerlöscher, Zeichen und Beleuchtung, U-Bahnen und Bahnhöfe, Löschanlagen, baulicher Brandschutz und Bestandsgebäude.
+v1758	Die Brandklassen in Europa und den USA, welcher Feuerlöscher für welchen Brand, wie viele, wo und mit welcher Füllmenge, dazu Löschdecken. Mit zwei Rechnern.
+v1759	Brandschutz weltweit · 6 · Sprinkler, Wandhydranten und Hydranten
+v1760	Wann Sprinkler nötig sind und wie man sie anordnet, Wandhydranten, Steigleitungen für die Feuerwehr, Durchmesser und Führung der Rohrleitungen, Melder und Alarm. Mit einem Durchflussrechner.
+v1761	<span class="tag ok">Veröffentlicht</span><a class="man-btn" href="manuali/antincendio-mondo-06-impianti.html">Artikel lesen</a><a class="man-btn ghost" href="manuali/antincendio-mondo-06-impianti.html#c4">Wandhydranten</a>
+v1762	Brandschutz weltweit · 7 · Schutzmaßnahmen und Bestandsgebäude
+v1763	Dämmschichtbildner und Platten für Stahl, Rohre und Kanäle durch Brandwände, wie die Vorschriften für Bestandsgebäude gelten und worauf man beim Planen achten sollte.
+v1764	<span class="tag ok">Veröffentlicht</span><a class="man-btn" href="manuali/antincendio-mondo-07-protezioni.html">Artikel lesen</a><a class="man-btn ghost" href="manuali/antincendio-mondo-07-protezioni.html#c2">Durchführungen</a>

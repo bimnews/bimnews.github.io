@@ -1,0 +1,8 @@
+v1757	Siete artículos que comparan las normas contra incendios de distintos países: evacuación, resistencia al fuego y sectores, extintores, señales e iluminación, metros y estaciones, instalaciones de extinción, protección pasiva y edificios existentes.
+v1758	Las clases de fuego en Europa y en Estados Unidos, qué extintor usar en cada fuego, cuántos, dónde y de cuántos kilos, y las mantas ignífugas. Con dos calculadoras.
+v1759	La protección contra incendios en el mundo · 6 · Rociadores, BIE e hidrantes
+v1760	Cuándo hacen falta rociadores y cómo se disponen, BIE e hidrantes de pared, columnas para los bomberos, diámetros y trazados de las tuberías, pulsadores y alarmas. Con una calculadora de caudales.
+v1761	<span class="tag ok">Publicado</span><a class="man-btn" href="manuali/antincendio-mondo-06-impianti.html">Leer el artículo</a><a class="man-btn ghost" href="manuali/antincendio-mondo-06-impianti.html#c4">BIE e hidrantes</a>
+v1762	La protección contra incendios en el mundo · 7 · Protecciones y edificios existentes
+v1763	Pinturas intumescentes y placas para el acero, tubos y conductos que atraviesan los muros cortafuegos, cómo se aplican las normas a los edificios existentes y las precauciones para proyectar mejor.
+v1764	<span class="tag ok">Publicado</span><a class="man-btn" href="manuali/antincendio-mondo-07-protezioni.html">Leer el artículo</a><a class="man-btn ghost" href="manuali/antincendio-mondo-07-protezioni.html#c2">Pasos de instalaciones</a>

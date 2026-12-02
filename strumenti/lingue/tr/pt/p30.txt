@@ -1,0 +1,8 @@
+v1757	Sete artigos que comparam as normas de segurança contra incêndio de diferentes países: evacuação, resistência ao fogo e compartimentos, extintores, sinais e iluminação, metrôs e estações, sistemas de extinção, proteção passiva e edifícios existentes.
+v1758	As classes de fogo na Europa e nos Estados Unidos, qual extintor usar em cada fogo, quantos, onde e de quantos quilos, e as mantas corta-fogo. Com duas calculadoras.
+v1759	A segurança contra incêndio no mundo · 6 · Sprinklers, carretéis e hidrantes
+v1760	Quando são necessários sprinklers e como se dispõem, carretéis e hidrantes de parede, colunas para os bombeiros, diâmetros e percursos das tubulações, acionadores e alarmes. Com uma calculadora de vazões.
+v1761	<span class="tag ok">Publicado</span><a class="man-btn" href="manuali/antincendio-mondo-06-impianti.html">Ler o artigo</a><a class="man-btn ghost" href="manuali/antincendio-mondo-06-impianti.html#c4">Carretéis e hidrantes</a>
+v1762	A segurança contra incêndio no mundo · 7 · Proteções e edifícios existentes
+v1763	Tintas intumescentes e placas para o aço, tubos e dutos que atravessam paredes corta-fogo, como as normas se aplicam a edifícios existentes e os cuidados para projetar melhor.
+v1764	<span class="tag ok">Publicado</span><a class="man-btn" href="manuali/antincendio-mondo-07-protezioni.html">Ler o artigo</a><a class="man-btn ghost" href="manuali/antincendio-mondo-07-protezioni.html#c2">Atravessamentos</a>

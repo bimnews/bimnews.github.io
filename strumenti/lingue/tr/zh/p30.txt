@@ -1,0 +1,8 @@
+v1757	七篇文章，比较不同国家的消防规范：疏散、耐火与防火分区、灭火器、标志与照明、地铁与车站、灭火系统、被动防火与既有建筑。
+v1758	欧洲和美国的火灾分类、每类火灾用哪种灭火器、配置多少、放在哪里、多少公斤，以及灭火毯。附两个计算器。
+v1759	世界各地的消防 · 6 · 喷淋、软管卷盘与消火栓
+v1760	何时需要喷淋以及如何布置、软管卷盘与室内消火栓、消防队用立管、管道的管径与走向、手动报警按钮与报警。附流量计算器。
+v1761	<span class="tag ok">已发布</span><a class="man-btn" href="manuali/antincendio-mondo-06-impianti.html">阅读文章</a><a class="man-btn ghost" href="manuali/antincendio-mondo-06-impianti.html#c4">软管卷盘与消火栓</a>
+v1762	世界各地的消防 · 7 · 防火保护与既有建筑
+v1763	钢结构的膨胀型涂料与板材、穿越防火墙的管道与风管、规范如何适用于既有建筑，以及更好设计的要点。
+v1764	<span class="tag ok">已发布</span><a class="man-btn" href="manuali/antincendio-mondo-07-protezioni.html">阅读文章</a><a class="man-btn ghost" href="manuali/antincendio-mondo-07-protezioni.html#c2">管线穿越</a>
