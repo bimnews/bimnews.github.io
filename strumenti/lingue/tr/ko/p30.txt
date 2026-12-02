@@ -1,0 +1,8 @@
+v1757	여러 나라의 화재안전 기준을 비교하는 일곱 편의 글: 피난, 내화와 방화구획, 소화기, 표지와 조명, 지하철과 역, 소화설비, 수동적 방화와 기존 건축물.
+v1758	유럽과 미국의 화재 등급, 화재별 소화기, 개수와 위치와 용량, 그리고 방화포. 계산기 두 개 포함.
+v1759	세계의 화재안전 · 6 · 스프링클러, 호스릴과 소화전
+v1760	스프링클러가 필요한 경우와 배치, 호스릴과 옥내소화전, 소방대용 연결송수관, 배관의 구경과 경로, 발신기와 경보. 유량 계산기 포함.
+v1761	<span class="tag ok">게시됨</span><a class="man-btn" href="manuali/antincendio-mondo-06-impianti.html">글 읽기</a><a class="man-btn ghost" href="manuali/antincendio-mondo-06-impianti.html#c4">호스릴과 소화전</a>
+v1762	세계의 화재안전 · 7 · 방화 보호와 기존 건축물
+v1763	강재용 팽창성 도료와 보드, 방화벽을 관통하는 배관과 덕트, 기존 건축물에 대한 기준 적용, 더 나은 설계를 위한 주의점.
+v1764	<span class="tag ok">게시됨</span><a class="man-btn" href="manuali/antincendio-mondo-07-protezioni.html">글 읽기</a><a class="man-btn ghost" href="manuali/antincendio-mondo-07-protezioni.html#c2">관통부</a>

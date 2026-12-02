@@ -1,0 +1,8 @@
+v1757	各国の防火規定を比較する七つの記事：避難、耐火と防火区画、消火器、標識と照明、地下鉄と駅、消火設備、防火被覆と既存建物。
+v1758	欧州と米国の火災分類、火災ごとの消火器、本数、場所と薬剤量、そして消火布。計算ツール二つ付き。
+v1759	世界の防火 · 6 · スプリンクラー、ホースリール、消火栓
+v1760	スプリンクラーが必要な場合と配置、ホースリールと屋内消火栓、消防隊用の連結送水管、配管の口径と経路、発信機と警報。流量の計算ツール付き。
+v1761	<span class="tag ok">公開済み</span><a class="man-btn" href="manuali/antincendio-mondo-06-impianti.html">記事を読む</a><a class="man-btn ghost" href="manuali/antincendio-mondo-06-impianti.html#c4">ホースリールと消火栓</a>
+v1762	世界の防火 · 7 · 防火被覆と既存建物
+v1763	鋼材の発泡性塗料とボード、防火壁を貫通する配管とダクト、既存建物への規定の適用、よりよい設計のための注意点。
+v1764	<span class="tag ok">公開済み</span><a class="man-btn" href="manuali/antincendio-mondo-07-protezioni.html">記事を読む</a><a class="man-btn ghost" href="manuali/antincendio-mondo-07-protezioni.html#c2">貫通部</a>

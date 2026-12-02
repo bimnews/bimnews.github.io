@@ -1,0 +1,8 @@
+v1757	Seven articles comparing fire codes from different countries: means of escape, fire resistance and compartments, extinguishers, signs and lighting, metros and stations, suppression systems, passive protection and existing buildings.
+v1758	Fire classes in Europe and the United States, which extinguisher to use for each fire, how many, where and of what size, and fire blankets. With two calculators.
+v1759	Fire safety around the world · 6 · Sprinklers, hose reels and hydrants
+v1760	When sprinklers are required and how they are laid out, hose reels and wall hydrants, fire mains for the fire service, pipe sizes and routes, call points and alarms. With a flow calculator.
+v1761	<span class="tag ok">Published</span><a class="man-btn" href="manuali/antincendio-mondo-06-impianti.html">Read the article</a><a class="man-btn ghost" href="manuali/antincendio-mondo-06-impianti.html#c4">Hose reels and hydrants</a>
+v1762	Fire safety around the world · 7 · Protection and existing buildings
+v1763	Intumescent coatings and boards for steel, pipes and ducts passing through fire walls, how the codes apply to existing buildings and the precautions for better design.
+v1764	<span class="tag ok">Published</span><a class="man-btn" href="manuali/antincendio-mondo-07-protezioni.html">Read the article</a><a class="man-btn ghost" href="manuali/antincendio-mondo-07-protezioni.html#c2">Penetrations</a>

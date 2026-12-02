@@ -1,0 +1,8 @@
+v1757	Sette articoli che mettono a confronto le norme antincendio di paesi diversi: esodo, resistenza al fuoco e compartimenti, estintori, segnali e luci, metropolitane e stazioni, impianti di spegnimento, protezioni passive ed edifici esistenti.
+v1758	Le classi di fuoco in Europa e negli Stati Uniti, quale estintore usare per ogni fuoco, quanti metterne, dove e di quanti chili, e le coperte antincendio. Con due calcolatrici.
+v1759	L'antincendio nel mondo · 6 · Sprinkler, naspi e idranti
+v1760	Quando servono gli sprinkler e come si dispongono, naspi e idranti a muro, colonne per i Vigili del fuoco, diametri e percorsi delle tubazioni, pulsanti e allarmi. Con una calcolatrice delle portate.
+v1761	<span class="tag ok">Pubblicato</span><a class="man-btn" href="manuali/antincendio-mondo-06-impianti.html">Leggi l'articolo</a><a class="man-btn ghost" href="manuali/antincendio-mondo-06-impianti.html#c4">Naspi e idranti</a>
+v1762	L'antincendio nel mondo · 7 · Protezioni ed edifici esistenti
+v1763	Vernici intumescenti e lastre per l'acciaio, tubi e canali che attraversano le pareti tagliafuoco, come si applicano le norme agli edifici esistenti e le accortezze per progettare meglio.
+v1764	<span class="tag ok">Pubblicato</span><a class="man-btn" href="manuali/antincendio-mondo-07-protezioni.html">Leggi l'articolo</a><a class="man-btn ghost" href="manuali/antincendio-mondo-07-protezioni.html#c2">Attraversamenti</a>

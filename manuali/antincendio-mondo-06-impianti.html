@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sprinkler, naspi, idranti e tubazioni: quando e dove secondo le norme del mondo · I manuali di BIM News</title>
+<meta name="description" content="Quando servono gli sprinkler e come si dispongono (EN 12845 e NFPA 13), naspi e idranti a muro (UNI 10779), colonne a secco e umide per i Vigili del fuoco, dimensioni e velocità nelle tubazioni, pulsanti di allarme. Italia, Regno Unito, Australia. Valori di riferimento: non si progetta con queste indicazioni.">
+<link rel="stylesheet" href="manuale.css">
+<link rel="stylesheet" href="antincendio-mondo.css">
+<script>try{var t=localStorage.getItem("tema-2026");if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+</head>
+<body>
+<div class="topbar"><div class="in"><a class="back" href="../#mep">← BIM News · MEP</a><span class="sp"></span><a class="btn ghost noprint" href="#c2">Quando gli sprinkler</a><a class="btn noprint" href="#c6">Le tubazioni</a></div></div>
+<div class="layout">
+<nav class="toc" aria-label="Indice">
+  <b>Indice</b>
+  <ol><li><a href="#c1">1 · La scala del controllo dell'incendio</a></li><li><a href="#c2">2 · Quando servono gli sprinkler</a></li><li><a href="#c3">3 · Come si dispongono gli sprinkler</a></li><li><a href="#c4">4 · Naspi e idranti a muro</a></li><li><a href="#c5">5 · Le colonne per i Vigili del fuoco</a></li><li><a href="#c6">6 · Le tubazioni</a></li><li><a href="#c7">7 · Pulsanti e allarmi</a></li><li><a href="#c8">8 · Nel modello BIM</a></li><li><a href="#fonti">Fonti</a></li></ol>
+</nav>
+<main>
+<header class="cover">
+  <div>
+    <span class="kick">L'antincendio nel mondo: i punti in comune · 6</span>
+    <h1>Sprinkler, naspi, idranti e tubazioni</h1>
+    <p>Dopo l'estintore viene l'acqua in rete: naspi e idranti che usa chi è presente, colonne che usano i Vigili del fuoco, sprinkler che si aprono da soli. Le norme dicono quando servono; le norme tecniche, quasi le stesse ovunque, dicono come si fanno.</p>
+    <div class="series" aria-label="La serie"><a href="antincendio-mondo-01-esodo.html">1 Esodo</a><a href="antincendio-mondo-02-resistenza.html">2 Resistenza</a><a href="antincendio-mondo-03-estintori.html">3 Estintori</a><a href="antincendio-mondo-04-segnali-luci.html">4 Segnali e luci</a><a href="antincendio-mondo-05-stazioni.html">5 Stazioni</a><span class="on">6 Impianti</span><a href="antincendio-mondo-07-protezioni.html">7 Protezioni ed esistente</a></div>
+  </div>
+  <svg viewBox="0 0 360 240" role="img" aria-label="Uno sprinkler sotto il soffitto che spruzza acqua"><path d="M20 40H340" stroke="currentColor" stroke-opacity=".5" stroke-width="5"/><path d="M180 40V70" stroke="#c8202f" stroke-width="10"/><rect x="168" y="68" width="24" height="14" rx="3" fill="#8a96a8"/><circle cx="180" cy="92" r="7" fill="#c8202f"/><path d="M150 100h60" stroke="#8a96a8" stroke-width="5"/><g stroke="#2a6fc9" stroke-width="3" stroke-linecap="round" opacity=".8"><path d="M170 110L110 200M175 112L150 210M180 112V215M185 112L210 210M190 110L250 200M165 108L80 180M195 108L280 180"/></g></svg>
+</header>
+
+<div class="box warn"><b>Da leggere prima</b><p><strong>I valori sono di riferimento: non si progetta con queste indicazioni.</strong> Gli impianti antincendio si progettano con le norme tecniche (in Europa la EN 12845 per gli sprinkler, in Italia la UNI 10779 per le reti di idranti) lette per intero, con il calcolo idraulico e con le scelte richieste dalla norma del luogo. Le norme tecniche citate sono a pagamento: qui si riportano solo alcuni valori tratti da fonti indicate, per capire gli ordini di grandezza. Testi consultati il 2 dicembre 2026.</p></div>
+
+<section class="ch" id="c1">
+  <div class="ch-h"><span class="ch-n">1</span><h2>La scala del controllo dell'incendio</h2></div>
+  <p class="lead">Il Codice italiano mette in fila i presidi in cinque livelli, che fanno da indice a tutto l'articolo.</p>
+  <div class="tbl"><table>
+    <tr><th>Livello (Codice, tab. S.6-1)</th><th>Che cosa vuol dire</th><th>In pratica</th></tr>
+    <tr><td>I</td><td>Nessun requisito</td><td>Non ammesso nelle attività soggette ai controlli</td></tr>
+    <tr><td>II</td><td>Estinzione di un principio di incendio</td><td>Estintori (<a href="antincendio-mondo-03-estintori.html">articolo 3</a>)</td></tr>
+    <tr><td>III</td><td>Controllo o estinzione manuale</td><td>Rete di idranti: naspi o idranti a muro</td></tr>
+    <tr><td>IV</td><td>Sistemi automatici in parte dell'attività</td><td>Sprinkler o altri impianti automatici in alcune aree</td></tr>
+    <tr><td>V</td><td>Sistemi automatici in tutta l'attività</td><td>Sprinkler o altri impianti automatici ovunque</td></tr>
+  </table></div>
+  <p>La stessa progressione, con altri nomi, si ritrova nelle altre norme: prima l'estintore, poi la manichetta, poi l'impianto automatico, man mano che crescono le dimensioni, l'altezza e il rischio.</p>
+</section>
+
+<section class="ch" id="c2">
+  <div class="ch-h"><span class="ch-n">2</span><h2>Quando servono gli sprinkler</h2></div>
+  <p>Le soglie cambiano, ma i motivi sono gli stessi ovunque: <strong>edifici alti, aree grandi, merci che bruciano molto, persone che non possono scappare da sole</strong>.</p>
+  <div class="tbl"><table>
+    <tr><th>Norma</th><th>Quando servono (esempi)</th><th>Da dove</th></tr>
+    <tr><td>Australia</td><td>In tutto l'edificio se una parte supera 25 m di altezza efficace; residenziali (classi 2 e 3) da 4 piani; residenze per anziani; asili nido; negozi oltre 3500 m² o 21 000 m³ per compartimento; autorimesse chiuse oltre 40 veicoli; attività molto pericolose oltre 2000 m²</td><td>NCC E1D5–E1D13</td></tr>
+    <tr><td>Regno Unito</td><td>Uffici, negozi, luoghi di riunione e industria oltre 30 m di altezza: senza sprinkler «non ammessi»; condomini oltre 11 m; negozi oltre 2000 m² per piano se si vogliono compartimenti fino a 4000 m²</td><td>Tab. B2 e tab. 8.1</td></tr>
+    <tr><td>Italia</td><td>Lo dicono le regole tecniche verticali: per esempio nelle attività commerciali più grandi il livello V (impianto esteso a tutta l'attività); in uffici e scuole il livello IV per alcune aree particolari (indicate come TK); in genere più impianti automatici man mano che aumentano altezza e superficie</td><td>Tab. V.4-3, V.7, V.8-5</td></tr>
+  </table></div>
+  <div class="box tip"><b>Sprinkler come «moneta»</b><p>In tutte e tre le norme lo sprinkler non è solo un obbligo: è anche una contropartita. Nel Regno Unito riduce i minuti di resistenza al fuoco e allarga i compartimenti; a Singapore allunga i percorsi d'esodo (<a href="antincendio-mondo-01-esodo.html#c4">articolo 1</a>); in Italia riduce la durata richiesta all'alimentazione della rete di idranti di livello 3, da 120 a 90 minuti (UNI 10779).</p></div>
+</section>
+
+<section class="ch" id="c3">
+  <div class="ch-h"><span class="ch-n">3</span><h2>Come si dispongono gli sprinkler</h2></div>
+  <p>In Europa si usa la EN 12845, negli Stati Uniti la NFPA 13. Le due norme classificano il rischio in modo simile e arrivano a distanze tra gli sprinkler quasi uguali:</p>
+  <div class="tbl"><table>
+    <tr><th></th><th>EN 12845 (Europa)</th><th>NFPA 13 (Stati Uniti)</th></tr>
+    <tr><td>Classi di rischio</td><td>LH (lieve), OH1–OH4 (ordinario), HHP e HHS (alto, produzione e depositi)</td><td>Light, Ordinary 1–2, Extra 1–2</td></tr>
+    <tr><td>Densità di scarica e area operativa</td><td>LH 2,25 mm/min su 84 m²; OH 5 mm/min su 72–360 m²; HHP 7,5–12,5 mm/min su 260 m²</td><td>Light 4,1 mm/min su 140 m²; Ordinary 1 6,1 mm/min; Extra 1 12,2 mm/min su 230 m²</td></tr>
+    <tr><td>Area massima per sprinkler</td><td>LH 21 m²; OH 12 m²; HH 9 m²</td><td>Light 20 m² (calcolo idraulico); Ordinary 12 m²; Extra 9 m²</td></tr>
+    <tr><td>Distanza massima tra sprinkler</td><td>LH 4,6 m; OH 4,0 m; HH 3,7 m</td><td>Light e Ordinary 4,6 m; Extra 3,7 m</td></tr>
+    <tr><td>Distanza minima tra sprinkler</td><td>2 m</td><td>1,8 m</td></tr>
+    <tr><td>Distanza dalla parete</td><td>Al massimo 2,0 m (disposizione standard)</td><td>Al massimo metà della distanza tra sprinkler</td></tr>
+    <tr><td>Durata dell'alimentazione</td><td>LH 30 min, OH 60 min, HH 90 min</td><td>Light 30 min, Ordinary 60–90, Extra 90–120</td></tr>
+  </table></div>
+  <div class="fig" role="img" aria-label="Pianta di un locale a rischio ordinario con sprinkler a maglia di 4 metri e distanza dalla parete di 2 metri">
+    <svg viewBox="0 0 700 280">
+      <rect x="40" y="20" width="560" height="240" fill="none" stroke="currentColor" stroke-opacity=".6" stroke-width="3"/>
+      <g stroke="#c8202f" stroke-opacity=".35" stroke-width="2"><path d="M100 50V230M220 50V230M340 50V230M460 50V230M580 50V230"/></g>
+      <g fill="#c8202f"><circle cx="100" cy="80" r="7"/><circle cx="220" cy="80" r="7"/><circle cx="340" cy="80" r="7"/><circle cx="460" cy="80" r="7"/><circle cx="580" cy="80" r="7"/><circle cx="100" cy="200" r="7"/><circle cx="220" cy="200" r="7"/><circle cx="340" cy="200" r="7"/><circle cx="460" cy="200" r="7"/><circle cx="580" cy="200" r="7"/></g>
+      <rect x="160" y="80" width="120" height="120" fill="#2a6fc9" fill-opacity=".1" stroke="#2a6fc9" stroke-dasharray="5 5"/>
+      <g font-size="13"><text x="168" y="145">≤ 12 m²</text><text x="250" y="72">S ≤ 4,0 m</text><text x="46" y="140">≤ 2,0 m</text><text x="620" y="140">OH</text></g>
+      <path d="M220 66H340" stroke="currentColor" stroke-width="1.5"/><path d="M40 150H100" stroke="currentColor" stroke-width="1.5"/>
+    </svg>
+  </div>
+  <p class="figcap"><b>Fig. 1</b> · Schema di una maglia a rischio ordinario secondo la EN 12845: ogni sprinkler protegge al massimo 12 m², a non più di 4 m dagli altri e 2 m dalla parete (schema, non in scala).</p>
+  <p>Per ogni sprinkler la portata vale <b>Q = K·√p</b> (Q in l/min, p in bar): con il fattore K più comune per il rischio ordinario, K 80, e la pressione minima della EN 12845 per quel rischio, 0,35 bar, ogni testina eroga circa 47 l/min. Lo stesso legame vale per naspi e idranti (capitolo 4).</p>
+</section>
+
+<section class="ch" id="c4">
+  <div class="ch-h"><span class="ch-n">4</span><h2>Naspi e idranti a muro</h2></div>
+  <p>Sono le due «manichette» dentro l'edificio. Il <b>naspo</b> (EN 671-1) ha un tubo semirigido avvolto su una bobina, sempre collegato all'acqua, adatto anche a chi non è addestrato; l'<b>idrante a muro</b> (EN 671-2) ha un tubo flessibile piatto, in Italia con attacco DN 45, più potente ma più impegnativo. Il Codice italiano preferisce i naspi nelle attività civili (scuole, ospedali, alberghi) e gli idranti a muro nelle altre (§ S.6).</p>
+  <div class="tbl"><table>
+    <tr><th>Livello UNI 10779</th><th>Protezione interna (contemporaneità minima)</th><th>Durata</th></tr>
+    <tr><td>1</td><td>2 idranti a muro da 120 l/min a 2 bar, oppure 4 naspi da 35 l/min a 2 bar</td><td>30 min</td></tr>
+    <tr><td>2</td><td>3 idranti da 120 l/min a 2 bar, oppure 4 naspi da 60 l/min a 3 bar; protezione esterna 4 attacchi da 300 l/min a 3 bar</td><td>60 min</td></tr>
+    <tr><td>3</td><td>4 idranti da 120 l/min a 2 bar, oppure 6 naspi da 60 l/min a 3 bar</td><td>120 min (90 con sprinkler)</td></tr>
+  </table></div>
+  <p class="figcap">Valori della UNI 10779:2021 dalle slide del corso UNI; il livello di pericolosità per uffici, scuole, alberghi e ospedali lo indicano le tabelle delle regole tecniche verticali del Codice.</p>
+  <h3>Dove si mettono</h3>
+  <ul>
+    <li><b>Vicino alle uscite.</b> In Australia ogni naspo sta entro 4 m da un'uscita o accanto a un idrante interno, e il tubo non deve passare attraverso porte tagliafuoco o tagliafumo (NCC E1D3).</li>
+    <li><b>Su ogni piano.</b> Ogni naspo serve il piano in cui si trova (NCC E1D3); la copertura richiesta la fissa la norma tecnica (in Australia la AS 2441, in Italia la UNI 10779).</li>
+    <li><b>Quando servono.</b> In Australia i naspi servono in tutto l'edificio se ci sono idranti interni, altrimenti nei compartimenti oltre 500 m², ma non negli uffici, negli edifici residenziali e nelle aule scolastiche (NCC E1D3); la rete di idranti serve oltre 500 m² se una caserma dei pompieri attrezzata è entro 50 km (E1D2). In Italia lo dicono il livello di prestazione e le regole tecniche verticali.</li>
+    <li><b>All'esterno.</b> In Italia è accettabile un idrante della rete pubblica entro 100 m dal confine dell'attività (§ S.6); nel Regno Unito servono idranti privati entro 90 m dall'ingresso se un compartimento supera 280 m² e l'idrante pubblico più vicino è oltre 100 m (§ 16.8–16.9).</li>
+  </ul>
+</section>
+
+<section class="ch" id="c5">
+  <div class="ch-h"><span class="ch-n">5</span><h2>Le colonne per i Vigili del fuoco</h2></div>
+  <p>Negli edifici alti i Vigili del fuoco non portano l'acqua su per le scale con le manichette: la attaccano a tubazioni fisse, le colonne. Le regole si somigliano molto:</p>
+  <div class="tbl"><table>
+    <tr><th></th><th>Italia (Codice, S.9)</th><th>Regno Unito (Approved Document B, § 16–17)</th></tr>
+    <tr><td>Quando</td><td>Colonna a secco nelle attività a più piani fuori terra o interrati, se manca la protezione interna della rete di idranti</td><td>Colonne nei vani di attacco antincendio (firefighting shafts), obbligatori quando un piano supera 18 m sopra l'accesso dei mezzi; o se i mezzi non arrivano abbastanza vicino</td></tr>
+    <tr><td>A secco o piena</td><td>A secco: vuota, la alimenta l'autopompa</td><td>A secco o piena; piena (wet) se un piano supera 50 m</td></tr>
+    <tr><td>Ai piani</td><td>Valvole con attacco DN 45, segnalate con il cartello ISO 7010 F004</td><td>Uscite nel vano scala protetto o nel filtro; ogni punto entro 45 m di manichetta</td></tr>
+  </table></div>
+  <div class="fig" role="img" aria-label="Sezione: colonna a secco nel vano scala, attacco per l'autopompa al piede e valvole a ogni piano">
+    <svg viewBox="0 0 700 270">
+      <rect x="260" y="20" width="140" height="230" fill="#2a6fc9" fill-opacity=".08" stroke="currentColor" stroke-width="3"/>
+      <g stroke="currentColor" stroke-opacity=".3"><path d="M20 80H680M20 140H680M20 200H680M20 250H680"/></g>
+      <path d="M300 248V40" stroke="#c8202f" stroke-width="7"/>
+      <g fill="#c8202f"><circle cx="318" cy="70" r="7"/><circle cx="318" cy="130" r="7"/><circle cx="318" cy="190" r="7"/></g>
+      <path d="M300 245H190" stroke="#c8202f" stroke-width="7"/><rect x="160" y="232" width="30" height="24" rx="4" fill="#c8202f"/>
+      <path d="M60 244h70" stroke="#5b6678" stroke-width="10"/><text x="40" y="232" font-size="12">autopompa</text>
+      <g font-size="12"><text x="330" y="74">valvola DN 45 (F004)</text><text x="330" y="134">valvola DN 45</text><text x="330" y="194">valvola DN 45</text><text x="270" y="16">vano scala protetto</text><text x="150" y="226">attacco</text></g>
+    </svg>
+  </div>
+  <p class="figcap"><b>Fig. 2</b> · La colonna a secco: l'autopompa si collega all'attacco al piede, i Vigili del fuoco si collegano alle valvole dei piani dal vano scala (schema).</p>
+</section>
+
+<section class="ch" id="c6">
+  <div class="ch-h"><span class="ch-n">6</span><h2>Le tubazioni</h2></div>
+  <p>Le dimensioni dei tubi non si leggono in una tabella: si ottengono dal <b>calcolo idraulico</b>, con le perdite di carico secondo Hazen-Williams, sia per le reti di idranti (UNI 10779, appendice C) sia per gli sprinkler (EN 12845, § 13.2). Alcune regole comuni aiutano a impostare il progetto:</p>
+  <ul>
+    <li><b>Velocità.</b> La EN 12845 limita la velocità dell'acqua a 6 m/s attraverso valvole, flussostati e filtri e a 10 m/s negli altri punti (§ 13.2.3).</li>
+    <li><b>Pressione.</b> Nella EN 12845 la pressione dell'impianto non supera 12 bar (§ 8.2.1); la NFPA 13 ha lo stesso limite (175 psi).</li>
+    <li><b>Forma della rete.</b> Un anello è preferibile, con almeno tre valvole; la rete esterna conviene separarla da quella interna, per poterla isolare se l'interna si danneggia (corso UNI sulla UNI 10779).</li>
+    <li><b>Che cosa considerare.</b> Gelo, sisma, attraversamento delle pareti tagliafuoco: sono questi i nemici della tubazione antincendio, perché quando l'incendio la raggiunge l'impianto ha già lavorato (corso UNI). La protezione dei passaggi nei muri è nell'<a href="antincendio-mondo-07-protezioni.html#c2">articolo 7</a>.</li>
+    <li><b>Alimentazione.</b> Le reti di idranti usano le regole di alimentazione della EN 12845, con alcune semplificazioni; con l'acquedotto la UNI 10779 ammette al massimo 60 ore all'anno di mancanza (corso UNI).</li>
+  </ul>
+  <h3>Prova: velocità nel tubo e portata di un erogatore</h3>
+  <div class="calc noprint">
+    <label for="tq">Portata (l/min) <input id="tq" type="number" min="1" max="20000" step="1" value="240"></label>
+    <label for="td" style="margin-top:.5rem">Diametro interno del tubo (mm) <input id="td" type="number" min="10" max="400" step="1" value="40"></label>
+    <table id="tr1" aria-live="polite"></table>
+    <label for="tk" style="margin-top:.8rem">Fattore K dell'erogatore <select id="tk"><option value="24.75">naspo 35 l/min a 2 bar (K ≈ 24,75)</option><option value="34.65">naspo 60 l/min a 3 bar (K ≈ 34,65)</option><option value="85">idrante DN 45, 120 l/min a 2 bar (K ≈ 85)</option><option value="57">sprinkler K 57</option><option value="80" selected>sprinkler K 80</option><option value="115">sprinkler K 115</option></select></label>
+    <label for="tp" style="margin-top:.5rem">Pressione all'erogatore (bar) <input id="tp" type="number" min="0.1" max="12" step="0.05" value="0.35"></label>
+    <table id="tr2" aria-live="polite"></table>
+  </div>
+  <p class="figcap">v = Q / A, con A = π·d²/4; Q = K·√p. La calcolatrice serve a capire gli ordini di grandezza: le perdite di carico e la scelta del diametro si fanno con il calcolo idraulico completo.</p>
+</section>
+
+<section class="ch" id="c7">
+  <div class="ch-h"><span class="ch-n">7</span><h2>Pulsanti e allarmi</h2></div>
+  <ul>
+    <li><b>Altezza.</b> Il Codice italiano chiede che pulsanti di allarme manuali, estintori e altri presidi manuali abbiano l'impugnatura a circa 110 cm dal pavimento, perché li possa usare anche chi usa ausili per il movimento (S.6 e S.7).</li>
+    <li><b>Il sistema.</b> In Italia l'impianto di rivelazione e allarme (IRAI) si progetta con la UNI 9795 e le funzioni della EN 54-1: controllo e segnalazione, segnalazione manuale, alimentazione, allarme (tab. S.7-5). Il livello di prestazione (da segnalazione manuale fino a rivelazione automatica estesa a tutta l'attività) lo indicano le regole tecniche verticali; nelle attività più complesse si aggiunge l'EVAC, il sistema di diffusione dei messaggi vocali.</li>
+    <li><b>Le colonne.</b> Valvole e attacchi per i Vigili del fuoco si segnalano con i cartelli ISO 7010 (F004 per la colonna a secco, Codice S.9).</li>
+  </ul>
+</section>
+
+<section class="ch" id="c8">
+  <div class="ch-h"><span class="ch-n">8</span><h2>Nel modello BIM</h2></div>
+  <div class="tbl"><table>
+    <tr><th>Elemento</th><th>Dove sta in IFC 4.3</th></tr>
+    <tr><td>Sprinkler</td><td><code>IfcFireSuppressionTerminal</code> <code>SPRINKLER</code> · <code>Pset_FireSuppressionTerminalTypeSprinkler</code>: <code>ActivationTemperature</code>, <code>CoverageArea</code>, <code>DischargeFlowRate</code>, <code>ResidualFlowingPressure</code>, <code>DischargeCoefficient</code> (il fattore K)</td></tr>
+    <tr><td>Naspo</td><td><code>IfcFireSuppressionTerminal</code> <code>HOSEREEL</code> · <code>Pset_FireSuppressionTerminalTypeHoseReel</code>: <code>HoseDiameter</code>, <code>HoseLength</code>, <code>HoseNozzleType</code></td></tr>
+    <tr><td>Idrante</td><td><code>IfcFireSuppressionTerminal</code> <code>FIREHYDRANT</code> · <code>Pset_FireSuppressionTerminalTypeFireHydrant</code></td></tr>
+    <tr><td>Attacco per l'autopompa</td><td><code>IfcFireSuppressionTerminal</code> <code>BREECHINGINLET</code></td></tr>
+    <tr><td>La rete</td><td><code>IfcDistributionSystem</code> con PredefinedType <code>FIREPROTECTION</code>; tubi <code>IfcPipeSegment</code></td></tr>
+  </table></div>
+  <p>Con <code>CoverageArea</code> e la posizione degli sprinkler si controlla l'area per testina; con <code>HoseLength</code> e i percorsi si controlla che ogni punto sia raggiunto da un naspo. Sono gli stessi controlli di distanza visti per estintori ed esodo (controllato con IfcOpenShell 0.9).</p>
+</section>
+
+<section class="ch" id="fonti">
+  <div class="ch-h"><span class="ch-n">≡</span><h2>Fonti</h2></div>
+  <ul class="src">
+    <li>Italia: <a href="https://www.vigilfuoco.it/sites/default/files/2024-07/COORD_DM_03_08_2015_Codice_Prevenzione_Incendi.pdf" target="_blank" rel="noopener">Codice di prevenzione incendi, testo coordinato (Vigili del fuoco)</a>: S.6 (tab. S.6-1, rete di idranti, naspi e idranti, rete pubblica a 100 m, altezza dei presidi), S.7 (tab. S.7-5, pulsanti), S.9 (colonna a secco, F004), regole tecniche verticali V.4, V.7, V.8.</li>
+    <li>UNI 10779:2021: <a href="https://www.uni.com/wp-content/uploads/Corso_UNI_10779_2-La-progettazione_19_200422-1.pdf" target="_blank" rel="noopener">slide del corso UNI «La progettazione degli impianti» (L. Nigro, 2022)</a>; fattori K di naspi e idranti dalla <a href="https://docs.newsoft-eng.it/hydronet/Riferimentinormativi1.html" target="_blank" rel="noopener">documentazione di Hydronet</a> e dalla <a href="https://www.isprambiente.gov.it/it/amministrazione-trasparente/bandi-di-gara-e-contratti/avvisi/2024/lavori-per-la-realizzazione-di-nuove-infrastrutture-idriche-idriche-antincendio-ed-elettriche-presso-i-depositi-laboratoriali-di-via-del-trullo-533-roma/all_2_-_relazione_tecnica_idrico_antincendio-_24058_ass_imm_01_rt.pdf" target="_blank" rel="noopener">relazione tecnica di un progetto ISPRA (2024)</a>. La norma è a pagamento.</li>
+    <li>EN 12845 e NFPA 13: confronto con i riferimenti alle clausole in <a href="https://selvi.org/en/blog/en12845/nfpa13-vs-en12845-detailed-comparison" target="_blank" rel="noopener">«NFPA 13 vs EN 12845» (Selvi, 2026)</a>, fonte secondaria; le norme sono a pagamento.</li>
+    <li>Regno Unito: <a href="https://www.gov.uk/government/publications/fire-safety-approved-document-b" target="_blank" rel="noopener">Approved Document B, volume 2 (GOV.UK)</a>, § 16–17, tab. 8.1 e B2.</li>
+    <li>Australia: <a href="https://ncc.abcb.gov.au/system/files/ncc/ncc2022-volume-one.pdf" target="_blank" rel="noopener">NCC 2022, volume 1</a>, E1D2–E1D13.</li>
+    <li>IFC 4.3: classi, enumerazioni e Property Set controllati con IfcOpenShell 0.9 sullo schema IFC4X3.</li>
+  </ul>
+  <div class="box idea"><b>Come è nato questo articolo</b><p>È uno dei «manuali di Claude»: l'ha scritto Claude, l'assistente di intelligenza artificiale di Anthropic, seguendo le indicazioni del curatore. I valori sono stati letti sulle fonti indicate; per le norme tecniche a pagamento si sono usate fonti secondarie dichiarate. Le norme cambiano: prima di usarle va controllata l'edizione in vigore.</p></div>
+</section>
+
+<nav class="pn noprint" aria-label="Articoli della serie"><a class="btn ghost" href="antincendio-mondo-05-stazioni.html">← 5 · Metropolitane e stazioni</a><a class="btn" href="antincendio-mondo-07-protezioni.html">7 · Protezioni ed edifici esistenti →</a></nav>
+<p class="foot">BIM News · L'antincendio nel mondo: i punti in comune · 6 · Sprinkler, naspi, idranti e tubazioni · edizione dicembre 2026</p>
+</main>
+</div>
+<script>
+(function(){var q=document.getElementById("tq"),d=document.getElementById("td"),o=document.getElementById("tr1"),k=document.getElementById("tk"),p=document.getElementById("tp"),o2=document.getElementById("tr2");if(!q)return;
+  function f(x,n){return x.toLocaleString("it-IT",{maximumFractionDigits:n,minimumFractionDigits:n})}
+  function a(){var Q=+q.value/60000,D=+d.value/1000,v=Q/(Math.PI*D*D/4);
+    o.innerHTML="<tr><td>Velocità</td><td>"+(isFinite(v)?f(v,2)+" m/s":"—")+"</td><td>"+(v>10?"oltre 10 m/s: troppo alta per la EN 12845":v>6?"oltre 6 m/s: troppo alta attraverso valvole e filtri":"entro i limiti di velocità della EN 12845")+"</td></tr>";
+    var K=+k.value,P=+p.value,Qe=K*Math.sqrt(P);o2.innerHTML="<tr><td>Portata dell'erogatore</td><td>"+(isFinite(Qe)?f(Qe,0)+" l/min":"—")+"</td><td>Q = K·√p</td></tr>"}
+  [q,d,k,p].forEach(function(e){e.addEventListener("input",a);e.addEventListener("change",a)});
+  k.addEventListener("change",function(){var m={"24.75":2,"34.65":3,"85":2,"57":0.7,"80":0.35,"115":0.35}[k.value];if(m)p.value=m;a()});a()})();
+</script>
+</body>
+</html>

@@ -1,0 +1,8 @@
+v1757	Sept articles qui comparent les réglementations incendie de différents pays : évacuation, résistance au feu et compartiments, extincteurs, signalisation et éclairage, métros et gares, installations d'extinction, protection passive et bâtiments existants.
+v1758	Les classes de feu en Europe et aux États-Unis, quel extincteur utiliser pour chaque feu, combien, où et de quelle charge, et les couvertures anti-feu. Avec deux calculateurs.
+v1759	La sécurité incendie dans le monde · 6 · Sprinklers, RIA et poteaux
+v1760	Quand les sprinklers sont nécessaires et comment les disposer, RIA et poteaux muraux, colonnes pour les pompiers, diamètres et tracés des tuyauteries, déclencheurs et alarmes. Avec un calculateur des débits.
+v1761	<span class="tag ok">Publié</span><a class="man-btn" href="manuali/antincendio-mondo-06-impianti.html">Lire l'article</a><a class="man-btn ghost" href="manuali/antincendio-mondo-06-impianti.html#c4">RIA et poteaux</a>
+v1762	La sécurité incendie dans le monde · 7 · Protections et bâtiments existants
+v1763	Peintures intumescentes et plaques pour l'acier, tuyaux et gaines qui traversent les parois coupe-feu, comment les règles s'appliquent aux bâtiments existants et les précautions pour mieux concevoir.
+v1764	<span class="tag ok">Publié</span><a class="man-btn" href="manuali/antincendio-mondo-07-protezioni.html">Lire l'article</a><a class="man-btn ghost" href="manuali/antincendio-mondo-07-protezioni.html#c2">Traversées</a>
