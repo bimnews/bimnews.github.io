@@ -12,7 +12,7 @@ var sphere={type:"Sphere"},grat=d3.geoGraticule10();
 var proj=d3.geoOrthographic().clipAngle(90).precision(.4),path=d3.geoPath(proj,cx);
 var HOME=homeView(),TILT=-23.44,rot=[-HOME[0],-Math.max(-45,Math.min(62,HOME[1]+15)),TILT],k=1,t0=performance.now(),last=t0,hold=0,hover=null,mode="idle",fade=1,raf=0,mx=-1,my=-1;
 // Via Lattea: fascia diagonale di luce diffusa, nucleo caldo, stelline fitte e polvere scura; disegnata una volta per dimensione
-var MWON=/[?&]vialattea=1/.test(location.search)||window.VIALATTEA===true,MW=null,SCOLS=["255,214,170","255,236,210","246,246,255","214,228,255","186,208,255"];
+var MWON=!/[?&]vialattea=0/.test(location.search),MW=null,SCOLS=["255,214,170","255,236,210","246,246,255","214,228,255","186,208,255"];
 function rnd(seed){return function(){seed=(seed*16807)%2147483647;return (seed-1)/2147483646}}
 function mwArea(){return Math.max(1,Math.min(7,(W*H)/(360*420)))}
 var SCOL=["255,214,170","255,236,210","246,246,255","214,228,255","186,208,255"];
