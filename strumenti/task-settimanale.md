@@ -63,7 +63,7 @@ Sono scritti anche sul sito, nel riquadro «Come scegliamo le notizie» e nel pa
 - **Cerca in profondità nella lingua locale di ogni paese.**
   - **Lingue della ricerca e lingue in verifica:** sono quelle elencate nella FAQ del sito, domanda «In che lingue cercate le notizie?» (sezione `#faq` di `index.html`, elenchi `lg-yes` e `lg-test`). Usa quegli elenchi, sono la fonte unica.
   - Cerca le lingue in verifica a rotazione:
-    - quando una lingua in verifica porta almeno una fonte valida, spostala tra le lingue della ricerca nella FAQ, modificando a mano gli elenchi `lg-yes` e `lg-test` di `index.html` e i conteggi tra parentesi (aggiorna anche le liste in `strumenti/faq.py`, ma NON lanciarlo: è vecchio e cancella parti di `index.html`);
+    - quando una lingua in verifica porta almeno una fonte valida, spostala tra le lingue della ricerca nella FAQ, modificando a mano gli elenchi `lg-yes` e `lg-test` di `index.html` (i conteggi tra parentesi nei titoli si aggiornano da soli; aggiorna anche le liste in `strumenti/faq.py`, ma NON lanciarlo: è vecchio e cancella parti di `index.html`);
     - se dopo ricerche serie non porta nulla, dillo nel riepilogo.
   - Usa ricerche web e apri le pagine per leggere l'articolo e la sua data.
 - **Fonti utili di partenza (non esclusive):**
