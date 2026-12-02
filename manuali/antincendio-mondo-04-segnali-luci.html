@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Segnali e luci di emergenza: la simbologia internazionale e i tipi di illuminazione · I manuali di BIM News</title>
+<meta name="description" content="Colori e forme dei segnali di sicurezza, i codici della ISO 7010, i tipi di illuminazione di emergenza e i valori minimi in Italia, Regno Unito ed Europa, con il dato nel modello IFC. Valori di riferimento: non si progetta con queste indicazioni.">
+<link rel="stylesheet" href="manuale.css">
+<link rel="stylesheet" href="antincendio-mondo.css">
+<script>try{var t=localStorage.getItem("tema-2026");if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+</head>
+<body>
+<div class="topbar"><div class="in"><a class="back" href="../#mep">← BIM News · MEP</a><span class="sp"></span><a class="btn ghost noprint" href="#c2">I codici ISO 7010</a><a class="btn noprint" href="#c3">Le luci</a></div></div>
+<div class="layout">
+<nav class="toc" aria-label="Indice">
+  <b>Indice</b>
+  <ol><li><a href="#c1">1 · Colori e forme: una lingua comune</a></li><li><a href="#c2">2 · I codici della ISO 7010</a></li><li><a href="#c3">3 · I tipi di luce di emergenza</a></li><li><a href="#c4">4 · Quanta luce e per quanto tempo</a></li><li><a href="#c5">5 · Dove mettere luci e segnali</a></li><li><a href="#c6">6 · Nel modello BIM</a></li><li><a href="#fonti">Fonti</a></li></ol>
+</nav>
+<main>
+<header class="cover">
+  <div>
+    <span class="kick">L'antincendio nel mondo: i punti in comune · 4</span>
+    <h1>Segnali e luci di emergenza</h1>
+    <p>Un uomo verde che corre verso una porta si capisce in ogni lingua: è il risultato di decenni di lavoro sulle norme dei segnali. Le luci di emergenza fanno il resto, quando manca la corrente e c'è fumo.</p>
+    <div class="series" aria-label="La serie"><a href="antincendio-mondo-01-esodo.html">1 Esodo</a><a href="antincendio-mondo-02-resistenza.html">2 Resistenza e compartimenti</a><a href="antincendio-mondo-03-estintori.html">3 Estintori</a><span class="on">4 Segnali e luci</span><a href="antincendio-mondo-05-stazioni.html">5 Metropolitane e stazioni</a></div>
+  </div>
+  <svg viewBox="0 0 360 240" role="img" aria-label="Un segnale verde con una freccia verso una porta"><rect x="40" y="60" width="280" height="120" rx="10" fill="#14857a"/><rect x="220" y="80" width="70" height="90" fill="none" stroke="#fff" stroke-width="6"/><circle cx="150" cy="88" r="10" fill="#fff"/><path d="M150 100l-14 26 20 10-8 30M146 116l26 8M138 126l-24 6" stroke="#fff" stroke-width="9" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M70 120h40M96 106l14 14-14 14" stroke="#fff" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+</header>
+
+<div class="box warn"><b>Da leggere prima</b><p><strong>I valori sono di riferimento: non si progetta con queste indicazioni.</strong> I segnali disegnati in questo articolo sono schemi fatti per spiegare, non i segnali ufficiali, che si prendono dalla ISO 7010. L'illuminazione di emergenza si progetta con le norme del luogo (in Europa la EN 1838 e la EN 50172), nell'edizione in vigore. Testi consultati il 2 dicembre 2026.</p></div>
+
+<section class="ch" id="c1">
+  <div class="ch-h"><span class="ch-n">1</span><h2>Colori e forme: una lingua comune</h2></div>
+  <p class="lead">Nell'Unione europea la direttiva 92/58/CEE fissa il significato dei colori di sicurezza; la ISO 7010 registra i segnali, con forme e colori secondo la ISO 3864-1. Il risultato è una lingua visiva che vale nei luoghi di lavoro di tutta Europa e in molti altri paesi.</p>
+  <div class="fig" role="img" aria-label="Le cinque famiglie di segnali: divieto rosso, avvertimento giallo, obbligo blu, salvataggio verde, antincendio rosso">
+    <svg viewBox="0 0 700 220">
+      <g font-size="12" text-anchor="middle">
+        <g transform="translate(70 0)"><circle cx="0" cy="80" r="46" fill="#fff" stroke="#c8202f" stroke-width="10"/><path d="M-32 112L32 48" stroke="#c8202f" stroke-width="10"/><text x="0" y="160" font-weight="700">Divieto</text><text x="0" y="178" opacity=".7">cerchio</text><text x="0" y="194" opacity=".7">bordo rosso</text></g>
+        <g transform="translate(210 0)"><path d="M0 30L54 124H-54z" fill="#f2c14e" stroke="#1d2533" stroke-width="6" stroke-linejoin="round"/><text x="0" y="110" font-size="44" font-weight="700" fill="#1d2533" style="fill:#1d2533">!</text><text x="0" y="160" font-weight="700">Avvertimento</text><text x="0" y="178" opacity=".7">triangolo</text><text x="0" y="194" opacity=".7">giallo</text></g>
+        <g transform="translate(350 0)"><circle cx="0" cy="80" r="50" fill="#2a6fc9"/><circle cx="0" cy="58" r="9" fill="#fff"/><path d="M-16 112V84a16 14 0 0 1 32 0v28z" fill="#fff"/><text x="0" y="160" font-weight="700">Obbligo</text><text x="0" y="178" opacity=".7">cerchio</text><text x="0" y="194" opacity=".7">blu</text></g>
+        <g transform="translate(490 0)"><rect x="-60" y="38" width="120" height="84" rx="6" fill="#14857a"/><path d="M-30 80h44M2 66l14 14-14 14" stroke="#fff" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round"/><text x="0" y="160" font-weight="700">Salvataggio</text><text x="0" y="178" opacity=".7">rettangolo</text><text x="0" y="194" opacity=".7">verde</text></g>
+        <g transform="translate(630 0)"><rect x="-45" y="35" width="90" height="90" rx="6" fill="#c8202f"/><rect x="-12" y="58" width="24" height="52" rx="9" fill="#fff"/><rect x="-6" y="48" width="12" height="12" fill="#fff"/><text x="0" y="160" font-weight="700">Antincendio</text><text x="0" y="178" opacity=".7">quadrato</text><text x="0" y="194" opacity=".7">rosso</text></g>
+      </g>
+    </svg>
+  </div>
+  <p class="figcap"><b>Fig. 1</b> · Le cinque famiglie di segnali, disegnate come schemi (non sono i segnali ufficiali).</p>
+  <div class="tbl"><table>
+    <tr><th>Colore</th><th>Significato (direttiva 92/58/CEE, allegato I)</th></tr>
+    <tr><td><b>Rosso</b></td><td>Divieto; allarme e arresto di emergenza; attrezzature antincendio (identificazione e posizione)</td></tr>
+    <tr><td><b>Giallo o ambra</b></td><td>Avvertimento: attenzione, precauzione</td></tr>
+    <tr><td><b>Blu</b></td><td>Obbligo: un comportamento o un'azione precisa</td></tr>
+    <tr><td><b>Verde</b></td><td>Salvataggio e primo soccorso: porte, uscite, percorsi, attrezzature; situazione di sicurezza</td></tr>
+  </table></div>
+  <p>Il Regno Unito, fuori dall'Unione, ha regole con lo stesso impianto: la guida governativa per uffici e negozi ricorda che i segnali devono avere un pittogramma e che un cartello con il solo testo non è ammesso.</p>
+</section>
+
+<section class="ch" id="c2">
+  <div class="ch-h"><span class="ch-n">2</span><h2>I codici della ISO 7010</h2></div>
+  <p>Ogni segnale della ISO 7010 ha un codice: una lettera per la famiglia e un numero. Per l'antincendio servono soprattutto due famiglie, <b>E</b> (evacuazione, verde) e <b>F</b> (antincendio, rosso); le altre sono M (obbligo), P (divieto) e W (avvertimento). Il Codice italiano ne richiama diversi per nome:</p>
+  <div class="tbl"><table class="num">
+    <tr><th>Uso</th><th>Codice</th><th>Dove lo chiede il Codice</th></tr>
+    <tr><td>Via d'esodo</td><td>E001</td><td>Tab. S.4-8</td></tr>
+    <tr><td>Luogo sicuro (punto di raccolta)</td><td>E007</td><td>§ S.4.5.1</td></tr>
+    <tr><td>Spazio calmo, dove attendere assistenza</td><td>E024</td><td>§ S.4.9.1</td></tr>
+    <tr><td>Via d'esodo verso uno spazio calmo</td><td>E026</td><td>Tab. S.4-8</td></tr>
+    <tr><td>Sedia di evacuazione</td><td>E060</td><td>Tab. S.4-8</td></tr>
+    <tr><td>Porta tagliafuoco, tenere chiusa</td><td>F007</td><td>Tab. S.3-4</td></tr>
+    <tr><td>Messaggi di obbligo con testo (per esempio «Uscita di emergenza, lasciare libero il passaggio»)</td><td>M001</td><td>§ S.4.5.8</td></tr>
+  </table></div>
+  <p>Per i sistemi di orientamento più complessi (frecce a pavimento, sequenze di segnali lungo un percorso) il Codice rimanda alla ISO 16069, la norma sui sistemi di guida dell'esodo. Nei disegni di progetto il Codice ammette sia i segnali ISO 7010 sia i propri simboli grafici delle tabelle G.1-2 e G.1-3.</p>
+  <div class="box tip"><b>I segnali fotoluminescenti non bastano da soli</b><p>La guida britannica è esplicita: i segnali che si «caricano» con la luce e brillano al buio si affievoliscono col tempo e non sostituiscono l'illuminazione di emergenza.</p></div>
+</section>
+
+<section class="ch" id="c3">
+  <div class="ch-h"><span class="ch-n">3</span><h2>I tipi di luce di emergenza</h2></div>
+  <p>Le norme europee (EN 1838 per i valori di luce, EN 50172 per gli impianti) distinguono le luci di emergenza secondo lo scopo; la EN 1838:2024 ha aggiunto anche l'illuminazione locale, per chi resta nell'edificio durante un'interruzione della corrente (scheda BSI):</p>
+  <div class="chips">
+    <div class="chip"><b>Vie d'esodo</b>Fa vedere il percorso, gli ostacoli e i cambi di livello fino all'uscita.</div>
+    <div class="chip"><b>Antipanico</b>Nelle aree aperte senza un percorso definito: permette di orientarsi e raggiungere una via d'esodo.</div>
+    <div class="chip"><b>Aree ad alto rischio</b>Dove si deve fermare in sicurezza una lavorazione pericolosa prima di uscire.</div>
+    <div class="chip"><b>Di riserva</b>Permette di continuare le attività durante un'interruzione della corrente.</div>
+  </div>
+  <p>Le luci possono essere <b>permanenti</b> (sempre accese) o <b>non permanenti</b> (si accendono solo quando manca la rete), alimentate da batterie in ogni apparecchio, da una batteria centrale o da un gruppo elettrogeno (guida britannica).</p>
+</section>
+
+<section class="ch" id="c4">
+  <div class="ch-h"><span class="ch-n">4</span><h2>Quanta luce e per quanto tempo</h2></div>
+  <p>Il valore che ritorna ovunque è <strong>1 lux sul pavimento delle vie d'esodo</strong>: poco, ma sufficiente per vedere dove si mettono i piedi.</p>
+  <div class="tbl"><table>
+    <tr><th>Testo</th><th>Luce minima</th><th>Durata o continuità</th></tr>
+    <tr><td>Italia, Codice (§ S.4.5.10 e S.10)</td><td>Secondo la UNI EN 1838 e comunque ≥ 1 lx lungo la linea centrale della via d'esodo</td><td>Interruzione breve (≤ 0,5 s) e autonomia oltre 30 minuti</td></tr>
+    <tr><td>Europa, EN 1838:2024 (scheda BSI)</td><td>Le vie d'esodo vanno illuminate su tutta la larghezza, non più solo sulla linea centrale</td><td>—</td></tr>
+    <tr><td>CFPA Europe, linea guida n. 5</td><td>Di regola ≥ 1 lux sul pavimento</td><td>Almeno 60 minuti</td></tr>
+    <tr><td>Regno Unito, guida governativa</td><td>Rimanda a BS 5266-1 ed EN 1838</td><td>Apparecchi da 1 a 3 ore; le 3 ore sono la scelta più diffusa</td></tr>
+    <tr><td>Gallerie ferroviarie UE (STI SRT)</td><td>≥ 1 lux sul piano del camminamento</td><td>Alimentazione alternativa per il tempo previsto dal piano di emergenza</td></tr>
+  </table></div>
+  <p>Il Codice italiano chiede il <em>doppio</em> dell'illuminamento minimo della UNI EN 1838 nei punti critici di musei e biblioteche in edifici tutelati (capitolo V.10): dove il percorso è difficile, la luce cresce.</p>
+</section>
+
+<section class="ch" id="c5">
+  <div class="ch-h"><span class="ch-n">5</span><h2>Dove mettere luci e segnali</h2></div>
+  <p>L'elenco della guida britannica è un buon promemoria, valido in qualunque paese: ogni porta d'uscita, le vie d'esodo, gli incroci dei corridoi, l'esterno di ogni uscita finale, i segnali di sicurezza, le scale (ogni rampa), i cambi di livello, i locali senza finestre e i bagni oltre 8 m², le attrezzature antincendio e i pulsanti di allarme, gli impianti da spegnere in emergenza, gli ascensori e i locali oltre 60 m².</p>
+  <div class="fig" role="img" aria-label="Pianta di un corridoio con luci di emergenza a ogni porta, incrocio, cambio di direzione e accanto all'estintore">
+    <svg viewBox="0 0 700 240">
+      <g fill="none" stroke="currentColor" stroke-opacity=".5" stroke-width="3"><path d="M20 90H600V30H680V210H600V150H20"/><path d="M300 90V30M300 150V210"/></g>
+      <rect x="600" y="80" width="80" height="80" fill="#2a6fc9" fill-opacity=".1"/><text x="610" y="125" font-size="13">scala</text>
+      <g stroke="#d9822b" stroke-width="5"><path d="M120 90H160M420 150H460M300 50V75M600 100V140"/></g>
+      <g fill="#f2c14e" stroke="#1d2533" stroke-width="1.5"><circle cx="140" cy="102" r="8"/><circle cx="300" cy="120" r="8"/><circle cx="440" cy="138" r="8"/><circle cx="586" cy="120" r="8"/><circle cx="300" cy="62" r="8"/><circle cx="640" cy="60" r="8"/><circle cx="640" cy="190" r="8"/></g>
+      <rect x="210" y="96" width="34" height="16" rx="3" fill="#14857a"/><rect x="520" y="96" width="34" height="16" rx="3" fill="#14857a"/>
+      <rect x="360" y="134" width="14" height="14" fill="#c8202f"/>
+      <g font-size="12"><circle cx="40" cy="225" r="7" fill="#f2c14e" stroke="#1d2533"/><text x="54" y="229">luce di emergenza</text><rect x="200" y="218" width="26" height="13" rx="3" fill="#14857a"/><text x="234" y="229">segnale di uscita</text><rect x="380" y="218" width="13" height="13" fill="#c8202f"/><text x="400" y="229">estintore</text><path d="M490 224h30" stroke="#d9822b" stroke-width="5"/><text x="528" y="229">porta</text></g>
+    </svg>
+  </div>
+  <p class="figcap"><b>Fig. 2</b> · Uno schema di corridoio: una luce a ogni porta, all'incrocio, vicino all'estintore e in ogni rampa di scala. Dove possibile un segnale di uscita si vede da ogni punto del corridoio (CFPA Europe), di solito sopra le porte.</p>
+</section>
+
+<section class="ch" id="c6">
+  <div class="ch-h"><span class="ch-n">6</span><h2>Nel modello BIM</h2></div>
+  <p>IFC 4.3 ha già i dati per le luci di emergenza (controllato con IfcOpenShell 0.9):</p>
+  <div class="tbl"><table>
+    <tr><th>Elemento</th><th>Dove sta in IFC 4.3</th></tr>
+    <tr><td>Luce di emergenza</td><td><code>IfcLightFixture</code> con PredefinedType <code>SECURITYLIGHTING</code></td></tr>
+    <tr><td>Tipo (vie d'esodo, antipanico…), altezza, autotest, alimentazione di riserva, freccia del pittogramma</td><td><code>Pset_LightFixtureTypeSecurityLighting</code>: <code>SecurityLightingType</code>, <code>FixtureHeight</code>, <code>SelfTestFunction</code>, <code>BackupSupplySystem</code>, <code>PictogramEscapeDirection</code></td></tr>
+    <tr><td>Porta e scala d'uscita</td><td><code>FireExit</code> in <code>Pset_DoorCommon</code> e <code>Pset_StairCommon</code> (vedi l'<a href="antincendio-mondo-01-esodo.html#c8">articolo 1</a>)</td></tr>
+  </table></div>
+  <p>Con le porte marcate <code>FireExit</code> e le luci di tipo <code>SECURITYLIGHTING</code>, un controllo automatico può segnalare le uscite senza una luce di emergenza vicina: è uno dei controlli più semplici da fare su un modello.</p>
+</section>
+
+<section class="ch" id="fonti">
+  <div class="ch-h"><span class="ch-n">≡</span><h2>Fonti</h2></div>
+  <ul class="src">
+    <li><a href="https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:31992L0058" target="_blank" rel="noopener">Direttiva 92/58/CEE (EUR-Lex)</a>, allegato I: colori di sicurezza e forme dei segnali.</li>
+    <li><a href="https://www.iso.org/standard/72424.html" target="_blank" rel="noopener">ISO 7010:2019, scheda ISO</a> (segnali registrati; forma e colore secondo la ISO 3864-1).</li>
+    <li>Italia: <a href="https://www.vigilfuoco.it/sites/default/files/2024-07/COORD_DM_03_08_2015_Codice_Prevenzione_Incendi.pdf" target="_blank" rel="noopener">Codice di prevenzione incendi, testo coordinato (Vigili del fuoco)</a>: G.1 (simboli grafici), § S.3.5 e tab. S.3-4, § S.4.5.1, S.4.5.8, S.4.5.9, S.4.5.10, S.4.9.1, tab. S.4-8, capitoli S.10 e V.10.</li>
+    <li>Regno Unito: <a href="https://www.gov.uk/government/publications/fire-safety-risk-assessment-offices-and-shops/fire-safety-risk-assessment-offices-and-shops-accessible" target="_blank" rel="noopener">Fire safety risk assessment: offices and shops (GOV.UK)</a>, illuminazione di emergenza e segnali.</li>
+    <li>Europa: <a href="https://knowledge.bsigroup.com/products/lighting-applications-emergency-lighting-for-buildings" target="_blank" rel="noopener">scheda BSI della EN 1838:2024</a> (le novità rispetto al 2013); <a href="https://cfpa-e.eu/app/uploads/2022/05/CFPA_E_Guideline_No_05_2023_F.pdf" target="_blank" rel="noopener">CFPA Europe, linea guida n. 5:2023</a>; <a href="https://eur-lex.europa.eu/eli/reg/2014/1303/oj/eng" target="_blank" rel="noopener">Regolamento (UE) 1303/2014, STI SRT</a>.</li>
+    <li>IFC 4.3: classi e Property Set controllati con IfcOpenShell 0.9 sullo schema IFC4X3.</li>
+  </ul>
+  <div class="box idea"><b>Come è nato questo articolo</b><p>È uno dei «manuali di Claude»: l'ha scritto Claude, l'assistente di intelligenza artificiale di Anthropic, seguendo le indicazioni del curatore. I valori sono stati letti sui testi indicati; le norme cambiano, quindi prima di usarle va controllata l'edizione in vigore.</p></div>
+</section>
+
+<nav class="pn noprint" aria-label="Articoli della serie"><a class="btn ghost" href="antincendio-mondo-03-estintori.html">← 3 · Estintori</a><a class="btn" href="antincendio-mondo-05-stazioni.html">5 · Metropolitane e stazioni →</a></nav>
+<p class="foot">BIM News · L'antincendio nel mondo: i punti in comune · 4 · Segnali e luci di emergenza · edizione dicembre 2026</p>
+</main>
+</div>
+</body>
+</html>

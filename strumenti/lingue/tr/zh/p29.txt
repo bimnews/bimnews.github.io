@@ -1,0 +1,20 @@
+v1737	世界各地的消防规范：共同之处
+v1738	五篇文章，比较不同国家的消防规范：疏散、耐火与防火分区、灭火器、标志与照明、地铁与车站。
+v1739	参考值，而不是照抄的规则：用来理解规范为何相似、在哪里分道扬镳，以及 BIM 模型需要哪些数据。该系列也在 MEP 栏目的“教学”中。
+v1740	<span class="tag ok">已发布</span><a class="man-btn" href="manuali/antincendio-mondo-01-esodo.html">阅读系列</a><a class="man-btn ghost" href="manuali/antincendio-mondo-03-estintori.html">灭火器</a><a class="man-btn ghost" href="manuali/antincendio-mondo-05-stazioni.html">地铁</a>
+v1741	<b>世界各地的消防规范：共同之处。</b>比较不同国家的消防规范，理解它们有哪些共同点以及原因。参考值：不能据此进行设计。
+v1742	世界各地的消防 · 1 · 疏散
+v1743	两条独立路线、几十米的步行距离、随人数增加的宽度：比较七部规范，也包括学校、医院和安全地点。附宽度计算器。
+v1744	<span class="tag ok">已发布</span><a class="man-btn" href="manuali/antincendio-mondo-01-esodo.html">阅读文章</a><a class="man-btn ghost" href="manuali/antincendio-mondo-01-esodo.html#c5">计算器</a>
+v1745	世界各地的消防 · 2 · 耐火与防火分区
+v1746	REI 的含义、标准火灾曲线、所需的分钟数、砌体与墙体的厚度、防火分区的大小以及防烟前室。
+v1747	<span class="tag ok">已发布</span><a class="man-btn" href="manuali/antincendio-mondo-02-resistenza.html">阅读文章</a><a class="man-btn ghost" href="manuali/antincendio-mondo-02-resistenza.html#c6">前室</a>
+v1748	世界各地的消防 · 3 · 灭火器
+v1749	欧洲和美国的火灾分类、每类火灾用哪种灭火器、配置多少以及放在哪里。附对比计算器。
+v1750	<span class="tag ok">已发布</span><a class="man-btn" href="manuali/antincendio-mondo-03-estintori.html">阅读文章</a><a class="man-btn ghost" href="manuali/antincendio-mondo-03-estintori.html#c3">选哪种灭火器</a>
+v1751	世界各地的消防 · 4 · 标志与照明
+v1752	安全标志的颜色与形状、ISO 7010 编码、应急照明的类型，以及到处出现的数值：疏散路线上 1 勒克斯。
+v1753	<span class="tag ok">已发布</span><a class="man-btn" href="manuali/antincendio-mondo-04-segnali-luci.html">阅读文章</a><a class="man-btn ghost" href="manuali/antincendio-mondo-04-segnali-luci.html#c2">ISO 7010 编码</a>
+v1754	世界各地的消防 · 5 · 地铁与车站
+v1755	4 分钟与 6 分钟准则、站台、楼梯与闸机、车站的安全地点，以及欧洲铁路隧道的规则。
+v1756	<span class="tag ok">已发布</span><a class="man-btn" href="manuali/antincendio-mondo-05-stazioni.html">阅读文章</a><a class="man-btn ghost" href="manuali/antincendio-mondo-05-stazioni.html#c2">4 分钟与 6 分钟</a>

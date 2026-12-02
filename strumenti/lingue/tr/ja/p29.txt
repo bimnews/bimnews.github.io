@@ -1,0 +1,20 @@
+v1737	世界の防火規定：共通点
+v1738	各国の防火規定を比較する五つの記事：避難、耐火と防火区画、消火器、標識と照明、地下鉄と駅。
+v1739	参考値であり、写すための規則ではありません。規定が似ている理由、違う点、BIM モデルに必要なデータを理解するためのものです。シリーズは MEP の「学習」にもあります。
+v1740	<span class="tag ok">公開済み</span><a class="man-btn" href="manuali/antincendio-mondo-01-esodo.html">シリーズを読む</a><a class="man-btn ghost" href="manuali/antincendio-mondo-03-estintori.html">消火器</a><a class="man-btn ghost" href="manuali/antincendio-mondo-05-stazioni.html">地下鉄</a>
+v1741	<b>世界の防火規定：共通点。</b>各国の防火規定を比較し、何が共通しているのか、なぜなのかを理解します。参考値であり、これで設計はできません。
+v1742	世界の防火 · 1 · 避難
+v1743	独立した二つの経路、数十メートルの歩行距離、人数に応じて広がる幅：学校・病院・安全な場所も含め七つの規定を比較。幅の計算ツール付き。
+v1744	<span class="tag ok">公開済み</span><a class="man-btn" href="manuali/antincendio-mondo-01-esodo.html">記事を読む</a><a class="man-btn ghost" href="manuali/antincendio-mondo-01-esodo.html#c5">計算ツール</a>
+v1745	世界の防火 · 2 · 耐火と防火区画
+v1746	REI の意味、標準加熱曲線、求められる分数、組積造や壁の厚さ、防火区画の大きさ、防煙前室。
+v1747	<span class="tag ok">公開済み</span><a class="man-btn" href="manuali/antincendio-mondo-02-resistenza.html">記事を読む</a><a class="man-btn ghost" href="manuali/antincendio-mondo-02-resistenza.html#c6">前室</a>
+v1748	世界の防火 · 3 · 消火器
+v1749	欧州と米国の火災分類、火災ごとに使う消火器、設置する本数と場所。比較用の計算ツール付き。
+v1750	<span class="tag ok">公開済み</span><a class="man-btn" href="manuali/antincendio-mondo-03-estintori.html">記事を読む</a><a class="man-btn ghost" href="manuali/antincendio-mondo-03-estintori.html#c3">どの消火器</a>
+v1751	世界の防火 · 4 · 標識と照明
+v1752	安全標識の色と形、ISO 7010 の記号番号、非常照明の種類、そしてどこでも共通の値：避難経路で 1 ルクス。
+v1753	<span class="tag ok">公開済み</span><a class="man-btn" href="manuali/antincendio-mondo-04-segnali-luci.html">記事を読む</a><a class="man-btn ghost" href="manuali/antincendio-mondo-04-segnali-luci.html#c2">ISO 7010 の記号番号</a>
+v1754	世界の防火 · 5 · 地下鉄と駅
+v1755	4 分と 6 分の基準、ホーム、階段と改札、駅の安全な場所、そして欧州の鉄道トンネルの規則。
+v1756	<span class="tag ok">公開済み</span><a class="man-btn" href="manuali/antincendio-mondo-05-stazioni.html">記事を読む</a><a class="man-btn ghost" href="manuali/antincendio-mondo-05-stazioni.html#c2">4 分と 6 分</a>

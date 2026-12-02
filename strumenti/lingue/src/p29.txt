@@ -1,0 +1,20 @@
+v1737	L'antincendio nel mondo: i punti in comune
+v1738	Cinque articoli che mettono a confronto le norme antincendio di paesi diversi: esodo, resistenza al fuoco e compartimenti, estintori, segnali e luci, metropolitane e stazioni.
+v1739	Valori di riferimento, non regole da copiare: servono a capire perché le norme si somigliano, dove si separano e quali dati servono nel modello BIM. La serie è anche nella sezione MEP, tra la Didattica.
+v1740	<span class="tag ok">Pubblicato</span><a class="man-btn" href="manuali/antincendio-mondo-01-esodo.html">Leggi la serie</a><a class="man-btn ghost" href="manuali/antincendio-mondo-03-estintori.html">Estintori</a><a class="man-btn ghost" href="manuali/antincendio-mondo-05-stazioni.html">Metropolitane</a>
+v1741	<b>L'antincendio nel mondo: i punti in comune.</b> Norme antincendio di paesi diversi messe a confronto, per capire che cosa hanno in comune e perché. Valori di riferimento: non si progetta con queste indicazioni.
+v1742	L'antincendio nel mondo · 1 · L'esodo
+v1743	Due vie indipendenti, poche decine di metri da percorrere, larghezze che crescono con le persone: sette norme a confronto, anche per scuole, ospedali e luoghi sicuri. Con una calcolatrice delle larghezze.
+v1744	<span class="tag ok">Pubblicato</span><a class="man-btn" href="manuali/antincendio-mondo-01-esodo.html">Leggi l'articolo</a><a class="man-btn ghost" href="manuali/antincendio-mondo-01-esodo.html#c5">La calcolatrice</a>
+v1745	L'antincendio nel mondo · 2 · Resistenza al fuoco e compartimenti
+v1746	Che cosa vuol dire REI, la curva di incendio standard, i minuti richiesti, gli spessori di murature e pareti, le dimensioni dei compartimenti e i filtri a prova di fumo.
+v1747	<span class="tag ok">Pubblicato</span><a class="man-btn" href="manuali/antincendio-mondo-02-resistenza.html">Leggi l'articolo</a><a class="man-btn ghost" href="manuali/antincendio-mondo-02-resistenza.html#c6">I filtri</a>
+v1748	L'antincendio nel mondo · 3 · Estintori
+v1749	Le classi di fuoco in Europa e negli Stati Uniti, quale estintore usare per ogni fuoco, quanti metterne e dove. Con una calcolatrice di confronto.
+v1750	<span class="tag ok">Pubblicato</span><a class="man-btn" href="manuali/antincendio-mondo-03-estintori.html">Leggi l'articolo</a><a class="man-btn ghost" href="manuali/antincendio-mondo-03-estintori.html#c3">Quale estintore</a>
+v1751	L'antincendio nel mondo · 4 · Segnali e luci
+v1752	Colori e forme dei segnali, i codici della ISO 7010, i tipi di luce di emergenza e il valore che ritorna ovunque: 1 lux sulle vie d'esodo.
+v1753	<span class="tag ok">Pubblicato</span><a class="man-btn" href="manuali/antincendio-mondo-04-segnali-luci.html">Leggi l'articolo</a><a class="man-btn ghost" href="manuali/antincendio-mondo-04-segnali-luci.html#c2">I codici ISO 7010</a>
+v1754	L'antincendio nel mondo · 5 · Metropolitane e stazioni
+v1755	Il criterio dei 4 e 6 minuti, banchine, scale e tornelli, il luogo sicuro di una stazione e le regole europee delle gallerie ferroviarie.
+v1756	<span class="tag ok">Pubblicato</span><a class="man-btn" href="manuali/antincendio-mondo-05-stazioni.html">Leggi l'articolo</a><a class="man-btn ghost" href="manuali/antincendio-mondo-05-stazioni.html#c2">4 e 6 minuti</a>
