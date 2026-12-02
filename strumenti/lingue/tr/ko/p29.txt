@@ -1,0 +1,20 @@
+v1737	세계의 화재안전 기준: 공통점
+v1738	여러 나라의 화재안전 기준을 비교하는 다섯 편의 글: 피난, 내화와 방화구획, 소화기, 표지와 조명, 지하철과 역.
+v1739	참고값이지 그대로 옮길 규칙이 아닙니다. 기준이 비슷한 이유, 갈라지는 지점, BIM 모델에 필요한 데이터를 이해하기 위한 것입니다. 이 시리즈는 MEP 섹션의 학습에도 있습니다.
+v1740	<span class="tag ok">게시됨</span><a class="man-btn" href="manuali/antincendio-mondo-01-esodo.html">시리즈 읽기</a><a class="man-btn ghost" href="manuali/antincendio-mondo-03-estintori.html">소화기</a><a class="man-btn ghost" href="manuali/antincendio-mondo-05-stazioni.html">지하철</a>
+v1741	<b>세계의 화재안전 기준: 공통점.</b> 여러 나라의 화재안전 기준을 비교해 무엇이 공통이고 왜 그런지 이해합니다. 참고값이며, 이 내용으로 설계해서는 안 됩니다.
+v1742	세계의 화재안전 · 1 · 피난
+v1743	독립된 두 경로, 수십 미터의 보행거리, 인원에 따라 넓어지는 폭: 학교, 병원, 안전한 장소를 포함해 일곱 가지 기준을 비교합니다. 폭 계산기 포함.
+v1744	<span class="tag ok">게시됨</span><a class="man-btn" href="manuali/antincendio-mondo-01-esodo.html">글 읽기</a><a class="man-btn ghost" href="manuali/antincendio-mondo-01-esodo.html#c5">계산기</a>
+v1745	세계의 화재안전 · 2 · 내화와 방화구획
+v1746	REI의 뜻, 표준화재곡선, 요구되는 분, 조적과 벽의 두께, 방화구획의 크기, 제연 전실.
+v1747	<span class="tag ok">게시됨</span><a class="man-btn" href="manuali/antincendio-mondo-02-resistenza.html">글 읽기</a><a class="man-btn ghost" href="manuali/antincendio-mondo-02-resistenza.html#c6">전실</a>
+v1748	세계의 화재안전 · 3 · 소화기
+v1749	유럽과 미국의 화재 등급, 화재별로 사용할 소화기, 설치 개수와 위치. 비교 계산기 포함.
+v1750	<span class="tag ok">게시됨</span><a class="man-btn" href="manuali/antincendio-mondo-03-estintori.html">글 읽기</a><a class="man-btn ghost" href="manuali/antincendio-mondo-03-estintori.html#c3">어떤 소화기</a>
+v1751	세계의 화재안전 · 4 · 표지와 조명
+v1752	안전표지의 색과 모양, ISO 7010 코드, 비상조명의 종류, 그리고 어디서나 나오는 값: 피난경로 1럭스.
+v1753	<span class="tag ok">게시됨</span><a class="man-btn" href="manuali/antincendio-mondo-04-segnali-luci.html">글 읽기</a><a class="man-btn ghost" href="manuali/antincendio-mondo-04-segnali-luci.html#c2">ISO 7010 코드</a>
+v1754	세계의 화재안전 · 5 · 지하철과 역
+v1755	4분과 6분 기준, 승강장, 계단과 개찰구, 역의 안전한 장소, 유럽의 철도 터널 규정.
+v1756	<span class="tag ok">게시됨</span><a class="man-btn" href="manuali/antincendio-mondo-05-stazioni.html">글 읽기</a><a class="man-btn ghost" href="manuali/antincendio-mondo-05-stazioni.html#c2">4분과 6분</a>

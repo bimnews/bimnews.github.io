@@ -1,0 +1,20 @@
+v1737	A segurança contra incêndio no mundo: os pontos em comum
+v1738	Cinco artigos que comparam as normas de segurança contra incêndio de diferentes países: evacuação, resistência ao fogo e compartimentos, extintores, sinais e iluminação, metrôs e estações.
+v1739	Valores de referência, não regras para copiar: servem para entender por que as normas se parecem, onde se separam e que dados o modelo BIM precisa. A série também está na seção MEP, em Didática.
+v1740	<span class="tag ok">Publicado</span><a class="man-btn" href="manuali/antincendio-mondo-01-esodo.html">Ler a série</a><a class="man-btn ghost" href="manuali/antincendio-mondo-03-estintori.html">Extintores</a><a class="man-btn ghost" href="manuali/antincendio-mondo-05-stazioni.html">Metrôs</a>
+v1741	<b>A segurança contra incêndio no mundo: os pontos em comum.</b> Normas de diferentes países comparadas, para entender o que têm em comum e porquê. Valores de referência: não se projeta com estas indicações.
+v1742	A segurança contra incêndio no mundo · 1 · A evacuação
+v1743	Dois percursos independentes, poucas dezenas de metros a percorrer, larguras que crescem com as pessoas: sete normas comparadas, também para escolas, hospitais e locais seguros. Com uma calculadora de larguras.
+v1744	<span class="tag ok">Publicado</span><a class="man-btn" href="manuali/antincendio-mondo-01-esodo.html">Ler o artigo</a><a class="man-btn ghost" href="manuali/antincendio-mondo-01-esodo.html#c5">A calculadora</a>
+v1745	A segurança contra incêndio no mundo · 2 · Resistência ao fogo e compartimentos
+v1746	O que significa REI, a curva de incêndio padrão, os minutos exigidos, as espessuras de alvenarias e paredes, o tamanho dos compartimentos e as antecâmaras à prova de fumo.
+v1747	<span class="tag ok">Publicado</span><a class="man-btn" href="manuali/antincendio-mondo-02-resistenza.html">Ler o artigo</a><a class="man-btn ghost" href="manuali/antincendio-mondo-02-resistenza.html#c6">As antecâmaras</a>
+v1748	A segurança contra incêndio no mundo · 3 · Extintores
+v1749	As classes de fogo na Europa e nos Estados Unidos, qual extintor usar em cada fogo, quantos colocar e onde. Com uma calculadora de comparação.
+v1750	<span class="tag ok">Publicado</span><a class="man-btn" href="manuali/antincendio-mondo-03-estintori.html">Ler o artigo</a><a class="man-btn ghost" href="manuali/antincendio-mondo-03-estintori.html#c3">Qual extintor</a>
+v1751	A segurança contra incêndio no mundo · 4 · Sinais e iluminação
+v1752	Cores e formas dos sinais, os códigos da ISO 7010, os tipos de iluminação de emergência e o valor que aparece em toda parte: 1 lux nas rotas de fuga.
+v1753	<span class="tag ok">Publicado</span><a class="man-btn" href="manuali/antincendio-mondo-04-segnali-luci.html">Ler o artigo</a><a class="man-btn ghost" href="manuali/antincendio-mondo-04-segnali-luci.html#c2">Os códigos ISO 7010</a>
+v1754	A segurança contra incêndio no mundo · 5 · Metrôs e estações
+v1755	O critério dos 4 e 6 minutos, plataformas, escadas e catracas, o local seguro de uma estação e as regras europeias dos túneis ferroviários.
+v1756	<span class="tag ok">Publicado</span><a class="man-btn" href="manuali/antincendio-mondo-05-stazioni.html">Ler o artigo</a><a class="man-btn ghost" href="manuali/antincendio-mondo-05-stazioni.html#c2">4 e 6 minutos</a>

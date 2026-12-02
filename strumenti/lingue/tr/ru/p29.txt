@@ -1,0 +1,20 @@
+v1737	Пожарная безопасность в мире: общие черты
+v1738	Пять статей, сравнивающих противопожарные нормы разных стран: эвакуация, огнестойкость и отсеки, огнетушители, знаки и освещение, метро и станции.
+v1739	Ориентировочные значения, а не правила для копирования: они помогают понять, почему нормы похожи, где они расходятся и какие данные нужны в BIM-модели. Серия есть и в разделе MEP, в «Обучении».
+v1740	<span class="tag ok">Опубликовано</span><a class="man-btn" href="manuali/antincendio-mondo-01-esodo.html">Читать серию</a><a class="man-btn ghost" href="manuali/antincendio-mondo-03-estintori.html">Огнетушители</a><a class="man-btn ghost" href="manuali/antincendio-mondo-05-stazioni.html">Метро</a>
+v1741	<b>Пожарная безопасность в мире: общие черты.</b> Сравнение противопожарных норм разных стран, чтобы понять, что у них общего и почему. Ориентировочные значения: проектировать по ним нельзя.
+v1742	Пожарная безопасность в мире · 1 · Эвакуация
+v1743	Два независимых пути, несколько десятков метров до выхода, ширина, растущая с числом людей: сравнение семи норм, включая школы, больницы и безопасные зоны. С калькулятором ширины.
+v1744	<span class="tag ok">Опубликовано</span><a class="man-btn" href="manuali/antincendio-mondo-01-esodo.html">Читать статью</a><a class="man-btn ghost" href="manuali/antincendio-mondo-01-esodo.html#c5">Калькулятор</a>
+v1745	Пожарная безопасность в мире · 2 · Огнестойкость и пожарные отсеки
+v1746	Что означает REI, стандартная температурная кривая пожара, требуемые минуты, толщина кладки и стен, размеры отсеков и незадымляемые тамбур-шлюзы.
+v1747	<span class="tag ok">Опубликовано</span><a class="man-btn" href="manuali/antincendio-mondo-02-resistenza.html">Читать статью</a><a class="man-btn ghost" href="manuali/antincendio-mondo-02-resistenza.html#c6">Тамбур-шлюзы</a>
+v1748	Пожарная безопасность в мире · 3 · Огнетушители
+v1749	Классы пожаров в Европе и США, какой огнетушитель применять, сколько их нужно и где их размещать. С калькулятором для сравнения.
+v1750	<span class="tag ok">Опубликовано</span><a class="man-btn" href="manuali/antincendio-mondo-03-estintori.html">Читать статью</a><a class="man-btn ghost" href="manuali/antincendio-mondo-03-estintori.html#c3">Какой огнетушитель</a>
+v1751	Пожарная безопасность в мире · 4 · Знаки и освещение
+v1752	Цвета и формы знаков, коды ISO 7010, виды аварийного освещения и значение, которое встречается везде: 1 люкс на путях эвакуации.
+v1753	<span class="tag ok">Опубликовано</span><a class="man-btn" href="manuali/antincendio-mondo-04-segnali-luci.html">Читать статью</a><a class="man-btn ghost" href="manuali/antincendio-mondo-04-segnali-luci.html#c2">Коды ISO 7010</a>
+v1754	Пожарная безопасность в мире · 5 · Метро и станции
+v1755	Критерий 4 и 6 минут, платформы, лестницы и турникеты, безопасная зона станции и европейские правила для железнодорожных тоннелей.
+v1756	<span class="tag ok">Опубликовано</span><a class="man-btn" href="manuali/antincendio-mondo-05-stazioni.html">Читать статью</a><a class="man-btn ghost" href="manuali/antincendio-mondo-05-stazioni.html#c2">4 и 6 минут</a>

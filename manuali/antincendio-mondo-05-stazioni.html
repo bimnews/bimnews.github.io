@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Metropolitane, stazioni e gallerie: che cosa hanno in comune le norme antincendio · I manuali di BIM News</title>
+<meta name="description" content="Stazioni sotterranee e gallerie ferroviarie: il criterio dei 4 e 6 minuti negli Stati Uniti e a Singapore, banchine, tornelli, uscite, aree sicure e camminamenti nelle regole europee delle gallerie. Valori di riferimento: non si progetta con queste indicazioni.">
+<link rel="stylesheet" href="manuale.css">
+<link rel="stylesheet" href="antincendio-mondo.css">
+<script>try{var t=localStorage.getItem("tema-2026");if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+</head>
+<body>
+<div class="topbar"><div class="in"><a class="back" href="../#mep">← BIM News · MEP</a><span class="sp"></span><a class="btn ghost noprint" href="#c2">4 e 6 minuti</a><a class="btn noprint" href="#c5">Le gallerie</a></div></div>
+<div class="layout">
+<nav class="toc" aria-label="Indice">
+  <b>Indice</b>
+  <ol><li><a href="#c1">1 · Perché le stazioni sono diverse</a></li><li><a href="#c2">2 · Quattro minuti, sei minuti</a></li><li><a href="#c3">3 · Banchine, scale, tornelli</a></li><li><a href="#c4">4 · Il luogo sicuro di una stazione</a></li><li><a href="#c5">5 · Le gallerie ferroviarie in Europa</a></li><li><a href="#c6">6 · Nel modello BIM</a></li><li><a href="#fonti">Fonti</a></li></ol>
+</nav>
+<main>
+<header class="cover">
+  <div>
+    <span class="kick">L'antincendio nel mondo: i punti in comune · 5</span>
+    <h1>Metropolitane, stazioni e gallerie</h1>
+    <p>In una stazione sotterranea si scappa verso l'alto, nella stessa direzione in cui sale il fumo, in mezzo alla folla di un treno appena arrivato. Per questo le norme non contano solo i metri: contano i minuti.</p>
+    <div class="series" aria-label="La serie"><a href="antincendio-mondo-01-esodo.html">1 Esodo</a><a href="antincendio-mondo-02-resistenza.html">2 Resistenza e compartimenti</a><a href="antincendio-mondo-03-estintori.html">3 Estintori</a><a href="antincendio-mondo-04-segnali-luci.html">4 Segnali e luci</a><span class="on">5 Metropolitane e stazioni</span></div>
+  </div>
+  <svg viewBox="0 0 360 240" role="img" aria-label="Sezione di una stazione sotterranea: banchina, scala, atrio e uscita"><path d="M10 60H350" stroke="#14857a" stroke-width="4"/><rect x="40" y="170" width="280" height="40" fill="#8a96a8" opacity=".35"/><rect x="60" y="150" width="120" height="20" rx="4" fill="#2a6fc9" opacity=".7"/><path d="M200 170L270 110H330" stroke="currentColor" stroke-opacity=".6" stroke-width="5" fill="none"/><path d="M270 110L320 60" stroke="currentColor" stroke-opacity=".6" stroke-width="5"/><path d="M215 160l40-36M282 100l26-26" stroke="#d9822b" stroke-width="3" stroke-dasharray="6 6"/><text x="30" y="40" font-family="monospace" font-size="13" fill="currentColor" opacity=".7">esterno</text><text x="60" y="230" font-family="monospace" font-size="13" fill="currentColor" opacity=".7">banchina</text></svg>
+</header>
+
+<div class="box warn"><b>Da leggere prima</b><p><strong>I valori sono di riferimento: non si progetta con queste indicazioni.</strong> Le stazioni e le gallerie si progettano con analisi dell'esodo e del fumo fatte caso per caso, con le norme del paese e dell'esercente. Testi consultati il 2 dicembre 2026.</p></div>
+
+<section class="ch" id="c1">
+  <div class="ch-h"><span class="ch-n">1</span><h2>Perché le stazioni sono diverse</h2></div>
+  <p class="lead">Un edificio si svuota piano per piano; una stazione riceve all'improvviso un treno pieno su una banchina dove altre persone stanno già aspettando.</p>
+  <p>Per questo le norme delle metropolitane calcolano l'affollamento in modo diverso dagli edifici: la NFPA 130 americana considera sulla banchina il carico di un treno che arriva e scende più le persone in attesa del treno successivo; il codice di Singapore per le linee di trasporto rapido (CPFPRTS 2022) usa 0,5 m² di banchina per persona, per tenere conto delle ore di punta e dei picchi imprevisti (cl. 2.2.2a).</p>
+  <p>Anche il percorso è al contrario: in un edificio si scende verso la strada, in una stazione sotterranea si sale, e scale e scale mobili diventano il collo di bottiglia.</p>
+</section>
+
+<section class="ch" id="c2">
+  <div class="ch-h"><span class="ch-n">2</span><h2>Quattro minuti, sei minuti</h2></div>
+  <p>Due paesi lontanissimi, Stati Uniti e Singapore, usano lo stesso criterio a tempo:</p>
+  <div class="tbl"><table>
+    <tr><th></th><th>NFPA 130 (Stati Uniti)</th><th>CPFPRTS 2022 (Singapore)</th></tr>
+    <tr><td>Svuotare la banchina</td><td>≤ 4 minuti</td><td>≤ 4 minuti (cl. 2.2.3d)</td></tr>
+    <tr><td>Dal punto più lontano della banchina a un luogo sicuro</td><td>≤ 6 minuti</td><td>≤ 6 minuti (cl. 2.2.3e)</td></tr>
+    <tr><td>Percorso sulla banchina</td><td>≤ 100 m fino al punto in cui si lascia la banchina</td><td>Verificato con l'analisi dell'esodo; il limite dei corridoi ciechi vale solo per negozi e locali tecnici (cl. 2.2.9)</td></tr>
+  </table></div>
+  <div class="fig" role="img" aria-label="Linea del tempo dell'esodo: banchina vuota entro 4 minuti, tutti al sicuro entro 6 minuti">
+    <svg viewBox="0 0 700 150">
+      <path d="M40 80H660" stroke="currentColor" stroke-opacity=".35" stroke-width="2"/>
+      <rect x="40" y="62" width="413" height="36" rx="6" fill="#2a6fc9" opacity=".75"/>
+      <rect x="453" y="62" width="207" height="36" rx="6" fill="#14857a" opacity=".75"/>
+      <g font-size="14" style="fill:#fff"><text x="60" y="85" style="fill:#fff">dalla banchina alle scale</text><text x="470" y="85" style="fill:#fff">scale, atrio, uscita</text></g>
+      <g font-size="13"><text x="30" y="125">0</text><text x="440" y="125">4 min</text><text x="640" y="125">6 min</text><text x="40" y="40" opacity=".75">banchina vuota entro 4 minuti</text><text x="440" y="24" opacity=".75">al sicuro entro 6 minuti</text></g>
+      <path d="M453 56V104M660 56V104" stroke="currentColor" stroke-width="2"/>
+    </svg>
+  </div>
+  <p class="figcap"><b>Fig. 1</b> · Il criterio a tempo comune alla NFPA 130 e al codice di Singapore.</p>
+  <p>Il tempo, più delle distanze, è il vero punto in comune dell'antincendio sotterraneo: gli stessi minuti valgono qualunque sia la forma della stazione, e obbligano a dimensionare scale, scale mobili e tornelli in base al numero di persone.</p>
+</section>
+
+<section class="ch" id="c3">
+  <div class="ch-h"><span class="ch-n">3</span><h2>Banchine, scale, tornelli</h2></div>
+  <p>Il codice di Singapore dà alcuni numeri concreti che aiutano a capire dove nascono i colli di bottiglia:</p>
+  <div class="tbl"><table class="num">
+    <tr><th>Elemento</th><th>Valore</th><th>Clausola</th></tr>
+    <tr><td>Larghezza libera della banchina, dalle porte di banchina al primo ostacolo</td><td>2,3 m</td><td>2.2.8a</td></tr>
+    <tr><td>Larghezza libera della banchina, dal bordo al primo ostacolo</td><td>2,5 m</td><td>2.2.8b</td></tr>
+    <tr><td>Tornelli a cancelletto larghi meno di 850 mm</td><td>50 persone/min ciascuno</td><td>Tab. 2.2.3i</td></tr>
+    <tr><td>Cancelletti larghi almeno 850 mm</td><td>80 persone/min per metro</td><td>Tab. 2.2.3i</td></tr>
+    <tr><td>Tornelli a tripode</td><td>25 persone/min ciascuno</td><td>Tab. 2.2.3i</td></tr>
+  </table></div>
+  <ul>
+    <li><b>Almeno due vie, lontane tra loro.</b> Ogni banchina ha almeno due uscite distanti l'una dall'altra: è lo stesso principio degli edifici visto nell'<a href="antincendio-mondo-01-esodo.html#c3">articolo 1</a>.</li>
+    <li><b>Le barriere si aprono.</b> Con i tornelli a tripode, almeno metà della capacità d'uscita richiesta deve passare da varchi di emergenza a cancelletto (cl. 2.2.3j).</li>
+    <li><b>Le scale mobili restano accese</b> se vanno nella direzione dell'uscita (cl. 2.2.3).</li>
+  </ul>
+</section>
+
+<section class="ch" id="c4">
+  <div class="ch-h"><span class="ch-n">4</span><h2>Il luogo sicuro di una stazione</h2></div>
+  <p>Che cosa è «al sicuro» in una stazione? Le due norme danno risposte simili: per la NFPA 130 il luogo sicuro può essere l'atrio (concourse) o un luogo all'esterno; per Singapore è uno spazio all'aperto, a livello del terreno, fuori dalla struttura, oppure l'area oltre i tornelli dell'atrio se da lì si esce all'esterno senza attese. In entrambe l'idea è la stessa del Codice italiano per gli edifici: un luogo sicuro temporaneo prima, il luogo sicuro definitivo poi.</p>
+</section>
+
+<section class="ch" id="c5">
+  <div class="ch-h"><span class="ch-n">5</span><h2>Le gallerie ferroviarie in Europa</h2></div>
+  <p>Per le gallerie della rete ferroviaria dell'Unione vale la specifica tecnica di interoperabilità «Sicurezza nelle gallerie ferroviarie» (STI SRT, regolamento (UE) 1303/2014). Le stazioni in galleria seguono le norme nazionali antincendio; la STI si applica a loro quando fanno da area sicura o da punto di soccorso. In Italia il DM 4 marzo 2025 fissa i requisiti di base per migliorare la sicurezza delle gallerie ferroviarie già in esercizio, richiamando i paragrafi della STI.</p>
+  <div class="tbl"><table class="num">
+    <tr><th>Requisito</th><th>Valore</th><th>Paragrafo STI SRT</th></tr>
+    <tr><td>Area sicura per i passeggeri del treno più capiente</td><td>Gallerie oltre 1 km</td><td>4.2.1.5.1</td></tr>
+    <tr><td>Uscite di emergenza laterali o verticali verso l'esterno</td><td>Almeno ogni 1000 m</td><td>4.2.1.5.2</td></tr>
+    <tr><td>Oppure collegamenti trasversali verso una canna parallela</td><td>Almeno ogni 500 m</td><td>4.2.1.5.2</td></tr>
+    <tr><td>Camminamento di esodo: larghezza / altezza libera</td><td>≥ 0,8 m / ≥ 2,25 m</td><td>4.2.1.6</td></tr>
+    <tr><td>Illuminazione di emergenza sul camminamento</td><td>≥ 1 lux</td><td>4.2.1.5.4</td></tr>
+    <tr><td>Distanza massima tra i segnali di esodo</td><td>50 m</td><td>4.2.1.5.5</td></tr>
+    <tr><td>Acqua nei punti di soccorso</td><td>≥ 800 l/min per 2 ore</td><td>4.2.1.7</td></tr>
+    <tr><td>Rivestimento: verifica semplificata</td><td>450 °C al soffitto per il tempo dell'esodo</td><td>6.2.7.2</td></tr>
+  </table></div>
+  <div class="fig" role="img" aria-label="Pianta schematica: galleria a canna singola con uscite ogni 1000 metri, galleria a doppia canna con collegamenti ogni 500 metri">
+    <svg viewBox="0 0 700 240">
+      <g font-size="13"><text x="520" y="30" opacity=".75">Canna singola</text><text x="20" y="140" opacity=".75">Doppia canna: collegamenti trasversali</text></g>
+      <rect x="20" y="40" width="660" height="34" rx="6" fill="#8a96a8" opacity=".25"/>
+      <g stroke="#14857a" stroke-width="6"><path d="M120 40V12M450 40V12"/></g>
+      <g font-size="12"><text x="128" y="20">uscita</text><text x="458" y="20">uscita</text><text x="250" y="108">≤ 1000 m</text></g>
+      <path d="M120 88H450" stroke="currentColor" stroke-width="1.5" marker-start="url(#t)" marker-end="url(#t)"/>
+      <rect x="20" y="148" width="660" height="26" rx="6" fill="#8a96a8" opacity=".25"/><rect x="20" y="186" width="660" height="26" rx="6" fill="#8a96a8" opacity=".25"/>
+      <g stroke="#14857a" stroke-width="6"><path d="M150 174V186M315 174V186M480 174V186M645 174V186"/></g>
+      <text x="160" y="232" font-size="12">collegamenti ogni ≤ 500 m</text>
+      <defs><marker id="t" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="6" markerHeight="6"><path d="M5 0V10" stroke="currentColor" stroke-width="2"/></marker></defs>
+    </svg>
+  </div>
+  <p class="figcap"><b>Fig. 2</b> · Le due soluzioni ammesse dalla STI SRT per raggiungere l'area sicura (schema, non in scala).</p>
+  <div class="box tip"><b>Ancora 1 lux</b><p>Il valore di luce delle gallerie europee è lo stesso delle vie d'esodo negli edifici (<a href="antincendio-mondo-04-segnali-luci.html#c4">articolo 4</a>). La guida dell'Agenzia ferroviaria europea spiega anche perché le luci possono stare nei corrimano: il fumo si accumula in alto e scende piano, quindi le luci basse restano visibili più a lungo.</p></div>
+</section>
+
+<section class="ch" id="c6">
+  <div class="ch-h"><span class="ch-n">6</span><h2>Nel modello BIM</h2></div>
+  <p>IFC 4.3 ha portato nello schema le infrastrutture: una linea si modella come <code>IfcRailway</code>, le sue parti con <code>IfcRailwayPart</code> e <code>IfcFacilityPart</code> (che ha, tra gli altri, i valori <code>BELOWGROUND</code> e <code>TERMINAL</code>), mentre gli spazi di una stazione restano <code>IfcSpace</code> con le stesse proprietà di affollamento e di sicurezza viste negli altri articoli (controllato con IfcOpenShell 0.9). Per le banchine non c'è un tipo di spazio dedicato: si usa <code>USERDEFINED</code> e si scrive il tipo in <code>ObjectType</code>.</p>
+  <p>Il criterio a tempo cambia anche il controllo sul modello: non basta misurare i percorsi, serve una simulazione dell'esodo che usi le larghezze di scale, scale mobili e varchi. Il modello BIM è il punto di partenza naturale per quella simulazione.</p>
+</section>
+
+<section class="ch" id="fonti">
+  <div class="ch-h"><span class="ch-n">≡</span><h2>Fonti</h2></div>
+  <ul class="src">
+    <li>Stati Uniti: NFPA, <a href="https://www.nfpa.org/news-blogs-and-articles/blogs/2021/08/27/means-of-egress-with-nfpa-130" target="_blank" rel="noopener">«Means of Egress with NFPA 130»</a> (2021). La NFPA 130 si consulta sul sito dell'NFPA.</li>
+    <li>Singapore: SCDF, <a href="https://www.scdf.gov.sg/fire-safety-services-listing/cpfprts-2022/table-of-content/chapter-2-station-means-of-escape/clause-2.2-determination-of-exit-requirements" target="_blank" rel="noopener">Code of Practice for Fire Precautions in Rapid Transit Systems 2022, clausola 2.2</a>.</li>
+    <li>Unione europea: <a href="https://eur-lex.europa.eu/eli/reg/2014/1303/oj/eng" target="_blank" rel="noopener">Regolamento (UE) 1303/2014, STI SRT (EUR-Lex)</a>; <a href="https://www.era.europa.eu/system/files/2023-12/SRT_TSI_Guide.pdf" target="_blank" rel="noopener">guida all'applicazione dell'Agenzia ferroviaria europea, 2023</a>.</li>
+    <li>Italia: <a href="https://www.vigilfuoco.it/sites/default/files/2025-04/COORD_DM_04_03_2025.pdf" target="_blank" rel="noopener">DM 4 marzo 2025, testo coordinato (Vigili del fuoco)</a>.</li>
+    <li>IFC 4.3: classi ed enumerazioni controllate con IfcOpenShell 0.9 sullo schema IFC4X3.</li>
+  </ul>
+  <div class="box idea"><b>Come è nato questo articolo</b><p>È uno dei «manuali di Claude»: l'ha scritto Claude, l'assistente di intelligenza artificiale di Anthropic, seguendo le indicazioni del curatore. I valori sono stati letti sui testi indicati; le norme cambiano, quindi prima di usarle va controllata l'edizione in vigore.</p></div>
+</section>
+
+<nav class="pn noprint" aria-label="Articoli della serie"><a class="btn ghost" href="antincendio-mondo-04-segnali-luci.html">← 4 · Segnali e luci</a><a class="btn" href="antincendio-mondo-01-esodo.html">Torna all'inizio: 1 · Esodo</a></nav>
+<p class="foot">BIM News · L'antincendio nel mondo: i punti in comune · 5 · Metropolitane, stazioni e gallerie · edizione dicembre 2026</p>
+</main>
+</div>
+</body>
+</html>

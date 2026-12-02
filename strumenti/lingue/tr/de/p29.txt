@@ -1,0 +1,20 @@
+v1737	Brandschutz weltweit: die Gemeinsamkeiten
+v1738	Fünf Artikel, die Brandschutzvorschriften verschiedener Länder vergleichen: Flucht und Rettung, Feuerwiderstand und Brandabschnitte, Feuerlöscher, Zeichen und Beleuchtung, U-Bahnen und Bahnhöfe.
+v1739	Richtwerte, keine Regeln zum Abschreiben: Sie helfen zu verstehen, warum die Vorschriften sich ähneln, wo sie auseinandergehen und welche Daten das BIM-Modell braucht. Die Reihe steht auch im Bereich MEP, unter Lehre.
+v1740	<span class="tag ok">Veröffentlicht</span><a class="man-btn" href="manuali/antincendio-mondo-01-esodo.html">Die Reihe lesen</a><a class="man-btn ghost" href="manuali/antincendio-mondo-03-estintori.html">Feuerlöscher</a><a class="man-btn ghost" href="manuali/antincendio-mondo-05-stazioni.html">U-Bahnen</a>
+v1741	<b>Brandschutz weltweit: die Gemeinsamkeiten.</b> Brandschutzvorschriften verschiedener Länder im Vergleich, um zu verstehen, was sie gemeinsam haben und warum. Richtwerte: Mit diesen Angaben wird nicht geplant.
+v1742	Brandschutz weltweit · 1 · Flucht und Rettung
+v1743	Zwei unabhängige Wege, wenige Dutzend Meter Weglänge, Breiten, die mit der Personenzahl wachsen: sieben Vorschriften im Vergleich, auch für Schulen, Krankenhäuser und sichere Orte. Mit einem Breitenrechner.
+v1744	<span class="tag ok">Veröffentlicht</span><a class="man-btn" href="manuali/antincendio-mondo-01-esodo.html">Artikel lesen</a><a class="man-btn ghost" href="manuali/antincendio-mondo-01-esodo.html#c5">Der Rechner</a>
+v1745	Brandschutz weltweit · 2 · Feuerwiderstand und Brandabschnitte
+v1746	Was REI bedeutet, die Einheitstemperaturkurve, die geforderten Minuten, die Dicken von Mauerwerk und Wänden, die Größe der Brandabschnitte und rauchdichte Schleusen.
+v1747	<span class="tag ok">Veröffentlicht</span><a class="man-btn" href="manuali/antincendio-mondo-02-resistenza.html">Artikel lesen</a><a class="man-btn ghost" href="manuali/antincendio-mondo-02-resistenza.html#c6">Die Schleusen</a>
+v1748	Brandschutz weltweit · 3 · Feuerlöscher
+v1749	Die Brandklassen in Europa und den USA, welcher Feuerlöscher für welchen Brand, wie viele und wo. Mit einem Vergleichsrechner.
+v1750	<span class="tag ok">Veröffentlicht</span><a class="man-btn" href="manuali/antincendio-mondo-03-estintori.html">Artikel lesen</a><a class="man-btn ghost" href="manuali/antincendio-mondo-03-estintori.html#c3">Welcher Feuerlöscher</a>
+v1751	Brandschutz weltweit · 4 · Zeichen und Beleuchtung
+v1752	Farben und Formen der Sicherheitszeichen, die Codes der ISO 7010, die Arten der Notbeleuchtung und der Wert, der überall wiederkehrt: 1 Lux auf den Fluchtwegen.
+v1753	<span class="tag ok">Veröffentlicht</span><a class="man-btn" href="manuali/antincendio-mondo-04-segnali-luci.html">Artikel lesen</a><a class="man-btn ghost" href="manuali/antincendio-mondo-04-segnali-luci.html#c2">Die ISO-7010-Codes</a>
+v1754	Brandschutz weltweit · 5 · U-Bahnen und Bahnhöfe
+v1755	Das Kriterium von 4 und 6 Minuten, Bahnsteige, Treppen und Sperren, der sichere Ort eines Bahnhofs und die europäischen Regeln für Eisenbahntunnel.
+v1756	<span class="tag ok">Veröffentlicht</span><a class="man-btn" href="manuali/antincendio-mondo-05-stazioni.html">Artikel lesen</a><a class="man-btn ghost" href="manuali/antincendio-mondo-05-stazioni.html#c2">4 und 6 Minuten</a>

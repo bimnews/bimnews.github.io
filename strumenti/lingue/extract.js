@@ -1,5 +1,5 @@
 // estrae i blocchi di testo fisso del sito (con il loro HTML interno) da tradurre
-const {chromium}=require('playwright');const fs=require('fs');(async()=>{const b=await chromium.launch();const p=await b.newPage({viewport:{width:1440,height:900}});
+const {chromium}=require('playwright');const fs=require('fs');(async()=>{const b=await chromium.launch();const p=await b.newPage({viewport:{width:1440,height:900}});await p.addInitScript(()=>{try{localStorage.setItem('lingua','it')}catch(e){}});
 const V=['home','bim-news','bim-ai','bim-accademia','bim-5-minuti','video','chi-sono','portfolio','studio','proposte','wip','fuori','libri','agenda','faq','mappa'];
 const all=new Map();
 for(const v of V){await p.goto('http://localhost:8765/#'+v);await p.waitForTimeout(1600);

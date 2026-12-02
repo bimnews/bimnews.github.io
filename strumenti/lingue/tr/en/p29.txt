@@ -1,0 +1,20 @@
+v1737	Fire safety around the world: what the codes share
+v1738	Five articles comparing fire codes from different countries: means of escape, fire resistance and compartments, extinguishers, signs and lighting, metros and stations.
+v1739	Reference values, not rules to copy: they help to understand why the codes are alike, where they part ways and which data the BIM model needs. The series is also in the MEP section, under Learning.
+v1740	<span class="tag ok">Published</span><a class="man-btn" href="manuali/antincendio-mondo-01-esodo.html">Read the series</a><a class="man-btn ghost" href="manuali/antincendio-mondo-03-estintori.html">Fire extinguishers</a><a class="man-btn ghost" href="manuali/antincendio-mondo-05-stazioni.html">Metros</a>
+v1741	<b>Fire safety around the world: what the codes share.</b> Fire codes from different countries compared, to understand what they have in common and why. Reference values: do not design with these indications.
+v1742	Fire safety around the world · 1 · Means of escape
+v1743	Two independent routes, a few dozen metres to walk, widths that grow with the number of people: seven codes compared, including schools, hospitals and places of safety. With a width calculator.
+v1744	<span class="tag ok">Published</span><a class="man-btn" href="manuali/antincendio-mondo-01-esodo.html">Read the article</a><a class="man-btn ghost" href="manuali/antincendio-mondo-01-esodo.html#c5">The calculator</a>
+v1745	Fire safety around the world · 2 · Fire resistance and compartments
+v1746	What REI means, the standard fire curve, the minutes required, the thickness of masonry and walls, compartment sizes and smoke-proof lobbies.
+v1747	<span class="tag ok">Published</span><a class="man-btn" href="manuali/antincendio-mondo-02-resistenza.html">Read the article</a><a class="man-btn ghost" href="manuali/antincendio-mondo-02-resistenza.html#c6">Smoke lobbies</a>
+v1748	Fire safety around the world · 3 · Fire extinguishers
+v1749	Fire classes in Europe and the United States, which extinguisher to use for each fire, how many to provide and where. With a comparison calculator.
+v1750	<span class="tag ok">Published</span><a class="man-btn" href="manuali/antincendio-mondo-03-estintori.html">Read the article</a><a class="man-btn ghost" href="manuali/antincendio-mondo-03-estintori.html#c3">Which extinguisher</a>
+v1751	Fire safety around the world · 4 · Signs and lighting
+v1752	Colours and shapes of safety signs, the ISO 7010 codes, the types of emergency lighting and the value that appears everywhere: 1 lux on escape routes.
+v1753	<span class="tag ok">Published</span><a class="man-btn" href="manuali/antincendio-mondo-04-segnali-luci.html">Read the article</a><a class="man-btn ghost" href="manuali/antincendio-mondo-04-segnali-luci.html#c2">The ISO 7010 codes</a>
+v1754	Fire safety around the world · 5 · Metros and stations
+v1755	The 4- and 6-minute criterion, platforms, stairs and fare gates, the place of safety in a station and the European rules for railway tunnels.
+v1756	<span class="tag ok">Published</span><a class="man-btn" href="manuali/antincendio-mondo-05-stazioni.html">Read the article</a><a class="man-btn ghost" href="manuali/antincendio-mondo-05-stazioni.html#c2">4 and 6 minutes</a>

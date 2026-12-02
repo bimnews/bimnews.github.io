@@ -1,0 +1,20 @@
+v1737	الحماية من الحريق في العالم: القواسم المشتركة
+v1738	خمسة مقالات تقارن أنظمة الحماية من الحريق في دول مختلفة: الإخلاء، ومقاومة الحريق والأقسام، والطفايات، والعلامات والإضاءة، والمترو والمحطات.
+v1739	قيم مرجعية، لا قواعد للنسخ: تساعد على فهم سبب تشابه الأنظمة وأين تختلف وما البيانات التي يحتاجها نموذج BIM. السلسلة موجودة أيضًا في قسم MEP، ضمن التعليم.
+v1740	<span class="tag ok">منشور</span><a class="man-btn" href="manuali/antincendio-mondo-01-esodo.html">اقرأ السلسلة</a><a class="man-btn ghost" href="manuali/antincendio-mondo-03-estintori.html">طفايات الحريق</a><a class="man-btn ghost" href="manuali/antincendio-mondo-05-stazioni.html">المترو</a>
+v1741	<b>الحماية من الحريق في العالم: القواسم المشتركة.</b> مقارنة بين أنظمة دول مختلفة لفهم ما يجمعها ولماذا. قيم مرجعية: لا يُصمَّم بالاعتماد على هذه الإرشادات.
+v1742	الحماية من الحريق في العالم · 1 · الإخلاء
+v1743	مساران مستقلان، وبضع عشرات من الأمتار للسير، وعروض تزداد مع عدد الأشخاص: مقارنة بين سبعة أنظمة، بما في ذلك المدارس والمستشفيات والأماكن الآمنة. مع حاسبة للعروض.
+v1744	<span class="tag ok">منشور</span><a class="man-btn" href="manuali/antincendio-mondo-01-esodo.html">اقرأ المقال</a><a class="man-btn ghost" href="manuali/antincendio-mondo-01-esodo.html#c5">الحاسبة</a>
+v1745	الحماية من الحريق في العالم · 2 · مقاومة الحريق والأقسام
+v1746	ما معنى REI، ومنحنى الحريق القياسي، والدقائق المطلوبة، وسماكات الجدران والقواطع، وأحجام الأقسام والردهات المقاومة للدخان.
+v1747	<span class="tag ok">منشور</span><a class="man-btn" href="manuali/antincendio-mondo-02-resistenza.html">اقرأ المقال</a><a class="man-btn ghost" href="manuali/antincendio-mondo-02-resistenza.html#c6">الردهات العازلة</a>
+v1748	الحماية من الحريق في العالم · 3 · طفايات الحريق
+v1749	فئات الحريق في أوروبا والولايات المتحدة، وأي طفاية تُستخدم لكل حريق، وكم عددها وأين توضع. مع حاسبة للمقارنة.
+v1750	<span class="tag ok">منشور</span><a class="man-btn" href="manuali/antincendio-mondo-03-estintori.html">اقرأ المقال</a><a class="man-btn ghost" href="manuali/antincendio-mondo-03-estintori.html#c3">أي طفاية</a>
+v1751	الحماية من الحريق في العالم · 4 · العلامات والإضاءة
+v1752	ألوان العلامات وأشكالها، ورموز ISO 7010، وأنواع إضاءة الطوارئ، والقيمة التي تتكرر في كل مكان: 1 لوكس على مسارات الإخلاء.
+v1753	<span class="tag ok">منشور</span><a class="man-btn" href="manuali/antincendio-mondo-04-segnali-luci.html">اقرأ المقال</a><a class="man-btn ghost" href="manuali/antincendio-mondo-04-segnali-luci.html#c2">رموز ISO 7010</a>
+v1754	الحماية من الحريق في العالم · 5 · المترو والمحطات
+v1755	معيار الدقائق الأربع والست، والأرصفة والسلالم والبوابات، والمكان الآمن في المحطة، والقواعد الأوروبية لأنفاق السكك الحديدية.
+v1756	<span class="tag ok">منشور</span><a class="man-btn" href="manuali/antincendio-mondo-05-stazioni.html">اقرأ المقال</a><a class="man-btn ghost" href="manuali/antincendio-mondo-05-stazioni.html#c2">4 و6 دقائق</a>

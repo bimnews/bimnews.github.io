@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Resistenza al fuoco e compartimenti: che cosa hanno in comune le norme del mondo · I manuali di BIM News</title>
+<meta name="description" content="REI, minuti, curva di incendio standard, spessori di murature e pareti, dimensioni dei compartimenti, filtri e zone a prova di fumo: i punti comuni tra le norme di Italia, Austria, Germania, Regno Unito e dell'Europa. Valori di riferimento: non si progetta con queste indicazioni.">
+<link rel="stylesheet" href="manuale.css">
+<link rel="stylesheet" href="antincendio-mondo.css">
+<script>try{var t=localStorage.getItem("tema-2026");if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+</head>
+<body>
+<div class="topbar"><div class="in"><a class="back" href="../#mep">← BIM News · MEP</a><span class="sp"></span><a class="btn ghost noprint" href="#c4">Spessori</a><a class="btn noprint" href="#c6">Filtri a prova di fumo</a></div></div>
+<div class="layout">
+<nav class="toc" aria-label="Indice">
+  <b>Indice</b>
+  <ol><li><a href="#c1">1 · Che cosa vuol dire REI</a></li><li><a href="#c2">2 · Il fuoco di prova: la curva standard</a></li><li><a href="#c3">3 · I minuti: una scala comune</a></li><li><a href="#c4">4 · Materiali e spessori</a></li><li><a href="#c5">5 · Dividere l'edificio in compartimenti</a></li><li><a href="#c6">6 · Filtri e zone a prova di fumo</a></li><li><a href="#c7">7 · Nel modello BIM</a></li><li><a href="#fonti">Fonti</a></li></ol>
+</nav>
+<main>
+<header class="cover">
+  <div>
+    <span class="kick">L'antincendio nel mondo: i punti in comune · 2</span>
+    <h1>Resistenza al fuoco e compartimenti</h1>
+    <p>Un muro tagliafuoco serve a una cosa sola: tenere l'incendio dove è nato per un tempo stabilito. In Europa quel tempo si misura con le stesse prove e le stesse lettere; le norme nazionali scelgono quanti minuti chiedere e quanto grandi possono essere i compartimenti.</p>
+    <div class="series" aria-label="La serie"><a href="antincendio-mondo-01-esodo.html">1 Esodo</a><span class="on">2 Resistenza e compartimenti</span><a href="antincendio-mondo-03-estintori.html">3 Estintori</a><a href="antincendio-mondo-04-segnali-luci.html">4 Segnali e luci</a><a href="antincendio-mondo-05-stazioni.html">5 Metropolitane e stazioni</a></div>
+  </div>
+  <svg viewBox="0 0 360 240" role="img" aria-label="Sezione di un muro: fuoco da un lato, lato freddo dall'altro"><rect x="160" y="30" width="40" height="180" fill="#8a96a8" opacity=".55"/><path d="M60 210c-26 0-40-18-40-40 0-20 14-30 20-46 4 14 12 18 16 18-4-18 6-36 20-46-2 18 12 28 22 44 8 12 10 20 10 30 0 24-20 40-48 40z" fill="#d9822b" opacity=".9"/><path d="M62 210c-12 0-20-8-20-20 0-12 10-18 14-28 2 8 8 12 12 12 6 6 14 10 14 18 0 10-8 18-20 18z" fill="#f2c14e"/><text x="225" y="70" font-family="monospace" font-size="15" fill="currentColor" opacity=".8">R portante</text><text x="225" y="120" font-family="monospace" font-size="15" fill="currentColor" opacity=".8">E tenuta</text><text x="225" y="170" font-family="monospace" font-size="15" fill="currentColor" opacity=".8">I isolamento</text></svg>
+</header>
+
+<div class="box warn"><b>Da leggere prima</b><p><strong>I valori sono di riferimento: non si progetta con queste indicazioni.</strong> Gli spessori e i minuti riportati valgono solo alle condizioni della norma da cui vengono (altezza, vincoli, intonaco, tipo di blocco) e la classe di un prodotto si dimostra con la prova, il calcolo o la tabella ammessi nel paese in cui si costruisce. Testi consultati il 2 dicembre 2026.</p></div>
+
+<section class="ch" id="c1">
+  <div class="ch-h"><span class="ch-n">1</span><h2>Che cosa vuol dire REI</h2></div>
+  <p class="lead">In tutti i paesi dell'Unione europea la resistenza al fuoco si esprime con le lettere della EN 13501-2, seguite dai minuti in cui l'elemento resiste durante la prova.</p>
+  <div class="tbl"><table>
+    <tr><th>Lettera</th><th>Che cosa garantisce</th></tr>
+    <tr><td><b>R</b></td><td>Capacità portante: l'elemento continua a reggere i carichi</td></tr>
+    <tr><td><b>E</b></td><td>Tenuta: fiamme e gas caldi non passano dall'altra parte</td></tr>
+    <tr><td><b>I</b></td><td>Isolamento: il lato non esposto non si scalda oltre il limite della prova</td></tr>
+    <tr><td><b>W</b></td><td>Irraggiamento limitato verso il lato non esposto</td></tr>
+    <tr><td><b>M</b></td><td>Resistenza a un'azione meccanica (un urto) durante l'incendio, per i muri tagliafuoco</td></tr>
+    <tr><td><b>C</b>, <b>S</b></td><td>Chiusura automatica delle porte; tenuta ai fumi (S<sub>a</sub> a temperatura ambiente, S<sub>200</sub> anche a 200 °C)</td></tr>
+  </table></div>
+  <div class="fig" role="img" aria-label="Schema delle tre prestazioni R, E, I di un muro in prova">
+    <svg viewBox="0 0 760 230"><defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="currentColor"/></marker></defs>
+      <rect x="300" y="30" width="60" height="170" fill="#8a96a8" opacity=".5"/>
+      <path d="M150 200c-30 0-46-20-46-46 0-24 16-36 24-54 4 16 14 22 18 22-4-22 8-42 24-54-2 22 14 34 26 52 10 14 12 24 12 36 0 28-24 44-58 44z" fill="#d9822b" opacity=".85"/>
+      <text x="80" y="222" font-size="13">lato esposto: curva standard</text>
+      <text x="420" y="222" font-size="13">lato non esposto</text>
+      <path d="M330 10V28" stroke="currentColor" stroke-width="2.5" marker-end="url(#ar)"/><text x="345" y="22" font-size="14">R · regge il carico</text>
+      <path d="M230 90H288" stroke="#d9822b" stroke-width="3" marker-end="url(#ar)"/><path d="M372 90H420" stroke="#d9822b" stroke-width="3" stroke-dasharray="4 5" opacity=".4"/><text x="430" y="95" font-size="14">E · niente fiamme né gas caldi</text>
+      <path d="M372 150H420" stroke="#14857a" stroke-width="3" marker-end="url(#ar)"/><text x="430" y="146" font-size="14">I · lato freddo sotto il limite</text><text x="430" y="166" font-size="12" opacity=".7">aumento medio ≤ 140 °C,</text><text x="430" y="182" font-size="12" opacity=".7">massimo ≤ 180 °C</text>
+    </svg>
+  </div>
+  <p class="figcap"><b>Fig. 1</b> · Le tre prestazioni principali, osservate durante la stessa prova. Un muro REI 60 le mantiene tutte e tre per almeno 60 minuti.</p>
+  <p>La stessa logica vale fuori dall'Europa con nomi diversi: il Regno Unito, che non è più nell'Unione, nell'Approved Document B continua a usare le classi europee per le porte (per esempio E 30 S<sub>a</sub>) accanto alle proprie classi nazionali; la Germania, nella Musterbauordnung, parla di elementi <em>feuerhemmend</em>, <em>hochfeuerhemmend</em> e <em>feuerbeständig</em> (§ 26) e rimanda alle regole tecniche per la corrispondenza con le classi europee.</p>
+</section>
+
+<section class="ch" id="c2">
+  <div class="ch-h"><span class="ch-n">2</span><h2>Il fuoco di prova: la curva standard</h2></div>
+  <p>Perché «60 minuti» voglia dire la stessa cosa a Roma e a Londra, i forni di prova seguono la stessa legge di temperatura, la curva standard tempo-temperatura della ISO 834-1, ripresa dalla EN 1363-1 e dall'Eurocodice 1 (EN 1991-1-2):</p>
+  <div class="box bim"><p style="font-family:var(--mono);font-size:1.05rem;margin:0">θ = 20 + 345 · log<sub>10</sub>(8t + 1) &nbsp; [°C, con t in minuti]</p></div>
+  <div class="fig" role="img" aria-label="Curva standard: 576 gradi a 5 minuti, 842 a 30, 945 a 60, 1049 a 120 e 1153 a 240 minuti">
+    <svg viewBox="0 0 720 300">
+      <g stroke="currentColor" stroke-opacity=".15"><path d="M40 260H690M40 200H690M40 140H690M40 80H690M40 20H690"/><path d="M120 20V260M200 20V260M280 20V260M360 20V260M520 20V260M680 20V260"/></g>
+      <g font-size="12" opacity=".75"><text x="4" y="264">0</text><text x="0" y="204">300</text><text x="0" y="144">600</text><text x="0" y="84">900</text><text x="0" y="24">1200</text><text x="36" y="282">0</text><text x="112" y="282">30</text><text x="192" y="282">60</text><text x="272" y="282">90</text><text x="348" y="282">120</text><text x="508" y="282">180</text><text x="664" y="282">240 min</text></g>
+      <path d="M40 256L42.7 190.2L45.3 171.1L53.3 144.8L66.7 124.4L80 112.2L120 91.6L200 71L280 58.8L360 50.2L520 38L680 29.4" fill="none" stroke="#d9822b" stroke-width="3.5" stroke-linejoin="round"/>
+      <g fill="#d9822b"><circle cx="120" cy="91.6" r="4"/><circle cx="200" cy="71" r="4"/><circle cx="360" cy="50.2" r="4"/><circle cx="680" cy="29.4" r="4"/></g>
+      <g font-size="13"><text x="126" y="110">842 °C</text><text x="206" y="90">945 °C</text><text x="366" y="70">1049 °C</text><text x="610" y="50">1153 °C</text></g>
+    </svg>
+  </div>
+  <p class="figcap"><b>Fig. 2</b> · La curva standard calcolata con la formula: in mezz'ora il forno supera gli 800 °C. È un incendio convenzionale, scelto per confrontare i prodotti, non la previsione di un incendio reale.</p>
+</section>
+
+<section class="ch" id="c3">
+  <div class="ch-h"><span class="ch-n">3</span><h2>I minuti: una scala comune</h2></div>
+  <p>Le classi si esprimono con una scala di minuti fissa: il Codice italiano elenca 15, 20, 30, 45, 60, 90, 120, 180, 240 e 360 (S.2, comma sulle classi), e un elemento classificato per un tempo vale anche per le classi inferiori (REI 60 comprende REI 45, 30…). Quanti minuti servono lo decide ogni paese, ma l'ordine di grandezza è simile: <strong>30–60 minuti negli edifici bassi, 90–120 in quelli alti e nei piani interrati</strong>.</p>
+  <div class="tbl"><table>
+    <tr><th>Norma</th><th>Edifici bassi</th><th>Edifici alti e interrati</th><th>Da dove</th></tr>
+    <tr><td>Italia, scuole e uffici</td><td>30 (compartimenti fuori terra, quote più basse)</td><td>60–90 (più alti); 60–90 interrati</td><td>Tab. V.7-1 e V.4-1</td></tr>
+    <tr><td>Regno Unito, uffici senza sprinkler</td><td>30 fino a 5 m; 60 fino a 18 m</td><td>90 fino a 30 m; 60–90 interrati</td><td>Tab. B2</td></tr>
+    <tr><td>Regno Unito, luoghi di riunione senza sprinkler</td><td>60</td><td>90 fino a 30 m; 60–90 interrati</td><td>Tab. B2 (gruppo 5); per le scuole l'Inghilterra rimanda al Building Bulletin 100 (§ 0.14)</td></tr>
+    <tr><td>Germania</td><td colspan="2">Tre livelli (<em>feuerhemmend</em>, <em>hochfeuerhemmend</em>, <em>feuerbeständig</em>) scelti in base alla classe dell'edificio</td><td>MBO § 26 e §§ 27–31</td></tr>
+  </table></div>
+  <div class="box tip"><b>Lo sprinkler accorcia i minuti</b><p>Nel Regno Unito un ufficio con impianto sprinkler alto fino a 18 m scende da 60 a 30 minuti (tab. B2). È la stessa idea vista per l'esodo nell'<a href="antincendio-mondo-01-esodo.html#c4">articolo 1</a>: le protezioni attive comprano tempo, e le norme lo riconoscono.</p></div>
+</section>
+
+<section class="ch" id="c4">
+  <div class="ch-h"><span class="ch-n">4</span><h2>Materiali e spessori</h2></div>
+  <p>Per gli elementi più comuni il Codice italiano dà tabelle di spessori minimi, valide con le limitazioni scritte accanto (altezza, rapporto altezza/spessore, intonaco su entrambe le facce). Servono a capire gli ordini di grandezza:</p>
+  <div class="tbl"><table class="num">
+    <tr><th>Parete non portante</th><th>EI 30</th><th>EI 60</th><th>EI 90</th><th>EI 120</th><th>Tabella</th></tr>
+    <tr><td>Calcestruzzo armato</td><td>60 mm</td><td>80 mm</td><td>100 mm</td><td>120 mm (EI 120-M)</td><td>S.2-50</td></tr>
+    <tr><td>Blocchi di calcestruzzo normale, fori monocamera, intonaco normale</td><td>120 mm</td><td>150 mm</td><td>180 mm</td><td>240 mm</td><td>S.2-41</td></tr>
+    <tr><td>Blocchi di calcestruzzo leggero o aerato autoclavato, fori monocamera</td><td>100 mm</td><td>120 mm</td><td>150 mm</td><td>200 mm</td><td>S.2-42</td></tr>
+    <tr><td>Blocchi pieni di pietra squadrata</td><td>150 mm</td><td>150 mm</td><td>250 mm (EI 90-M)</td><td>250 mm (EI 120-M)</td><td>S.2-43</td></tr>
+  </table></div>
+  <p>Per i muri portanti con funzione di compartimento le prove sono quelle della EN 1365-1 e i metodi di calcolo quelli degli Eurocodici sui materiali (EN 1992-1-2 calcestruzzo, EN 1993-1-2 acciaio, EN 1995-1-2 legno, EN 1996-1-2 muratura): l'elenco è lo stesso nella tabella S.2-14 del Codice, perché sono norme europee comuni. Per le pareti divisorie non portanti le prove sono quelle della EN 1364-1; per gli attraversamenti degli impianti (tubi, cavi, canali) la EN 1366.</p>
+  <div class="box bim"><b>Il punto debole sono i buchi</b><p>Un muro EI 120 attraversato da un tubo senza sigillatura non è più EI 120. Il controllo degli attraversamenti nel modello (dove un elemento MEP buca una parete con classe di resistenza al fuoco) è uno dei controlli automatici più utili in un progetto BIM.</p></div>
+</section>
+
+<section class="ch" id="c5">
+  <div class="ch-h"><span class="ch-n">5</span><h2>Dividere l'edificio in compartimenti</h2></div>
+  <p>Tutte le norme dividono gli edifici grandi in parti separate da muri e solai resistenti al fuoco, i <em>compartimenti</em>, perché l'incendio resti in una parte sola. Le dimensioni ammesse sono la cosa in cui le norme si somigliano di meno:</p>
+  <div class="tbl"><table>
+    <tr><th>Norma</th><th>Regola</th><th>Da dove</th></tr>
+    <tr><td>Italia</td><td>Superficie lorda massima in funzione del profilo di rischio e della quota: per un ufficio A2 fino a 12 m di quota 64 000 m², che scendono a 16 000 m² fino a 24 m, a 8000 m² fino a 32 m e a 4000 m² nei primi piani interrati (fino a −5 m); dimezzata se il rischio per l'ambiente è significativo</td><td>Tab. S.3-6</td></tr>
+    <tr><td>Regno Unito</td><td>Uffici: nessun limite; negozi senza sprinkler 2000 m² per piano (4000 con sprinkler); industria senza sprinkler fino a 18 m 7000 m²</td><td>Tab. 8.1</td></tr>
+    <tr><td>Germania</td><td>Muri tagliafuoco (<em>Brandwände</em>) interni negli edifici estesi a distanze non superiori a 40 m</td><td>MBO § 30</td></tr>
+  </table></div>
+  <p>Il principio comune è che più un compartimento è profondo nel sottosuolo o alto sopra il terreno, più deve essere piccolo, perché i soccorsi arrivano con più fatica. Le soglie, invece, nascono dalla storia di ogni paese.</p>
+</section>
+
+<section class="ch" id="c6">
+  <div class="ch-h"><span class="ch-n">6</span><h2>Filtri e zone a prova di fumo</h2></div>
+  <p>Il fumo uccide prima del fuoco, e passa dove passa l'aria. Per questo le norme mettono un piccolo locale tra il compartimento e la scala: in Italia si chiama <em>filtro</em>, nel Regno Unito <em>protected lobby</em>. Gli ingredienti sono gli stessi:</p>
+  <div class="tbl"><table>
+    <tr><th></th><th>Italia (Codice, § S.3.5.4 e S.3.5.5)</th><th>Regno Unito (Approved Document B)</th></tr>
+    <tr><td>Porte</td><td>Almeno due, classe E 30-S<sub>a</sub></td><td>E 30 S<sub>a</sub> per la protected lobby davanti a una scala o a un ascensore (tab. C1)</td></tr>
+    <tr><td>Pareti</td><td>Compartimento con resistenza al fuoco ≥ 30 minuti</td><td>Elementi resistenti al fuoco della via protetta</td></tr>
+    <tr><td>Dentro</td><td>Carico d'incendio ≤ 50 MJ/m², niente sostanze né lavorazioni pericolose</td><td>Nessun uso che possa innescare un incendio</td></tr>
+    <tr><td>A prova di fumo</td><td>Sovrappressione ≥ 30 Pa in emergenza (metodo della EN 12101-6), oppure camino di smaltimento dei fumi, oppure aerazione diretta</td><td>Scale protette con sistema di controllo del fumo secondo la BS EN 12101-6</td></tr>
+  </table></div>
+  <div class="fig" role="img" aria-label="Pianta: compartimento, filtro in sovrappressione con due porte, scala a prova di fumo">
+    <svg viewBox="0 0 700 280"><defs><marker id="ar2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#14857a"/></marker></defs>
+      <rect x="20" y="30" width="300" height="200" fill="none" stroke="currentColor" stroke-opacity=".5" stroke-width="3"/>
+      <rect x="320" y="80" width="130" height="100" fill="#14857a" fill-opacity=".12" stroke="currentColor" stroke-width="5"/>
+      <rect x="450" y="30" width="230" height="200" fill="#2a6fc9" fill-opacity=".08" stroke="currentColor" stroke-width="5"/>
+      <g stroke="#d9822b" stroke-width="5"><path d="M320 110V150"/><path d="M450 110V150"/></g>
+      <g stroke="currentColor" stroke-width="1.5" opacity=".6"><path d="M480 60H650M480 90H650M480 120H650M480 150H650M480 180H650"/></g>
+      <path d="M385 130H335" stroke="#14857a" stroke-width="3" marker-end="url(#ar2)"/><path d="M385 130H435" stroke="#14857a" stroke-width="3" marker-end="url(#ar2)"/>
+      <g font-size="14"><text x="110" y="130">Compartimento</text><text x="338" y="105">Filtro</text><text x="336" y="170" font-size="12">+30 Pa</text><text x="470" y="255">Scala a prova di fumo</text><text x="240" y="198" font-size="12" fill="#d9822b">E 30-Sa</text><text x="390" y="198" font-size="12" fill="#d9822b">E 30-Sa</text></g>
+      <path d="M150 170c-14 0-22-9-22-21 0-10 7-16 10-24 2 7 6 9 8 9-2-9 3-18 10-23-1 9 6 14 11 22 4 6 5 10 5 15 0 13-8 22-22 22z" fill="#d9822b" opacity=".85" transform="translate(-60 20)"/>
+    </svg>
+  </div>
+  <p class="figcap"><b>Fig. 3</b> · Il filtro tra compartimento e scala: due porte a tenuta di fumo e, nella versione a prova di fumo, una pressione più alta dei locali vicini, così l'aria esce dal filtro e il fumo non entra.</p>
+  <p>Il Codice italiano usa queste protezioni anche per l'esodo: una scala protetta è luogo sicuro temporaneo per i piani che serve, quindi le lunghezze d'esodo finiscono all'uscita del piano; e il tratto di corridoio cieco che si può non contare cresce se la scala ha caratteristiche di filtro, e ancora di più se è anche a prova di fumo (§ S.4.8.2, vedi l'<a href="antincendio-mondo-01-esodo.html#c3">articolo 1</a>). Le porte tagliafuoco si segnalano con il cartello ISO 7010 F007 «Porta tagliafuoco tenere chiusa» (tab. S.3-4).</p>
+  <div class="box tip"><b>In Germania: la scala di sicurezza</b><p>La Musterbauordnung chiama <em>Sicherheitstreppenraum</em> la scala in cui fuoco e fumo non possono entrare (§ 33): se c'è, sostituisce la seconda via d'esodo.</p></div>
+</section>
+
+<section class="ch" id="c7">
+  <div class="ch-h"><span class="ch-n">7</span><h2>Nel modello BIM</h2></div>
+  <div class="tbl"><table>
+    <tr><th>Dato</th><th>Dove sta in IFC 4.3</th></tr>
+    <tr><td>Classe di resistenza al fuoco di muri, solai, porte, scale</td><td><code>FireRating</code> nei Pset Common: <code>Pset_WallCommon</code>, <code>Pset_SlabCommon</code>, <code>Pset_DoorCommon</code>, <code>Pset_StairCommon</code></td></tr>
+    <tr><td>Porta che si chiude da sola, a tenuta di fumo</td><td><code>Pset_DoorCommon</code>: <code>SelfClosing</code>, <code>SmokeStop</code></td></tr>
+    <tr><td>Locale in sovrappressione</td><td><code>Pset_SpaceFireSafetyRequirements</code>: <code>AirPressurization</code></td></tr>
+    <tr><td>Compartimento antincendio</td><td><code>IfcZone</code> che raggruppa gli <code>IfcSpace</code> del compartimento</td></tr>
+  </table></div>
+  <p>Con <code>FireRating</code> sulle pareti e i compartimenti come zone, un controllo automatico può verificare che ogni parete al confine tra due zone abbia la classe richiesta e che le porte su quella parete siano <code>SelfClosing</code>.</p>
+</section>
+
+<section class="ch" id="fonti">
+  <div class="ch-h"><span class="ch-n">≡</span><h2>Fonti</h2></div>
+  <ul class="src">
+    <li>Italia: <a href="https://www.vigilfuoco.it/sites/default/files/2024-07/COORD_DM_03_08_2015_Codice_Prevenzione_Incendi.pdf" target="_blank" rel="noopener">Codice di prevenzione incendi, testo coordinato (Vigili del fuoco)</a>: capitolo S.2 (classi, tab. S.2-14, S.2-41, S.2-42, S.2-43, S.2-50), S.3 (§ S.3.5.4, S.3.5.5, tab. S.3-4, S.3-6), V.4 e V.7 (tab. V.4-1, V.7-1).</li>
+    <li>Regno Unito: <a href="https://www.gov.uk/government/publications/fire-safety-approved-document-b" target="_blank" rel="noopener">Approved Document B, volume 2 (GOV.UK)</a>, tab. 8.1, tab. B2, tab. C1.</li>
+    <li>Germania: <a href="https://www.bauministerkonferenz.de/verzeichnis.aspx?id=991&amp;o=759O986O991" target="_blank" rel="noopener">Musterbauordnung 2024</a>, § 26, § 30, § 33.</li>
+    <li>Norme europee e ISO richiamate dai testi: EN 13501-2 (classificazione), EN 1363-1 (prove, criteri di isolamento), EN 1364-1, EN 1365-1, EN 1366 (pareti, muri, attraversamenti), EN 12101-6 (sistemi a pressione differenziale), ISO 834-1 ed EN 1991-1-2 (curva standard). Sono a pagamento: qui sono citate, non riprodotte.</li>
+    <li>IFC 4.3: Property Set controllati con IfcOpenShell 0.9 sullo schema IFC4X3.</li>
+  </ul>
+  <div class="box idea"><b>Come è nato questo articolo</b><p>È uno dei «manuali di Claude»: l'ha scritto Claude, l'assistente di intelligenza artificiale di Anthropic, seguendo le indicazioni del curatore. I valori sono stati letti sui testi ufficiali indicati; le norme cambiano, quindi prima di usarle va controllata l'edizione in vigore.</p></div>
+</section>
+
+<nav class="pn noprint" aria-label="Articoli della serie"><a class="btn ghost" href="antincendio-mondo-01-esodo.html">← 1 · Esodo</a><a class="btn" href="antincendio-mondo-03-estintori.html">3 · Estintori →</a></nav>
+<p class="foot">BIM News · L'antincendio nel mondo: i punti in comune · 2 · Resistenza al fuoco e compartimenti · edizione dicembre 2026</p>
+</main>
+</div>
+</body>
+</html>

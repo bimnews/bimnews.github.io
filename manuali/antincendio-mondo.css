@@ -1,0 +1,34 @@
+/* Serie «L'antincendio nel mondo: i punti in comune»: stile comune degli articoli (si aggiunge a manuale.css) */
+.btn.ghost,:root[data-theme="dark"] .btn.ghost{color:var(--accent)}
+.series{display:flex;flex-wrap:wrap;gap:.35rem;margin:.4rem 0 0}
+.series span,.series a{font-family:var(--mono);font-size:.72rem;border:1px solid var(--line);border-radius:999px;padding:.15rem .55rem;color:var(--muted);text-decoration:none}
+.series a{color:var(--accent);border-color:color-mix(in srgb,var(--accent) 45%,var(--line))}
+.series span.on{background:var(--accent);border-color:var(--accent);color:#fff}
+:root[data-theme="dark"] .series span.on{color:#10141b}
+.num td:nth-child(2){font-family:var(--mono);white-space:nowrap}
+.pn{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;margin:1.4rem 0 .6rem}
+.fig{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:1rem;margin:.6rem 0 .3rem;color:var(--ink)}
+.fig svg{width:100%;height:auto;display:block}
+.fig svg text{font-family:var(--mono);fill:currentColor}
+.figcap{font-size:.86rem;color:var(--muted);margin:.2rem 0 1.2rem}
+.figcap b{font-family:var(--mono);font-weight:700;color:var(--ink)}
+.rng{display:grid;gap:.45rem;margin:.6rem 0 1.2rem}
+.rng .r{display:grid;grid-template-columns:7.5rem 1fr 6rem;align-items:center;gap:.6rem;font-size:.9rem}
+.rng .r b{font-weight:600}
+.rng .bar{position:relative;height:12px;border-radius:6px;background:var(--line)}
+.rng .bar i{position:absolute;top:0;bottom:0;border-radius:6px;background:var(--accent)}
+.rng .bar i.s{background:var(--a2);opacity:.55}
+.rng .v{font-family:var(--mono);font-size:.82rem;text-align:right}
+.rng .ax{font-family:var(--mono);font-size:.7rem;color:var(--muted);display:flex;justify-content:space-between;margin-left:8.1rem;margin-right:6.6rem}
+.calc{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:1rem 1.1rem;margin:.6rem 0 1.2rem}
+.calc label{font-family:var(--mono);font-size:.8rem;display:flex;gap:.6rem;align-items:center;flex-wrap:wrap}
+.calc input,.calc select{font:inherit;font-size:1rem;padding:.35rem .5rem;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink)}
+.calc input{width:7rem}
+.calc table{width:100%;border-collapse:collapse;margin-top:.7rem;font-size:.9rem}
+.calc td{padding:.35rem .4rem;border-top:1px solid var(--line);vertical-align:top}
+.calc td:nth-child(2){font-family:var(--mono);white-space:nowrap;text-align:right}
+.calc td:nth-child(3){color:var(--muted);font-size:.82rem}
+.chips{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:.6rem;margin:.6rem 0 1.2rem}
+.chip{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:.7rem .8rem;font-size:.88rem}
+.chip b{display:block;font-family:var(--mono);font-size:1.1rem;margin-bottom:.2rem}
+@media(max-width:620px){.rng .r{grid-template-columns:5.6rem 1fr 4.8rem}.rng .ax{margin-left:6.2rem;margin-right:5.4rem}.calc td:nth-child(3){display:none}}

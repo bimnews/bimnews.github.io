@@ -7,45 +7,22 @@
 <meta name="description" content="Sette norme antincendio a confronto (Italia, Austria, Germania, Francia, Regno Unito, Australia, Singapore) sulla stessa domanda: come si esce da un edificio che brucia. I principi comuni, gli intervalli dei valori e i dati che servono nel modello BIM. Valori di riferimento: non si progetta con queste indicazioni.">
 <link rel="stylesheet" href="manuale.css">
 <script>try{var t=localStorage.getItem("tema-2026");if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
-<style>
-.btn.ghost,:root[data-theme="dark"] .btn.ghost{color:var(--accent)}
-.series{display:flex;flex-wrap:wrap;gap:.35rem;margin:.4rem 0 0}
-.series span{font-family:var(--mono);font-size:.72rem;border:1px solid var(--line);border-radius:999px;padding:.15rem .55rem;color:var(--muted)}
-.series span.on{background:var(--accent);border-color:var(--accent);color:#fff}
-:root[data-theme="dark"] .series span.on{color:#10141b}
-.num td:nth-child(2){font-family:var(--mono);white-space:nowrap}
-.rng{display:grid;gap:.45rem;margin:.6rem 0 1.2rem}
-.rng .r{display:grid;grid-template-columns:7.5rem 1fr 6rem;align-items:center;gap:.6rem;font-size:.9rem}
-.rng .r b{font-weight:600}
-.rng .bar{position:relative;height:12px;border-radius:6px;background:var(--line)}
-.rng .bar i{position:absolute;top:0;bottom:0;border-radius:6px;background:var(--accent)}
-.rng .bar i.s{background:var(--a2);opacity:.55}
-.rng .v{font-family:var(--mono);font-size:.82rem;text-align:right}
-.rng .ax{font-family:var(--mono);font-size:.7rem;color:var(--muted);display:flex;justify-content:space-between;margin-left:8.1rem;margin-right:6.6rem}
-.calc{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:1rem 1.1rem;margin:.6rem 0 1.2rem}
-.calc label{font-family:var(--mono);font-size:.8rem;display:flex;gap:.6rem;align-items:center;flex-wrap:wrap}
-.calc input{width:7rem;font:inherit;font-size:1rem;padding:.35rem .5rem;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink)}
-.calc table{width:100%;border-collapse:collapse;margin-top:.7rem;font-size:.9rem}
-.calc td{padding:.35rem .4rem;border-top:1px solid var(--line);vertical-align:top}
-.calc td:nth-child(2){font-family:var(--mono);white-space:nowrap;text-align:right}
-.calc td:nth-child(3){color:var(--muted);font-size:.82rem}
-@media(max-width:620px){.rng .r{grid-template-columns:5.6rem 1fr 4.8rem}.rng .ax{margin-left:6.2rem;margin-right:5.4rem}.calc td:nth-child(3){display:none}}
-</style>
+<link rel="stylesheet" href="antincendio-mondo.css">
 </head>
 <body>
 <div class="topbar"><div class="in"><a class="back" href="../#mep">← BIM News · MEP</a><span class="sp"></span><a class="btn ghost noprint" href="#c5">La calcolatrice</a><a class="btn noprint" href="#c8">Nel modello BIM</a></div></div>
 <div class="layout">
 <nav class="toc" aria-label="Indice">
   <b>Indice</b>
-  <ol><li><a href="#c1">1 · Perché le norme si somigliano</a></li><li><a href="#c2">2 · Le sette norme</a></li><li><a href="#c3">3 · Almeno due vie, davvero indipendenti</a></li><li><a href="#c4">4 · Quanto si può camminare</a></li><li><a href="#c5">5 · Larghezze proporzionali alle persone</a></li><li><a href="#c6">6 · Più persone, più uscite</a></li><li><a href="#c7">7 · Dove le norme si separano</a></li><li><a href="#c8">8 · Nel modello BIM</a></li><li><a href="#fonti">Fonti</a></li></ol>
+  <ol><li><a href="#c1">1 · Perché le norme si somigliano</a></li><li><a href="#c2">2 · Le sette norme</a></li><li><a href="#c3">3 · Almeno due vie, davvero indipendenti</a></li><li><a href="#c4">4 · Quanto si può camminare</a></li><li><a href="#c5">5 · Larghezze proporzionali alle persone</a></li><li><a href="#c6">6 · Più persone, più uscite</a></li><li><a href="#cpub">7 · Scuole, ospedali, sale</a></li><li><a href="#cluogo">8 · Dove si arriva: luoghi sicuri e punti di raccolta</a></li><li><a href="#c7">9 · Dove le norme si separano</a></li><li><a href="#c8">10 · Nel modello BIM</a></li><li><a href="#fonti">Fonti</a></li></ol>
 </nav>
 <main>
 <header class="cover">
   <div>
     <span class="kick">L'antincendio nel mondo: i punti in comune · 1</span>
     <h1>L'esodo: come si esce da un edificio che brucia</h1>
-    <p>Sette norme di sette paesi, scritte in lingue e tradizioni diverse, rispondono alla stessa domanda quasi con le stesse regole: due vie indipendenti, poche decine di metri da percorrere, larghezze che crescono con le persone. Qui si guardano i principi comuni e l'intervallo dei valori, non le regole di un paese.</p>
-    <div class="series" aria-label="La serie"><span class="on">1 Esodo</span><span>Resistenza al fuoco</span><span>Compartimentazione</span><span>Rivelazione e allarme</span><span>Fumi e calore</span></div>
+    <p>Sette norme di sette paesi, scritte in lingue e tradizioni diverse, rispondono alla stessa domanda quasi con le stesse regole: due vie indipendenti, poche decine di metri da percorrere, larghezze che crescono con le persone, un luogo sicuro dove arrivare. Qui si guardano i principi comuni e l'intervallo dei valori, non le regole di un paese.</p>
+    <div class="series" aria-label="La serie"><span class="on">1 Esodo</span><a href="antincendio-mondo-02-resistenza.html">2 Resistenza e compartimenti</a><a href="antincendio-mondo-03-estintori.html">3 Estintori</a><a href="antincendio-mondo-04-segnali-luci.html">4 Segnali e luci</a><a href="antincendio-mondo-05-stazioni.html">5 Metropolitane e stazioni</a></div>
   </div>
   <svg viewBox="0 0 360 240" role="img" aria-label="Pianta di un piano con due uscite opposte e i percorsi d'esodo che si dividono"><rect x="20" y="30" width="320" height="180" rx="14" fill="none" stroke="currentColor" stroke-opacity=".35" stroke-width="3"/><rect x="8" y="98" width="24" height="44" rx="4" fill="#14857a"/><rect x="328" y="98" width="24" height="44" rx="4" fill="#14857a"/><circle cx="170" cy="160" r="9" fill="#2a6fc9"/><path d="M170 160 C150 140 90 122 40 120" fill="none" stroke="#2a6fc9" stroke-width="4" stroke-dasharray="9 7" stroke-linecap="round"/><path d="M170 160 C200 140 270 122 320 120" fill="none" stroke="#2a6fc9" stroke-width="4" stroke-dasharray="9 7" stroke-linecap="round"/><path d="M140 96c-14 0-22-9-22-21 0-10 7-16 10-24 2 7 6 9 8 9-2-9 3-18 10-23-1 9 6 14 11 22 4 6 5 10 5 15 0 13-8 22-22 22z" fill="#d9822b" opacity=".9"/><path d="M140 96c-6 0-10-4-10-10 0-6 5-9 7-14 1 4 4 6 6 6 3 3 7 5 7 9 0 5-4 9-10 9z" fill="#f2c14e"/><text x="180" y="226" text-anchor="middle" font-family="monospace" font-size="12" fill="currentColor" opacity=".6">≥ 45° · due vie indipendenti</text></svg>
 </header>
@@ -151,8 +128,60 @@
   <p>La soglia della seconda uscita si colloca tra qualche decina di persone e poco più; la terza arriva intorno alle 500–600. Germania e Austria ragionano diversamente: due vie per ogni unità d'uso, indipendentemente dal numero di persone (capitolo 3).</p>
 </section>
 
+<section class="ch" id="cpub">
+  <div class="ch-h"><span class="ch-n">7</span><h2>Scuole, ospedali, sale</h2></div>
+  <p class="lead">Negli edifici pubblici cambiano le persone: bambini che vanno guidati, malati che non possono camminare, folle che non conoscono il luogo. Tutte le norme rispondono nello stesso modo, accorciando i percorsi.</p>
+  <div class="tbl"><table>
+    <tr><th>Norma</th><th>Uso</th><th>Una direzione</th><th>Con scelta</th></tr>
+    <tr><td rowspan="3">Regno Unito (tab. 2.1)</td><td>Residenze con assistenza (ospedali, case di cura)</td><td>9 m</td><td>18 m</td></tr>
+    <tr><td>Sale con posti a sedere in file</td><td>15 m</td><td>32 m</td></tr>
+    <tr><td>Altri luoghi di riunione</td><td>18 m</td><td>45 m</td></tr>
+    <tr><td rowspan="3">Singapore (tab. 2.2A, senza sprinkler)</td><td>Scuole</td><td>15 m</td><td>45 m</td></tr>
+    <tr><td>Sanità con ricovero</td><td>15 m</td><td>30 m</td></tr>
+    <tr><td>Luoghi aperti al pubblico</td><td>15 m</td><td>45 m</td></tr>
+    <tr><td rowspan="2">Australia (D2D5)</td><td>Aree di cura dei pazienti (classe 9a)</td><td>12 m</td><td>30 m</td></tr>
+    <tr><td>Luoghi di riunione e scuole (classe 9b)</td><td>20 m</td><td>40 m</td></tr>
+    <tr><td rowspan="2">Italia (tab. S.4-18 e S.4-25)</td><td>Persone che ricevono cure mediche, profilo D1</td><td>20 m</td><td>30 m</td></tr>
+    <tr><td>Profilo D2 (incendio che cresce più in fretta)</td><td>15 m</td><td>20 m</td></tr>
+  </table></div>
+  <p>Negli ospedali le distanze scendono a circa la metà di quelle di un ufficio, in tutti e quattro i paesi. Le larghezze crescono: a Singapore i corridoi che servono le aule devono essere larghi almeno 1,5 m e quelli che servono i pazienti almeno 2 m (note della tab. 2.2A).</p>
+  <ul>
+    <li><b>Scuole in Austria.</b> Nei piani con aule la seconda via non può passare dalle scale della Feuerwehr, e una scala sola è ammessa solo fino a due piani fuori terra con non più di 120 persone al secondo piano (OIB-Richtlinie 2, punto 7.2.3); le aule di fisica e chimica hanno due uscite separate (punto 7.2.4).</li>
+    <li><b>Scuole in Inghilterra.</b> L'Approved Document B rimanda alla guida specifica per le scuole, il Building Bulletin 100 (§ 0.14).</li>
+    <li><b>Francia.</b> Le regole sulle distanze e sulle unità di passaggio del regolamento ERP (CO 36, 38, 43, 49) valgono per tutti gli edifici aperti al pubblico, scuole e ospedali compresi; i regolamenti dei singoli tipi aggiungono altre prescrizioni.</li>
+  </ul>
+</section>
+
+<section class="ch" id="cluogo">
+  <div class="ch-h"><span class="ch-n">8</span><h2>Dove si arriva: luoghi sicuri e punti di raccolta</h2></div>
+  <p>Tutte le norme distinguono due tappe: un luogo dove si è <em>temporaneamente</em> al sicuro dentro l'edificio (una scala protetta, un altro compartimento) e il luogo sicuro vero, all'esterno, dove le persone si contano.</p>
+  <div class="fig" role="img" aria-label="Schema: locale, corridoio, scala protetta con spazio calmo, uscita finale e punto di raccolta all'esterno">
+    <svg viewBox="0 0 720 250"><defs><marker id="m1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#2a6fc9"/></marker></defs>
+      <rect x="20" y="40" width="160" height="120" fill="none" stroke="currentColor" stroke-opacity=".5" stroke-width="3"/>
+      <rect x="180" y="80" width="190" height="40" fill="none" stroke="currentColor" stroke-opacity=".5" stroke-width="3"/>
+      <rect x="370" y="40" width="130" height="120" fill="#2a6fc9" fill-opacity=".1" stroke="currentColor" stroke-width="5"/>
+      <rect x="380" y="118" width="46" height="34" rx="4" fill="#14857a" fill-opacity=".25" stroke="#14857a" stroke-width="2"/>
+      <g stroke="currentColor" stroke-width="1.4" opacity=".5"><path d="M440 55H490M440 75H490M440 95H490M440 115H490M440 135H490"/></g>
+      <path d="M500 100H560" stroke="#d9822b" stroke-width="5"/>
+      <rect x="590" y="60" width="90" height="80" rx="10" fill="#14857a" fill-opacity=".18" stroke="#14857a" stroke-width="2"/>
+      <path d="M100 100H360" stroke="#2a6fc9" stroke-width="3" stroke-dasharray="8 6" marker-end="url(#m1)"/>
+      <path d="M470 100H585" stroke="#2a6fc9" stroke-width="3" stroke-dasharray="8 6" marker-end="url(#m1)"/>
+      <g font-size="12"><text x="60" y="190">locale</text><text x="230" y="140">corridoio</text><text x="372" y="182">scala protetta</text><text x="372" y="198" opacity=".7">luogo sicuro temporaneo</text><text x="368" y="32" font-size="11" fill="#14857a">spazio calmo (E024)</text><text x="502" y="128">uscita</text><text x="502" y="144">finale</text><text x="592" y="160">luogo sicuro</text><text x="592" y="176" opacity=".7">punto di</text><text x="592" y="192" opacity=".7">raccolta</text><text x="616" y="105" font-size="14" font-weight="700" fill="#14857a">E007</text></g>
+      <path d="M390 36L403 118" stroke="#14857a" stroke-width="1" opacity=".6"/>
+    </svg>
+  </div>
+  <p class="figcap"><b>Fig. 1</b> · Le tappe dell'esodo secondo il Codice italiano; i nomi cambiano da norma a norma, la sequenza no.</p>
+  <div class="tbl"><table>
+    <tr><th>Tappa</th><th>Italia (Codice)</th><th>Altre norme</th></tr>
+    <tr><td>Luogo sicuro</td><td>La pubblica via o uno spazio a cielo libero collegato alla pubblica via (§ S.4.5.1); segnale ISO 7010 E007</td><td>«Point of safety» a Singapore e per la NFPA 130 (<a href="antincendio-mondo-05-stazioni.html#c4">articolo 5</a>); «place of total safety» nella guida britannica</td></tr>
+    <tr><td>Luogo sicuro temporaneo</td><td>Per esempio la scala protetta per i piani che serve: le lunghezze d'esodo finiscono all'uscita del piano</td><td>Scale protette e compartimenti adiacenti, con la stessa logica (Regno Unito, Germania, Austria)</td></tr>
+    <tr><td>Spazio calmo</td><td>Luogo sicuro temporaneo dove chi non può scendere da solo aspetta i soccorsi (G.1, § S.4.9.1, con riferimento alla ISO 21542); segnale E024</td><td>«Refuge» nel Regno Unito: almeno 900 × 1400 mm, raggiungibile in sedia a rotelle, con un sistema di comunicazione vocale di emergenza (Approved Document B, § 3.6–3.7)</td></tr>
+  </table></div>
+  <p>Lo spazio calmo è forse il punto in comune più umano di tutta la serie: tutte le norme ammettono che non tutti possono scendere le scale, e chiedono un posto protetto dove aspettare, con un modo per farsi sentire. Come si rende quel posto a prova di fumo è spiegato nell'<a href="antincendio-mondo-02-resistenza.html#c6">articolo 2</a>.</p>
+</section>
+
 <section class="ch" id="c7">
-  <div class="ch-h"><span class="ch-n">7</span><h2>Dove le norme si separano</h2></div>
+  <div class="ch-h"><span class="ch-n">9</span><h2>Dove le norme si separano</h2></div>
   <ul>
     <li><b>Prescrizione o prestazione.</b> Il Regno Unito, la Francia e Singapore danno tabelle con numeri da rispettare; la Germania lascia molto al criterio «sufficiente per il traffico atteso». Diverse norme ammettono anche di uscire dalle tabelle dimostrando lo stesso livello di sicurezza: l'Italia con le soluzioni alternative e l'ingegneria della sicurezza antincendio (capitolo M.1), l'Austria con un concetto di protezione secondo il Leitfaden dell'OIB (punto 0 della Richtlinie), l'Australia con le Performance Solution e il metodo di verifica D1V4.</li>
     <li><b>Che cosa si misura.</b> Fino all'esterno, fino a una scala, fino a un luogo sicuro temporaneo, fino al punto in cui si può scegliere tra due vie: lo stesso numero può voler dire cose diverse. Il Regno Unito, quando la disposizione interna non è nota, usa la distanza in linea d'aria pari a due terzi del percorso (nota 1 della tab. 2.1).</li>
@@ -162,7 +191,7 @@
 </section>
 
 <section class="ch" id="c8">
-  <div class="ch-h"><span class="ch-n">8</span><h2>Nel modello BIM</h2></div>
+  <div class="ch-h"><span class="ch-n">10</span><h2>Nel modello BIM</h2></div>
   <p>Qualunque sia la norma, le verifiche dell'esodo usano gli stessi dati: quante persone, dove sono, quali porte e scale servono all'esodo. In IFC 4.3 questi dati hanno già un posto (controllato sullo schema con IfcOpenShell 0.9):</p>
   <div class="tbl"><table>
     <tr><th>Dato</th><th>Dove sta in IFC 4.3</th></tr>
@@ -178,11 +207,11 @@
 <section class="ch" id="fonti">
   <div class="ch-h"><span class="ch-n">≡</span><h2>Fonti</h2></div>
   <ul class="src">
-    <li>Italia: <a href="https://www.vigilfuoco.it/sites/default/files/2024-07/COORD_DM_03_08_2015_Codice_Prevenzione_Incendi.pdf" target="_blank" rel="noopener">Codice di prevenzione incendi, testo coordinato (Vigili del fuoco)</a>, definizioni del capitolo G.1 e capitolo S.4: § S.4.8.1, tab. S.4-15, S.4-18, S.4-25, S.4-27, S.4-28, S.4-38.</li>
-    <li>Austria: <a href="https://www.ris.bka.gv.at/Dokumente/Landesnormen/LTI40055259/Anlage_2.pdf" target="_blank" rel="noopener">OIB-Richtlinie 2, edizione maggio 2023, allegato 2 della LGBl. del Tirolo n. 59/2026 (RIS)</a>, punti 0, 5.1 e 5.2.</li>
+    <li>Italia: <a href="https://www.vigilfuoco.it/sites/default/files/2024-07/COORD_DM_03_08_2015_Codice_Prevenzione_Incendi.pdf" target="_blank" rel="noopener">Codice di prevenzione incendi, testo coordinato (Vigili del fuoco)</a>, definizioni del capitolo G.1 e capitolo S.4: § S.4.8.1, tab. S.4-15, S.4-18, S.4-25, S.4-27, S.4-28, S.4-38, § S.4.5.1, S.4.9.1.</li>
+    <li>Austria: <a href="https://www.ris.bka.gv.at/Dokumente/Landesnormen/LTI40055259/Anlage_2.pdf" target="_blank" rel="noopener">OIB-Richtlinie 2, edizione maggio 2023, allegato 2 della LGBl. del Tirolo n. 59/2026 (RIS)</a>, punti 0, 5.1, 5.2 e 7.2.</li>
     <li>Germania: <a href="https://www.bauministerkonferenz.de/verzeichnis.aspx?id=991&amp;o=759O986O991" target="_blank" rel="noopener">Musterbauordnung, modificata dalla Bauministerkonferenz il 26–27/9/2024</a>, § 33, § 34 (5), § 35 (2), § 36.</li>
     <li>Francia: arrêté del 25/6/1980, <a href="https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000020304265" target="_blank" rel="noopener">CO 36</a>, <a href="https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000021231086" target="_blank" rel="noopener">CO 38</a>, <a href="https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000020304273" target="_blank" rel="noopener">CO 43</a>, <a href="https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000020304279" target="_blank" rel="noopener">CO 49</a> (Légifrance).</li>
-    <li>Regno Unito: <a href="https://www.gov.uk/government/publications/fire-safety-approved-document-b" target="_blank" rel="noopener">Approved Document B, volume 2, edizione 2019 con le modifiche 2020, 2022, 2025 e 2026 (GOV.UK)</a>, paragrafo 2.10, tab. 2.1, 2.2, 2.3.</li>
+    <li>Regno Unito: <a href="https://www.gov.uk/government/publications/fire-safety-approved-document-b" target="_blank" rel="noopener">Approved Document B, volume 2, edizione 2019 con le modifiche 2020, 2022, 2025 e 2026 (GOV.UK)</a>, § 0.14, 2.10, 3.6–3.7, tab. 2.1, 2.2, 2.3.</li>
     <li>Australia: <a href="https://ncc.abcb.gov.au/editions/ncc-2025/adopted/volume-one/d-access-and-egress/part-d2-provision-escape" target="_blank" rel="noopener">NCC 2025, volume 1, parte D2</a> (valori uguali a quelli dell'edizione 2022), D2D3, D2D5, D2D8.</li>
     <li>Singapore: <a href="https://www.scdf.gov.sg/fire-safety-services-listing/fire-code-2023/table-of-content/chapter-2-means-of-escape/related-tables-and-diagrams-of-chapter-2" target="_blank" rel="noopener">Fire Code 2023, SCDF, tabella 2.2A</a>.</li>
     <li>IFC 4.3: Property Set controllati con IfcOpenShell 0.9 sullo schema IFC4X3.</li>
@@ -190,6 +219,7 @@
   <div class="box idea"><b>Come è nato questo articolo</b><p>È uno dei «manuali di Claude»: l'ha scritto Claude, l'assistente di intelligenza artificiale di Anthropic, seguendo le indicazioni del curatore. Ogni valore è stato letto sul testo ufficiale indicato nelle fonti; le norme cambiano, quindi prima di usarle va controllata l'edizione in vigore.</p></div>
 </section>
 
+<nav class="pn noprint" aria-label="Articoli della serie"><span></span><a class="btn" href="antincendio-mondo-02-resistenza.html">2 · Resistenza e compartimenti →</a></nav>
 <p class="foot">BIM News · L'antincendio nel mondo: i punti in comune · 1 · L'esodo · edizione dicembre 2026</p>
 </main>
 </div>
