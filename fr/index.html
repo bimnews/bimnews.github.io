@@ -7,7 +7,7 @@
 <title>BIM News · Un site de Marco Scigliuolo</title>
 <!-- hreflang:inizio --><link rel="canonical" href="https://bimnews.github.io/fr/"><link rel="alternate" hreflang="it" href="https://bimnews.github.io/"><link rel="alternate" hreflang="en" href="https://bimnews.github.io/en/"><link rel="alternate" hreflang="fr" href="https://bimnews.github.io/fr/"><link rel="alternate" hreflang="de" href="https://bimnews.github.io/de/"><link rel="alternate" hreflang="es" href="https://bimnews.github.io/es/"><link rel="alternate" hreflang="pt" href="https://bimnews.github.io/pt/"><link rel="alternate" hreflang="ru" href="https://bimnews.github.io/ru/"><link rel="alternate" hreflang="ar" href="https://bimnews.github.io/ar/"><link rel="alternate" hreflang="zh-Hans" href="https://bimnews.github.io/zh/"><link rel="alternate" hreflang="ja" href="https://bimnews.github.io/ja/"><link rel="alternate" hreflang="ko" href="https://bimnews.github.io/ko/"><link rel="alternate" hreflang="x-default" href="https://bimnews.github.io/"><!-- hreflang:fine -->
 <meta name="description" content="BIM News : l'actualité du BIM, du Haut-Adige au reste du monde, chaque semaine, avec des résumés et les liens vers les sources. Carte, filtres, archives par mois, le BIM en bref et la chronologie des normes. Par Marco Scigliuolo.">
-<meta name="revisione" content="169 · 02/12/2026">
+<meta name="revisione" content="170 · 02/12/2026">
 <script>/* lingua del browser: regola di Marco (24/11/2026). Senza scelta salvata si usa la prima lingua del browser tra le 11 del sito; se nessuna è disponibile, l'inglese */window.BROWSER_LANG=(function(){var ok=["it","en","fr","de","es","pt","ru","ar","zh","ja","ko"],l=(navigator.languages&&navigator.languages.length?navigator.languages:[navigator.language||""]);for(var i=0;i<l.length;i++){var c=String(l[i]||"").toLowerCase().slice(0,2);if(ok.indexOf(c)>=0)return c}return "en"})();</script>
 <meta name="google-site-verification" content="bjOU_7z5lD6JSPxu8zu7hukgAVaRDDZoFKwbb3HMQpM">
 <meta name="color-scheme" content="dark light">
@@ -3914,6 +3914,7 @@ var saved=window.PAGE_LANG||load("lingua")||window.BROWSER_LANG;if(saved&&saved!
 .fest-chip{position:absolute;top:.7rem;right:.9rem;z-index:8;display:inline-flex;gap:.45em;align-items:center;padding:.28rem .7rem;border-radius:999px;font:500 .78rem/1.2 var(--sans,system-ui);color:var(--ink);background:color-mix(in srgb,var(--paper,#111) 70%,transparent);border:1px solid color-mix(in srgb,var(--ink) 18%,transparent);backdrop-filter:blur(6px);text-decoration:none}
 .fest-chip:hover{border-color:var(--accent)}
 .fest-chip i{font-style:normal;opacity:.7}
+.tech-chip{max-width:calc(100% - 1.8rem)}.tech-chip span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;min-width:0}.tech-chip:hover{border-color:var(--k-ag,var(--accent))}.tech-chip i{flex:none;white-space:nowrap}@media(max-width:600px){.tech-chip{top:auto;bottom:.6rem;right:.6rem;max-width:calc(100% - 1.2rem)}}
 .lite .fest-cv{display:none}
 </style>
 <script>
@@ -4044,6 +4045,40 @@ var saved=window.PAGE_LANG||load("lingua")||window.BROWSER_LANG;if(saved&&saved!
     });requestAnimationFrame(frame)}
   frame();
 })();
+</script>
+<script>
+// giornate della tecnologia: nel giorno stesso, pulsante in alto a destra sulla mappa della home (come quello delle feste).
+// Se c'è anche una festa si alternano un giorno l'una e un giorno l'altra. Prova: ?giornata=MM-GG (es. ?giornata=10-14)
+(function go(n){var T=window.TECH_DAYS;if(!T){if(n<40)setTimeout(function(){go(n+1)},250);return}
+  function techDate(x,y){if(x.d)return y+"-"+("0"+x.m).slice(-2)+"-"+("0"+x.d).slice(-2);var f=new Date(y,x.m-1,1),dd=1+(x.nth[1]-f.getDay()+7)%7+7*(x.nth[0]-1);return y+"-"+("0"+x.m).slice(-2)+"-"+("0"+dd).slice(-2)}
+  var N=[
+  "Giornata internazionale delle donne e delle ragazze nella scienza|International Day of Women and Girls in Science|Journée internationale des femmes et des filles de science|Internationaler Tag der Frauen und Mädchen in der Wissenschaft|Día Internacional de la Mujer y la Niña en la Ciencia|Dia Internacional das Mulheres e Meninas na Ciência|Международный день женщин и девочек в науке|اليوم الدولي للمرأة والفتاة في ميدان العلوم|妇女和女童参与科学国际日|科学における女性と女児の国際デー|과학 분야 여성과 소녀의 국제 기념일",
+  "Giornata mondiale della radio|World Radio Day|Journée mondiale de la radio|Welttag des Radios|Día Mundial de la Radio|Dia Mundial da Rádio|Всемирный день радио|اليوم العالمي للإذاعة|世界无线电日|世界ラジオデー|세계 라디오의 날",
+  "Giornata mondiale dell'ingegneria per lo sviluppo sostenibile|World Engineering Day for Sustainable Development|Journée mondiale de l'ingénierie pour le développement durable|Welttag des Ingenieurwesens für nachhaltige Entwicklung|Día Mundial de la Ingeniería para el Desarrollo Sostenible|Dia Mundial da Engenharia para o Desenvolvimento Sustentável|Всемирный день инженерии в интересах устойчивого развития|اليوم العالمي للهندسة من أجل التنمية المستدامة|世界工程日（促进可持续发展）|持続可能な開発のための世界エンジニアリングデー|지속가능발전을 위한 세계 엔지니어링의 날",
+  "Giornata internazionale della matematica|International Day of Mathematics|Journée internationale des mathématiques|Internationaler Tag der Mathematik|Día Internacional de las Matemáticas|Dia Internacional da Matemática|Международный день математики|اليوم الدولي للرياضيات|国际数学日|国際数学の日|국제 수학의 날",
+  "Giornata internazionale del volo spaziale umano|International Day of Human Space Flight|Journée internationale du vol spatial habité|Internationaler Tag der bemannten Raumfahrt|Día Internacional de los Vuelos Espaciales Tripulados|Dia Internacional do Voo Espacial Tripulado|Международный день полета человека в космос|اليوم الدولي لرحلة الإنسان إلى الفضاء|载人空间飞行国际日|有人宇宙飛行国際デー|국제 유인 우주비행의 날",
+  "Giornata mondiale della creatività e dell'innovazione|World Creativity and Innovation Day|Journée mondiale de la créativité et de l'innovation|Welttag der Kreativität und Innovation|Día Mundial de la Creatividad y la Innovación|Dia Mundial da Criatividade e Inovação|Всемирный день творчества и инноваций|اليوم العالمي للإبداع والابتكار|世界创意和创新日|世界創造性・イノベーションデー|세계 창의성과 혁신의 날",
+  "Giornata internazionale delle ragazze nelle ICT|International Girls in ICT Day|Journée internationale des jeunes filles dans le secteur des TIC|Internationaler Girls in ICT Day|Día Internacional de las Niñas en las TIC|Dia Internacional das Raparigas nas TIC|Международный день девочек в сфере ИКТ|اليوم الدولي للفتيات في مجال تكنولوجيا المعلومات والاتصالات|国际信息通信技术女孩日|ICTにおける女子の国際デー|ICT 소녀의 날",
+  "Giornata mondiale della proprietà intellettuale|World Intellectual Property Day|Journée mondiale de la propriété intellectuelle|Welttag des geistigen Eigentums|Día Mundial de la Propiedad Intelectual|Dia Mundial da Propriedade Intelectual|Всемирный день интеллектуальной собственности|اليوم العالمي للملكية الفكرية|世界知识产权日|世界知的所有権の日|세계 지식재산권의 날",
+  "Giornata internazionale della luce|International Day of Light|Journée internationale de la lumière|Internationaler Tag des Lichts|Día Internacional de la Luz|Dia Internacional da Luz|Международный день света|اليوم الدولي للضوء|国际光日|国際光デー|국제 빛의 날",
+  "Giornata mondiale delle telecomunicazioni e della società dell'informazione|World Telecommunication and Information Society Day|Journée mondiale des télécommunications et de la société de l'information|Welttag der Telekommunikation und der Informationsgesellschaft|Día Mundial de las Telecomunicaciones y de la Sociedad de la Información|Dia Mundial das Telecomunicações e da Sociedade da Informação|Всемирный день электросвязи и информационного общества|اليوم العالمي للاتصالات ومجتمع المعلومات|世界电信和信息社会日|世界電気通信情報社会デー|세계 전기통신 정보사회의 날",
+  "Giornata internazionale per l'accesso universale all'informazione|International Day for Universal Access to Information|Journée internationale de l'accès universel à l'information|Internationaler Tag des universellen Zugangs zu Informationen|Día Internacional del Acceso Universal a la Información|Dia Internacional do Acesso Universal à Informação|Международный день всеобщего доступа к информации|اليوم الدولي لتعميم الانتفاع بالمعلومات|普遍获取信息国际日|情報への普遍的アクセスのための国際デー|정보 접근의 보편성을 위한 국제 기념일",
+  "Giornata mondiale dell'habitat|World Habitat Day|Journée mondiale de l'habitat|Welt-Habitat-Tag|Día Mundial del Hábitat|Dia Mundial do Habitat|Всемирный день Хабитат|اليوم العالمي للموئل|世界人居日|世界ハビタット・デー|세계 해비타트의 날",
+  "Giornata mondiale della normazione|World Standards Day|Journée mondiale de la normalisation|Weltnormentag|Día Mundial de la Normalización|Dia Mundial da Normalização|Всемирный день стандартизации|اليوم العالمي للتقييس|世界标准日|世界標準の日|세계 표준의 날",
+  "Giornata mondiale delle città|World Cities Day|Journée mondiale des villes|Welttag der Städte|Día Mundial de las Ciudades|Dia Mundial das Cidades|Всемирный день городов|اليوم العالمي للمدن|世界城市日|世界都市デー|세계 도시의 날",
+  "Giornata mondiale della scienza per la pace e lo sviluppo|World Science Day for Peace and Development|Journée mondiale de la science au service de la paix et du développement|Welttag der Wissenschaft für Frieden und Entwicklung|Día Mundial de la Ciencia para la Paz y el Desarrollo|Dia Mundial da Ciência pela Paz e Desenvolvimento|Всемирный день науки за мир и развитие|اليوم العالمي للعلوم من أجل السلام والتنمية|世界科学日（促进和平与发展）|平和と開発のための世界科学デー|평화와 발전을 위한 세계 과학의 날"];
+  var LANGS=["it","en","fr","de","es","pt","ru","ar","zh","ja","ko"],OGGI="Oggi|Today|Aujourd'hui|Heute|Hoy|Hoje|Сегодня|اليوم|今天|今日|오늘".split("|");
+  var d=new Date(),q=/[?&]giornata=(\d{2})-(\d{2})/.exec(location.search);if(q)d=new Date(d.getFullYear(),+q[1]-1,+q[2]);
+  var key=d.getFullYear()+"-"+("0"+(d.getMonth()+1)).slice(-2)+"-"+("0"+d.getDate()).slice(-2),k=-1;
+  T.forEach(function(x,i){if(techDate(x,d.getFullYear())===key)k=i});if(k<0)return;
+  var host=document.querySelector("#fc-map .map-wrap")||document.getElementById("fc-map");if(!host)return;
+  // con una festa nello stesso giorno: giorni pari la festa, dispari la giornata
+  var fest=host.querySelector(".fest-chip");if(fest&&!q&&Math.floor(d/864e5)%2===0)return;if(fest)fest.style.display="none";
+  if(getComputedStyle(host).position==="static")host.style.position="relative";
+  var a=document.createElement("a");a.className="fest-chip tech-chip";a.target="_blank";a.rel="noopener";a.href=T[k].u;a.setAttribute("translate","no");host.appendChild(a);
+  function lab(){var l=(document.documentElement.lang||"it").slice(0,2),i=Math.max(0,LANGS.indexOf(l));
+    a.innerHTML='<i>'+OGGI[i]+' ·</i> <span>'+N[k].split("|")[i]+'</span> <i>↗</i>';a.title=T[k].o}
+  lab();addEventListener("lingua",lab)})(0);
 </script>
 <script>
 // avviso «traduzione fatta con AI»: richiesta di Marco del 15/11/2026 (le traduzioni non sono riviste da madrelingua)
