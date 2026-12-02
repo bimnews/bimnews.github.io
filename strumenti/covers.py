@@ -1,6 +1,8 @@
 import math,os
 from PIL import Image,ImageDraw,ImageFont
-F='/root/.claude/skills/synced/bbb5bd2f-7dc1-479e-935c-6bde90469bb2_c4d8bf62-0236-4cd2-a06c-5eb4266d5188/canvas-design/canvas-fonts/'
+import glob
+# font della skill canvas-design (OFL); il percorso cambia da sessione a sessione
+F=os.path.dirname((glob.glob('/mnt/skills/*/canvas-design/canvas-fonts/Jura-Light.ttf')+glob.glob('/root/.claude/skills/synced/*/canvas-design/canvas-fonts/Jura-Light.ttf'))[0])+'/'
 OUT='/home/user/bimnews.github.io/assets/copertine/';os.makedirs(OUT,exist_ok=True)
 S=2;W,H=600*S,400*S
 BG=(13,17,21);ACC=(231,154,120);INK=(232,236,239);MUT=(141,152,163)
@@ -10,7 +12,7 @@ tit=ImageFont.truetype(F+'InstrumentSans-Bold.ttf',25*S)
 sub=ImageFont.truetype(F+'InstrumentSans-Regular.ttf',14*S)
 mono=ImageFont.truetype(F+'JetBrainsMono-Regular.ttf',9*S)
 M=28*S  # margine
-def base(n,title,subt):
+def base(n,title,subt,sez='NELLO STUDIO · MANUALE'):
     im=Image.new('RGB',(W,H),BG);d=ImageDraw.Draw(im,'RGBA')
     g=20*S
     for x in range(M,W-M+1,g):d.line([(x,M),(x,H-M)],fill=a(INK,.035),width=1)
@@ -25,7 +27,7 @@ def base(n,title,subt):
     d.text((M+14*S,M+4*S),n,font=num,fill=tuple(round(BG[i]+(ACC[i]-BG[i])*.16) for i in range(3)))
     d.text((M+18*S,H-M-62*S),title,font=tit,fill=INK)
     d.text((M+18*S,H-M-30*S),subt,font=sub,fill=MUT)
-    d.text((W-M-12*S,M+16*S),'BIM NEWS · NELLO STUDIO · MANUALE '+n,font=mono,fill=a(MUT,.8),anchor='ra')
+    d.text((W-M-12*S,M+16*S),'BIM NEWS · '+sez+' '+n,font=mono,fill=a(MUT,.8),anchor='ra')
     return im,d
 def ln(d,p,al=1,w=1.2):d.line(p,fill=a(ACC,al),width=max(1,round(w*S)),joint='curve')
 def box(d,x,y,w,h,al=1,dash=False):
@@ -41,7 +43,7 @@ def lab(d,x,y,t,anchor='la'):d.text((x,y),t,font=mono,fill=a(MUT,.9),anchor=anch
 X0=W*.48;Y0=M+40*S  # area del disegno, a destra
 
 def c03():  # Property Set: entità IFC e insiemi di proprietà
-    im,d=base('03','Property Set IFC','Parametri del committente, da Revit all\'IFC')
+    im,d=base('02','Property Set IFC','Parametri del committente, da Revit all\'IFC')
     ex,ey=X0+10*S,Y0+70*S;box(d,ex,ey,92*S,44*S);lab(d,ex+8*S,ey+10*S,'IfcWall');lab(d,ex+8*S,ey+24*S,'GlobalId',)
     for i,(nm,k) in enumerate([('Pset_WallCommon',5),('Pset_Provincia',3),('Pset_Manutenzione',4)]):
         px,py=X0+160*S,Y0+i*76*S;bez(d,(ex+92*S,ey+22*S),(ex+130*S,ey+22*S),(px-40*S,py+12*S),(px,py+12*S),.8)
@@ -50,7 +52,7 @@ def c03():  # Property Set: entità IFC e insiemi di proprietà
             y=py+24*S+j*9*S;d.line([(px+7*S,y),(px+60*S,y)],fill=a(INK,.28),width=S);d.line([(px+70*S,y),(px+108*S,y)],fill=a(ACC,.55),width=S)
     return im
 def c04():  # Dynamo: grafo di nodi e sostituzione del collegamento
-    im,d=base('04','IFC collegato con Dynamo','Rileva posizione e rotazione, poi sostituisce')
+    im,d=base('03','IFC collegato con Dynamo','Rileva posizione e rotazione, poi sostituisce')
     N=[(X0+10*S,Y0+30*S),(X0+10*S,Y0+110*S),(X0+120*S,Y0+70*S),(X0+120*S,Y0+165*S)]
     for (x,y) in N:d.rounded_rectangle([x,y,x+80*S,y+30*S],radius=4*S,outline=a(ACC,.9),width=round(1.2*S));dot(d,x+80*S,y+15*S,2.5);dot(d,x,y+15*S,2.5,fill=False)
     for i,j in [(0,2),(1,2),(1,3)]:bez(d,(N[i][0]+80*S,N[i][1]+15*S),(N[i][0]+105*S,N[i][1]+15*S),(N[j][0]-25*S,N[j][1]+15*S),(N[j][0],N[j][1]+15*S),.8)
@@ -61,7 +63,7 @@ def c04():  # Dynamo: grafo di nodi e sostituzione del collegamento
     d.line([(cx-6*S,cy),(cx+6*S,cy)],fill=a(INK,.7),width=S);d.line([(cx,cy-6*S),(cx,cy+6*S)],fill=a(INK,.7),width=S)
     return im
 def c05():  # AutoCAD: tavole sovrapposte e punto di riferimento comune
-    im,d=base('05','AutoCAD 2026: xrif e stampa','Un riferimento comune, tavole che non si muovono')
+    im,d=base('04','AutoCAD 2026: xrif e stampa','Un riferimento comune, tavole che non si muovono')
     ox,oy=X0+140*S,Y0+100*S
     for k,(dx,dy,al) in enumerate([(-120,-80,.35),(-95,-60,.55),(-70,-40,.9)]):box(d,ox+dx*S,oy+dy*S,190*S,120*S,al,dash=(k<2))
     d.line([(ox-140*S,oy+60*S),(ox+110*S,oy+60*S)],fill=a(INK,.25),width=S);d.line([(ox,oy-100*S),(ox,oy+90*S)],fill=a(INK,.25),width=S)
@@ -70,7 +72,7 @@ def c05():  # AutoCAD: tavole sovrapposte e punto di riferimento comune
     lab(d,ox+64*S,oy+56*S,'X');lab(d,ox+4*S,oy-4*S,'Y',anchor='ls');lab(d,ox-14*S,oy+76*S,'punto comune',anchor='ra')
     return im
 def c08():  # i-project: schema unifilare
-    im,d=base('08','Progettazione elettrica','Il flusso di lavoro con i-project, in nove fasi')
+    im,d=base('02','Progettazione elettrica','Il flusso di lavoro con i-project, in nove fasi','MEP · ESEMPIO')
     bx,by=X0+10*S,Y0+40*S;ln(d,[(bx,by),(bx+260*S,by)],1,2.4);lab(d,bx,by-14*S,'QG · 400 V')
     ln(d,[(bx+130*S,by-34*S),(bx+130*S,by)],.9);dot(d,bx+130*S,by-34*S,3,fill=False)
     for i in range(5):
@@ -79,7 +81,7 @@ def c08():  # i-project: schema unifilare
         lab(d,x,by+136*S,'L%d'%(i+1),anchor='mm')
     return im
 def c11():  # linguaggi: dal tasto al modello
-    im,d=base('11','Linguaggi di programmazione','Dal tasto premuto al modello che cambia')
+    im,d=base('05','Linguaggi di programmazione','Dal tasto premuto al modello che cambia')
     kx,ky=X0,Y0+70*S
     for r in range(8):
         for c in range(8):
@@ -89,7 +91,7 @@ def c11():  # linguaggi: dal tasto al modello
     ln(d,top+[top[0]]);ln(d,[(cx-s*.87,cy-s*.5),(cx-s*.87,cy+s*.5),(cx,cy+s),(cx+s*.87,cy+s*.5),(cx+s*.87,cy-s*.5)]);ln(d,[(cx,cy),(cx,cy+s)])
     lab(d,kx,ky-16*S,'01001011  tasto');lab(d,cx,cy+s+16*S,'modello',anchor='mm')
     return im
+# k = id della scheda (man-pro-k) e nome del file; il numero stampato è quello visibile nel sito
 for k,f in [('03',c03),('04',c04),('05',c05),('08',c08),('11',c11)]:
     im=f().convert('RGB').resize((600,400),Image.LANCZOS);im.save(OUT+'manuale-'+k+'.webp',quality=86,method=6)
-    im.save('/tmp/claude-0/-home-user-mscigliuolo-github-io/3bbcc406-91d1-5415-a43b-de0ade14353b/scratchpad/img/cov-'+k+'.png')
     print(k,os.path.getsize(OUT+'manuale-'+k+'.webp')//1024,'KB')
