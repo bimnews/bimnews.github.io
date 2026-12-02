@@ -12,10 +12,12 @@ var sphere={type:"Sphere"},grat=d3.geoGraticule10();
 var proj=d3.geoOrthographic().clipAngle(90).precision(.4),path=d3.geoPath(proj,cx);
 var HOME=homeView(),TILT=-23.44,rot=[-HOME[0],-Math.max(-45,Math.min(62,HOME[1]+15)),TILT],k=1,t0=performance.now(),last=t0,hold=0,hover=null,mode="idle",fade=1,raf=0,mx=-1,my=-1;
 // Via Lattea: fascia diagonale di luce diffusa, nucleo caldo, stelline fitte e polvere scura; disegnata una volta per dimensione
-var MWON=/[?&]vialattea=1/.test(location.search)||window.VIALATTEA===true,MW=null;
+var MWON=/[?&]vialattea=1/.test(location.search)||window.VIALATTEA===true,MW=null,SCOLS=["255,214,170","255,236,210","246,246,255","214,228,255","186,208,255"];
 function rnd(seed){return function(){seed=(seed*16807)%2147483647;return (seed-1)/2147483646}}
+function mwArea(){return Math.max(1,Math.min(7,(W*H)/(360*420)))}
+var SCOL=["255,214,170","255,236,210","246,246,255","214,228,255","186,208,255"];
 function mwBuild(){var c=document.createElement("canvas"),w=Math.max(1,Math.round(W*DPR)),h=Math.max(1,Math.round(H*DPR));c.width=w;c.height=h;
-  var g=c.getContext("2d"),R1=rnd(7),L=Math.hypot(w,h),ang=-0.42,cs=Math.cos(ang),sn=Math.sin(ang),cx0=w*.5,cy0=h*.52;
+  var g=c.getContext("2d"),R1=rnd(7),FA=mwArea(),L=Math.hypot(w,h),ang=-0.42,cs=Math.cos(ang),sn=Math.sin(ang),cx0=w*.5,cy0=h*.52;
   function pt(u,v){return[cx0+u*cs-v*sn,cy0+u*sn+v*cs]}
   g.globalCompositeOperation="lighter";
   // bagliore diffuso lungo la fascia (più intenso verso il nucleo, spostato a destra)
@@ -24,14 +26,21 @@ function mwBuild(){var c=document.createElement("canvas"),w=Math.max(1,Math.roun
     gr.addColorStop(0,warm?"rgba(255,232,200,"+(.065+.07*core)+")":"rgba(170,195,255,"+(.045+.04*core)+")");gr.addColorStop(1,"rgba(0,0,0,0)");
     g.fillStyle=gr;g.beginPath();g.arc(q[0],q[1],rad,0,6.283);g.fill()}
   // stelline fitte, concentrate al centro della fascia
-  for(i=0;i<2600;i++){var u2=(R1()-.5)*L*1.1,v2=((R1()+R1()+R1())/3-.5)*h*.42,core2=Math.exp(-Math.pow((u2-L*.12)/(L*.3),2)),q2=pt(u2,v2);
-    if(R1()>.55+.4*core2)continue;g.fillStyle="rgba(235,240,255,"+(.25+.5*R1())+")";var z=(.35+R1()*.75)*DPR;g.fillRect(q2[0],q2[1],z,z)}
+  for(i=0;i<Math.round(2600*FA);i++){var u2=(R1()-.5)*L*1.1,v2=((R1()+R1()+R1())/3-.5)*h*.42,core2=Math.exp(-Math.pow((u2-L*.12)/(L*.3),2)),q2=pt(u2,v2);
+    if(R1()>.55+.4*core2)continue;g.fillStyle="rgba("+SCOL[Math.floor(R1()*SCOL.length)]+","+(.3+.55*R1())+")";var z=(.4+R1()*.8)*DPR;g.fillRect(q2[0],q2[1],z,z)}
+  // velo di nebulosa, molto tenue (magenta e azzurro), come nelle foto dei telescopi
+  for(i=0;i<Math.round(10*Math.sqrt(FA));i++){var un=(R1()-.5)*L*.9,vn=(R1()-.5)*h*.5,qn=pt(un,vn),rn=h*(.12+.18*R1()),gn=g.createRadialGradient(qn[0],qn[1],0,qn[0],qn[1],rn);
+    gn.addColorStop(0,R1()<.5?"rgba(190,90,170,.045)":"rgba(80,150,210,.045)");gn.addColorStop(1,"rgba(0,0,0,0)");g.fillStyle=gn;g.beginPath();g.arc(qn[0],qn[1],rn,0,6.283);g.fill()}
+  // stelle brillanti con alone e quattro punte di diffrazione
+  for(i=0;i<Math.round(4*FA);i++){var xb=R1()*w,yb=R1()*h,cb=SCOL[Math.floor(R1()*SCOL.length)],rb=(1.1+R1()*1.4)*DPR,lb=rb*(3+R1()*4);
+    var gb=g.createRadialGradient(xb,yb,0,xb,yb,rb*4);gb.addColorStop(0,"rgba("+cb+",.9)");gb.addColorStop(.25,"rgba("+cb+",.35)");gb.addColorStop(1,"rgba("+cb+",0)");g.fillStyle=gb;g.beginPath();g.arc(xb,yb,rb*4,0,6.283);g.fill();
+    g.strokeStyle="rgba("+cb+",.22)";g.lineWidth=Math.max(1,DPR*.6);g.beginPath();g.moveTo(xb-lb,yb);g.lineTo(xb+lb,yb);g.moveTo(xb,yb-lb);g.lineTo(xb,yb+lb);g.stroke()}
   // polvere scura: una banda sottile e irregolare lungo l'asse
   g.globalCompositeOperation="source-over";
   for(i=0;i<70;i++){var u3=(R1()-.5)*L*.9,v3=Math.sin(u3/L*9)*h*.018+(R1()-.5)*h*.02,q3=pt(u3,v3),r3=h*(.02+.04*R1());
     var gd=g.createRadialGradient(q3[0],q3[1],0,q3[0],q3[1],r3);gd.addColorStop(0,"rgba(4,6,12,.35)");gd.addColorStop(1,"rgba(4,6,12,0)");g.fillStyle=gd;g.beginPath();g.arc(q3[0],q3[1],r3,0,6.283);g.fill()}
   return c}
-var stars=[];for(var i=0;i<260;i++)stars.push({x:Math.random(),y:Math.random(),s:Math.random()*Math.random()*1.6+.25,p:Math.random()*6.3,v:.4+Math.random()*1.4});
+var stars=[];for(var i=0;i<(MWON?1800:260);i++)stars.push({x:Math.random(),y:Math.random(),s:Math.random()*Math.random()*1.6+.25,p:Math.random()*6.3,v:.4+Math.random()*1.4,c:MWON?"rgb("+SCOLS[Math.floor(Math.random()*5)]+")":"#dfe8ff"});
 // dove guarda il globo all'apertura: il fuso orario del browser (nessuna posizione chiesta né inviata)
 function homeView(){var z="",lon;try{z=Intl.DateTimeFormat().resolvedOptions().timeZone||""}catch(e){}
   lon=-new Date().getTimezoneOffset()/4;if(lon>180)lon-=360;
@@ -66,7 +75,7 @@ function draw(t){
   g.addColorStop(0,dark?"#0e1626":"#16233b");g.addColorStop(1,dark?"#05070c":"#0a1222");cx.fillStyle=g;cx.fillRect(0,0,W,H);
   var sp=Math.max(0,1-(k-1)/3);
   if(MWON){if(!MW)MW=mwBuild();cx.globalAlpha=sp*(dark?.95:.85);cx.drawImage(MW,0,0,W,H);cx.globalAlpha=1}
-  stars.forEach(function(s){var a=still()?.7:.45+.55*Math.sin(t/1000*s.v+s.p)*.5+.27;cx.globalAlpha=Math.max(.08,a)*sp;cx.fillStyle="#dfe8ff";
+  var NS=MWON?Math.min(stars.length,Math.round(260*mwArea())):stars.length;stars.slice(0,NS).forEach(function(s){var a=still()?.7:.45+.55*Math.sin(t/1000*s.v+s.p)*.5+.27;cx.globalAlpha=Math.max(.08,a)*sp;cx.fillStyle=s.c;
     cx.beginPath();cx.arc(s.x*W,s.y*H,s.s,0,6.283);cx.fill()});
   cx.globalAlpha=1;
   var r=r0*k,yy=H/2+float(t);proj.scale(r).translate([W/2,yy]).rotate(rot);
