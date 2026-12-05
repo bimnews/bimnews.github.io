@@ -1,4 +1,4 @@
-v1435	11 A obrigatoriedade no mundo
+v1435	12 A obrigatoriedade no mundo
 v1448	Onde o BIM já é obrigatório, onde está chegando e onde ainda não é, com o porquê quando as fontes o dizem. Cada linha remete às notícias do BIM News que o comprovam.
 v1449	<span class="ob-k">●</span> Obrigatório <small>18</small>
 v1450	Obras públicas do Estado: modelos orientados a objetos e entrega em IFC (regulamento TIC).
@@ -49,7 +49,7 @@ v1494	<b>Por que ainda não?</b> As fontes não explicam.
 v1495	Requisitos BIM das agências imobiliárias do Estado (Senaatti desde 2007, RKAS desde 2018).
 v1496	<b>Por que ainda não?</b> São regras do contratante público, não uma lei nacional.
 v1497	Atualizado em 16/11/2026. «Obrigatório» significa que uma lei, um decreto ou uma regra do governo o impõe pelo menos em parte das obras públicas; os detalhes estão nas notícias. Uma proposta ou estratégia sem data vinculante fica em «em andamento» ou «ainda não».
-v1506	11 · O caminho até a obrigatoriedade
+v1506	12 · O caminho até a obrigatoriedade
 v1507	Dinamarca, Singapura, Coreia do Sul
 v1508	Brasil, Lituânia, Suíça
 v1509	Rússia

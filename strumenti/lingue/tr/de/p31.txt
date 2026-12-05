@@ -1,0 +1,66 @@
+v1765	11 Der digitale Zwilling
+v1766	Oft heißt es, der digitale Zwilling sei „die digitale Kopie des Bauwerks“. So gesagt ist die Definition leer: Eine 3D-Kopie, so genau sie auch ist, bleibt ein Porträt. Ein Zwilling nützt, wenn ein am echten Bauwerk gemessener Wert eine Schwelle überschreitet und eine Entscheidung auslöst: sperren, Lasten begrenzen, prüfen, eingreifen. Hier sehen wir, wo das schon geschieht, wo es nicht gereicht hat und warum die eigentliche Herausforderung darin liegt, alle Brücken zu erreichen, nicht nur die bekanntesten.
+v1767	Was die Norm sagt
+v1768	Die ISO/IEC 30173:2023 (November 2023, Gremium ISO/IEC JTC 1/SC 41) legt die Begriffe des digitalen Zwillings fest: Kontext, Lebenszyklus, Arten, Beteiligte. Unumstritten ist die Definition nicht einmal dort: Im britischen nationalen Vorwort schreibt das BSI-Gremium, dass mehrere Begriffe nicht den Grundsätzen der ISO 704 zur Terminologiearbeit entsprechen.
+v1769	<a href="https://www.iso.org/standard/81442.html" target="_blank" rel="noopener">ISO/IEC 30173:2023, Seite ↗</a> · <a href="https://webstore.ansi.org/preview-pages/BSI/preview_30427894.pdf" target="_blank" rel="noopener">BSI-Vorwort, Vorschau (Englisch) ↗</a>
+v1770	Die Definition, die zählt
+v1771	Messwert, Schwelle, Entscheidung. Fehlt die Schwelle oder fehlt jemand, der entscheidet und weiß, was zu tun ist, hat man eine gute Bestandsaufnahme, keinen Zwilling. Und die Schwelle legt die Tragwerksplanung fest, nicht die IT: Man muss wissen, was man misst, wo, und was diese Zahl für das Bauwerk bedeutet.
+v1772	Fünf Stufen, vom Porträt zum Zwilling
+v1773	<b>Modell</b><span>BIM, 3D oder Punktwolke: zeigt, wie das Bauwerk gebaut ist.</span>
+v1774	<b>Modell und Prüfungen</b><span>Zeigt, wie das Bauwerk bei der letzten Prüfung war.</span>
+v1775	<b>Modell und Sensoren</b><span>Dauermessungen: zeigt, wie es sich jetzt verhält.</span>
+v1776	<b>Zwilling</b><span>Vergleicht das gemessene Verhalten mit dem rechnerisch erwarteten, warnt bei Überschreiten der Schwelle und hilft zu entscheiden.</span>
+v1777	<b>Prädiktiver Zwilling</b><span>Schätzt, wie sich der Verfall entwickelt, um früher zu entscheiden.</span>
+v1778	Eine Skala zur Orientierung, nicht aus einer Norm.
+v1779	Die Kette, Glied für Glied
+v1780	Sensoren am Bauwerk
+v1781	Erfassung vor Ort
+v1782	Messdatenbank
+v1783	Sensor mit dem Modellelement verknüpft
+v1784	Schwellen und Vergleich mit der Berechnung
+v1785	Wer den Alarm erhält und was er tut
+v1786	Wenn der Messwert entschied, und wenn er nicht reichte
+v1787	Hammersmith Bridge, London
+v1788	Hängebrücke von 1887. 2019 werden Mikrorisse in den gusseisernen Sockeln entdeckt, die die Ketten tragen, und im April wird die Brücke für Autos gesperrt. Am 13. August 2020 melden die Sensoren während einer Hitzewelle, dass die Risse schnell wachsen: Die Brücke wird noch am selben Tag für alle gesperrt, auch für Fußgänger und Schiffe. Am 17. Juli 2021 öffnet sie wieder für Fußgänger und Radfahrer, unter einer Bedingung: ein System, das die Temperatur der Ketten regelt, und Schallemissionssensoren, die warnen, wenn sich die Risse wieder bewegen. Seit 2020 hat der Bezirk 48 Millionen Pfund ausgegeben, um sie sicher zu halten.
+v1789	<a href="https://lbhf.gov.uk/news/2020/08/133-year-old-hammersmith-bridge-closed-due-urgent-safety-concerns" target="_blank" rel="noopener">Sperrung, 13.8.2020 (Englisch) ↗</a> · <a href="https://www.lbhf.gov.uk/transport-and-roads/hammersmith-bridge-all-you-need-know-and-latest-updates" target="_blank" rel="noopener">Wiedereröffnung und Kosten (Englisch) ↗</a>
+v1790	Carolabrücke, Dresden
+v1791	Am 11. September 2024 um 2:58 Uhr stürzen rund 100 m Brücke in die Elbe, wenige Minuten nachdem eine Straßenbahn darübergefahren war; niemand wird verletzt. Die Brücke wurde regelmäßig geprüft und dauerhaft messtechnisch überwacht, doch das Gutachten der TU Dresden (Prof. Steffen Marx) findet die Ursache im Inneren der Spannglieder: wasserstoffinduzierte Spannungsrisskorrosion, die außen kaum Spuren hinterlässt. Im Juli 2026 stellte die Staatsanwaltschaft das Verfahren ein, ohne strafrechtlich relevante Pflichtverletzungen zu finden. Dieselbe Brücke zeigt auch die Kehrseite: Am 18. Februar 2025 melden die Schallemissionssensoren an den verbliebenen Brückenzügen neue Drahtbrüche, und die Stadt stoppt Abriss und Schifffahrt. Entscheidend ist die Art des Sensors, nicht bloß, dass es einen gibt.
+v1792	<a href="https://www.ingenieur.de/nicht-kaputt-genug-um-aufzufallen-was-der-einsturz-der-carolabruecke-fuer-die-brueckenpruefungbedeutet-32a4c2ff-9c38-4ead-8bb1-c257d5232b4e/" target="_blank" rel="noopener">ingenieur.de, September 2026 ↗</a> · <a href="https://www.t-online.de/nachrichten/panorama/gesellschaft/id_100604922/carolabruecke-sensoren-alarm-in-dresden-abriss-gestoppt.html" target="_blank" rel="noopener">t-online, Februar 2025 ↗</a>
+v1793	Morandi-Brücke, Genua
+v1794	Der Einsturz vom 14. August 2018 forderte 43 Todesopfer. Laut Presse hatte das Büro Cesi Autostrade schon 2015 eine kontinuierliche dynamische Überwachung empfohlen. 2017 hatte das Politecnico di Milano im Auftrag der Gesellschaft Reaktionen der Schrägseile festgestellt, die von den Erwartungen abwichen, und ein Echtzeit-Sensorsystem entworfen, das Autostrade zusammen mit den für Herbst 2018 geplanten Verstärkungsarbeiten an den Pfeilern 9 und 10 einbauen wollte. Andere, etwa Antonio Brencich von der Universität Genua, meinten, der Bericht habe auf eine zu klärende Anomalie hingewiesen, nicht auf eine Gefahr. Ob die Sensoren den Einsturz verhindert hätten, kann niemand sagen; Tatsache ist, dass die Dauerüberwachung vorgeschlagen und ihr Einbau verschoben worden war.
+v1795	<a href="https://www.ladige.it/attualita/genova-nessuna-manomissione-nei-video-di-autostrade-kelh7q68" target="_blank" rel="noopener">L'Adige, 2.9.2018 (Italienisch) ↗</a> · <a href="https://ilfoglio.it/societa/2018/08/20/news/brencich-il-critico-del-ponte-morandi-dice-che-nessuno-aveva-mai-previsto-il-crollo--233541" target="_blank" rel="noopener">Il Foglio, 20.8.2018 (Italienisch) ↗</a>
+v1796	Wer daran arbeitet
+v1797	A22, Talbrücke Gossensaß (Colle Isarco)
+v1798	An der Talbrücke Gossensaß (Colle Isarco) und an der Po-Brücke hat die Brennerautobahn Dehnungsmessstreifen, Beschleunigungsaufnehmer, Rissmonitore, Neigungsmesser, dynamische Achslastwaagen, Kraftmessdosen, Totalstationen, elastomagnetische Sensoren, Satellitenmessungen und Schallemissionssensoren installiert. Für Gossensaß hat die Gesellschaft bereits einen digitalen Zwilling, der mit den neuen Daten weiterentwickelt wird: Das Rechenmodell wird an den Messungen kalibriert und dient dazu, das künftige Verhalten abzuschätzen. Bei der Belastungsprobe war die gemessene Verformung kleiner als die rechnerisch erwartete: Genau dieser Vergleich gibt dem Zwilling seinen Sinn.
+v1799	<a href="https://www.autobrennero.it/it/la-societa/lasse-autostradale/sensoristica/" target="_blank" rel="noopener">Autobrennero, Sensorik (Italienisch) ↗</a> · <a href="https://www.reluis.it/wp-content/uploads/2025/12/Autostrada-del-Brennero-Costa.pdf" target="_blank" rel="noopener">A22-Vortrag auf der ReLUIS-Tagung, November 2025 (Italienisch) ↗</a>
+v1800	Rijkswaterstaat, Niederlande
+v1801	Die niederländische Behörde verwaltet 178 Stahlbrücken, die meisten am Ende ihrer geplanten Nutzungsdauer. Mit TNO und Geodan hat sie an der Moerdijk-Brücke einen Prototyp gebaut: das BIM-Modell, FE-Ergebnisse für einen überfahrenden Lkw und Inspektionsfotos in derselben 3D-Umgebung. Erklärtes Ziel ist, von den Daten zu Prognosen über Tragsicherheit und Ende der Nutzungsdauer zu kommen und die Plattform für die anderen Brücken wiederzuverwenden.
+v1802	<a href="https://publications.tno.nl/publication/34643987/QflYRRIF/raat-2023-predictive.pdf" target="_blank" rel="noopener">„Predictive twin for steel bridge“, 2023 (Englisch) ↗</a>
+v1803	Autostrade dello Stato
+v1804	Vorgestellt am 16. Juli 2026: ein digitaler Zwilling des Vernetto-Viadukts (A32 Turin–Fréjus), entstanden aus 3D-Aufmaßen und mit Inspektionen und Monitoring fortzuschreiben, sowie ein Sensornetz an der Talloria-Brücke (Asti–Cuneo), dessen Daten mit künstlicher Intelligenz ausgewertet werden, um Abweichungen vom erwarteten Verhalten zu melden.
+v1805	<a href="https://www.milanofinanza.it/news/ponti-e-viadotti-autostrade-dello-stato-punta-su-ia-sensori-e-digital-twin-per-la-manutenzione-202607161730261614" target="_blank" rel="noopener">Milano Finanza, 16.7.2026 (Italienisch) ↗</a>
+v1806	Die eigentliche Herausforderung: jede Brücke erreichen
+v1807	Die bekanntesten Fälle sind Großbauwerke. Doch die meisten Brücken liegen an Kreis- und Gemeindestraßen, betreut von kleinen Verwaltungen, oft ohne Ingenieure. Drei Länder, drei Wege damit umzugehen.
+v1808	Nach dem Deckeneinsturz im Sasago-Tunnel (Dezember 2012, 9 Tote) änderte Japan sein Straßengesetz. Seit dem 1. Juli 2014 muss jeder Straßenbaulastträger, Gemeinden eingeschlossen, alle 5 Jahre eine handnahe Sichtprüfung durchführen und das Bauwerk in 4 Kategorien einstufen. Es gibt rund 700.000 Straßenbrücken, davon 500.000 an Gemeindestraßen, und das Ministerium räumte ein, dass 50 % der Kleinstädte und 70 % der Dörfer keine Fachleute für den Brückenunterhalt hatten. Die Antwort: ein einheitlicher nationaler Standard und Leitfäden zur Unterstützung der Gemeinden.
+v1809	<a href="https://www.nilim.go.jp/english/annual/annual2015/pdf_file/43.pdf" target="_blank" rel="noopener">NILIM, Verordnungen von 2014 (Englisch) ↗</a> · <a href="https://www.mlit.go.jp/road/road_e/pdf/recommendation.pdf" target="_blank" rel="noopener">MLIT, Empfehlungen (Englisch) ↗</a>
+v1810	Die Leitlinien zur Risikoeinstufung und -steuerung, Sicherheitsbewertung und Überwachung bestehender Brücken (Ministerialdekret 578 vom 17.12.2020, dann Dekret 204 vom 1.7.2022) gelten für alle Betreiber: ANAS, Autobahnkonzessionäre, Provinzen und Gemeinden. Die Ausführungsanweisungen der ANSFISA wurden mit Dekret 413 des Präsidenten des Obersten Rats für öffentliche Arbeiten vom 5.11.2025 aktualisiert und mit Dekret 143 vom 15.5.2026 ergänzt. Das Dekret 204 selbst räumt die Grenze ein: Die Umsetzung braucht Zeit, wegen „des derzeitigen Mangels an flächendeckend verfügbaren technischen Kompetenzen und Messmitteln“.
+v1811	<a href="https://www.reluis.it/images/normativa/DM_204_del_1_luglio_2022.pdf" target="_blank" rel="noopener">Dekret 204/2022 (Italienisch) ↗</a> · <a href="https://mit.gov.it/node/21418" target="_blank" rel="noopener">CSLP-Dekret 413/2025 (Italienisch) ↗</a> · <a href="https://mit.gov.it/normativa/decreto-del-presidente-del-consiglio-superiore-dei-lavori-pubblici-n-143-del-15052026" target="_blank" rel="noopener">CSLP-Dekret 143/2026 (Italienisch) ↗</a>
+v1812	Brückenprüfungen folgen der DIN 1076, die regelmäßige Prüfungen vorschreibt, aber nichts zur Dauerüberwachung enthält; die Deutsche Gesellschaft für Bauwerksmonitoring fordert, sie aufzunehmen. Laut Fraunhofer IIS kosten für Infrastruktur entwickelte Sensoren 10- bis 100-mal mehr als solche aus der Fahrzeugtechnik, die das Institut an der 45 m langen Versuchsbrücke der TU Dresden in Bautzen erprobt.
+v1813	<a href="https://www.eas.iis.fraunhofer.de/en/media_press/press_releases/pr_20260105_EN.html" target="_blank" rel="noopener">Fraunhofer IIS (Englisch) ↗</a>
+v1814	Wo das BIM ins Spiel kommt
+v1815	Ein Sensor nützt nur, wenn man weiß, was er misst: diesen Träger, dieses Lager, diesen Pfeiler. Mit der ISO 16739-1:2024 (IFC 4.3, März 2024) deckt das offene Schema auch Brücken, Straßen, Bahnen, Wasserwege und Häfen ab: <code translate="no">IfcBridge</code> und <code translate="no">IfcBridgePart</code> für das Bauwerk, <code translate="no">IfcSensor</code> für den Sensor und die <code translate="no">GlobalId</code> jedes Elements als Schlüssel, der die Messwerte aus der Datenbank mit dem Objekt im Modell verbindet. Ein vielsagendes Detail: Unter den Typen von <code translate="no">IfcSensor</code> gibt es Temperatur-, Bewegungs- und sogar Erdbebensensoren, aber keinen Dehnungsmessstreifen; er wird als <code translate="no">USERDEFINED</code> angegeben.
+v1816	<a href="https://www.iso.org/standard/84123.html" target="_blank" rel="noopener">ISO 16739-1:2024, Seite ↗</a> · <a href="manuali/libreria-ifc.html?q=IfcSensor">IfcSensor in der IFC-Bibliothek (Italienisch) →</a>
+v1817	Die Frage für jede Brücke: Hat sie einen Zwilling oder nur ein Porträt? Und wenn der Alarm kommt, wer erhält ihn und was tut er?
+v1818	Quellen geprüft im Dezember 2026.
+v1819	11 · Der digitale Zwilling: Zwilling oder Porträt?
+v1820	Der Messwert löste die Entscheidung aus
+v1821	Überwacht und doch eingestürzt
+v1822	Überwachung vorgeschlagen und verschoben
+v1823	In Südtirol
+v1824	Prototyp
+v1825	Erprobung 2026
+v1826	Erst das System, dann die Technik
+v1827	Regeln gibt es, Fachleute fehlen
+v1828	Die Bremse sind die Kosten
+v1829	Der digitale Zwilling
+v1830	Zwilling oder Porträt: wenn ein Messwert eine Entscheidung auslöst, mit Brückenbeispielen

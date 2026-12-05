@@ -1,0 +1,66 @@
+v1765	11 디지털 트윈
+v1766	디지털 트윈은 흔히 “구조물의 디지털 사본”이라고 말합니다. 그렇게만 말하면 정의는 비어 있습니다. 3D 사본은 아무리 정밀해도 초상화일 뿐입니다. 쌍둥이가 쓸모 있는 것은 실제 구조물에서 측정한 값이 임계값을 넘어 통행 차단, 하중 제한, 점검, 보수 같은 결정을 이끌 때입니다. 여기서는 이것이 이미 일어나는 곳, 충분하지 않았던 곳, 그리고 진짜 과제가 유명한 교량만이 아니라 모든 교량에 닿는 것인 이유를 봅니다.
+v1767	표준이 말하는 것
+v1768	ISO/IEC 30173:2023(2023년 11월, ISO/IEC JTC 1/SC 41 위원회)은 디지털 트윈의 용어, 즉 맥락, 생애주기, 유형, 이해관계자를 정합니다. 그곳에서도 정의는 합의되지 않았습니다. 영국 국가 서문에서 BSI 위원회는 여러 용어가 용어 작업에 관한 ISO 704의 원칙에 맞지 않는다고 씁니다.
+v1769	<a href="https://www.iso.org/standard/81442.html" target="_blank" rel="noopener">ISO/IEC 30173:2023, 페이지 ↗</a> · <a href="https://webstore.ansi.org/preview-pages/BSI/preview_30427894.pdf" target="_blank" rel="noopener">BSI 서문 미리보기(영어) ↗</a>
+v1770	쓸모 있는 정의
+v1771	데이터, 임계값, 결정. 임계값이 없거나 결정하는 사람과 그 대응이 없으면 좋은 측량일 뿐 쌍둥이가 아닙니다. 임계값은 IT가 아니라 구조공학이 정합니다. 무엇을 어디서 측정하고 그 숫자가 구조물에 무엇을 뜻하는지 알아야 합니다.
+v1772	초상화에서 쌍둥이까지 다섯 단계
+v1773	<b>모델</b><span>BIM, 3D 또는 점군: 구조물이 어떻게 지어졌는지 보여 줍니다.</span>
+v1774	<b>모델과 점검</b><span>마지막 점검 때의 상태를 보여 줍니다.</span>
+v1775	<b>모델과 센서</b><span>연속 계측: 지금 어떻게 거동하는지 보여 줍니다.</span>
+v1776	<b>쌍둥이</b><span>측정한 거동을 계산 예상과 비교하고, 임계값을 넘으면 알리며, 결정을 돕습니다.</span>
+v1777	<b>예측 쌍둥이</b><span>열화가 어떻게 진행될지 추정해 더 일찍 결정합니다.</span>
+v1778	방향을 잡기 위한 단계이며, 표준에서 가져온 것이 아닙니다.
+v1779	사슬, 고리 하나하나
+v1780	구조물의 센서
+v1781	현장 수집
+v1782	측정 데이터베이스
+v1783	센서를 모델 요소에 연결
+v1784	임계값과 계산 비교
+v1785	누가 경보를 받고 무엇을 하는가
+v1786	데이터가 결정했을 때, 그리고 충분하지 않았을 때
+v1787	해머스미스 다리, 런던
+v1788	1887년에 지어진 현수교입니다. 2019년 사슬을 받치는 주철 받침대에서 미세 균열이 발견되어 4월에 차량 통행이 금지됩니다. 2020년 8월 13일 폭염 중 센서가 균열이 빠르게 커지고 있음을 알리자, 다리는 그날 보행자와 선박을 포함해 모두에게 폐쇄됩니다. 2021년 7월 17일 보행자와 자전거에 다시 열리지만 조건이 있습니다. 사슬 온도를 제어하는 시스템과 균열이 다시 움직이면 알리는 음향방출 센서입니다. 2020년 이후 구청은 안전 유지에 4,800만 파운드를 썼습니다.
+v1789	<a href="https://lbhf.gov.uk/news/2020/08/133-year-old-hammersmith-bridge-closed-due-urgent-safety-concerns" target="_blank" rel="noopener">폐쇄, 2020.8.13(영어) ↗</a> · <a href="https://www.lbhf.gov.uk/transport-and-roads/hammersmith-bridge-all-you-need-know-and-latest-updates" target="_blank" rel="noopener">재개통과 비용(영어) ↗</a>
+v1790	카롤라 다리, 드레스덴
+v1791	2024년 9월 11일 새벽 2시 58분, 트램이 지나간 지 몇 분 뒤 약 100m의 다리가 엘베강으로 무너집니다. 다친 사람은 없습니다. 다리는 정기적으로 점검되고 계측으로 상시 감시되었지만, 드레스덴 공대(슈테펜 마르크스 교수)의 감정은 원인을 프리스트레스 강선 내부에서 찾습니다. 겉으로는 흔적을 거의 남기지 않는 수소 유발 응력부식균열입니다. 2026년 7월 검찰은 형사상 위반을 찾지 못하고 수사를 종결했습니다. 같은 다리는 반대 면도 보여 줍니다. 2025년 2월 18일 남은 구간에 설치된 음향방출 센서가 새로운 강선 파단을 감지하자 시는 철거와 운항을 중단합니다. 중요한 것은 센서가 있느냐가 아니라 어떤 센서냐입니다.
+v1792	<a href="https://www.ingenieur.de/nicht-kaputt-genug-um-aufzufallen-was-der-einsturz-der-carolabruecke-fuer-die-brueckenpruefungbedeutet-32a4c2ff-9c38-4ead-8bb1-c257d5232b4e/" target="_blank" rel="noopener">ingenieur.de, 2026년 9월(독일어) ↗</a> · <a href="https://www.t-online.de/nachrichten/panorama/gesellschaft/id_100604922/carolabruecke-sensoren-alarm-in-dresden-abriss-gestoppt.html" target="_blank" rel="noopener">t-online, 2025년 2월(독일어) ↗</a>
+v1793	모란디 다리, 제노바
+v1794	2018년 8월 14일 붕괴로 43명이 숨졌습니다. 언론에 따르면 이미 2015년에 Cesi사가 Autostrade에 연속 동적 모니터링을 권고했습니다. 2017년 회사의 의뢰를 받은 밀라노 공대는 사장 케이블의 응답이 예상과 다르다는 점을 발견하고 실시간 센서 시스템을 설계했으며, Autostrade는 이를 2018년 가을로 예정된 9·10번 교각 보강 공사와 함께 설치하기로 했습니다. 제노바 대학의 안토니오 브렌치치처럼 그 보고서가 위험이 아니라 더 조사할 이상을 지적한 것이라고 주장한 사람도 있습니다. 센서가 붕괴를 막았을지는 아무도 말할 수 없습니다. 분명한 사실은 연속 모니터링이 제안되었고 그 설치가 미뤄졌다는 것입니다.
+v1795	<a href="https://www.ladige.it/attualita/genova-nessuna-manomissione-nei-video-di-autostrade-kelh7q68" target="_blank" rel="noopener">L'Adige, 2018.9.2(이탈리아어) ↗</a> · <a href="https://ilfoglio.it/societa/2018/08/20/news/brencich-il-critico-del-ponte-morandi-dice-che-nessuno-aveva-mai-previsto-il-crollo--233541" target="_blank" rel="noopener">Il Foglio, 2018.8.20(이탈리아어) ↗</a>
+v1796	누가 하고 있나
+v1797	A22, 콜레 이사르코 고가교
+v1798	콜레 이사르코 고가교와 포강 교량에 브레너 고속도로 회사는 변형률계, 가속도계, 균열계, 경사계, 주행 중 축중계, 하중계, 토털 스테이션, 자기탄성 센서, 위성 계측, 음향방출 센서를 설치했습니다. 콜레 이사르코에는 이미 디지털 트윈이 있으며 새 데이터로 발전시킬 예정입니다. 구조 해석 모델을 계측값으로 보정해 향후 거동을 추정하는 데 씁니다. 재하 시험에서 측정된 처짐은 계산 예상보다 작았습니다. 바로 이런 비교가 쌍둥이에 의미를 줍니다.
+v1799	<a href="https://www.autobrennero.it/it/la-societa/lasse-autostradale/sensoristica/" target="_blank" rel="noopener">Autobrennero, 센서(이탈리아어) ↗</a> · <a href="https://www.reluis.it/wp-content/uploads/2025/12/Autostrada-del-Brennero-Costa.pdf" target="_blank" rel="noopener">ReLUIS 학회 A22 발표, 2025년 11월(이탈리아어) ↗</a>
+v1800	네덜란드 Rijkswaterstaat
+v1801	네덜란드의 이 기관은 178개의 강교를 관리하며, 대부분 설계 수명의 끝에 이르렀습니다. TNO, Geodan과 함께 무르데이크 다리에 시제품을 만들었습니다. BIM 모델, 트럭 통과 시 유한요소 해석 결과, 점검 사진을 같은 3D 환경에 모은 것입니다. 밝힌 목표는 데이터에서 구조 안전성과 사용 수명 종료에 대한 예측으로 나아가고, 플랫폼을 다른 교량에 재사용하는 것입니다.
+v1802	<a href="https://publications.tno.nl/publication/34643987/QflYRRIF/raat-2023-predictive.pdf" target="_blank" rel="noopener">「Predictive twin for steel bridge」, 2023(영어) ↗</a>
+v1803	Autostrade dello Stato
+v1804	2026년 7월 16일 발표: 3차원 측량으로 만들고 점검과 모니터링으로 갱신할 베르네토 고가교(A32 토리노–프레쥐스)의 디지털 트윈, 그리고 탈로리아 다리(아스티–쿠네오)의 센서 네트워크로, 그 데이터는 인공지능으로 분석해 예상과 다른 거동을 알립니다.
+v1805	<a href="https://www.milanofinanza.it/news/ponti-e-viadotti-autostrade-dello-stato-punta-su-ia-sensori-e-digital-twin-per-la-manutenzione-202607161730261614" target="_blank" rel="noopener">Milano Finanza, 2026.7.16(이탈리아어) ↗</a>
+v1806	진짜 과제: 모든 교량에 닿기
+v1807	잘 알려진 사례는 대형 구조물입니다. 하지만 교량 대부분은 지방도와 시군도에 있으며, 엔지니어가 없는 경우가 많은 작은 기관이 관리합니다. 세 나라, 세 가지 대응 방식입니다.
+v1808	사사고 터널 천장판 붕괴(2012년 12월, 9명 사망) 이후 일본은 도로법을 개정했습니다. 2014년 7월 1일부터 시정촌을 포함한 모든 도로관리자는 5년마다 근접 육안 점검을 하고 구조물을 4단계로 판정해야 합니다. 도로교는 약 70만 개이며 그중 50만 개가 시정촌 도로에 있고, 정부는 정(町)의 50%와 촌(村)의 70%에 교량 유지관리 기술자가 없다고 인정했습니다. 대응은 전국 단일 기준과 시정촌을 돕는 지침이었습니다.
+v1809	<a href="https://www.nilim.go.jp/english/annual/annual2015/pdf_file/43.pdf" target="_blank" rel="noopener">NILIM, 2014년 성령(영어) ↗</a> · <a href="https://www.mlit.go.jp/road/road_e/pdf/recommendation.pdf" target="_blank" rel="noopener">국토교통성, 제언(영어) ↗</a>
+v1810	「기존 교량의 위험 분류·관리, 안전성 평가 및 모니터링 지침」(2020년 12월 17일 부령 제578호, 이후 2022년 7월 1일 부령 제204호)은 ANAS, 고속도로 사업자, 도와 시군 등 모든 관리자에게 적용됩니다. ANSFISA의 운용 지침은 공공사업고등위원회 위원장의 2025년 11월 5일 제413호 명령으로 개정되고 2026년 5월 15일 제143호로 보완되었습니다. 부령 제204호 스스로도 한계를 인정합니다. 적용에는 시간이 필요하다, “현재 전국에 고루 퍼진 기술 역량과 계측 자원이 부족하기” 때문이라고.
+v1811	<a href="https://www.reluis.it/images/normativa/DM_204_del_1_luglio_2022.pdf" target="_blank" rel="noopener">부령 제204/2022호(이탈리아어) ↗</a> · <a href="https://mit.gov.it/node/21418" target="_blank" rel="noopener">CSLP 명령 제413/2025호(이탈리아어) ↗</a> · <a href="https://mit.gov.it/normativa/decreto-del-presidente-del-consiglio-superiore-dei-lavori-pubblici-n-143-del-15052026" target="_blank" rel="noopener">CSLP 명령 제143/2026호(이탈리아어) ↗</a>
+v1812	교량 점검은 DIN 1076을 따르는데, 이 규격은 정기 점검을 정하지만 상시 모니터링에 대해서는 아무것도 정하지 않습니다. 독일 구조물모니터링협회는 이를 포함하라고 요구합니다. Fraunhofer IIS에 따르면 인프라용으로 만든 센서는 자동차에서 파생된 센서보다 10~100배 비싸며, 연구소는 바우첸에 있는 드레스덴 공대의 길이 45m 시험 교량에서 후자를 시험하고 있습니다.
+v1813	<a href="https://www.eas.iis.fraunhofer.de/en/media_press/press_releases/pr_20260105_EN.html" target="_blank" rel="noopener">Fraunhofer IIS(영어) ↗</a>
+v1814	BIM의 자리
+v1815	센서는 무엇을 측정하는지 알 때만 쓸모가 있습니다. 그 보, 그 받침, 그 교각. ISO 16739-1:2024(IFC 4.3, 2024년 3월)로 개방형 스키마는 교량, 도로, 철도, 수로, 항만까지 다룹니다. 구조물에는 <code translate="no">IfcBridge</code>와 <code translate="no">IfcBridgePart</code>, 센서에는 <code translate="no">IfcSensor</code>, 그리고 각 요소의 <code translate="no">GlobalId</code>를 데이터베이스의 측정값과 모델의 객체를 잇는 키로 씁니다. 의미심장한 세부 사항: <code translate="no">IfcSensor</code>의 유형에는 온도, 움직임, 심지어 지진 센서까지 있지만 변형률계는 없어서 <code translate="no">USERDEFINED</code>로 선언합니다.
+v1816	<a href="https://www.iso.org/standard/84123.html" target="_blank" rel="noopener">ISO 16739-1:2024, 페이지 ↗</a> · <a href="manuali/libreria-ifc.html?q=IfcSensor">IFC 라이브러리의 IfcSensor(이탈리아어) →</a>
+v1817	모든 교량에 던져야 할 질문: 쌍둥이가 있는가, 아니면 초상화뿐인가? 그리고 경보가 오면 누가 받고 무엇을 하는가?
+v1818	출처는 2026년 12월에 확인했습니다.
+v1819	11 · 디지털 트윈: 쌍둥이인가, 초상화인가?
+v1820	데이터가 결정을 이끌었다
+v1821	감시했지만 무너졌다
+v1822	모니터링 제안 후 연기
+v1823	남티롤에서
+v1824	시제품
+v1825	2026년 시범
+v1826	먼저 제도, 그다음 기술
+v1827	규칙은 있고, 기술자가 없다
+v1828	걸림돌은 비용
+v1829	디지털 트윈
+v1830	쌍둥이인가 초상화인가: 측정값이 결정을 이끌 때, 교량 사례와 함께

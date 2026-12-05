@@ -1,0 +1,66 @@
+v1765	11 デジタルツイン
+v1766	デジタルツインは「構造物のデジタルコピー」だとよく言われます。そう言うだけでは定義は空っぽです。3Dのコピーはどれほど正確でも肖像にすぎません。ツインが役に立つのは、実際の構造物で測った値がしきい値を超え、通行止め、荷重制限、点検、補修といった判断を動かすときです。ここでは、それがすでに起きている所、足りなかった所、そして本当の課題が有名な橋だけでなくすべての橋に届くことである理由を見ていきます。
+v1767	規格の定義
+v1768	ISO/IEC 30173:2023（2023年11月、ISO/IEC JTC 1/SC 41）は、デジタルツインの用語、すなわち文脈、ライフサイクル、種類、関係者を定めています。そこでも定義は定まっていません。英国の国家序文でBSIの委員会は、いくつかの用語が用語作業の原則であるISO 704に沿っていないと書いています。
+v1769	<a href="https://www.iso.org/standard/81442.html" target="_blank" rel="noopener">ISO/IEC 30173:2023（ページ） ↗</a> · <a href="https://webstore.ansi.org/preview-pages/BSI/preview_30427894.pdf" target="_blank" rel="noopener">BSI序文のプレビュー（英語） ↗</a>
+v1770	役に立つ定義
+v1771	データ、しきい値、判断。しきい値がない、あるいは判断する人とその対応がなければ、それは良い測量であってツインではありません。しきい値を決めるのはITではなく構造工学です。何をどこで測り、その数値が構造物にとって何を意味するかを知る必要があります。
+v1772	肖像からツインまでの5段階
+v1773	<b>モデル</b><span>BIM、3D、点群：構造物がどう造られているかを示す。</span>
+v1774	<b>モデルと点検</b><span>前回の点検時の状態を示す。</span>
+v1775	<b>モデルとセンサー</b><span>連続計測：いまどう振る舞っているかを示す。</span>
+v1776	<b>ツイン</b><span>測定した挙動を計算上の予測と比べ、しきい値を超えると知らせ、判断を助ける。</span>
+v1777	<b>予測ツイン</b><span>劣化の進み方を推定し、早めに判断する。</span>
+v1778	目安としての段階で、規格によるものではありません。
+v1779	チェーンをひとつずつ
+v1780	構造物のセンサー
+v1781	現場での収集
+v1782	計測データベース
+v1783	センサーをモデル要素に紐づけ
+v1784	しきい値と計算との比較
+v1785	誰が警報を受け、何をするか
+v1786	データが判断を動かしたとき、足りなかったとき
+v1787	ハマースミス橋（ロンドン）
+v1788	1887年の吊橋。2019年に鎖を支える鋳鉄製の台座で微細なひび割れが見つかり、4月に自動車通行止めとなります。2020年8月13日、熱波のさなかにセンサーがひび割れの急速な拡大を示し、橋はその日のうちに歩行者や船も含め全面閉鎖されました。2021年7月17日、歩行者と自転車に再開されますが、条件付きです。鎖の温度を制御するシステムと、ひび割れが再び動けば知らせるアコースティック・エミッションセンサーです。2020年以降、区は安全維持に4,800万ポンドを費やしました。
+v1789	<a href="https://lbhf.gov.uk/news/2020/08/133-year-old-hammersmith-bridge-closed-due-urgent-safety-concerns" target="_blank" rel="noopener">閉鎖、2020年8月13日（英語） ↗</a> · <a href="https://www.lbhf.gov.uk/transport-and-roads/hammersmith-bridge-all-you-need-know-and-latest-updates" target="_blank" rel="noopener">再開と費用（英語） ↗</a>
+v1790	カローラ橋（ドレスデン）
+v1791	2024年9月11日午前2時58分、路面電車が通った数分後に約100mの橋がエルベ川に崩落しました。けが人はいません。橋は定期的に点検され、計測による常時監視も行われていましたが、ドレスデン工科大学（シュテフェン・マルクス教授）の鑑定は原因をPC鋼材の内部に見いだしました。外からはほとんど痕跡を残さない水素脆化による応力腐食割れです。2026年7月、検察は刑事上の義務違反はないとして捜査を終えました。同じ橋には逆の面もあります。2025年2月18日、残った橋桁に取り付けたアコースティック・エミッションセンサーが新たな素線破断を検知し、市は解体と航行を止めました。大切なのはセンサーがあることではなく、その種類です。
+v1792	<a href="https://www.ingenieur.de/nicht-kaputt-genug-um-aufzufallen-was-der-einsturz-der-carolabruecke-fuer-die-brueckenpruefungbedeutet-32a4c2ff-9c38-4ead-8bb1-c257d5232b4e/" target="_blank" rel="noopener">ingenieur.de、2026年9月（ドイツ語） ↗</a> · <a href="https://www.t-online.de/nachrichten/panorama/gesellschaft/id_100604922/carolabruecke-sensoren-alarm-in-dresden-abriss-gestoppt.html" target="_blank" rel="noopener">t-online、2025年2月（ドイツ語） ↗</a>
+v1793	モランディ橋（ジェノヴァ）
+v1794	2018年8月14日の崩落で43人が亡くなりました。報道によれば、2015年にはすでにCesi社がAutostradeに連続的な動的モニタリングを勧めていました。2017年、同社の依頼を受けたミラノ工科大学は斜張ケーブルの応答が想定と異なることに気づき、リアルタイムのセンサーシステムを設計しました。Autostradeはこれを、2018年秋に予定していた9番・10番橋脚の補強工事と同時に設置することにしました。ジェノヴァ大学のアントニオ・ブレンチッチのように、報告書が示したのは危険ではなく調べるべき異常だったと主張する人もいます。センサーが崩落を防げたかは誰にも言えません。事実は、常時モニタリングが提案され、その設置が先送りされたということです。
+v1795	<a href="https://www.ladige.it/attualita/genova-nessuna-manomissione-nei-video-di-autostrade-kelh7q68" target="_blank" rel="noopener">L'Adige、2018年9月2日（イタリア語） ↗</a> · <a href="https://ilfoglio.it/societa/2018/08/20/news/brencich-il-critico-del-ponte-morandi-dice-che-nessuno-aveva-mai-previsto-il-crollo--233541" target="_blank" rel="noopener">Il Foglio、2018年8月20日（イタリア語） ↗</a>
+v1796	取り組んでいる組織
+v1797	A22、コッレ・イザルコ高架橋
+v1798	コッレ・イザルコ高架橋とポー川の橋に、ブレンナー高速道路会社はひずみ計、加速度計、き裂計、傾斜計、走行中重量計測、ロードセル、トータルステーション、磁気弾性センサー、衛星計測、アコースティック・エミッションセンサーを設置しました。コッレ・イザルコにはすでにデジタルツインがあり、新しいデータで発展させる予定です。計算モデルを計測値で較正し、将来の挙動の推定に使います。載荷試験では、測定したたわみが計算上の予測より小さくなりました。この比較こそがツインに意味を与えます。
+v1799	<a href="https://www.autobrennero.it/it/la-societa/lasse-autostradale/sensoristica/" target="_blank" rel="noopener">Autobrennero、センサー（イタリア語） ↗</a> · <a href="https://www.reluis.it/wp-content/uploads/2025/12/Autostrada-del-Brennero-Costa.pdf" target="_blank" rel="noopener">ReLUIS会議でのA22の発表、2025年11月（イタリア語） ↗</a>
+v1800	オランダ公共事業・水管理総局（Rijkswaterstaat）
+v1801	オランダのこの機関は178の鋼橋を管理しており、その多くが設計供用期間の終わりに達しています。TNOおよびGeodanとともに、ムールダイク橋でプロトタイプを構築しました。BIMモデル、トラック通過時の有限要素解析の結果、点検写真を同じ3D環境にまとめたものです。掲げる目標は、データから構造安全性と供用終了の予測へ進み、プラットフォームを他の橋に再利用することです。
+v1802	<a href="https://publications.tno.nl/publication/34643987/QflYRRIF/raat-2023-predictive.pdf" target="_blank" rel="noopener">「Predictive twin for steel bridge」2023年（英語） ↗</a>
+v1803	Autostrade dello Stato
+v1804	2026年7月16日に発表：3次元測量から作られ、点検とモニタリングで更新していくヴェルネット高架橋（A32 トリノ〜フレジュス）のデジタルツインと、タッローリア橋（アスティ〜クーネオ）のセンサー網です。そのデータは人工知能で解析され、想定と異なる挙動を知らせます。
+v1805	<a href="https://www.milanofinanza.it/news/ponti-e-viadotti-autostrade-dello-stato-punta-su-ia-sensori-e-digital-twin-per-la-manutenzione-202607161730261614" target="_blank" rel="noopener">Milano Finanza、2026年7月16日（イタリア語） ↗</a>
+v1806	本当の課題：すべての橋に届くこと
+v1807	よく知られた事例は大規模構造物です。しかし橋の大半は地方道や市町村道にあり、技術者のいないことも多い小さな自治体が管理しています。3つの国、3つの取り組み方です。
+v1808	笹子トンネルの天井板崩落事故（2012年12月、9人死亡）の後、日本は道路法を改正しました。2014年7月1日から、市町村を含むすべての道路管理者に5年に1回の近接目視点検と4段階の健全性判定が義務づけられています。道路橋は約70万橋、そのうち50万橋が市町村道にあり、国は町の50%、村の70%に橋梁保全の技術者がいないと認めました。対応は、全国統一の基準と市町村を支援する要領です。
+v1809	<a href="https://www.nilim.go.jp/english/annual/annual2015/pdf_file/43.pdf" target="_blank" rel="noopener">国総研、2014年の省令（英語） ↗</a> · <a href="https://www.mlit.go.jp/road/road_e/pdf/recommendation.pdf" target="_blank" rel="noopener">国土交通省、提言（英語） ↗</a>
+v1810	「既存橋梁のリスク分類・管理、安全性評価およびモニタリングに関するガイドライン」（2020年12月17日省令第578号、のち2022年7月1日省令第204号）は、ANAS、高速道路コンセッション会社、県、市町村のすべての管理者に適用されます。ANSFISAの運用指示は、公共事業高等評議会議長の2025年11月5日令第413号で改訂され、2026年5月15日令第143号で補足されました。省令第204号自身も限界を認めています。適用には時間がかかる、なぜなら「現在、技術的能力と計測資源が各地に行き渡っていない」からだと。
+v1811	<a href="https://www.reluis.it/images/normativa/DM_204_del_1_luglio_2022.pdf" target="_blank" rel="noopener">省令第204/2022号（イタリア語） ↗</a> · <a href="https://mit.gov.it/node/21418" target="_blank" rel="noopener">CSLP令第413/2025号（イタリア語） ↗</a> · <a href="https://mit.gov.it/normativa/decreto-del-presidente-del-consiglio-superiore-dei-lavori-pubblici-n-143-del-15052026" target="_blank" rel="noopener">CSLP令第143/2026号（イタリア語） ↗</a>
+v1812	橋梁点検はDIN 1076に従いますが、この規格は定期点検を定めるだけで常時モニタリングについては何も定めていません。ドイツ構造物モニタリング協会はその追加を求めています。Fraunhofer IISによれば、インフラ専用に作られたセンサーは自動車由来のものより10〜100倍高価で、同研究所はバウツェンにあるドレスデン工科大学の長さ45mの試験橋で後者を試しています。
+v1813	<a href="https://www.eas.iis.fraunhofer.de/en/media_press/press_releases/pr_20260105_EN.html" target="_blank" rel="noopener">Fraunhofer IIS（英語） ↗</a>
+v1814	BIMの役割
+v1815	センサーが役に立つのは、それが何を測っているか分かるときです。あの桁、あの支承、あの橋脚。ISO 16739-1:2024（IFC 4.3、2024年3月）によって、オープンなスキーマは橋、道路、鉄道、水路、港湾もカバーします。構造物には <code translate="no">IfcBridge</code> と <code translate="no">IfcBridgePart</code>、センサーには <code translate="no">IfcSensor</code>、そして各要素の <code translate="no">GlobalId</code> を、データベースの計測値とモデルのオブジェクトを結ぶキーとして使えます。示唆的な細部があります。<code translate="no">IfcSensor</code> の種類には温度、動き、さらには地震のセンサーまであるのに、ひずみ計はなく、<code translate="no">USERDEFINED</code> として宣言します。
+v1816	<a href="https://www.iso.org/standard/84123.html" target="_blank" rel="noopener">ISO 16739-1:2024（ページ） ↗</a> · <a href="manuali/libreria-ifc.html?q=IfcSensor">IFCライブラリのIfcSensor（イタリア語） →</a>
+v1817	どの橋にも問うべきこと：ツインがあるのか、それとも肖像だけか。警報が来たら、誰が受け取り、何をするのか。
+v1818	出典は2026年12月に確認。
+v1819	11 · デジタルツイン：双子か、肖像か？
+v1820	データが判断を動かした
+v1821	監視されていたのに崩落
+v1822	モニタリングは提案され先送り
+v1823	南チロルで
+v1824	プロトタイプ
+v1825	2026年の試行
+v1826	まず仕組み、次に技術
+v1827	規則はある、技術者が足りない
+v1828	足かせはコスト
+v1829	デジタルツイン
+v1830	双子か肖像か：測定値が判断を動かすとき、橋の事例とともに
