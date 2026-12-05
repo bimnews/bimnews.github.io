@@ -1,0 +1,66 @@
+v1765	11 数字孪生
+v1766	人们常说数字孪生是“工程的数字副本”。这样说，定义是空洞的：三维副本再精确也只是一幅肖像。当在真实结构上测得的数据超过阈值并触发决策——封闭、限载、检查、干预——孪生才有用。这里我们看看哪里已经做到、哪里还不够，以及为什么真正的挑战是覆盖所有桥梁，而不只是最著名的那些。
+v1767	标准怎么说
+v1768	ISO/IEC 30173:2023（2023年11月，ISO/IEC JTC 1/SC 41 委员会）规定了数字孪生的术语：背景、生命周期、类型和相关方。即便在那里，定义也并无共识：在英国国家前言中，BSI 委员会写道，若干术语不符合 ISO 704 术语工作的原则。
+v1769	<a href="https://www.iso.org/standard/81442.html" target="_blank" rel="noopener">ISO/IEC 30173:2023，页面 ↗</a> · <a href="https://webstore.ansi.org/preview-pages/BSI/preview_30427894.pdf" target="_blank" rel="noopener">BSI 前言预览（英文） ↗</a>
+v1770	真正有用的定义
+v1771	数据、阈值、决策。没有阈值，或者没有决策者以及应对措施，就只是一次好的测绘，而不是孪生。阈值由结构工程来定，而不是由信息技术来定：必须知道测什么、在哪里测，以及这个数字对结构意味着什么。
+v1772	五个层级：从肖像到孪生
+v1773	<b>模型</b><span>BIM、三维或点云：说明结构是怎样的。</span>
+v1774	<b>模型与检查</b><span>说明上次检查时结构的状态。</span>
+v1775	<b>模型与传感器</b><span>连续测量：说明它现在的表现。</span>
+v1776	<b>孪生</b><span>将实测行为与计算预期比较，超过阈值时报警，并帮助决策。</span>
+v1777	<b>预测孪生</b><span>估计劣化将如何发展，以便更早决策。</span>
+v1778	一个用于定位的等级，并非出自标准。
+v1779	链条，一环接一环
+v1780	结构上的传感器
+v1781	现场采集
+v1782	测量数据库
+v1783	传感器关联到模型构件
+v1784	阈值及与计算的比较
+v1785	谁接收报警以及怎么做
+v1786	数据做出决定的时候，以及不够的时候
+v1787	哈默史密斯桥，伦敦
+v1788	1887 年建成的悬索桥。2019 年在承托链条的铸铁基座中发现微裂缝，4 月大桥禁止汽车通行。2020 年 8 月 13 日，热浪期间传感器显示裂缝迅速扩展：大桥当天对所有人关闭，包括行人和船只。2021 年 7 月 17 日对行人和骑车人重新开放，条件是：一套控制链条温度的系统，以及在裂缝再次活动时发出警报的声发射传感器。自 2020 年以来，区议会已花费 4800 万英镑保障其安全。
+v1789	<a href="https://lbhf.gov.uk/news/2020/08/133-year-old-hammersmith-bridge-closed-due-urgent-safety-concerns" target="_blank" rel="noopener">关闭，2020/8/13（英文） ↗</a> · <a href="https://www.lbhf.gov.uk/transport-and-roads/hammersmith-bridge-all-you-need-know-and-latest-updates" target="_blank" rel="noopener">重新开放与费用（英文） ↗</a>
+v1790	卡罗拉桥，德累斯顿
+v1791	2024 年 9 月 11 日凌晨 2:58，约 100 米桥体坠入易北河，几分钟前刚有一辆有轨电车驶过；无人受伤。该桥定期检查并连续监测，但德累斯顿工业大学（Steffen Marx 教授）的鉴定在预应力索内部找到了原因：氢致应力腐蚀开裂，外表几乎不留痕迹。2026 年 7 月，检察机关结案，未发现刑事违规。同一座桥也展示了另一面：2025 年 2 月 18 日，安装在残存桥段上的声发射传感器发现新的钢丝断裂，市政府随即停止拆除和航运。关键在于传感器的类型，而不只是有没有传感器。
+v1792	<a href="https://www.ingenieur.de/nicht-kaputt-genug-um-aufzufallen-was-der-einsturz-der-carolabruecke-fuer-die-brueckenpruefungbedeutet-32a4c2ff-9c38-4ead-8bb1-c257d5232b4e/" target="_blank" rel="noopener">ingenieur.de，2026 年 9 月（德文） ↗</a> · <a href="https://www.t-online.de/nachrichten/panorama/gesellschaft/id_100604922/carolabruecke-sensoren-alarm-in-dresden-abriss-gestoppt.html" target="_blank" rel="noopener">t-online，2025 年 2 月（德文） ↗</a>
+v1793	莫兰迪桥，热那亚
+v1794	2018 年 8 月 14 日的垮塌造成 43 人遇难。据媒体报道，早在 2015 年 Cesi 公司就建议 Autostrade 进行连续动态监测。2017 年，受该公司委托的米兰理工大学发现斜拉索的响应与预期不同，并设计了实时传感器系统；Autostrade 决定在原定 2018 年秋季开始的 9 号和 10 号桥墩加固工程中一并安装。另一些人，如热那亚大学的 Antonio Brencich，认为那份报告指出的是需要深入研究的异常，而非危险。传感器能否避免垮塌，无人能断言；事实是，连续监测曾被提出，而其安装被推迟了。
+v1795	<a href="https://www.ladige.it/attualita/genova-nessuna-manomissione-nei-video-di-autostrade-kelh7q68" target="_blank" rel="noopener">L'Adige，2018/9/2（意大利文） ↗</a> · <a href="https://ilfoglio.it/societa/2018/08/20/news/brencich-il-critico-del-ponte-morandi-dice-che-nessuno-aveva-mai-previsto-il-crollo--233541" target="_blank" rel="noopener">Il Foglio，2018/8/20（意大利文） ↗</a>
+v1796	谁在推进
+v1797	A22 高速公路，科莱伊萨尔科高架桥
+v1798	在科莱伊萨尔科高架桥和波河大桥上，布伦纳高速公路公司安装了应变计、加速度计、裂缝计、倾角仪、动态称重、测力传感器、全站仪、磁弹性传感器、卫星测量和声发射传感器。科莱伊萨尔科高架桥已有数字孪生，并将用新数据继续发展：用测量数据校准计算模型，用来估计未来的结构行为。荷载试验中实测挠度小于计算预期：正是这种比较赋予孪生意义。
+v1799	<a href="https://www.autobrennero.it/it/la-societa/lasse-autostradale/sensoristica/" target="_blank" rel="noopener">Autobrennero，传感器（意大利文） ↗</a> · <a href="https://www.reluis.it/wp-content/uploads/2025/12/Autostrada-del-Brennero-Costa.pdf" target="_blank" rel="noopener">A22 在 ReLUIS 会议上的报告，2025 年 11 月（意大利文） ↗</a>
+v1800	荷兰 Rijkswaterstaat
+v1801	荷兰该机构管理着 178 座钢桥，其中大部分已到设计寿命末期。它与 TNO 和 Geodan 在穆尔代克大桥上建立了原型：BIM 模型、卡车通过时的有限元计算结果和检查照片集成在同一三维环境中。其公开目标是从数据走向对结构安全和使用寿命终点的预测，并将平台复用于其他桥梁。
+v1802	<a href="https://publications.tno.nl/publication/34643987/QflYRRIF/raat-2023-predictive.pdf" target="_blank" rel="noopener">《Predictive twin for steel bridge》，2023（英文） ↗</a>
+v1803	Autostrade dello Stato
+v1804	2026 年 7 月 16 日发布：韦尔内托高架桥（A32 都灵—弗雷瑞斯）的数字孪生，基于三维测量建立，并将随检查和监测更新；以及塔洛里亚桥（阿斯蒂—库内奥）上的传感器网络，其数据通过人工智能分析，以标出与预期不同的行为。
+v1805	<a href="https://www.milanofinanza.it/news/ponti-e-viadotti-autostrade-dello-stato-punta-su-ia-sensori-e-digital-twin-per-la-manutenzione-202607161730261614" target="_blank" rel="noopener">Milano Finanza，2026/7/16（意大利文） ↗</a>
+v1806	真正的挑战：覆盖每一座桥
+v1807	最知名的案例都是大型工程。但大多数桥梁位于省级和市镇道路上，由小型机构管理，往往没有工程师。三个国家，三种应对方式。
+v1808	笹子隧道顶板坍塌事故（2012 年 12 月，9 人遇难）之后，日本修订了《道路法》。自 2014 年 7 月 1 日起，所有道路管理者（包括市町村）必须每 5 年进行一次近距离目视检查，并将结构评为 4 个等级之一。道路桥梁约 70 万座，其中 50 万座位于市町村道路上；国土交通省承认，50% 的町和 70% 的村没有负责桥梁维护的技术人员。对策是：统一的国家标准和帮助市町村的指南。
+v1809	<a href="https://www.nilim.go.jp/english/annual/annual2015/pdf_file/43.pdf" target="_blank" rel="noopener">NILIM，2014 年省令（英文） ↗</a> · <a href="https://www.mlit.go.jp/road/road_e/pdf/recommendation.pdf" target="_blank" rel="noopener">国土交通省，建议（英文） ↗</a>
+v1810	《既有桥梁风险分类与管理、安全评估与监测指南》（2020 年 12 月 17 日第 578 号部令，后为 2022 年 7 月 1 日第 204 号部令）适用于所有管理者：ANAS、高速公路特许经营者、省和市镇。ANSFISA 的操作说明由公共工程高级委员会主席 2025 年 11 月 5 日第 413 号令更新，并由 2026 年 5 月 15 日第 143 号令补充。第 204 号部令本身承认其局限：实施需要时间，因为“目前普遍缺乏广泛分布的技术能力和仪器资源”。
+v1811	<a href="https://www.reluis.it/images/normativa/DM_204_del_1_luglio_2022.pdf" target="_blank" rel="noopener">第 204/2022 号部令（意大利文） ↗</a> · <a href="https://mit.gov.it/node/21418" target="_blank" rel="noopener">CSLP 第 413/2025 号令（意大利文） ↗</a> · <a href="https://mit.gov.it/normativa/decreto-del-presidente-del-consiglio-superiore-dei-lavori-pubblici-n-143-del-15052026" target="_blank" rel="noopener">CSLP 第 143/2026 号令（意大利文） ↗</a>
+v1812	桥梁检查遵循 DIN 1076，该标准规定定期检查，但对连续监测只字未提；德国结构监测协会呼吁将其纳入。据 Fraunhofer IIS 称，专为基础设施设计的传感器价格是源自汽车行业传感器的 10 到 100 倍；该研究所正在德累斯顿工业大学位于包岑的 45 米试验桥上测试后者。
+v1813	<a href="https://www.eas.iis.fraunhofer.de/en/media_press/press_releases/pr_20260105_EN.html" target="_blank" rel="noopener">Fraunhofer IIS（英文） ↗</a>
+v1814	BIM 的位置
+v1815	传感器只有在知道它测的是什么时才有用：那根梁、那个支座、那座桥墩。借助 ISO 16739-1:2024（IFC 4.3，2024 年 3 月），开放模式也涵盖桥梁、道路、铁路、水道和港口：<code translate="no">IfcBridge</code> 和 <code translate="no">IfcBridgePart</code> 表示结构物，<code translate="no">IfcSensor</code> 表示传感器，每个构件的 <code translate="no">GlobalId</code> 作为键，把数据库中的测量值与模型中的对象关联起来。一个耐人寻味的细节：<code translate="no">IfcSensor</code> 的类型中有温度、移动甚至地震传感器，却没有应变计，它只能声明为 <code translate="no">USERDEFINED</code>。
+v1816	<a href="https://www.iso.org/standard/84123.html" target="_blank" rel="noopener">ISO 16739-1:2024，页面 ↗</a> · <a href="manuali/libreria-ifc.html?q=IfcSensor">IFC 库中的 IfcSensor（意大利文） →</a>
+v1817	对每座桥都该问的问题：它有孪生，还是只有一幅肖像？报警来了，谁接收，又做什么？
+v1818	来源核实于 2026 年 12 月。
+v1819	11 · 数字孪生：孪生还是肖像？
+v1820	数据触发了决策
+v1821	有监测，仍然垮塌
+v1822	监测曾被提出并推迟
+v1823	在南蒂罗尔
+v1824	原型
+v1825	2026 年试点
+v1826	先有制度，后有技术
+v1827	规则已有，缺的是技术人员
+v1828	成本是阻碍
+v1829	数字孪生
+v1830	孪生还是肖像：当测得的数据触发决策，以桥梁案例说明

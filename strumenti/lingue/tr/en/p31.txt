@@ -1,0 +1,66 @@
+v1765	11 The digital twin
+v1766	The digital twin is often described as “the digital copy of the asset”. Put like that, the definition is empty: a 3D copy, however accurate, is a portrait. A twin is useful when a value measured on the real structure crosses a threshold and triggers a decision: close, restrict loads, inspect, intervene. Here we look at where this already happens, where it was not enough, and why the real challenge is reaching every bridge, not just the famous ones.
+v1767	What the standard says
+v1768	ISO/IEC 30173:2023 (November 2023, committee ISO/IEC JTC 1/SC 41) sets out the terminology of the digital twin: its context, life cycle, types and stakeholders. Even there the definition is not settled: in the UK national foreword, the BSI committee writes that several terms do not align with the principles of ISO 704 on terminology work.
+v1769	<a href="https://www.iso.org/standard/81442.html" target="_blank" rel="noopener">ISO/IEC 30173:2023, page ↗</a> · <a href="https://webstore.ansi.org/preview-pages/BSI/preview_30427894.pdf" target="_blank" rel="noopener">BSI foreword, preview ↗</a>
+v1770	The definition that matters
+v1771	Data, threshold, decision. Without a threshold, or without someone who decides and knows what to do, you have a good survey, not a twin. And the threshold is set by structural engineering, not by IT: you need to know what to measure, where, and what that number means for the structure.
+v1772	Five levels, from portrait to twin
+v1773	<b>Model</b><span>BIM, 3D or point cloud: shows how the structure is built.</span>
+v1774	<b>Model and inspections</b><span>Shows how the structure was at the last inspection.</span>
+v1775	<b>Model and sensors</b><span>Continuous measurements: shows how it behaves now.</span>
+v1776	<b>Twin</b><span>Compares measured behaviour with what the analysis expects, warns beyond the threshold and helps decide.</span>
+v1777	<b>Predictive twin</b><span>Estimates how deterioration will evolve, to decide earlier.</span>
+v1778	A scale to find your way, not taken from a standard.
+v1779	The chain, link by link
+v1780	Sensors on the structure
+v1781	Field data collection
+v1782	Measurement database
+v1783	Sensor linked to the model element
+v1784	Thresholds and comparison with the analysis
+v1785	Who receives the alarm and what they do
+v1786	When the data decided, and when it was not enough
+v1787	Hammersmith Bridge, London
+v1788	A suspension bridge from 1887. In 2019 micro-fractures are found in the cast-iron pedestals that carry the chains, and in April the bridge closes to cars. On 13 August 2020, during a heatwave, sensors show the cracks growing fast: the bridge closes that same day to everyone, pedestrians and river traffic included. It reopens on 17 July 2021 to pedestrians and cyclists on one condition: a system that controls the temperature of the chains, and acoustic emission sensors that warn if the cracks move again. Since 2020 the council has spent £48 million keeping it safe.
+v1789	<a href="https://lbhf.gov.uk/news/2020/08/133-year-old-hammersmith-bridge-closed-due-urgent-safety-concerns" target="_blank" rel="noopener">Closure, 13/8/2020 ↗</a> · <a href="https://www.lbhf.gov.uk/transport-and-roads/hammersmith-bridge-all-you-need-know-and-latest-updates" target="_blank" rel="noopener">Reopening and costs ↗</a>
+v1790	Carolabrücke, Dresden
+v1791	At 2:58 a.m. on 11 September 2024 about 100 m of bridge fall into the Elbe, a few minutes after a tram had crossed; nobody is hurt. The bridge was inspected regularly and monitored continuously, but the TU Dresden expert report (Prof. Steffen Marx) finds the cause inside the prestressing tendons: hydrogen-induced stress corrosion cracking, which leaves almost no visible signs. In July 2026 the prosecutor closed the case without finding any criminal breach. The same bridge shows the other side too: on 18 February 2025 acoustic emission sensors on the remaining sections detect new wire breaks, and the city halts demolition and shipping. What counts is the type of sensor, not just having one.
+v1792	<a href="https://www.ingenieur.de/nicht-kaputt-genug-um-aufzufallen-was-der-einsturz-der-carolabruecke-fuer-die-brueckenpruefungbedeutet-32a4c2ff-9c38-4ead-8bb1-c257d5232b4e/" target="_blank" rel="noopener">ingenieur.de, September 2026 (German) ↗</a> · <a href="https://www.t-online.de/nachrichten/panorama/gesellschaft/id_100604922/carolabruecke-sensoren-alarm-in-dresden-abriss-gestoppt.html" target="_blank" rel="noopener">t-online, February 2025 (German) ↗</a>
+v1793	Morandi Bridge, Genoa
+v1794	The collapse of 14 August 2018 killed 43 people. According to the press, as early as 2015 the firm Cesi had advised Autostrade to install continuous dynamic monitoring. In 2017 the Politecnico di Milano, commissioned by the company, had noticed stay responses that differed from expectations and designed a real-time sensor system, which Autostrade decided to install together with the strengthening works on piers 9 and 10, planned for autumn 2018. Others, such as Antonio Brencich of the University of Genoa, argued that the report pointed to an anomaly to be investigated, not a danger. Nobody can say whether the sensors would have prevented the collapse; the fact is that continuous monitoring had been proposed and its installation postponed.
+v1795	<a href="https://www.ladige.it/attualita/genova-nessuna-manomissione-nei-video-di-autostrade-kelh7q68" target="_blank" rel="noopener">L'Adige, 2/9/2018 (Italian) ↗</a> · <a href="https://ilfoglio.it/societa/2018/08/20/news/brencich-il-critico-del-ponte-morandi-dice-che-nessuno-aveva-mai-previsto-il-crollo--233541" target="_blank" rel="noopener">Il Foglio, 20/8/2018 (Italian) ↗</a>
+v1796	Who is working on it
+v1797	A22, Colle Isarco viaduct
+v1798	On the Colle Isarco viaduct and the bridge over the Po, Autostrada del Brennero has installed strain gauges, accelerometers, crack meters, inclinometers, weigh-in-motion stations, load cells, total stations, elasto-magnetic sensors, satellite measurements and acoustic emission sensors. For Colle Isarco the company already has a digital twin, to be developed further with the new data: the structural model is calibrated on the measurements and used to estimate future behaviour. In the load test the measured deflection was smaller than the one expected from the analysis: it is precisely this comparison that gives the twin its meaning.
+v1799	<a href="https://www.autobrennero.it/it/la-societa/lasse-autostradale/sensoristica/" target="_blank" rel="noopener">Autobrennero, sensors (Italian) ↗</a> · <a href="https://www.reluis.it/wp-content/uploads/2025/12/Autostrada-del-Brennero-Costa.pdf" target="_blank" rel="noopener">A22 presentation at the ReLUIS conference, November 2025 (Italian) ↗</a>
+v1800	Rijkswaterstaat, Netherlands
+v1801	The Dutch agency manages 178 steel bridges, most of which have reached the end of their design life. With TNO and Geodan it built a prototype on the Moerdijk bridge: the BIM model, finite element results for a passing truck and inspection photos in the same 3D environment. The stated goal is to move from data to predictions on structural safety and end of service life, and to reuse the platform for the other bridges.
+v1802	<a href="https://publications.tno.nl/publication/34643987/QflYRRIF/raat-2023-predictive.pdf" target="_blank" rel="noopener">“Predictive twin for steel bridge”, 2023 ↗</a>
+v1803	Autostrade dello Stato
+v1804	Presented on 16 July 2026: a digital twin of the Vernetto viaduct (A32 Turin–Fréjus), built from 3D surveys and to be updated with inspections and monitoring, and a sensor network on the Talloria bridge (Asti–Cuneo), whose data are analysed with artificial intelligence to flag behaviour that differs from what is expected.
+v1805	<a href="https://www.milanofinanza.it/news/ponti-e-viadotti-autostrade-dello-stato-punta-su-ia-sensori-e-digital-twin-per-la-manutenzione-202607161730261614" target="_blank" rel="noopener">Milano Finanza, 16/7/2026 (Italian) ↗</a>
+v1806	The real challenge: reaching every bridge
+v1807	The best-known cases are major structures. But most bridges are on regional and municipal roads, run by small authorities, often without engineers. Three countries, three ways of tackling it.
+v1808	After the ceiling collapse in the Sasago tunnel (December 2012, 9 deaths) Japan amended its Road Act. Since 1 July 2014 every road administrator, municipalities included, must carry out a close visual inspection every 5 years and rate the structure in 4 categories. There are about 700,000 road bridges, 500,000 of them on municipal roads, and the ministry acknowledged that 50% of towns and 70% of villages had no engineers for bridge maintenance. The answer: a single national standard and guidelines to help municipalities.
+v1809	<a href="https://www.nilim.go.jp/english/annual/annual2015/pdf_file/43.pdf" target="_blank" rel="noopener">NILIM, 2014 ordinances ↗</a> · <a href="https://www.mlit.go.jp/road/road_e/pdf/recommendation.pdf" target="_blank" rel="noopener">MLIT, recommendations ↗</a>
+v1810	The guidelines for risk classification and management, safety assessment and monitoring of existing bridges (Ministerial Decree 578 of 17/12/2020, then Decree 204 of 1/7/2022) apply to every road operator: ANAS, motorway concessionaires, provinces and municipalities. ANSFISA's operating instructions were updated by Decree 413 of the President of the Superior Council of Public Works of 5/11/2025 and supplemented by Decree 143 of 15/5/2026. Decree 204 itself acknowledges the limit: applying them takes time, given “the current shortage of technical skills and instrumental resources spread throughout the territory”.
+v1811	<a href="https://www.reluis.it/images/normativa/DM_204_del_1_luglio_2022.pdf" target="_blank" rel="noopener">Ministerial Decree 204/2022 (Italian) ↗</a> · <a href="https://mit.gov.it/node/21418" target="_blank" rel="noopener">CSLP Decree 413/2025 (Italian) ↗</a> · <a href="https://mit.gov.it/normativa/decreto-del-presidente-del-consiglio-superiore-dei-lavori-pubblici-n-143-del-15052026" target="_blank" rel="noopener">CSLP Decree 143/2026 (Italian) ↗</a>
+v1812	Bridge inspections follow DIN 1076, which requires periodic checks but says nothing about continuous monitoring; the Deutsche Gesellschaft für Bauwerksmonitoring is calling for it to be included. According to Fraunhofer IIS, sensors designed for infrastructure cost 10 to 100 times more than those derived from automotive technology, which the institute is testing on TU Dresden's 45 m test bridge in Bautzen.
+v1813	<a href="https://www.eas.iis.fraunhofer.de/en/media_press/press_releases/pr_20260105_EN.html" target="_blank" rel="noopener">Fraunhofer IIS ↗</a>
+v1814	Where BIM fits
+v1815	A sensor is useful only if you know what it measures: that beam, that bearing, that pier. With ISO 16739-1:2024 (IFC 4.3, March 2024) the open schema also covers bridges, roads, railways, waterways and ports: <code translate="no">IfcBridge</code> and <code translate="no">IfcBridgePart</code> for the structure, <code translate="no">IfcSensor</code> for the sensor, and the <code translate="no">GlobalId</code> of each element as the key linking the measurements in the database to the object in the model. A telling detail: the types of <code translate="no">IfcSensor</code> include temperature, movement and even earthquake sensors, but not the strain gauge, which is declared as <code translate="no">USERDEFINED</code>.
+v1816	<a href="https://www.iso.org/standard/84123.html" target="_blank" rel="noopener">ISO 16739-1:2024, page ↗</a> · <a href="manuali/libreria-ifc.html?q=IfcSensor">IfcSensor in the IFC library (Italian) →</a>
+v1817	The question to ask about every bridge: does it have a twin, or only a portrait? And when the alarm comes, who receives it and what do they do?
+v1818	Sources checked in December 2026.
+v1819	11 · The digital twin: twin or portrait?
+v1820	The data triggered the decision
+v1821	Monitored, yet it collapsed
+v1822	Monitoring proposed and postponed
+v1823	In South Tyrol
+v1824	Prototype
+v1825	2026 trial
+v1826	System first, then technology
+v1827	The rules exist, the engineers are missing
+v1828	Cost is the brake
+v1829	The digital twin
+v1830	Twin or portrait: when a measured value triggers a decision, with bridge case studies

@@ -1,4 +1,4 @@
-# Genera la sezione «11 · La strada verso l'obbligo» di BIM in breve (#b5-obbligo)
+# Genera la sezione «12 · La strada verso l'obbligo» di BIM in breve (#b5-obbligo)
 # dai dati qui sotto: ogni riga cita le notizie (id) che la provano.
 # Uso: python3 strumenti/roadmap_obbligo.py  -> riscrive il blocco tra i marcatori in index.html
 import json,re,html
@@ -65,7 +65,7 @@ def links(ids):
 
 def e(s):return html.escape(s,quote=False)
 h=['<!-- obbligo:inizio -->','<div class="ob-wrap" id="b5-obbligo">',
-'  <span class="label">11 · La strada verso l\'obbligo</span>',
+'  <span class="label">12 · La strada verso l\'obbligo</span>',
 '  <p class="tl-intro">Dove il BIM è già obbligatorio, dove sta arrivando e dove non lo è ancora, con il perché quando le fonti lo dicono. Ogni riga rimanda alle notizie di BIM News che la provano.</p>',
 '  <div class="ob-line" aria-label="Anno di partenza dell\'obbligo">']
 yrs={}
@@ -129,7 +129,7 @@ else:
 t='<button type="button" data-go="b5-futuro">10 Il futuro</button>'
 if 'data-go="b5-obbligo"' not in s:
     assert s.count(t)==1
-    s=s.replace(t,t+'<button type="button" data-go="b5-obbligo">11 L\'obbligo nel mondo</button>',1)
+    s=s.replace(t,t+'<button type="button" data-go="b5-obbligo">12 L\'obbligo nel mondo</button>',1)
 m='{"t":"Cosa ci riserva il futuro?","d":"Che cosa sta già cambiando e quali domande restano aperte","h":"#bim-5-minuti","e":"b5-futuro"}'
 if '"e":"b5-obbligo"' not in s:
     assert s.count(m)==1

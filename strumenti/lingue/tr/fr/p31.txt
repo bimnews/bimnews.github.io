@@ -1,0 +1,66 @@
+v1765	11 Le jumeau numérique
+v1766	On entend dire que le jumeau numérique est « la copie numérique de l'ouvrage ». Dite ainsi, la définition est vide : une copie 3D, aussi précise soit-elle, est un portrait. Un jumeau sert quand une mesure prise sur l'ouvrage réel dépasse un seuil et déclenche une décision : fermer, limiter les charges, inspecter, intervenir. Voyons où cela se produit déjà, où cela n'a pas suffi, et pourquoi le vrai défi est d'atteindre tous les ponts, pas seulement les plus célèbres.
+v1767	Ce que dit la norme
+v1768	L'ISO/IEC 30173:2023 (novembre 2023, comité ISO/IEC JTC 1/SC 41) fixe la terminologie du jumeau numérique : le contexte, le cycle de vie, les types, les parties prenantes. Même là, la définition ne fait pas l'unanimité : dans l'avant-propos national britannique, le comité de la BSI écrit que plusieurs termes ne respectent pas les principes de l'ISO 704 sur le travail terminologique.
+v1769	<a href="https://www.iso.org/standard/81442.html" target="_blank" rel="noopener">ISO/IEC 30173:2023, fiche ↗</a> · <a href="https://webstore.ansi.org/preview-pages/BSI/preview_30427894.pdf" target="_blank" rel="noopener">Avant-propos BSI, aperçu (anglais) ↗</a>
+v1770	La définition utile
+v1771	Donnée, seuil, décision. Sans seuil, ou sans quelqu'un qui décide et sait quoi faire, on a un bon relevé, pas un jumeau. Et le seuil, c'est l'ingénierie des structures qui l'écrit, pas l'informatique : il faut savoir quoi mesurer, où, et ce que ce chiffre signifie pour l'ouvrage.
+v1772	Cinq niveaux, du portrait au jumeau
+v1773	<b>Modèle</b><span>BIM, 3D ou nuage de points : dit comment l'ouvrage est fait.</span>
+v1774	<b>Modèle et inspections</b><span>Dit comment était l'ouvrage à la dernière visite.</span>
+v1775	<b>Modèle et capteurs</b><span>Mesures en continu : dit comment il se comporte maintenant.</span>
+v1776	<b>Jumeau</b><span>Compare le comportement mesuré à celui attendu par le calcul, avertit au-delà du seuil et aide à décider.</span>
+v1777	<b>Jumeau prédictif</b><span>Estime l'évolution de la dégradation, pour décider plus tôt.</span>
+v1778	Une échelle pour s'orienter, qui ne vient pas d'une norme.
+v1779	La chaîne, maillon par maillon
+v1780	Capteurs sur l'ouvrage
+v1781	Collecte sur site
+v1782	Base de données des mesures
+v1783	Capteur lié à l'élément du modèle
+v1784	Seuils et comparaison avec le calcul
+v1785	Qui reçoit l'alarme et ce qu'il fait
+v1786	Quand la mesure a décidé, et quand elle n'a pas suffi
+v1787	Hammersmith Bridge, Londres
+v1788	Pont suspendu de 1887. En 2019 on découvre des microfissures dans les socles en fonte qui portent les chaînes, et en avril le pont est fermé aux voitures. Le 13 août 2020, pendant une vague de chaleur, les capteurs signalent que les fissures grandissent vite : le pont ferme le jour même à tous, piétons et bateaux compris. Il rouvre le 17 juillet 2021 aux piétons et aux cyclistes, à une condition : un système qui contrôle la température des chaînes et des capteurs d'émission acoustique qui avertissent si les fissures bougent encore. Depuis 2020, la municipalité a dépensé 48 millions de livres pour le garder sûr.
+v1789	<a href="https://lbhf.gov.uk/news/2020/08/133-year-old-hammersmith-bridge-closed-due-urgent-safety-concerns" target="_blank" rel="noopener">Fermeture, 13/8/2020 (anglais) ↗</a> · <a href="https://www.lbhf.gov.uk/transport-and-roads/hammersmith-bridge-all-you-need-know-and-latest-updates" target="_blank" rel="noopener">Réouverture et coûts (anglais) ↗</a>
+v1790	Carolabrücke, Dresde
+v1791	Le 11 septembre 2024 à 2 h 58, environ 100 m de pont s'effondrent dans l'Elbe, quelques minutes après le passage d'un tram ; aucun blessé. Le pont était inspecté régulièrement et surveillé en continu, mais l'expertise de la TU Dresden (prof. Steffen Marx) trouve la cause à l'intérieur des câbles de précontrainte : une corrosion sous tension due à l'hydrogène, qui ne laisse presque aucune trace à l'extérieur. En juillet 2026, le parquet a classé l'enquête sans relever d'infraction pénale. Le même pont montre aussi l'envers : le 18 février 2025, les capteurs d'émission acoustique posés sur les tronçons restants signalent de nouvelles ruptures de fils, et la ville arrête démolition et navigation. Ce qui compte, c'est le type de capteur, pas sa simple présence.
+v1792	<a href="https://www.ingenieur.de/nicht-kaputt-genug-um-aufzufallen-was-der-einsturz-der-carolabruecke-fuer-die-brueckenpruefungbedeutet-32a4c2ff-9c38-4ead-8bb1-c257d5232b4e/" target="_blank" rel="noopener">ingenieur.de, septembre 2026 (allemand) ↗</a> · <a href="https://www.t-online.de/nachrichten/panorama/gesellschaft/id_100604922/carolabruecke-sensoren-alarm-in-dresden-abriss-gestoppt.html" target="_blank" rel="noopener">t-online, février 2025 (allemand) ↗</a>
+v1793	Pont Morandi, Gênes
+v1794	L'effondrement du 14 août 2018 a fait 43 victimes. Selon la presse, dès 2015 le bureau Cesi avait conseillé à Autostrade une surveillance dynamique continue. En 2017, le Politecnico di Milano, mandaté par la société, avait relevé des réponses des haubans différentes des attentes et conçu un système de capteurs en temps réel, qu'Autostrade décida d'installer avec les travaux de renforcement des piles 9 et 10, prévus pour l'automne 2018. D'autres, comme Antonio Brencich de l'Université de Gênes, ont soutenu que ce rapport signalait une anomalie à approfondir, pas un danger. Nul ne peut dire si les capteurs auraient évité l'effondrement ; le fait est que la surveillance continue avait été proposée et son installation reportée.
+v1795	<a href="https://www.ladige.it/attualita/genova-nessuna-manomissione-nei-video-di-autostrade-kelh7q68" target="_blank" rel="noopener">L'Adige, 2/9/2018 (italien) ↗</a> · <a href="https://ilfoglio.it/societa/2018/08/20/news/brencich-il-critico-del-ponte-morandi-dice-che-nessuno-aveva-mai-previsto-il-crollo--233541" target="_blank" rel="noopener">Il Foglio, 20/8/2018 (italien) ↗</a>
+v1796	Qui y travaille
+v1797	A22, viaduc de Colle Isarco
+v1798	Sur le viaduc de Colle Isarco et sur le pont sur le Pô, l'Autostrada del Brennero a installé extensomètres, accéléromètres, fissuromètres, inclinomètres, pesages dynamiques, cellules de charge, stations totales, capteurs élasto-magnétiques, mesures satellitaires et capteurs d'émission acoustique. Pour Colle Isarco, la société dispose déjà d'un jumeau numérique, à développer avec les nouvelles données : le modèle de calcul est calé sur les mesures et sert à estimer le comportement futur. Lors de l'essai de chargement, la déformée mesurée a été inférieure à celle attendue par le calcul : c'est justement cette comparaison qui donne son sens au jumeau.
+v1799	<a href="https://www.autobrennero.it/it/la-societa/lasse-autostradale/sensoristica/" target="_blank" rel="noopener">Autobrennero, capteurs (italien) ↗</a> · <a href="https://www.reluis.it/wp-content/uploads/2025/12/Autostrada-del-Brennero-Costa.pdf" target="_blank" rel="noopener">Présentation A22 au colloque ReLUIS, novembre 2025 (italien) ↗</a>
+v1800	Rijkswaterstaat, Pays-Bas
+v1801	L'agence néerlandaise gère 178 ponts en acier, pour la plupart arrivés en fin de durée de vie de projet. Avec TNO et Geodan, elle a construit un prototype sur le pont de Moerdijk : le modèle BIM, les résultats du calcul aux éléments finis au passage d'un camion et les photos d'inspection dans le même environnement 3D. L'objectif déclaré est de passer des données à des prévisions sur la sécurité structurelle et la fin de vie, et de réutiliser la plateforme pour les autres ponts.
+v1802	<a href="https://publications.tno.nl/publication/34643987/QflYRRIF/raat-2023-predictive.pdf" target="_blank" rel="noopener">« Predictive twin for steel bridge », 2023 (anglais) ↗</a>
+v1803	Autostrade dello Stato
+v1804	Présentée le 16 juillet 2026 : un jumeau numérique du viaduc du Vernetto (A32 Turin–Fréjus), issu de relevés tridimensionnels et à mettre à jour avec les inspections et la surveillance, et un réseau de capteurs sur le pont Talloria (Asti–Coni), dont les données sont analysées par intelligence artificielle pour signaler les comportements différents de ceux attendus.
+v1805	<a href="https://www.milanofinanza.it/news/ponti-e-viadotti-autostrade-dello-stato-punta-su-ia-sensori-e-digital-twin-per-la-manutenzione-202607161730261614" target="_blank" rel="noopener">Milano Finanza, 16/7/2026 (italien) ↗</a>
+v1806	Le vrai défi : atteindre chaque pont
+v1807	Les cas les plus connus sont de grands ouvrages. Mais la plupart des ponts se trouvent sur des routes départementales et communales, gérées par de petites collectivités, souvent sans ingénieurs. Trois pays, trois façons d'y répondre.
+v1808	Après l'effondrement du plafond du tunnel de Sasago (décembre 2012, 9 morts), le Japon a modifié sa loi sur les routes. Depuis le 1er juillet 2014, chaque gestionnaire, communes comprises, doit faire une inspection visuelle rapprochée tous les 5 ans et classer l'ouvrage en 4 catégories. Les ponts routiers sont environ 700 000, dont 500 000 sur des routes communales, et le ministère a reconnu que 50 % des bourgs et 70 % des villages n'avaient pas de techniciens pour l'entretien des ponts. La réponse : une norme nationale unique et des guides pour aider les communes.
+v1809	<a href="https://www.nilim.go.jp/english/annual/annual2015/pdf_file/43.pdf" target="_blank" rel="noopener">NILIM, ordonnances de 2014 (anglais) ↗</a> · <a href="https://www.mlit.go.jp/road/road_e/pdf/recommendation.pdf" target="_blank" rel="noopener">MLIT, recommandations (anglais) ↗</a>
+v1810	Les lignes directrices pour la classification et la gestion du risque, l'évaluation de la sécurité et la surveillance des ponts existants (DM 578 du 17/12/2020, puis DM 204 du 1/7/2022) s'appliquent à tous les gestionnaires : ANAS, concessionnaires, provinces et communes. Les instructions opérationnelles de l'ANSFISA ont été mises à jour par le décret 413 du président du Conseil supérieur des travaux publics du 5/11/2025 et complétées par le décret 143 du 15/5/2026. Le DM 204 lui-même reconnaît la limite : les appliquer prend du temps, en raison de « la carence actuelle de compétences techniques et de moyens instrumentaux répartis sur tout le territoire ».
+v1811	<a href="https://www.reluis.it/images/normativa/DM_204_del_1_luglio_2022.pdf" target="_blank" rel="noopener">DM 204/2022 (italien) ↗</a> · <a href="https://mit.gov.it/node/21418" target="_blank" rel="noopener">Décret CSLP 413/2025 (italien) ↗</a> · <a href="https://mit.gov.it/normativa/decreto-del-presidente-del-consiglio-superiore-dei-lavori-pubblici-n-143-del-15052026" target="_blank" rel="noopener">Décret CSLP 143/2026 (italien) ↗</a>
+v1812	Les inspections des ponts suivent la DIN 1076, qui prévoit des contrôles périodiques mais rien sur la surveillance continue ; la Deutsche Gesellschaft für Bauwerksmonitoring demande de l'y intégrer. Selon le Fraunhofer IIS, les capteurs conçus pour les infrastructures coûtent de 10 à 100 fois plus que ceux dérivés de l'automobile, que l'institut teste sur le pont expérimental de 45 m de la TU Dresden à Bautzen.
+v1813	<a href="https://www.eas.iis.fraunhofer.de/en/media_press/press_releases/pr_20260105_EN.html" target="_blank" rel="noopener">Fraunhofer IIS (anglais) ↗</a>
+v1814	La place du BIM
+v1815	Un capteur n'est utile que si l'on sait ce qu'il mesure : cette poutre, cet appui, cette pile. Avec l'ISO 16739-1:2024 (IFC 4.3, mars 2024), le schéma ouvert couvre aussi les ponts, routes, voies ferrées, voies navigables et ports : <code translate="no">IfcBridge</code> et <code translate="no">IfcBridgePart</code> pour l'ouvrage, <code translate="no">IfcSensor</code> pour le capteur, et le <code translate="no">GlobalId</code> de chaque élément comme clé pour relier les mesures de la base de données à l'objet du modèle. Un détail parlant : parmi les types de <code translate="no">IfcSensor</code> figurent les capteurs de température, de mouvement et même de séisme, mais pas l'extensomètre, qui se déclare en <code translate="no">USERDEFINED</code>.
+v1816	<a href="https://www.iso.org/standard/84123.html" target="_blank" rel="noopener">ISO 16739-1:2024, fiche ↗</a> · <a href="manuali/libreria-ifc.html?q=IfcSensor">IfcSensor dans la bibliothèque IFC (italien) →</a>
+v1817	La question à se poser pour chaque pont : a-t-il un jumeau ou seulement un portrait ? Et quand l'alarme arrive, qui la reçoit et que fait-il ?
+v1818	Sources vérifiées en décembre 2026.
+v1819	11 · Le jumeau numérique : jumeau ou portrait ?
+v1820	La mesure a déclenché la décision
+v1821	Surveillé, et pourtant effondré
+v1822	Surveillance proposée et reportée
+v1823	Dans le Haut-Adige
+v1824	Prototype
+v1825	Expérimentation 2026
+v1826	D'abord le système, puis la technologie
+v1827	Les règles existent, il manque les techniciens
+v1828	Le frein, c'est le coût
+v1829	Le jumeau numérique
+v1830	Jumeau ou portrait : quand une mesure déclenche une décision, avec des cas de ponts

@@ -1,0 +1,66 @@
+v1765	11 El gemelo digital
+v1766	Se oye decir que el gemelo digital es «la copia digital de la obra». Dicho así, la definición está vacía: una copia 3D, por precisa que sea, es un retrato. Un gemelo sirve cuando un dato medido en la obra real supera un umbral y desencadena una decisión: cerrar, limitar las cargas, inspeccionar, intervenir. Aquí vemos dónde ya ocurre, dónde no bastó y por qué el verdadero reto es llegar a todos los puentes, no solo a los más famosos.
+v1767	Qué dice la norma
+v1768	La ISO/IEC 30173:2023 (noviembre de 2023, comité ISO/IEC JTC 1/SC 41) fija la terminología del gemelo digital: el contexto, el ciclo de vida, los tipos y las partes interesadas. Ni siquiera allí la definición es pacífica: en el prólogo nacional británico, el comité de BSI escribe que varios términos no respetan los principios de la ISO 704 sobre el trabajo terminológico.
+v1769	<a href="https://www.iso.org/standard/81442.html" target="_blank" rel="noopener">ISO/IEC 30173:2023, ficha ↗</a> · <a href="https://webstore.ansi.org/preview-pages/BSI/preview_30427894.pdf" target="_blank" rel="noopener">Prólogo BSI, vista previa (inglés) ↗</a>
+v1770	La definición que sirve
+v1771	Dato, umbral, decisión. Si falta el umbral, o falta quien decide y qué hace, se tiene un buen levantamiento, no un gemelo. Y el umbral lo escribe la ingeniería estructural, no la informática: hay que saber qué medir, dónde y qué significa ese número para la obra.
+v1772	Cinco niveles, del retrato al gemelo
+v1773	<b>Modelo</b><span>BIM, 3D o nube de puntos: dice cómo está hecha la obra.</span>
+v1774	<b>Modelo e inspecciones</b><span>Dice cómo estaba la obra en la última visita.</span>
+v1775	<b>Modelo y sensores</b><span>Medidas en continuo: dice cómo se comporta ahora.</span>
+v1776	<b>Gemelo</b><span>Compara el comportamiento medido con el esperado por el cálculo, avisa al superar el umbral y ayuda a decidir.</span>
+v1777	<b>Gemelo predictivo</b><span>Estima cómo evolucionará el deterioro, para decidir antes.</span>
+v1778	Una escala para orientarse, no tomada de una norma.
+v1779	La cadena, eslabón a eslabón
+v1780	Sensores en la obra
+v1781	Recogida en campo
+v1782	Base de datos de las medidas
+v1783	Sensor vinculado al elemento del modelo
+v1784	Umbrales y comparación con el cálculo
+v1785	Quién recibe la alarma y qué hace
+v1786	Cuando el dato decidió, y cuando no bastó
+v1787	Hammersmith Bridge, Londres
+v1788	Puente colgante de 1887. En 2019 se descubren microfisuras en los pedestales de fundición que sostienen las cadenas, y en abril el puente se cierra a los coches. El 13 de agosto de 2020, durante una ola de calor, los sensores indican que las fisuras crecen deprisa: el puente se cierra ese mismo día a todos, peatones y barcos incluidos. Reabre el 17 de julio de 2021 a peatones y ciclistas con una condición: un sistema que controla la temperatura de las cadenas y sensores de emisión acústica que avisan si las fisuras vuelven a moverse. Desde 2020 el ayuntamiento ha gastado 48 millones de libras para mantenerlo seguro.
+v1789	<a href="https://lbhf.gov.uk/news/2020/08/133-year-old-hammersmith-bridge-closed-due-urgent-safety-concerns" target="_blank" rel="noopener">Cierre, 13/8/2020 (inglés) ↗</a> · <a href="https://www.lbhf.gov.uk/transport-and-roads/hammersmith-bridge-all-you-need-know-and-latest-updates" target="_blank" rel="noopener">Reapertura y costes (inglés) ↗</a>
+v1790	Carolabrücke, Dresde
+v1791	A las 2:58 del 11 de septiembre de 2024 caen al Elba unos 100 m de puente, pocos minutos después del paso de un tranvía; ningún herido. El puente se inspeccionaba con regularidad y se monitorizaba en continuo, pero el peritaje de la TU Dresden (prof. Steffen Marx) halla la causa dentro de los cables de pretensado: una corrosión bajo tensión inducida por hidrógeno que apenas deja huellas por fuera. En julio de 2026 la fiscalía archivó la investigación sin hallar infracciones penales. El mismo puente muestra también el reverso: el 18 de febrero de 2025 los sensores de emisión acústica de los tramos restantes señalan nuevas roturas de alambres, y la ciudad detiene la demolición y la navegación. Cuenta el tipo de sensor, no su mera presencia.
+v1792	<a href="https://www.ingenieur.de/nicht-kaputt-genug-um-aufzufallen-was-der-einsturz-der-carolabruecke-fuer-die-brueckenpruefungbedeutet-32a4c2ff-9c38-4ead-8bb1-c257d5232b4e/" target="_blank" rel="noopener">ingenieur.de, septiembre de 2026 (alemán) ↗</a> · <a href="https://www.t-online.de/nachrichten/panorama/gesellschaft/id_100604922/carolabruecke-sensoren-alarm-in-dresden-abriss-gestoppt.html" target="_blank" rel="noopener">t-online, febrero de 2025 (alemán) ↗</a>
+v1793	Puente Morandi, Génova
+v1794	El derrumbe del 14 de agosto de 2018 causó 43 víctimas. Según la prensa, ya en 2015 la firma Cesi había aconsejado a Autostrade una monitorización dinámica continua. En 2017 el Politecnico di Milano, por encargo de la sociedad, había notado respuestas de los tirantes distintas de lo previsto y diseñado un sistema de sensores en tiempo real, que Autostrade decidió instalar con las obras de refuerzo de las pilas 9 y 10, previstas para el otoño de 2018. Otros, como Antonio Brencich de la Universidad de Génova, sostuvieron que ese informe señalaba una anomalía que había que estudiar, no un peligro. Nadie puede decir si los sensores habrían evitado el derrumbe; el hecho es que la monitorización continua se había propuesto y su instalación se había aplazado.
+v1795	<a href="https://www.ladige.it/attualita/genova-nessuna-manomissione-nei-video-di-autostrade-kelh7q68" target="_blank" rel="noopener">L'Adige, 2/9/2018 (italiano) ↗</a> · <a href="https://ilfoglio.it/societa/2018/08/20/news/brencich-il-critico-del-ponte-morandi-dice-che-nessuno-aveva-mai-previsto-il-crollo--233541" target="_blank" rel="noopener">Il Foglio, 20/8/2018 (italiano) ↗</a>
+v1796	Quién está trabajando en ello
+v1797	A22, viaducto de Colle Isarco
+v1798	En el viaducto de Colle Isarco y en el puente sobre el Po, la Autostrada del Brennero ha instalado extensómetros, acelerómetros, fisurómetros, inclinómetros, pesaje dinámico, células de carga, estaciones totales, sensores elastomagnéticos, medidas por satélite y sensores de emisión acústica. Para Colle Isarco la sociedad ya tiene un gemelo digital, que se desarrollará con los nuevos datos: el modelo de cálculo se calibra con las medidas y sirve para estimar el comportamiento futuro. En la prueba de carga la deformada medida resultó menor que la esperada por el cálculo: es justo esta comparación la que da sentido al gemelo.
+v1799	<a href="https://www.autobrennero.it/it/la-societa/lasse-autostradale/sensoristica/" target="_blank" rel="noopener">Autobrennero, sensores (italiano) ↗</a> · <a href="https://www.reluis.it/wp-content/uploads/2025/12/Autostrada-del-Brennero-Costa.pdf" target="_blank" rel="noopener">Presentación de A22 en el congreso ReLUIS, noviembre de 2025 (italiano) ↗</a>
+v1800	Rijkswaterstaat, Países Bajos
+v1801	La agencia neerlandesa gestiona 178 puentes de acero, en gran parte al final de su vida de proyecto. Con TNO y Geodan ha construido un prototipo en el puente de Moerdijk: el modelo BIM, los resultados del cálculo por elementos finitos al paso de un camión y las fotos de las inspecciones en el mismo entorno 3D. El objetivo declarado es pasar de los datos a previsiones sobre la seguridad estructural y el final de la vida útil, y reutilizar la plataforma para los demás puentes.
+v1802	<a href="https://publications.tno.nl/publication/34643987/QflYRRIF/raat-2023-predictive.pdf" target="_blank" rel="noopener">«Predictive twin for steel bridge», 2023 (inglés) ↗</a>
+v1803	Autostrade dello Stato
+v1804	Presentada el 16 de julio de 2026: un gemelo digital del viaducto del Vernetto (A32 Turín–Fréjus), nacido de levantamientos tridimensionales y que se actualizará con inspecciones y monitorización, y una red de sensores en el puente Talloria (Asti–Cuneo), cuyos datos se analizan con inteligencia artificial para señalar comportamientos distintos de los esperados.
+v1805	<a href="https://www.milanofinanza.it/news/ponti-e-viadotti-autostrade-dello-stato-punta-su-ia-sensori-e-digital-twin-per-la-manutenzione-202607161730261614" target="_blank" rel="noopener">Milano Finanza, 16/7/2026 (italiano) ↗</a>
+v1806	El verdadero reto: llegar a cada puente
+v1807	Los casos más conocidos son grandes obras. Pero la mayoría de los puentes está en carreteras provinciales y municipales, gestionadas por entes pequeños, a menudo sin ingenieros. Tres países, tres maneras de afrontarlo.
+v1808	Tras el derrumbe del techo del túnel de Sasago (diciembre de 2012, 9 muertos) Japón modificó su ley de carreteras. Desde el 1 de julio de 2014 todo gestor, municipios incluidos, debe hacer una inspección visual de cerca cada 5 años y clasificar la obra en 4 categorías. Los puentes de carretera son unos 700 000, 500 000 de ellos en vías municipales, y el ministerio reconoció que el 50 % de los pueblos y el 70 % de las aldeas no tenía técnicos para el mantenimiento de puentes. La respuesta: un estándar nacional único y guías para ayudar a los municipios.
+v1809	<a href="https://www.nilim.go.jp/english/annual/annual2015/pdf_file/43.pdf" target="_blank" rel="noopener">NILIM, ordenanzas de 2014 (inglés) ↗</a> · <a href="https://www.mlit.go.jp/road/road_e/pdf/recommendation.pdf" target="_blank" rel="noopener">MLIT, recomendaciones (inglés) ↗</a>
+v1810	Las directrices para la clasificación y gestión del riesgo, la evaluación de la seguridad y la monitorización de los puentes existentes (DM 578 del 17/12/2020, luego DM 204 del 1/7/2022) se aplican a todos los gestores: ANAS, concesionarias, provincias y municipios. Las instrucciones operativas de ANSFISA se actualizaron con el decreto 413 del presidente del Consejo Superior de Obras Públicas del 5/11/2025 y se completaron con el 143 del 15/5/2026. El propio DM 204 reconoce el límite: aplicarlas requiere tiempo, por «la actual carencia de competencias técnicas y recursos instrumentales distribuidos por todo el territorio».
+v1811	<a href="https://www.reluis.it/images/normativa/DM_204_del_1_luglio_2022.pdf" target="_blank" rel="noopener">DM 204/2022 (italiano) ↗</a> · <a href="https://mit.gov.it/node/21418" target="_blank" rel="noopener">Decreto CSLP 413/2025 (italiano) ↗</a> · <a href="https://mit.gov.it/normativa/decreto-del-presidente-del-consiglio-superiore-dei-lavori-pubblici-n-143-del-15052026" target="_blank" rel="noopener">Decreto CSLP 143/2026 (italiano) ↗</a>
+v1812	Las inspecciones de puentes siguen la DIN 1076, que prevé controles periódicos pero nada sobre la monitorización continua; la Deutsche Gesellschaft für Bauwerksmonitoring pide incluirla. Según el Fraunhofer IIS, los sensores creados para infraestructuras cuestan de 10 a 100 veces más que los derivados de la automoción, que el centro está probando en el puente experimental de 45 m de la TU Dresden en Bautzen.
+v1813	<a href="https://www.eas.iis.fraunhofer.de/en/media_press/press_releases/pr_20260105_EN.html" target="_blank" rel="noopener">Fraunhofer IIS (inglés) ↗</a>
+v1814	El lugar del BIM
+v1815	Un sensor sirve si se sabe qué mide: esa viga, ese apoyo, esa pila. Con la ISO 16739-1:2024 (IFC 4.3, marzo de 2024) el esquema abierto cubre también puentes, carreteras, ferrocarriles, vías navegables y puertos: <code translate="no">IfcBridge</code> y <code translate="no">IfcBridgePart</code> para la obra, <code translate="no">IfcSensor</code> para el sensor, y el <code translate="no">GlobalId</code> de cada elemento como clave para vincular las medidas de la base de datos con el objeto del modelo. Un detalle que dice mucho: entre los tipos de <code translate="no">IfcSensor</code> están el sensor de temperatura, de movimiento e incluso de terremoto, pero no el extensómetro, que se declara como <code translate="no">USERDEFINED</code>.
+v1816	<a href="https://www.iso.org/standard/84123.html" target="_blank" rel="noopener">ISO 16739-1:2024, ficha ↗</a> · <a href="manuali/libreria-ifc.html?q=IfcSensor">IfcSensor en la biblioteca IFC (italiano) →</a>
+v1817	La pregunta que hay que hacerse ante cada puente: ¿tiene un gemelo o solo un retrato? Y cuando llega la alarma, ¿quién la recibe y qué hace?
+v1818	Fuentes verificadas en diciembre de 2026.
+v1819	11 · El gemelo digital: ¿gemelo o retrato?
+v1820	El dato desencadenó la decisión
+v1821	Monitorizado y aun así derrumbado
+v1822	Monitorización propuesta y aplazada
+v1823	En el Alto Adigio
+v1824	Prototipo
+v1825	Experimentación 2026
+v1826	Primero el sistema, luego la tecnología
+v1827	Las reglas existen, faltan los técnicos
+v1828	El freno es el coste
+v1829	El gemelo digital
+v1830	Gemelo o retrato: cuando un dato medido desencadena una decisión, con casos de puentes

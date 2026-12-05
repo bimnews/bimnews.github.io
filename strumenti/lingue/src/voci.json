@@ -9702,9 +9702,9 @@
 "id": "v1388"
 },
 {
-"k": "11 L'obbligo nel mondo",
+"k": "12 L'obbligo nel mondo",
 "m": "text",
-"h": "11 L'obbligo nel mondo",
+"h": "12 L'obbligo nel mondo",
 "tag": "BUTTON",
 "id": "v1435"
 },
@@ -10059,9 +10059,9 @@
 "id": "v1497"
 },
 {
-"k": "11 · La strada verso l'obbligo",
+"k": "12 · La strada verso l'obbligo",
 "m": "text",
-"h": "11 · La strada verso l'obbligo",
+"h": "12 · La strada verso l'obbligo",
 "tag": "SPAN",
 "id": "v1506"
 },
@@ -11485,5 +11485,467 @@
 "h": "<span class=\"tag ok\">Pubblicato</span><a class=\"man-btn\" href=\"manuali/antincendio-mondo-07-protezioni.html\">Leggi l'articolo</a><a class=\"man-btn ghost\" href=\"manuali/antincendio-mondo-07-protezioni.html#c2\">Attraversamenti</a>",
 "tag": "P",
 "id": "v1764"
+},
+{
+"k": "11 Il digital twin",
+"m": "text",
+"h": "11 Il digital twin",
+"tag": "BUTTON",
+"id": "v1765"
+},
+{
+"k": "Si sente dire che il digital twin è «la copia digitale dell'opera». Messa così è una definizione vuota: una copia 3D, per quanto precisa, è un ritratto. Un gemello serve quando un dato misurato sull'opera vera supera una soglia e fa partire una decisione: chiudere, limitare i carichi, ispezionare, intervenire. Qui vediamo dove succede già, dove non è bastato e perché la sfida vera è arrivare a tutti i ponti, non solo ai più famosi.",
+"m": "text",
+"h": "Si sente dire che il digital twin è «la copia digitale dell'opera». Messa così è una definizione vuota: una copia 3D, per quanto precisa, è un ritratto. Un gemello serve quando un dato misurato sull'opera vera supera una soglia e fa partire una decisione: chiudere, limitare i carichi, ispezionare, intervenire. Qui vediamo dove succede già, dove non è bastato e perché la sfida vera è arrivare a tutti i ponti, non solo ai più famosi.",
+"tag": "P",
+"id": "v1766"
+},
+{
+"k": "Che cosa dice la norma",
+"m": "text",
+"h": "Che cosa dice la norma",
+"tag": "H4",
+"id": "v1767"
+},
+{
+"k": "La ISO/IEC 30173:2023 (novembre 2023, comitato ISO/IEC JTC 1/SC 41) fissa i termini del digital twin: il contesto, il ciclo di vita, i tipi, chi è coinvolto. La definizione non è pacifica nemmeno lì: nella premessa nazionale britannica il comitato di BSI scrive che diversi termini non rispettano i principi della ISO 704 sul lavoro terminologico.",
+"m": "text",
+"h": "La ISO/IEC 30173:2023 (novembre 2023, comitato ISO/IEC JTC 1/SC 41) fissa i termini del digital twin: il contesto, il ciclo di vita, i tipi, chi è coinvolto. La definizione non è pacifica nemmeno lì: nella premessa nazionale britannica il comitato di BSI scrive che diversi termini non rispettano i principi della ISO 704 sul lavoro terminologico.",
+"tag": "P",
+"id": "v1768"
+},
+{
+"k": "ISO/IEC 30173:2023, scheda ↗ · Premessa BSI, anteprima (inglese) ↗",
+"m": "html",
+"h": "<a href=\"https://www.iso.org/standard/81442.html\" target=\"_blank\" rel=\"noopener\">ISO/IEC 30173:2023, scheda ↗</a> · <a href=\"https://webstore.ansi.org/preview-pages/BSI/preview_30427894.pdf\" target=\"_blank\" rel=\"noopener\">Premessa BSI, anteprima (inglese) ↗</a>",
+"tag": "P",
+"id": "v1769"
+},
+{
+"k": "La definizione che serve",
+"m": "text",
+"h": "La definizione che serve",
+"tag": "H4",
+"id": "v1770"
+},
+{
+"k": "Dato, soglia, decisione. Se manca la soglia, o manca chi decide e che cosa fa, si ha un buon rilievo, non un gemello. E la soglia la scrive l'ingegneria strutturale, non l'informatica: bisogna sapere che cosa misurare, dove, e che cosa vuol dire quel numero per l'opera.",
+"m": "text",
+"h": "Dato, soglia, decisione. Se manca la soglia, o manca chi decide e che cosa fa, si ha un buon rilievo, non un gemello. E la soglia la scrive l'ingegneria strutturale, non l'informatica: bisogna sapere che cosa misurare, dove, e che cosa vuol dire quel numero per l'opera.",
+"tag": "P",
+"id": "v1771"
+},
+{
+"k": "Cinque livelli, dal ritratto al gemello",
+"m": "text",
+"h": "Cinque livelli, dal ritratto al gemello",
+"tag": "H4",
+"id": "v1772"
+},
+{
+"k": "ModelloBIM, 3D o nuvola di punti: dice com'è fatta l'opera.",
+"m": "html",
+"h": "<b>Modello</b><span>BIM, 3D o nuvola di punti: dice com'è fatta l'opera.</span>",
+"tag": "LI",
+"id": "v1773"
+},
+{
+"k": "Modello e ispezioniDice com'era l'opera all'ultima visita.",
+"m": "html",
+"h": "<b>Modello e ispezioni</b><span>Dice com'era l'opera all'ultima visita.</span>",
+"tag": "LI",
+"id": "v1774"
+},
+{
+"k": "Modello e sensoriMisure in continuo: dice come si comporta adesso.",
+"m": "html",
+"h": "<b>Modello e sensori</b><span>Misure in continuo: dice come si comporta adesso.</span>",
+"tag": "LI",
+"id": "v1775"
+},
+{
+"k": "GemelloConfronta il comportamento misurato con quello atteso dal calcolo, avvisa oltre la soglia e aiuta a decidere.",
+"m": "html",
+"h": "<b>Gemello</b><span>Confronta il comportamento misurato con quello atteso dal calcolo, avvisa oltre la soglia e aiuta a decidere.</span>",
+"tag": "LI",
+"id": "v1776"
+},
+{
+"k": "Gemello predittivoStima come evolverà il degrado, per decidere prima.",
+"m": "html",
+"h": "<b>Gemello predittivo</b><span>Stima come evolverà il degrado, per decidere prima.</span>",
+"tag": "LI",
+"id": "v1777"
+},
+{
+"k": "Una scala per orientarsi, non presa da una norma.",
+"m": "text",
+"h": "Una scala per orientarsi, non presa da una norma.",
+"tag": "P",
+"id": "v1778"
+},
+{
+"k": "La catena, anello per anello",
+"m": "text",
+"h": "La catena, anello per anello",
+"tag": "H4",
+"id": "v1779"
+},
+{
+"k": "Sensori sull'opera",
+"m": "text",
+"h": "Sensori sull'opera",
+"tag": "LI",
+"id": "v1780"
+},
+{
+"k": "Raccolta in campo",
+"m": "text",
+"h": "Raccolta in campo",
+"tag": "LI",
+"id": "v1781"
+},
+{
+"k": "Database delle misure",
+"m": "text",
+"h": "Database delle misure",
+"tag": "LI",
+"id": "v1782"
+},
+{
+"k": "Sensore legato all'elemento del modello",
+"m": "text",
+"h": "Sensore legato all'elemento del modello",
+"tag": "LI",
+"id": "v1783"
+},
+{
+"k": "Soglie e confronto con il calcolo",
+"m": "text",
+"h": "Soglie e confronto con il calcolo",
+"tag": "LI",
+"id": "v1784"
+},
+{
+"k": "Chi riceve l'allarme e che cosa fa",
+"m": "text",
+"h": "Chi riceve l'allarme e che cosa fa",
+"tag": "LI",
+"id": "v1785"
+},
+{
+"k": "Quando il dato ha deciso, e quando non è bastato",
+"m": "text",
+"h": "Quando il dato ha deciso, e quando non è bastato",
+"tag": "H4",
+"id": "v1786"
+},
+{
+"k": "Hammersmith Bridge, Londra",
+"m": "text",
+"h": "Hammersmith Bridge, Londra",
+"tag": "H4",
+"id": "v1787"
+},
+{
+"k": "Ponte sospeso del 1887. Nel 2019 si scoprono microfessure nei piedistalli in ghisa che reggono le catene, e in aprile il ponte chiude alle auto. Il 13 agosto 2020, durante un'ondata di caldo, i sensori segnalano che le fessure crescono in fretta: il ponte chiude il giorno stesso a tutti, pedoni e battelli compresi. Riapre il 17 luglio 2021 a pedoni e ciclisti, a una condizione: un sistema che controlla la temperatura delle catene e sensori a emissione acustica che avvisano se le fessure si muovono ancora. Dal 2020 il comune ha speso 48 milioni di sterline per tenerlo sicuro.",
+"m": "text",
+"h": "Ponte sospeso del 1887. Nel 2019 si scoprono microfessure nei piedistalli in ghisa che reggono le catene, e in aprile il ponte chiude alle auto. Il 13 agosto 2020, durante un'ondata di caldo, i sensori segnalano che le fessure crescono in fretta: il ponte chiude il giorno stesso a tutti, pedoni e battelli compresi. Riapre il 17 luglio 2021 a pedoni e ciclisti, a una condizione: un sistema che controlla la temperatura delle catene e sensori a emissione acustica che avvisano se le fessure si muovono ancora. Dal 2020 il comune ha speso 48 milioni di sterline per tenerlo sicuro.",
+"tag": "P",
+"id": "v1788"
+},
+{
+"k": "Chiusura, 13/8/2020 (inglese) ↗ · Riapertura e costi (inglese) ↗",
+"m": "html",
+"h": "<a href=\"https://lbhf.gov.uk/news/2020/08/133-year-old-hammersmith-bridge-closed-due-urgent-safety-concerns\" target=\"_blank\" rel=\"noopener\">Chiusura, 13/8/2020 (inglese) ↗</a> · <a href=\"https://www.lbhf.gov.uk/transport-and-roads/hammersmith-bridge-all-you-need-know-and-latest-updates\" target=\"_blank\" rel=\"noopener\">Riapertura e costi (inglese) ↗</a>",
+"tag": "P",
+"id": "v1789"
+},
+{
+"k": "Carolabrücke, Dresda",
+"m": "text",
+"h": "Carolabrücke, Dresda",
+"tag": "H4",
+"id": "v1790"
+},
+{
+"k": "Alle 2:58 dell'11 settembre 2024 crollano nell'Elba circa 100 m di ponte, pochi minuti dopo il passaggio di un tram; nessun ferito. Il ponte era ispezionato con regolarità e misurato in continuo, ma la perizia della TU Dresden (prof. Steffen Marx) trova la causa dentro i cavi di precompressione: una tensocorrosione da idrogeno che fuori non lascia quasi segni. Nel luglio 2026 la procura ha chiuso l'indagine senza trovare violazioni penali. Sugli stessi ponti c'è anche il rovescio: il 18 febbraio 2025 i sensori a emissione acustica montati sui tronconi rimasti segnalano nuove rotture dei fili, e la città ferma demolizione e navigazione. Conta il tipo di sensore, non la sua presenza.",
+"m": "text",
+"h": "Alle 2:58 dell'11 settembre 2024 crollano nell'Elba circa 100 m di ponte, pochi minuti dopo il passaggio di un tram; nessun ferito. Il ponte era ispezionato con regolarità e misurato in continuo, ma la perizia della TU Dresden (prof. Steffen Marx) trova la causa dentro i cavi di precompressione: una tensocorrosione da idrogeno che fuori non lascia quasi segni. Nel luglio 2026 la procura ha chiuso l'indagine senza trovare violazioni penali. Sugli stessi ponti c'è anche il rovescio: il 18 febbraio 2025 i sensori a emissione acustica montati sui tronconi rimasti segnalano nuove rotture dei fili, e la città ferma demolizione e navigazione. Conta il tipo di sensore, non la sua presenza.",
+"tag": "P",
+"id": "v1791"
+},
+{
+"k": "ingenieur.de, settembre 2026 (tedesco) ↗ · t-online, febbraio 2025 (tedesco) ↗",
+"m": "html",
+"h": "<a href=\"https://www.ingenieur.de/nicht-kaputt-genug-um-aufzufallen-was-der-einsturz-der-carolabruecke-fuer-die-brueckenpruefungbedeutet-32a4c2ff-9c38-4ead-8bb1-c257d5232b4e/\" target=\"_blank\" rel=\"noopener\">ingenieur.de, settembre 2026 (tedesco) ↗</a> · <a href=\"https://www.t-online.de/nachrichten/panorama/gesellschaft/id_100604922/carolabruecke-sensoren-alarm-in-dresden-abriss-gestoppt.html\" target=\"_blank\" rel=\"noopener\">t-online, febbraio 2025 (tedesco) ↗</a>",
+"tag": "P",
+"id": "v1792"
+},
+{
+"k": "Ponte Morandi, Genova",
+"m": "text",
+"h": "Ponte Morandi, Genova",
+"tag": "H4",
+"id": "v1793"
+},
+{
+"k": "Il crollo del 14 agosto 2018 ha fatto 43 vittime. Secondo la stampa, già nel 2015 lo studio Cesi aveva consigliato ad Autostrade un monitoraggio dinamico continuo. Nel 2017 il Politecnico di Milano, incaricato dalla società, aveva notato risposte degli stralli diverse dal previsto e progettato un sistema di sensori in tempo reale, che Autostrade decise di installare con i lavori di rinforzo delle pile 9 e 10, previsti per l'autunno 2018. Altri, come Antonio Brencich dell'Università di Genova, hanno sostenuto che quella relazione segnalava un'anomalia da approfondire, non un pericolo. Che i sensori avrebbero evitato il crollo nessuno può dirlo; il fatto è che il monitoraggio continuo era stato proposto e la sua installazione rinviata.",
+"m": "text",
+"h": "Il crollo del 14 agosto 2018 ha fatto 43 vittime. Secondo la stampa, già nel 2015 lo studio Cesi aveva consigliato ad Autostrade un monitoraggio dinamico continuo. Nel 2017 il Politecnico di Milano, incaricato dalla società, aveva notato risposte degli stralli diverse dal previsto e progettato un sistema di sensori in tempo reale, che Autostrade decise di installare con i lavori di rinforzo delle pile 9 e 10, previsti per l'autunno 2018. Altri, come Antonio Brencich dell'Università di Genova, hanno sostenuto che quella relazione segnalava un'anomalia da approfondire, non un pericolo. Che i sensori avrebbero evitato il crollo nessuno può dirlo; il fatto è che il monitoraggio continuo era stato proposto e la sua installazione rinviata.",
+"tag": "P",
+"id": "v1794"
+},
+{
+"k": "L'Adige, 2/9/2018 ↗ · Il Foglio, 20/8/2018 ↗",
+"m": "html",
+"h": "<a href=\"https://www.ladige.it/attualita/genova-nessuna-manomissione-nei-video-di-autostrade-kelh7q68\" target=\"_blank\" rel=\"noopener\">L'Adige, 2/9/2018 ↗</a> · <a href=\"https://ilfoglio.it/societa/2018/08/20/news/brencich-il-critico-del-ponte-morandi-dice-che-nessuno-aveva-mai-previsto-il-crollo--233541\" target=\"_blank\" rel=\"noopener\">Il Foglio, 20/8/2018 ↗</a>",
+"tag": "P",
+"id": "v1795"
+},
+{
+"k": "Chi ci sta lavorando",
+"m": "text",
+"h": "Chi ci sta lavorando",
+"tag": "H4",
+"id": "v1796"
+},
+{
+"k": "A22, viadotto di Colle Isarco",
+"m": "text",
+"h": "A22, viadotto di Colle Isarco",
+"tag": "H4",
+"id": "v1797"
+},
+{
+"k": "Sul viadotto di Colle Isarco e sul ponte sul Po l'Autostrada del Brennero ha installato estensimetri, accelerometri, fessurimetri, inclinometri, pese dinamiche, celle di carico, stazioni totali, sensori elasto-magnetici, misure satellitari e sensori a emissione acustica. Per Colle Isarco la società ha già un gemello digitale, da sviluppare con i nuovi dati: il modello di calcolo si tara sulle misure e serve a stimare il comportamento futuro. Nella prova di carico la deformata misurata è risultata minore di quella attesa dal calcolo: è proprio questo confronto a dare senso al gemello.",
+"m": "text",
+"h": "Sul viadotto di Colle Isarco e sul ponte sul Po l'Autostrada del Brennero ha installato estensimetri, accelerometri, fessurimetri, inclinometri, pese dinamiche, celle di carico, stazioni totali, sensori elasto-magnetici, misure satellitari e sensori a emissione acustica. Per Colle Isarco la società ha già un gemello digitale, da sviluppare con i nuovi dati: il modello di calcolo si tara sulle misure e serve a stimare il comportamento futuro. Nella prova di carico la deformata misurata è risultata minore di quella attesa dal calcolo: è proprio questo confronto a dare senso al gemello.",
+"tag": "P",
+"id": "v1798"
+},
+{
+"k": "Autobrennero, sensoristica ↗ · Presentazione A22 al convegno ReLUIS, novembre 2025 ↗",
+"m": "html",
+"h": "<a href=\"https://www.autobrennero.it/it/la-societa/lasse-autostradale/sensoristica/\" target=\"_blank\" rel=\"noopener\">Autobrennero, sensoristica ↗</a> · <a href=\"https://www.reluis.it/wp-content/uploads/2025/12/Autostrada-del-Brennero-Costa.pdf\" target=\"_blank\" rel=\"noopener\">Presentazione A22 al convegno ReLUIS, novembre 2025 ↗</a>",
+"tag": "P",
+"id": "v1799"
+},
+{
+"k": "Rijkswaterstaat, Paesi Bassi",
+"m": "text",
+"h": "Rijkswaterstaat, Paesi Bassi",
+"tag": "H4",
+"id": "v1800"
+},
+{
+"k": "L'agenzia olandese gestisce 178 ponti in acciaio, in gran parte arrivati alla fine della vita di progetto. Con TNO e Geodan ha costruito un prototipo sul ponte di Moerdijk: il modello BIM, i risultati del calcolo agli elementi finiti al passaggio di un camion e le foto delle ispezioni nello stesso ambiente 3D. L'obiettivo dichiarato è passare dai dati a previsioni sulla sicurezza strutturale e sulla fine della vita utile, e riusare la piattaforma per gli altri ponti.",
+"m": "text",
+"h": "L'agenzia olandese gestisce 178 ponti in acciaio, in gran parte arrivati alla fine della vita di progetto. Con TNO e Geodan ha costruito un prototipo sul ponte di Moerdijk: il modello BIM, i risultati del calcolo agli elementi finiti al passaggio di un camion e le foto delle ispezioni nello stesso ambiente 3D. L'obiettivo dichiarato è passare dai dati a previsioni sulla sicurezza strutturale e sulla fine della vita utile, e riusare la piattaforma per gli altri ponti.",
+"tag": "P",
+"id": "v1801"
+},
+{
+"k": "«Predictive twin for steel bridge», 2023 (inglese) ↗",
+"m": "html",
+"h": "<a href=\"https://publications.tno.nl/publication/34643987/QflYRRIF/raat-2023-predictive.pdf\" target=\"_blank\" rel=\"noopener\">«Predictive twin for steel bridge», 2023 (inglese) ↗</a>",
+"tag": "P",
+"id": "v1802"
+},
+{
+"k": "Autostrade dello Stato",
+"m": "text",
+"h": "Autostrade dello Stato",
+"tag": "H4",
+"id": "v1803"
+},
+{
+"k": "Presentata il 16 luglio 2026: un gemello digitale del viadotto del Vernetto (A32 Torino-Frejus), nato da rilievi tridimensionali e da aggiornare con ispezioni e monitoraggio, e una rete di sensori sul ponte Talloria (Asti-Cuneo), i cui dati sono analizzati con l'intelligenza artificiale per segnalare comportamenti diversi da quelli attesi.",
+"m": "text",
+"h": "Presentata il 16 luglio 2026: un gemello digitale del viadotto del Vernetto (A32 Torino-Frejus), nato da rilievi tridimensionali e da aggiornare con ispezioni e monitoraggio, e una rete di sensori sul ponte Talloria (Asti-Cuneo), i cui dati sono analizzati con l'intelligenza artificiale per segnalare comportamenti diversi da quelli attesi.",
+"tag": "P",
+"id": "v1804"
+},
+{
+"k": "Milano Finanza, 16/7/2026 ↗",
+"m": "html",
+"h": "<a href=\"https://www.milanofinanza.it/news/ponti-e-viadotti-autostrade-dello-stato-punta-su-ia-sensori-e-digital-twin-per-la-manutenzione-202607161730261614\" target=\"_blank\" rel=\"noopener\">Milano Finanza, 16/7/2026 ↗</a>",
+"tag": "P",
+"id": "v1805"
+},
+{
+"k": "La sfida vera: arrivare a ogni ponte",
+"m": "text",
+"h": "La sfida vera: arrivare a ogni ponte",
+"tag": "H4",
+"id": "v1806"
+},
+{
+"k": "I casi più noti sono grandi opere. Ma la maggior parte dei ponti sta su strade provinciali e comunali, gestite da enti piccoli, spesso senza ingegneri. Tre paesi, tre modi di affrontarlo.",
+"m": "text",
+"h": "I casi più noti sono grandi opere. Ma la maggior parte dei ponti sta su strade provinciali e comunali, gestite da enti piccoli, spesso senza ingegneri. Tre paesi, tre modi di affrontarlo.",
+"tag": "P",
+"id": "v1807"
+},
+{
+"k": "Dopo il crollo del soffitto della galleria di Sasago (dicembre 2012, 9 vittime) il Giappone ha cambiato la legge sulle strade. Dal 1° luglio 2014 ogni gestore, comuni compresi, deve fare un'ispezione visiva ravvicinata ogni 5 anni e classificare l'opera in 4 categorie. I ponti stradali sono circa 700.000, di cui 500.000 su strade comunali, e il ministero ha riconosciuto che il 50% delle cittadine e il 70% dei villaggi non aveva tecnici per la manutenzione dei ponti. La risposta: uno standard nazionale unico e guide per aiutare i comuni.",
+"m": "text",
+"h": "Dopo il crollo del soffitto della galleria di Sasago (dicembre 2012, 9 vittime) il Giappone ha cambiato la legge sulle strade. Dal 1° luglio 2014 ogni gestore, comuni compresi, deve fare un'ispezione visiva ravvicinata ogni 5 anni e classificare l'opera in 4 categorie. I ponti stradali sono circa 700.000, di cui 500.000 su strade comunali, e il ministero ha riconosciuto che il 50% delle cittadine e il 70% dei villaggi non aveva tecnici per la manutenzione dei ponti. La risposta: uno standard nazionale unico e guide per aiutare i comuni.",
+"tag": "P",
+"id": "v1808"
+},
+{
+"k": "NILIM, ordinanze del 2014 (inglese) ↗ · MLIT, raccomandazioni (inglese) ↗",
+"m": "html",
+"h": "<a href=\"https://www.nilim.go.jp/english/annual/annual2015/pdf_file/43.pdf\" target=\"_blank\" rel=\"noopener\">NILIM, ordinanze del 2014 (inglese) ↗</a> · <a href=\"https://www.mlit.go.jp/road/road_e/pdf/recommendation.pdf\" target=\"_blank\" rel=\"noopener\">MLIT, raccomandazioni (inglese) ↗</a>",
+"tag": "P",
+"id": "v1809"
+},
+{
+"k": "Le Linee guida per la classificazione e gestione del rischio, la valutazione della sicurezza e il monitoraggio dei ponti esistenti (DM 17/12/2020 n. 578, poi DM 1/7/2022 n. 204) valgono per tutti i gestori: ANAS, concessionari, province e comuni. Le istruzioni operative di ANSFISA sono state aggiornate con il decreto del Presidente del CSLP n. 413 del 5/11/2025 e integrate con il n. 143 del 15/5/2026. Lo stesso DM 204 riconosce il limite: applicarle richiede tempo, per «la carenza attuale di competenze tecniche e risorse strumentali capillarmente diffuse».",
+"m": "text",
+"h": "Le Linee guida per la classificazione e gestione del rischio, la valutazione della sicurezza e il monitoraggio dei ponti esistenti (DM 17/12/2020 n. 578, poi DM 1/7/2022 n. 204) valgono per tutti i gestori: ANAS, concessionari, province e comuni. Le istruzioni operative di ANSFISA sono state aggiornate con il decreto del Presidente del CSLP n. 413 del 5/11/2025 e integrate con il n. 143 del 15/5/2026. Lo stesso DM 204 riconosce il limite: applicarle richiede tempo, per «la carenza attuale di competenze tecniche e risorse strumentali capillarmente diffuse».",
+"tag": "P",
+"id": "v1810"
+},
+{
+"k": "DM 204/2022 ↗ · Decreto CSLP 413/2025 ↗ · Decreto CSLP 143/2026 ↗",
+"m": "html",
+"h": "<a href=\"https://www.reluis.it/images/normativa/DM_204_del_1_luglio_2022.pdf\" target=\"_blank\" rel=\"noopener\">DM 204/2022 ↗</a> · <a href=\"https://mit.gov.it/node/21418\" target=\"_blank\" rel=\"noopener\">Decreto CSLP 413/2025 ↗</a> · <a href=\"https://mit.gov.it/normativa/decreto-del-presidente-del-consiglio-superiore-dei-lavori-pubblici-n-143-del-15052026\" target=\"_blank\" rel=\"noopener\">Decreto CSLP 143/2026 ↗</a>",
+"tag": "P",
+"id": "v1811"
+},
+{
+"k": "Le ispezioni dei ponti seguono la DIN 1076, che prevede controlli periodici ma nulla sul monitoraggio continuo; la Deutsche Gesellschaft für Bauwerksmonitoring chiede di inserirlo. Secondo il Fraunhofer IIS i sensori nati per le infrastrutture costano da 10 a 100 volte più di quelli derivati dall'automotive, che il centro sta provando sul ponte sperimentale di 45 m della TU Dresden a Bautzen.",
+"m": "text",
+"h": "Le ispezioni dei ponti seguono la DIN 1076, che prevede controlli periodici ma nulla sul monitoraggio continuo; la Deutsche Gesellschaft für Bauwerksmonitoring chiede di inserirlo. Secondo il Fraunhofer IIS i sensori nati per le infrastrutture costano da 10 a 100 volte più di quelli derivati dall'automotive, che il centro sta provando sul ponte sperimentale di 45 m della TU Dresden a Bautzen.",
+"tag": "P",
+"id": "v1812"
+},
+{
+"k": "Fraunhofer IIS (inglese) ↗",
+"m": "html",
+"h": "<a href=\"https://www.eas.iis.fraunhofer.de/en/media_press/press_releases/pr_20260105_EN.html\" target=\"_blank\" rel=\"noopener\">Fraunhofer IIS (inglese) ↗</a>",
+"tag": "P",
+"id": "v1813"
+},
+{
+"k": "Il posto del BIM",
+"m": "text",
+"h": "Il posto del BIM",
+"tag": "H4",
+"id": "v1814"
+},
+{
+"k": "Un sensore serve se si sa che cosa misura: quella trave, quell'appoggio, quella pila. Con la ISO 16739-1:2024 (IFC 4.3, marzo 2024) lo schema aperto copre anche ponti, strade, ferrovie, vie d'acqua e porti: IfcBridge e IfcBridgePart per l'opera, IfcSensor per il sensore, e il GlobalId di ogni elemento come chiave per legare le misure del database all'oggetto del modello. Un dettaglio che dice molto: tra i tipi di IfcSensor ci sono il sensore di temperatura, di movimento e perfino di terremoto, ma non l'estensimetro, che si dichiara come USERDEFINED.",
+"m": "html",
+"h": "Un sensore serve se si sa che cosa misura: quella trave, quell'appoggio, quella pila. Con la ISO 16739-1:2024 (IFC 4.3, marzo 2024) lo schema aperto copre anche ponti, strade, ferrovie, vie d'acqua e porti: <code translate=\"no\">IfcBridge</code> e <code translate=\"no\">IfcBridgePart</code> per l'opera, <code translate=\"no\">IfcSensor</code> per il sensore, e il <code translate=\"no\">GlobalId</code> di ogni elemento come chiave per legare le misure del database all'oggetto del modello. Un dettaglio che dice molto: tra i tipi di <code translate=\"no\">IfcSensor</code> ci sono il sensore di temperatura, di movimento e perfino di terremoto, ma non l'estensimetro, che si dichiara come <code translate=\"no\">USERDEFINED</code>.",
+"tag": "P",
+"id": "v1815"
+},
+{
+"k": "ISO 16739-1:2024, scheda ↗ · IfcSensor nella libreria IFC →",
+"m": "html",
+"h": "<a href=\"https://www.iso.org/standard/84123.html\" target=\"_blank\" rel=\"noopener\">ISO 16739-1:2024, scheda ↗</a> · <a href=\"manuali/libreria-ifc.html?q=IfcSensor\">IfcSensor nella libreria IFC →</a>",
+"tag": "P",
+"id": "v1816"
+},
+{
+"k": "La domanda da farsi, per ogni ponte: ha un gemello o soltanto un ritratto? E quando arriva l'allarme, chi lo riceve e che cosa fa?",
+"m": "text",
+"h": "La domanda da farsi, per ogni ponte: ha un gemello o soltanto un ritratto? E quando arriva l'allarme, chi lo riceve e che cosa fa?",
+"tag": "P",
+"id": "v1817"
+},
+{
+"k": "Fonti verificate a dicembre 2026.",
+"m": "text",
+"h": "Fonti verificate a dicembre 2026.",
+"tag": "P",
+"id": "v1818"
+},
+{
+"k": "11 · Il digital twin: gemello o ritratto?",
+"m": "text",
+"h": "11 · Il digital twin: gemello o ritratto?",
+"tag": "SPAN",
+"id": "v1819"
+},
+{
+"k": "Il dato ha fatto scattare la decisione",
+"m": "text",
+"h": "Il dato ha fatto scattare la decisione",
+"tag": "SPAN",
+"id": "v1820"
+},
+{
+"k": "Monitorata, eppure crollata",
+"m": "text",
+"h": "Monitorata, eppure crollata",
+"tag": "SPAN",
+"id": "v1821"
+},
+{
+"k": "Monitoraggio proposto e rinviato",
+"m": "text",
+"h": "Monitoraggio proposto e rinviato",
+"tag": "SPAN",
+"id": "v1822"
+},
+{
+"k": "In Alto Adige",
+"m": "text",
+"h": "In Alto Adige",
+"tag": "SPAN",
+"id": "v1823"
+},
+{
+"k": "Prototipo",
+"m": "text",
+"h": "Prototipo",
+"tag": "SPAN",
+"id": "v1824"
+},
+{
+"k": "Sperimentazione 2026",
+"m": "text",
+"h": "Sperimentazione 2026",
+"tag": "SPAN",
+"id": "v1825"
+},
+{
+"k": "Prima il sistema, poi la tecnologia",
+"m": "text",
+"h": "Prima il sistema, poi la tecnologia",
+"tag": "SPAN",
+"id": "v1826"
+},
+{
+"k": "Le regole ci sono, mancano i tecnici",
+"m": "text",
+"h": "Le regole ci sono, mancano i tecnici",
+"tag": "SPAN",
+"id": "v1827"
+},
+{
+"k": "Il freno è il costo",
+"m": "text",
+"h": "Il freno è il costo",
+"tag": "SPAN",
+"id": "v1828"
+},
+{
+"k": "Il digital twin",
+"m": "text",
+"h": "Il digital twin",
+"tag": "#rest",
+"id": "v1829"
+},
+{
+"k": "Gemello o ritratto: quando un dato misurato fa scattare una decisione, con i casi dei ponti",
+"m": "text",
+"h": "Gemello o ritratto: quando un dato misurato fa scattare una decisione, con i casi dei ponti",
+"tag": "#rest",
+"id": "v1830"
 }
 ]

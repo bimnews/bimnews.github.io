@@ -1,0 +1,66 @@
+v1765	11 O gêmeo digital
+v1766	Ouve-se dizer que o gêmeo digital é «a cópia digital da obra». Dito assim, é uma definição vazia: uma cópia 3D, por mais precisa que seja, é um retrato. Um gêmeo serve quando um dado medido na obra real ultrapassa um limiar e aciona uma decisão: fechar, limitar as cargas, inspecionar, intervir. Aqui vemos onde isso já acontece, onde não bastou e por que o verdadeiro desafio é chegar a todas as pontes, não só às mais famosas.
+v1767	O que diz a norma
+v1768	A ISO/IEC 30173:2023 (novembro de 2023, comitê ISO/IEC JTC 1/SC 41) fixa a terminologia do gêmeo digital: o contexto, o ciclo de vida, os tipos e as partes interessadas. Nem ali a definição é pacífica: no prefácio nacional britânico, o comitê da BSI escreve que vários termos não respeitam os princípios da ISO 704 sobre o trabalho terminológico.
+v1769	<a href="https://www.iso.org/standard/81442.html" target="_blank" rel="noopener">ISO/IEC 30173:2023, página ↗</a> · <a href="https://webstore.ansi.org/preview-pages/BSI/preview_30427894.pdf" target="_blank" rel="noopener">Prefácio BSI, prévia (inglês) ↗</a>
+v1770	A definição que serve
+v1771	Dado, limiar, decisão. Se falta o limiar, ou falta quem decide e o que faz, tem-se um bom levantamento, não um gêmeo. E o limiar quem escreve é a engenharia estrutural, não a informática: é preciso saber o que medir, onde e o que esse número significa para a obra.
+v1772	Cinco níveis, do retrato ao gêmeo
+v1773	<b>Modelo</b><span>BIM, 3D ou nuvem de pontos: diz como a obra é feita.</span>
+v1774	<b>Modelo e inspeções</b><span>Diz como estava a obra na última visita.</span>
+v1775	<b>Modelo e sensores</b><span>Medições contínuas: diz como se comporta agora.</span>
+v1776	<b>Gêmeo</b><span>Compara o comportamento medido com o esperado pelo cálculo, avisa além do limiar e ajuda a decidir.</span>
+v1777	<b>Gêmeo preditivo</b><span>Estima como a degradação vai evoluir, para decidir antes.</span>
+v1778	Uma escala para se orientar, não tirada de uma norma.
+v1779	A cadeia, elo por elo
+v1780	Sensores na obra
+v1781	Coleta em campo
+v1782	Banco de dados das medições
+v1783	Sensor ligado ao elemento do modelo
+v1784	Limiares e comparação com o cálculo
+v1785	Quem recebe o alarme e o que faz
+v1786	Quando o dado decidiu, e quando não bastou
+v1787	Hammersmith Bridge, Londres
+v1788	Ponte pênsil de 1887. Em 2019 descobrem-se microfissuras nos pedestais de ferro fundido que sustentam as correntes, e em abril a ponte fecha para os carros. Em 13 de agosto de 2020, durante uma onda de calor, os sensores indicam que as fissuras crescem depressa: a ponte fecha no mesmo dia para todos, pedestres e barcos incluídos. Reabre em 17 de julho de 2021 para pedestres e ciclistas com uma condição: um sistema que controla a temperatura das correntes e sensores de emissão acústica que avisam se as fissuras voltarem a se mover. Desde 2020 o município gastou 48 milhões de libras para mantê-la segura.
+v1789	<a href="https://lbhf.gov.uk/news/2020/08/133-year-old-hammersmith-bridge-closed-due-urgent-safety-concerns" target="_blank" rel="noopener">Fechamento, 13/8/2020 (inglês) ↗</a> · <a href="https://www.lbhf.gov.uk/transport-and-roads/hammersmith-bridge-all-you-need-know-and-latest-updates" target="_blank" rel="noopener">Reabertura e custos (inglês) ↗</a>
+v1790	Carolabrücke, Dresden
+v1791	Às 2h58 de 11 de setembro de 2024 desabam no Elba cerca de 100 m de ponte, poucos minutos depois da passagem de um bonde; nenhum ferido. A ponte era inspecionada com regularidade e monitorada continuamente, mas a perícia da TU Dresden (prof. Steffen Marx) encontra a causa dentro dos cabos de protensão: uma corrosão sob tensão induzida por hidrogênio que quase não deixa sinais por fora. Em julho de 2026 a promotoria encerrou a investigação sem encontrar violações penais. A mesma ponte mostra também o reverso: em 18 de fevereiro de 2025 os sensores de emissão acústica instalados nos trechos restantes indicam novas rupturas de fios, e a cidade suspende a demolição e a navegação. Conta o tipo de sensor, não a sua mera presença.
+v1792	<a href="https://www.ingenieur.de/nicht-kaputt-genug-um-aufzufallen-was-der-einsturz-der-carolabruecke-fuer-die-brueckenpruefungbedeutet-32a4c2ff-9c38-4ead-8bb1-c257d5232b4e/" target="_blank" rel="noopener">ingenieur.de, setembro de 2026 (alemão) ↗</a> · <a href="https://www.t-online.de/nachrichten/panorama/gesellschaft/id_100604922/carolabruecke-sensoren-alarm-in-dresden-abriss-gestoppt.html" target="_blank" rel="noopener">t-online, fevereiro de 2025 (alemão) ↗</a>
+v1793	Ponte Morandi, Gênova
+v1794	O colapso de 14 de agosto de 2018 fez 43 vítimas. Segundo a imprensa, já em 2015 a empresa Cesi havia aconselhado a Autostrade um monitoramento dinâmico contínuo. Em 2017 o Politecnico di Milano, contratado pela empresa, notara respostas dos estais diferentes do previsto e projetara um sistema de sensores em tempo real, que a Autostrade decidiu instalar com as obras de reforço dos pilares 9 e 10, previstas para o outono de 2018. Outros, como Antonio Brencich da Universidade de Gênova, sustentaram que o relatório apontava uma anomalia a investigar, não um perigo. Ninguém pode dizer se os sensores teriam evitado o colapso; o fato é que o monitoramento contínuo havia sido proposto e sua instalação adiada.
+v1795	<a href="https://www.ladige.it/attualita/genova-nessuna-manomissione-nei-video-di-autostrade-kelh7q68" target="_blank" rel="noopener">L'Adige, 2/9/2018 (italiano) ↗</a> · <a href="https://ilfoglio.it/societa/2018/08/20/news/brencich-il-critico-del-ponte-morandi-dice-che-nessuno-aveva-mai-previsto-il-crollo--233541" target="_blank" rel="noopener">Il Foglio, 20/8/2018 (italiano) ↗</a>
+v1796	Quem está trabalhando nisso
+v1797	A22, viaduto de Colle Isarco
+v1798	No viaduto de Colle Isarco e na ponte sobre o Pó, a Autostrada del Brennero instalou extensômetros, acelerômetros, fissurômetros, inclinômetros, pesagem dinâmica, células de carga, estações totais, sensores elastomagnéticos, medições por satélite e sensores de emissão acústica. Para Colle Isarco a empresa já tem um gêmeo digital, a ser desenvolvido com os novos dados: o modelo de cálculo é calibrado com as medições e serve para estimar o comportamento futuro. Na prova de carga a deformada medida foi menor do que a esperada pelo cálculo: é justamente essa comparação que dá sentido ao gêmeo.
+v1799	<a href="https://www.autobrennero.it/it/la-societa/lasse-autostradale/sensoristica/" target="_blank" rel="noopener">Autobrennero, sensores (italiano) ↗</a> · <a href="https://www.reluis.it/wp-content/uploads/2025/12/Autostrada-del-Brennero-Costa.pdf" target="_blank" rel="noopener">Apresentação da A22 no congresso ReLUIS, novembro de 2025 (italiano) ↗</a>
+v1800	Rijkswaterstaat, Países Baixos
+v1801	A agência holandesa administra 178 pontes de aço, em grande parte no fim da vida de projeto. Com a TNO e a Geodan construiu um protótipo na ponte de Moerdijk: o modelo BIM, os resultados do cálculo por elementos finitos na passagem de um caminhão e as fotos das inspeções no mesmo ambiente 3D. O objetivo declarado é passar dos dados a previsões sobre a segurança estrutural e o fim da vida útil, e reutilizar a plataforma para as outras pontes.
+v1802	<a href="https://publications.tno.nl/publication/34643987/QflYRRIF/raat-2023-predictive.pdf" target="_blank" rel="noopener">«Predictive twin for steel bridge», 2023 (inglês) ↗</a>
+v1803	Autostrade dello Stato
+v1804	Apresentada em 16 de julho de 2026: um gêmeo digital do viaduto do Vernetto (A32 Turim–Fréjus), nascido de levantamentos tridimensionais e a ser atualizado com inspeções e monitoramento, e uma rede de sensores na ponte Talloria (Asti–Cuneo), cujos dados são analisados com inteligência artificial para sinalizar comportamentos diferentes dos esperados.
+v1805	<a href="https://www.milanofinanza.it/news/ponti-e-viadotti-autostrade-dello-stato-punta-su-ia-sensori-e-digital-twin-per-la-manutenzione-202607161730261614" target="_blank" rel="noopener">Milano Finanza, 16/7/2026 (italiano) ↗</a>
+v1806	O verdadeiro desafio: chegar a cada ponte
+v1807	Os casos mais conhecidos são grandes obras. Mas a maioria das pontes está em estradas regionais e municipais, geridas por entes pequenos, muitas vezes sem engenheiros. Três países, três maneiras de enfrentar isso.
+v1808	Após o desabamento do teto do túnel de Sasago (dezembro de 2012, 9 mortos) o Japão alterou sua lei de estradas. Desde 1º de julho de 2014 todo gestor, municípios incluídos, deve fazer uma inspeção visual de perto a cada 5 anos e classificar a obra em 4 categorias. As pontes rodoviárias são cerca de 700 mil, 500 mil delas em vias municipais, e o ministério reconheceu que 50% das vilas e 70% das aldeias não tinham técnicos para a manutenção de pontes. A resposta: um padrão nacional único e guias para ajudar os municípios.
+v1809	<a href="https://www.nilim.go.jp/english/annual/annual2015/pdf_file/43.pdf" target="_blank" rel="noopener">NILIM, portarias de 2014 (inglês) ↗</a> · <a href="https://www.mlit.go.jp/road/road_e/pdf/recommendation.pdf" target="_blank" rel="noopener">MLIT, recomendações (inglês) ↗</a>
+v1810	As diretrizes para a classificação e gestão do risco, a avaliação da segurança e o monitoramento das pontes existentes (DM 578 de 17/12/2020, depois DM 204 de 1/7/2022) valem para todos os gestores: ANAS, concessionárias, províncias e municípios. As instruções operacionais da ANSFISA foram atualizadas pelo decreto 413 do presidente do Conselho Superior de Obras Públicas de 5/11/2025 e complementadas pelo 143 de 15/5/2026. O próprio DM 204 reconhece o limite: aplicá-las exige tempo, pela «atual carência de competências técnicas e recursos instrumentais difundidos pelo território».
+v1811	<a href="https://www.reluis.it/images/normativa/DM_204_del_1_luglio_2022.pdf" target="_blank" rel="noopener">DM 204/2022 (italiano) ↗</a> · <a href="https://mit.gov.it/node/21418" target="_blank" rel="noopener">Decreto CSLP 413/2025 (italiano) ↗</a> · <a href="https://mit.gov.it/normativa/decreto-del-presidente-del-consiglio-superiore-dei-lavori-pubblici-n-143-del-15052026" target="_blank" rel="noopener">Decreto CSLP 143/2026 (italiano) ↗</a>
+v1812	As inspeções de pontes seguem a DIN 1076, que prevê controles periódicos mas nada sobre o monitoramento contínuo; a Deutsche Gesellschaft für Bauwerksmonitoring pede que seja incluído. Segundo o Fraunhofer IIS, os sensores criados para infraestruturas custam de 10 a 100 vezes mais do que os derivados da indústria automotiva, que o instituto está testando na ponte experimental de 45 m da TU Dresden em Bautzen.
+v1813	<a href="https://www.eas.iis.fraunhofer.de/en/media_press/press_releases/pr_20260105_EN.html" target="_blank" rel="noopener">Fraunhofer IIS (inglês) ↗</a>
+v1814	O lugar do BIM
+v1815	Um sensor serve se se sabe o que ele mede: aquela viga, aquele apoio, aquele pilar. Com a ISO 16739-1:2024 (IFC 4.3, março de 2024) o esquema aberto cobre também pontes, estradas, ferrovias, hidrovias e portos: <code translate="no">IfcBridge</code> e <code translate="no">IfcBridgePart</code> para a obra, <code translate="no">IfcSensor</code> para o sensor, e o <code translate="no">GlobalId</code> de cada elemento como chave para ligar as medições do banco de dados ao objeto do modelo. Um detalhe que diz muito: entre os tipos de <code translate="no">IfcSensor</code> estão o sensor de temperatura, de movimento e até de terremoto, mas não o extensômetro, que se declara como <code translate="no">USERDEFINED</code>.
+v1816	<a href="https://www.iso.org/standard/84123.html" target="_blank" rel="noopener">ISO 16739-1:2024, página ↗</a> · <a href="manuali/libreria-ifc.html?q=IfcSensor">IfcSensor na biblioteca IFC (italiano) →</a>
+v1817	A pergunta a fazer sobre cada ponte: ela tem um gêmeo ou apenas um retrato? E quando chega o alarme, quem o recebe e o que faz?
+v1818	Fontes verificadas em dezembro de 2026.
+v1819	11 · O gêmeo digital: gêmeo ou retrato?
+v1820	O dado acionou a decisão
+v1821	Monitorada e mesmo assim desabou
+v1822	Monitoramento proposto e adiado
+v1823	No Alto Ádige
+v1824	Protótipo
+v1825	Experimentação 2026
+v1826	Primeiro o sistema, depois a tecnologia
+v1827	As regras existem, faltam os técnicos
+v1828	O freio é o custo
+v1829	O gêmeo digital
+v1830	Gêmeo ou retrato: quando um dado medido aciona uma decisão, com casos de pontes
