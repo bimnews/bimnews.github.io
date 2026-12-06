@@ -11947,5 +11947,33 @@
 "h": "Gemello o ritratto: quando un dato misurato fa scattare una decisione, con i casi dei ponti",
 "tag": "#rest",
 "id": "v1830"
+},
+{
+"k": "Il futuro dell'edilizia è Zen",
+"m": "text",
+"h": "Il futuro dell'edilizia è Zen",
+"tag": "H4",
+"id": "v1831"
+},
+{
+"k": "Che cos'è la casa, il proprio posto nel mondo, e perché in Giappone le case durano in media trent'anni mentre in Italia pensiamo per sempre.",
+"m": "text",
+"h": "Che cos'è la casa, il proprio posto nel mondo, e perché in Giappone le case durano in media trent'anni mentre in Italia pensiamo per sempre.",
+"tag": "P",
+"id": "v1832"
+},
+{
+"k": "Una riflessione lunga e critica: Ise e Renzo Piano, Okakura e Tanizaki, Heidegger e Bachelard, le eredità e le disuguaglianze, Bolzano e Vienna, il decreto Salva-casa e la città dei 15 minuti. Con le norme, dai diritti umani alla Riforma Abitare 2025 dell'Alto Adige, e la mia tesi: ricostruire, progettando sapendo che ogni edificio finirà.",
+"m": "text",
+"h": "Una riflessione lunga e critica: Ise e Renzo Piano, Okakura e Tanizaki, Heidegger e Bachelard, le eredità e le disuguaglianze, Bolzano e Vienna, il decreto Salva-casa e la città dei 15 minuti. Con le norme, dai diritti umani alla Riforma Abitare 2025 dell'Alto Adige, e la mia tesi: ricostruire, progettando sapendo che ogni edificio finirà.",
+"tag": "P",
+"id": "v1833"
+},
+{
+"k": "PubblicatoLeggi l'articoloLe norme",
+"m": "html",
+"h": "<span class=\"tag ok\">Pubblicato</span><a class=\"man-btn\" href=\"manuali/futuro-edilizia-zen.html\">Leggi l'articolo</a><a class=\"man-btn ghost\" href=\"manuali/futuro-edilizia-zen.html#c-norme\">Le norme</a>",
+"tag": "P",
+"id": "v1834"
 }
 ]
