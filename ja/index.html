@@ -7,7 +7,7 @@
 <title>BIM News · Marco Scigliuolo が編集するサイト</title>
 <!-- hreflang:inizio --><link rel="canonical" href="https://bimnews.github.io/ja/"><link rel="alternate" hreflang="it" href="https://bimnews.github.io/"><link rel="alternate" hreflang="en" href="https://bimnews.github.io/en/"><link rel="alternate" hreflang="fr" href="https://bimnews.github.io/fr/"><link rel="alternate" hreflang="de" href="https://bimnews.github.io/de/"><link rel="alternate" hreflang="es" href="https://bimnews.github.io/es/"><link rel="alternate" hreflang="pt" href="https://bimnews.github.io/pt/"><link rel="alternate" hreflang="ru" href="https://bimnews.github.io/ru/"><link rel="alternate" hreflang="ar" href="https://bimnews.github.io/ar/"><link rel="alternate" hreflang="zh-Hans" href="https://bimnews.github.io/zh/"><link rel="alternate" hreflang="ja" href="https://bimnews.github.io/ja/"><link rel="alternate" hreflang="ko" href="https://bimnews.github.io/ko/"><link rel="alternate" hreflang="x-default" href="https://bimnews.github.io/"><!-- hreflang:fine -->
 <meta name="description" content="BIM News：南チロルから世界まで、毎週のBIMニュースを要約と出典リンク付きで。地図、フィルター、月別アーカイブ、BIMの概要、規格の年表。編集：Marco Scigliuolo。">
-<meta name="revisione" content="173 · 05/12/2026">
+<meta name="revisione" content="173 · 06/12/2026">
 <script>/* lingua del browser: regola di Marco (24/11/2026). Senza scelta salvata si usa la prima lingua del browser tra le 11 del sito; se nessuna è disponibile, l'inglese */window.BROWSER_LANG=(function(){var ok=["it","en","fr","de","es","pt","ru","ar","zh","ja","ko"],l=(navigator.languages&&navigator.languages.length?navigator.languages:[navigator.language||""]);for(var i=0;i<l.length;i++){var c=String(l[i]||"").toLowerCase().slice(0,2);if(ok.indexOf(c)>=0)return c}return "en"})();</script>
 <meta name="google-site-verification" content="bjOU_7z5lD6JSPxu8zu7hukgAVaRDDZoFKwbb3HMQpM">
 <meta name="color-scheme" content="dark light">
@@ -3459,7 +3459,7 @@ function load(){if(done)return;done=true;
     return Promise.all(P.map(function(p){return get("/"+p[0]).catch(function(){return 0})}))}).then(function(c){
     var L=P.map(function(p,i){return{h:"#"+(p[0]||"home"),t:p[1],v:c[i]}}).filter(function(x){return x.v>0}).sort(function(a,b){return b.v-a.v}).slice(0,10),M=L.length?L[0].v:1;
     $("vis-list").innerHTML=L.map(function(x){return'<li><a href="'+x.h+'">'+esc(x.t)+'</a><span class="vis-bar"><i style="width:'+Math.max(2,Math.round(x.v/M*100))+'%"></i></span><b>'+fmt(x.v)+'</b></li>'}).join("")})
-  .catch(function(){done=false;$("vis-all").textContent="–";$("vis-30").textContent="–";var no=$("vis-note");no.hidden=false;$("vis-h").hidden=true;no.textContent="Il contatore pubblico non è ancora attivo: le statistiche compariranno qui appena il curatore lo accende in GoatCounter."})}
+  .catch(function(){done=false;$("vis-all").textContent="–";$("vis-30").textContent="–";var no=$("vis-note");no.hidden=false;$("vis-h").hidden=true;no.textContent="Il browser non ha caricato le statistiche: di solito le blocca un\'estensione contro la pubblicità o la protezione antitracciamento. Il contatore non usa cookie né dati personali: per vederle, consenti goatcounter.com su questo sito."})}
 function check(){if((document.documentElement.dataset.view||"")==="mappa")load()}
 new MutationObserver(check).observe(document.documentElement,{attributes:true,attributeFilter:["data-view"]});check()})();
 // 01 · il muro BIM: lunghezza e altezza sono parametri, superficie e volume si calcolano
