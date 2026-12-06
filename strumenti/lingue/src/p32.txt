@@ -1,0 +1,4 @@
+v1831	Il futuro dell'edilizia è Zen
+v1832	Che cos'è la casa, il proprio posto nel mondo, e perché in Giappone le case durano in media trent'anni mentre in Italia pensiamo per sempre.
+v1833	Una riflessione lunga e critica: Ise e Renzo Piano, Okakura e Tanizaki, Heidegger e Bachelard, le eredità e le disuguaglianze, Bolzano e Vienna, il decreto Salva-casa e la città dei 15 minuti. Con le norme, dai diritti umani alla Riforma Abitare 2025 dell'Alto Adige, e la mia tesi: ricostruire, progettando sapendo che ogni edificio finirà.
+v1834	<span class="tag ok">Pubblicato</span><a class="man-btn" href="manuali/futuro-edilizia-zen.html">Leggi l'articolo</a><a class="man-btn ghost" href="manuali/futuro-edilizia-zen.html#c-norme">Le norme</a>

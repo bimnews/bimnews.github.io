@@ -1,0 +1,4 @@
+v1831	建筑的未来是禅
+v1832	什么是家、自己在世界上的位置，以及为什么日本的房子平均只用三十年，而在意大利我们想的是永远。
+v1833	一篇长篇批判性思考：伊势与伦佐·皮亚诺、冈仓天心与谷崎润一郎、海德格尔与巴什拉、遗产与不平等、博尔扎诺与维也纳、意大利《Salva-casa》法令与15分钟城市。附相关法规，从人权到南蒂罗尔2025年住房改革，以及我的观点：重建，并在设计时就知道每座建筑都会终结。
+v1834	<span class="tag ok">已发布</span><a class="man-btn" href="manuali/futuro-edilizia-zen.html">阅读文章</a><a class="man-btn ghost" href="manuali/futuro-edilizia-zen.html#c-norme">相关法规</a>

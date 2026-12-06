@@ -1,0 +1,4 @@
+v1831	L'avenir de la construction est zen
+v1832	Ce qu'est la maison, sa propre place dans le monde, et pourquoi au Japon les maisons durent en moyenne trente ans alors qu'en Italie on pense pour toujours.
+v1833	Une réflexion longue et critique : Ise et Renzo Piano, Okakura et Tanizaki, Heidegger et Bachelard, l'héritage et les inégalités, Bolzano et Vienne, le décret italien « Salva-casa » et la ville du quart d'heure. Avec les normes, des droits de l'homme à la réforme du logement 2025 du Haut-Adige, et ma thèse : reconstruire, en concevant chaque bâtiment en sachant qu'il aura une fin.
+v1834	<span class="tag ok">Publié</span><a class="man-btn" href="manuali/futuro-edilizia-zen.html">Lire l'article</a><a class="man-btn ghost" href="manuali/futuro-edilizia-zen.html#c-norme">Les normes</a>
