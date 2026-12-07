@@ -1,2 +1,3 @@
-v1840	Ein Artikel pro Problem: Daten und bereits weltweit umgesetzte Lösungen, mit Quellen, dann mein konkreter Vorschlag für ein Planungsbüro. Es sind erste Entwürfe.
-v1841	Entwurf lesen
+v1840	Ein Artikel pro Problem: Daten und bereits weltweit umgesetzte Lösungen, mit Quellen, dann mein konkreter Vorschlag für ein Planungsbüro.
+v1841	Artikel lesen
+v1842	Entwurf lesen

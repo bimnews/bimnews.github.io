@@ -77,10 +77,10 @@ def pagina(n, slug, meta, corpo):
   </div>
   {meta['copertina']}
 </header>
-<div class="box tip"><b>Bozza</b><p>Questo articolo è una prima stesura: i fatti sono presi dalle fonti citate, le proposte sono opinioni dell'autore.</p></div>
+<div class="box tip"><b>Come leggere l'articolo</b><p>I fatti sono presi dalle fonti citate in fondo; le proposte sono opinioni dell'autore.</p></div>
 {corpo}
 {prev_next(n)}
-<p class="foot">BIM News · I problemi della progettazione · {n} · {meta['titolo']} · bozza, dicembre 2026</p>
+<p class="foot">BIM News · I problemi della progettazione · {n} · {meta['titolo']} · edizione dicembre 2026</p>
 </main>
 </div>
 {script}

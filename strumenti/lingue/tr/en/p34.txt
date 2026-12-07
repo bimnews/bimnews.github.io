@@ -1,2 +1,3 @@
-v1840	One article per problem: the data and the solutions already adopted around the world, with sources, then my own concrete proposal for a design practice. These are first drafts.
-v1841	Read the draft
+v1840	One article per problem: the data and the solutions already adopted around the world, with sources, then my own concrete proposal for a design practice.
+v1841	Read the article
+v1842	Read the draft

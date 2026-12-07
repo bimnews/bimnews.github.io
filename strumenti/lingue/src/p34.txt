@@ -1,2 +1,3 @@
-v1840	Per ogni problema un articolo: i dati e le soluzioni già adottate nel mondo, con le fonti, poi una mia proposta concreta per uno studio. Sono prime stesure.
-v1841	Leggi la bozza
+v1840	Per ogni problema un articolo: i dati e le soluzioni già adottate nel mondo, con le fonti, poi una mia proposta concreta per uno studio.
+v1841	Leggi l'articolo
+v1842	Leggi la bozza

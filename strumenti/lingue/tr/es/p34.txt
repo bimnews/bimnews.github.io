@@ -1,2 +1,3 @@
-v1840	Un artículo por problema: los datos y las soluciones ya adoptadas en el mundo, con las fuentes, y después mi propuesta concreta para un estudio. Son primeros borradores.
-v1841	Leer el borrador
+v1840	Un artículo por problema: los datos y las soluciones ya adoptadas en el mundo, con las fuentes, y después mi propuesta concreta para un estudio.
+v1841	Leer el artículo
+v1842	Leer el borrador
