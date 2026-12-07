@@ -1,0 +1,5 @@
+v1835	At a national assembly of the <span translate="no">CNGEI</span> in Rome, the president asked us a question that has stayed with me ever since: what can we do, today, for the future?
+v1836	For an association that has chosen the education of young people, the answer lies in its very purpose. I asked myself what it is for those who design. People say the best time to plant a tree was twenty years ago, and the second best is now: the line is often called a Chinese proverb, but its origin is uncertain.
+v1837	Before planting, though, we need to take a step back and understand what we can really hand down. Technology changes fast: floppy disks are already extinct, and paper is slowly disappearing. What do we expect to find of our models in 100 or 200 years? Will there be new ways of keeping information? A Michelangelo drawing can still be looked at today: will one of our files still open? This may be science fiction, but it helps to see the direction we are taking, in a world racing towards total automation.
+v1838	See also the article <a href="#studio" data-goto-art="man-pro-14">A hand-written IFC →</a>
+v1839	The world beyond us, the future of building
