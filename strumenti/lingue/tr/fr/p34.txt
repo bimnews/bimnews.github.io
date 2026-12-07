@@ -1,2 +1,3 @@
-v1840	Un article par problème : les données et les solutions déjà adoptées dans le monde, avec les sources, puis ma proposition concrète pour un bureau d'études. Ce sont des premières versions.
-v1841	Lire le brouillon
+v1840	Un article par problème : les données et les solutions déjà adoptées dans le monde, avec les sources, puis ma proposition concrète pour un bureau d'études.
+v1841	Lire l'article
+v1842	Lire le brouillon

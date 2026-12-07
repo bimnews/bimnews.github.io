@@ -12012,17 +12012,24 @@
 "id": "v1839"
 },
 {
-"k": "Per ogni problema un articolo: i dati e le soluzioni già adottate nel mondo, con le fonti, poi una mia proposta concreta per uno studio. Sono prime stesure.",
+"k": "Per ogni problema un articolo: i dati e le soluzioni già adottate nel mondo, con le fonti, poi una mia proposta concreta per uno studio.",
 "m": "text",
-"h": "Per ogni problema un articolo: i dati e le soluzioni già adottate nel mondo, con le fonti, poi una mia proposta concreta per uno studio. Sono prime stesure.",
+"h": "Per ogni problema un articolo: i dati e le soluzioni già adottate nel mondo, con le fonti, poi una mia proposta concreta per uno studio.",
 "tag": "P",
 "id": "v1840"
+},
+{
+"k": "Leggi l'articolo",
+"m": "text",
+"h": "Leggi l'articolo",
+"tag": "P",
+"id": "v1841"
 },
 {
 "k": "Leggi la bozza",
 "m": "text",
 "h": "Leggi la bozza",
 "tag": "P",
-"id": "v1841"
+"id": "v1842"
 }
 ]
