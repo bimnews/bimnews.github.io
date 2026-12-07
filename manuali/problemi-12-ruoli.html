@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Competenze, ruoli e responsabilità · I manuali di BIM News</title>
+<meta name="description" content="Perché le figure BIM esistono sulla carta ma non sempre nei fatti, che cosa chiedono l'Allegato I.9, la UNI 11337-7, la ISO 19650-2 e le linee guida del MIT del 2026, e come uno studio può assegnare ruoli, formazione e responsabilità sul dato digitale.">
+<link rel="stylesheet" href="manuale.css">
+<script>try{var t=localStorage.getItem("tema-2026");if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<style>
+.btn.ghost,:root[data-theme="dark"] .btn.ghost{color:var(--accent)}
+.formula{font-family:var(--mono);background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:.9rem 1.1rem;margin:.6rem 0 1rem;font-size:.95rem;line-height:1.75;overflow-x:auto}
+.fig-frame{width:100%;border:0;min-height:640px;display:block;background:transparent;margin:.4rem 0 1rem}
+.fig-alt{margin:.4rem 0 1rem}
+.series{display:flex;flex-wrap:wrap;gap:.35rem;margin:.4rem 0 0}
+.series span,.series a{font-family:var(--mono);font-size:.72rem;border:1px solid var(--line);border-radius:999px;padding:.15rem .55rem;color:var(--muted);text-decoration:none}
+.series a{color:var(--accent);border-color:color-mix(in srgb,var(--accent) 45%,var(--line))}
+.series span.on{background:var(--accent);border-color:var(--accent);color:#fff}
+:root[data-theme="dark"] .series span.on{color:#10141b}
+.num td:nth-child(n+2){font-family:var(--mono);white-space:nowrap}
+.pn{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;margin:1.4rem 0 .6rem}
+</style>
+</head>
+<body>
+<div class="topbar"><div class="in"><a class="back" href="../#studio">← BIM News · Nello studio</a><span class="sp"></span><a class="btn noprint" href="#c5">La mia proposta</a></div></div>
+<div class="layout">
+<nav class="toc" aria-label="Indice">
+  <b>Indice</b>
+  <ol><li><a href="#c1">1 · Il problema, con i dati</a></li><li><a href="#c2">2 · Perché succede</a></li><li><a href="#c3">3 · Che cosa fanno gli altri</a></li><li><a href="#c4">4 · Che cosa dicono le norme</a></li><li><a href="#c5">5 · La mia proposta per uno studio</a></li><li><a href="#c6">6 · Nel sito</a></li><li><a href="#fonti">Fonti</a></li></ol>
+</nav>
+<main>
+<header class="cover">
+  <div>
+    <span class="kick">I problemi della progettazione · 12</span>
+    <h1>Competenze, ruoli e responsabilità</h1>
+    <p>Il codice dei contratti chiede gestori e coordinatori con competenze dimostrate; le norme tecniche descrivono quattro figure; molti studi e molte stazioni appaltanti hanno nomi nei documenti ma non persone che fanno quel lavoro. E quando il modello prevale sulle tavole, la domanda diventa seria: chi risponde del dato? Qui le regole, le scelte di altri paesi e un metodo pratico.</p>
+    <div class="series" aria-label="La serie"><a href="problemi-01-coordinamento.html">1 Coordinamento</a><a href="problemi-02-requisiti.html">2 Requisiti</a><a href="problemi-03-tempi.html">3 Tempi</a><a href="problemi-04-esistente.html">4 Esistente</a><a href="problemi-05-interoperabilita.html">5 Interoperabilità</a><a href="problemi-06-acdat.html">6 ACDat</a><a href="problemi-07-modelli-vuoti.html">7 Modelli vuoti</a><a href="problemi-08-verifiche.html">8 Verifiche</a><a href="problemi-09-costi.html">9 Costi</a><a href="problemi-10-sicurezza.html">10 Sicurezza</a><a href="problemi-11-cantiere-gestione.html">11 Cantiere e gestione</a><span class="on">12 Ruoli</span></div>
+  </div>
+  <svg viewBox="0 0 360 240" role="img" aria-label="Una griglia di responsabilità con righe di attività e colonne di ruoli, alcune caselle piene e una vuota evidenziata"><rect class="s-as" x="8" y="8" width="344" height="224" rx="18"/><g style="stroke:var(--ink)" stroke-width="1" opacity=".45" fill="none"><path d="M120 50 V200 M170 50 V200 M220 50 V200 M270 50 V200 M320 50 V200"/><path d="M40 80 H320 M40 110 H320 M40 140 H320 M40 170 H320 M40 200 H320"/></g><g style="fill:var(--a2)"><circle cx="145" cy="95" r="8"/><circle cx="195" cy="125" r="8"/><circle cx="245" cy="155" r="8"/><circle cx="295" cy="95" r="8"/></g><g style="fill:var(--a5s);stroke:var(--a5)" stroke-width="1.5"><circle cx="145" cy="125" r="8"/><circle cx="295" cy="155" r="8"/></g><rect x="124" y="174" width="192" height="22" rx="6" style="fill:none;stroke:var(--accent)" stroke-width="2" stroke-dasharray="4 3"/><circle cx="60" cy="185" r="10" class="s-a"/><text x="52" y="190" style="fill:var(--soft)" font-size="14" font-weight="700">?</text><g style="fill:var(--ink)" opacity=".7"><rect x="40" y="90" width="60" height="8" rx="3"/><rect x="40" y="120" width="50" height="8" rx="3"/><rect x="40" y="150" width="64" height="8" rx="3"/></g><text x="120" y="40" class="s-tm">chi fa · chi approva · chi risponde</text></svg>
+</header>
+<div class="box tip"><b>Bozza</b><p>Questo articolo è una prima stesura: i fatti sono presi dalle fonti citate, le proposte sono opinioni dell'autore.</p></div>
+<section class="ch" id="c1">
+  <div class="ch-h"><span class="ch-n">1</span><h2>Il problema, con i dati</h2></div>
+  <p class="lead">Le figure del BIM sono definite da norme e leggi; il difficile è che dietro ogni nome ci sia una persona con il tempo, la competenza e l'autorità per fare quel lavoro.</p>
+  <p>La mancanza di competenze è la barriera citata più spesso da chi lavora con il BIM. Il rapporto annuale dell'NBS del 2020, basato su 1.061 risposte di professionisti delle costruzioni raccolte tra dicembre 2019 e marzo 2020 (soprattutto nel Regno Unito, circa un quarto all'estero), indicava come ostacoli principali la mancanza di competenze interne (56%, in calo dal 63% dell'anno prima), la formazione (48%, dal 59%) e i costi (46%, dal 51%).</p>
+  <p class="src">NBS, «A Digital Evolution: Majority Using BIM», comunicato sul National BIM Report 2020, 1/6/2020.</p>
+  <p>In Germania, dove la formazione segue la linea guida VDI/bS 2552 Blatt 8.1 pubblicata nel 2019, buildingSMART Deutschland riportava nel 2021 quasi 3.000 professionisti formati da oltre 40 enti riconosciuti, con un esame comune «BIM – Foundation Basics». È un numero che dà un'idea della scala: anche in un paese organizzato, le persone formate secondo uno standard comune si contano in migliaia, a fronte di un settore molto più grande.</p>
+  <p class="src">buildingSMART Deutschland, «Meilenstein für die Aus- und Weiterbildung in BIM», 2021 (in tedesco).</p>
+  <p>In Italia la questione è diventata giuridica. Dal 1° gennaio 2025 le stazioni appaltanti devono adottare la gestione informativa digitale per le opere oltre 2 milioni di euro, e prima di farlo devono avere un piano di formazione, un atto di organizzazione e figure nominate con competenze documentate. Da quella data, dove è tecnologicamente praticabile, il modello prevale sulle tavole. Chi produce, controlla e firma il dato digitale ha quindi una responsabilità contrattuale vera.</p>
+</section>
+<section class="ch" id="c2">
+  <div class="ch-h"><span class="ch-n">2</span><h2>Perché succede</h2></div>
+  <p class="lead">Ruoli nuovi dentro organizzazioni vecchie: le figure vengono aggiunte ai documenti, ma il lavoro e le decisioni restano dove erano.</p>
+  <ol class="steps">
+    <li><b>La nomina come adempimento.</b> Il capitolato chiede un BIM manager e un BIM coordinator; l'offerta indica due nomi. Spesso sono le stesse persone che progettano a tempo pieno, senza ore dedicate al coordinamento.</li>
+    <li><b>Formazione una tantum.</b> Un corso, a volte una certificazione, poi nulla. Software, norme e requisiti cambiano ogni anno; chi non pratica il metodo su commesse vere perde la competenza in fretta.</li>
+    <li><b>Confusione tra ruolo e decisione.</b> Il coordinatore dei flussi informativi segnala un'interferenza o una non conformità; ma chi decide di cambiare il progetto, accettare una deroga o respingere una consegna? Se non è scritto, la decisione non la prende nessuno.</li>
+    <li><b>Il dato senza autore.</b> In un modello federato ogni proprietà ha un autore, ma raramente è dichiarato. Quando un valore è sbagliato (una resistenza al fuoco, una portata, una superficie) non si sa chi doveva compilarlo e chi doveva controllarlo.</li>
+    <li><b>Responsabilità professionale e responsabilità informativa sovrapposte.</b> Il progettista firmatario risponde del progetto. Il BIM coordinator risponde del processo informativo. Quando il modello diventa il documento che prevale, le due cose si toccano, e non tutti i contratti lo dicono.</li>
+  </ol>
+</section>
+<section class="ch" id="c3">
+  <div class="ch-h"><span class="ch-n">3</span><h2>Che cosa fanno gli altri</h2></div>
+  <p class="lead">Due strade diverse: descrivere figure professionali da certificare, oppure distribuire le attività tra i ruoli che già esistono. Entrambe hanno bisogno di una matrice delle responsabilità.</p>
+  <p><b>Regno Unito: funzioni, non titoli.</b> La guida ufficiale alla serie ISO 19650 pubblicata dallo UK BIM Framework spiega una scelta precisa. La vecchia PAS 1192-2:2013 definiva ruoli specifici (project information manager, task team manager, task information manager); la serie ISO 19650 abbandona questo approccio e intende la «funzione di gestione informativa» come un insieme di attività da incorporare nei ruoli esistenti. Il committente ha la responsabilità complessiva di assegnarla; se non ha competenze interne può farsi affiancare da un consulente, ma la titolarità dovrebbe restare a persone della sua organizzazione che ne conoscono gli obiettivi. Per assegnare le attività la ISO 19650-2 offre nell'Annex A una matrice di assegnazione; il gruppo incaricato prepara poi una matrice delle responsabilità dettagliata, che dice quali informazioni produrre, quando scambiarle e chi le produce.</p>
+  <p class="src">UK BIM Framework, «Information management according to BS EN ISO 19650 – Guidance Part A: The information management function and resources», edizione 2, febbraio 2021; «Guidance Part 2: Parties, teams and processes for the delivery phase of the assets», edizione 5 (clausole 5.1.1 e 5.4.2).</p>
+  <p><b>Germania: un programma di studio comune.</b> La serie VDI 2552, sviluppata con buildingSMART Deutschland, dedica il Blatt 8 alle qualifiche: il Blatt 8.1 (2019) descrive le conoscenze di base per la formazione, il Blatt 8.2 (bozza dal 1° giugno 2021) quelle approfondite nei campi persone, dati, tecnologia, processi e contesto. La formazione si fa presso enti riconosciuti e si chiude con un esame comune, in coordinamento con i paesi vicini.</p>
+  <p class="src">buildingSMART Deutschland, notizia sul Blatt 8.2, 2021 (in tedesco).</p>
+  <p><b>Italia: figure certificabili.</b> La UNI 11337-7:2018 definisce conoscenze, abilità e competenze di quattro figure: gestore dell'ambiente di condivisione dei dati (CDE manager), gestore dei processi digitalizzati (BIM manager), coordinatore dei flussi informativi (BIM coordinator) e operatore avanzato della gestione e della modellazione informativa (BIM specialist). La UNI/PdR 78:2020, scritta con Accredia e pubblicata il 2 marzo 2020, fissa come certificarle: requisiti di accesso all'esame, modalità di valutazione, validità di 5 anni con sorveglianza annuale e rinnovo.</p>
+  <p class="src">UNI, «BIM: la certificazione e la valutazione dei professionisti passa per la UNI/PdR 78», 2/3/2020.</p>
+  <div class="box tip"><b>Le due strade non si escludono</b><p>La certificazione dice che una persona sa fare un lavoro. La matrice dice chi lo fa su una commessa precisa. La prima senza la seconda produce nomi nei documenti; la seconda senza la prima affida compiti a chi non li sa svolgere.</p></div>
+</section>
+<section class="ch" id="c4">
+  <div class="ch-h"><span class="ch-n">4</span><h2>Che cosa dicono le norme in Italia</h2></div>
+  <p class="lead">Il codice dei contratti chiede alle stazioni appaltanti formazione, organizzazione e figure nominate; le linee guida del MIT del 2026 spiegano come.</p>
+  <div class="tbl"><table>
+    <tr><th>Riferimento</th><th>Che cosa dice</th></tr>
+    <tr><td>All. I.9, art. 1 c. 2 lett. a e c</td><td>Prima di adottare il metodo, la stazione appaltante definisce e attua un piano di formazione del personale secondo i ruoli, e adotta un atto di organizzazione con ruoli, responsabilità, processi decisionali, flussi informativi e standard.</td></tr>
+    <tr><td>All. I.9, art. 1 c. 3</td><td>Nomina un gestore dell'ambiente di condivisione dei dati, almeno un gestore dei processi digitali e, per ogni intervento, un coordinatore dei flussi informativi nella struttura di supporto al RUP. Le figure si scelgono preferibilmente tra i dipendenti, con competenza acquisita con pratica professionale documentata o con corsi superati con profitto; altrimenti si affidano all'esterno.</td></tr>
+    <tr><td>All. I.9, art. 1 c. 10 lett. e, g–i</td><td>L'affidatario cura il coordinamento della gestione informativa secondo capitolato e piano di gestione informativa. Dall'obbligo, la prevalenza contrattuale passa ai modelli, nei limiti di ciò che è tecnologicamente praticabile.</td></tr>
+    <tr><td>All. I.9, art. 1 c. 11</td><td>In esecuzione, se il direttore dei lavori non ha le competenze, nel suo ufficio si nomina un coordinatore dei flussi informativi. Al collaudo l'affidatario consegna i modelli corrispondenti a quanto realizzato con una relazione specialistica; la verifica spetta all'organo di collaudo.</td></tr>
+  </table></div>
+  <p class="src">Allegato I.9 al D.Lgs. 36/2023, testo aggiornato al D.Lgs. 209/2024.</p>
+  <p>Le linee guida del MIT del 23 febbraio 2026 leggono i ruoli su tre livelli: organizzativo (gestore dei processi digitali), dell'ecosistema digitale (gestore dell'ambiente di condivisione) e del singolo procedimento (coordinatore dei flussi informativi). Al coordinatore assegnano compiti precisi: supporta il RUP nei requisiti informativi, redige il capitolato informativo, verifica il piano di gestione informativa dell'affidatario, coordina consegne e non conformità, supporta verifica, direzione lavori e collaudo. Due passaggi sono importanti per il tema della responsabilità. Il primo: questi ruoli specialistici danno supporto tecnico e operativo, ma non sostituiscono le funzioni decisionali del RUP e degli altri responsabili. Il secondo: la formazione non riguarda solo gli specialisti, ma anche RUP, progettisti interni, ufficio di direzione lavori, verificatori, collaudatori e chi gestisce le gare, con moduli di base comuni e moduli diversi per ruolo.</p>
+  <p class="src">MIT, «Linee Guida per la gestione informativa digitale per le stazioni appaltanti e gli enti concedenti», 23/2/2026, §§ 2.1.1, 2.4 e 2.5.</p>
+  <div class="box tip"><b>Che cosa non dicono</b><p>Le regole italiane non obbligano i professionisti privati ad avere figure certificate: la certificazione secondo UNI 11337-7 e UNI/PdR 78 è volontaria. Per lo studio la domanda pratica non è «chi è certificato», ma «chi fa che cosa su questa commessa, e chi lo controlla».</p></div>
+</section>
+<section class="ch" id="c5">
+  <div class="ch-h"><span class="ch-n">5</span><h2>La mia proposta per uno studio</h2></div>
+  <p class="lead">La mia proposta: una matrice delle responsabilità per ogni commessa, poche regole di separazione che non si derogano e una formazione continua fatta sul lavoro vero.</p>
+  <ol class="steps">
+    <li><b>Una matrice per commessa, su una pagina.</b> Righe: le attività informative (lettura del capitolato, piano di gestione informativa, modello per disciplina, federazione e verifica delle interferenze, controllo delle proprietà, consegna nell'ambiente di condivisione, relazione specialistica). Colonne: le persone. In ogni casella una lettera sola: chi fa, chi approva, chi va consultato. La matrice va nel piano di gestione informativa.</li>
+    <li><b>Le figure si sommano, le firme no.</b> In uno studio di tre persone il BIM manager e il BIM coordinator possono coincidere. Ma chi modella una disciplina non dovrebbe essere l'unico a verificare il proprio modello prima della consegna, e chi firma la relazione specialistica deve aver visto gli esiti dei controlli.</li>
+    <li><b>Ogni proprietà ha un autore dichiarato.</b> Nei parametri condivisi e nell'elenco dei requisiti si indica la disciplina responsabile di ogni proprietà. Quando un valore è sbagliato, si sa a chi chiedere e chi doveva controllarlo.</li>
+    <li><b>Distinguere progetto e processo.</b> Il progettista firmatario risponde del contenuto tecnico (dimensioni, prestazioni, scelte). Il BIM coordinator risponde della completezza, coerenza e consegna delle informazioni secondo il capitolato. Il contratto con il committente e gli incarichi interni lo scrivono in modo esplicito.</li>
+    <li><b>Formazione a piccole dosi, documentata.</b> Un'ora alla settimana su un problema della commessa in corso vale più di un corso all'anno. Si tiene un registro: argomento, data, persone, esempio di commessa. Serve allo studio per crescere e alla persona per dimostrare la propria competenza.</li>
+    <li><b>Un manuale interno breve.</b> Convenzioni di nomi, coordinate condivise, struttura dei modelli, regole di esportazione IFC, flusso di approvazione. Una decina di pagine che tutti hanno letto valgono più di cento che nessuno apre.</li>
+  </ol>
+  <div class="box idea"><b>La mia proposta: tre regole di separazione</b><p>Chi produce un modello non lo approva da solo per la consegna. Chi verifica le interferenze non decide da solo come risolverle: le porta a chi progetta. Chi firma la relazione specialistica allega gli esiti dei controlli automatici. Valgono anche in uno studio di due persone.</p></div>
+  <div class="box tip"><b>Per chi lavora con le stazioni appaltanti</b><p>Conviene chiedere all'inizio della commessa chi è il coordinatore dei flussi informativi del committente e chi decide sulle non conformità. Se la risposta non c'è, scriverla nel piano di gestione informativa come domanda aperta evita molte discussioni al collaudo.</p></div>
+</section>
+<section class="ch" id="c6">
+  <div class="ch-h"><span class="ch-n">6</span><h2>Nel sito</h2></div>
+  <div class="box bim"><b>Nel sito</b><p>In «BIM in breve» la sezione sulle <a href="../#b5-cert">certificazioni nel mondo</a> mette a confronto Italia, Regno Unito, Germania, Spagna, Hong Kong e buildingSMART; quella sulla <a href="../#b5-obbligo">strada verso l'obbligo</a> mostra da quando il BIM è obbligatorio nei vari paesi. Per un manuale interno si può partire dal <a href="famiglie-revit.html">metodo per le famiglie Revit</a>, dalla <a href="checklist-bim-mep.html">checklist BIM-MEP</a> con il template e la revisione di fine progetto e dall'articolo sulla <a href="georeferenziazione-ifc.html">georeferenziazione</a>, che spiega che cosa spetta al coordinatore e che cosa al BIM specialist. Per capire che cosa c'è dentro un file che si firma, c'è <a href="ifc-da-zero.html">«Un IFC scritto a mano»</a>. La <a href="../#bim-news">rassegna</a> segue ogni settimana le novità su norme e figure professionali.</p></div>
+</section>
+<section class="ch" id="fonti">
+  <div class="ch-h"><span class="ch-n">·</span><h2>Fonti</h2></div>
+  <ul class="src">
+    <li>NBS, «A Digital Evolution: Majority Using BIM», 1/6/2020, <a href="https://www.thenbs.com/news-and-press/a-digital-evolution-majority-using-bim" target="_blank" rel="noopener">link</a> (inglese).</li>
+    <li>buildingSMART Deutschland, «Meilenstein für die Aus- und Weiterbildung in BIM», 2021, <a href="https://www.buildingsmart.de/buildingsmart/aktuelles/meilenstein-fuer-die-aus-und-weiterbildung-bim" target="_blank" rel="noopener">link</a> (tedesco).</li>
+    <li>UK BIM Framework, «Guidance Part A: The information management function and resources», ed. 2, febbraio 2021, <a href="https://www.ukbimframework.org/wp-content/uploads/2021/02/Guidance-Part-A_The-information-management-function-and-resources_Edition-2.pdf" target="_blank" rel="noopener">link</a> (inglese).</li>
+    <li>UK BIM Framework, «Guidance Part 2: Parties, teams and processes for the delivery phase of the assets», ed. 5, <a href="https://ukbimframework.org/wp-content/uploads/2020/09/Guidance-Part-2_Parties-teams-and-processes-for-the-delivery-phase-of-assets_Edition-5.pdf" target="_blank" rel="noopener">link</a> (inglese).</li>
+    <li>UNI, «BIM: la certificazione e la valutazione dei professionisti passa per la UNI/PdR 78», 2/3/2020, <a href="https://www.uni.com/bim-la-certificazione-e-la-valutazione-dei-professionisti-passa-per-la-uni-pdr-78/" target="_blank" rel="noopener">link</a>.</li>
+    <li>Allegato I.9 al D.Lgs. 36/2023, testo aggiornato al D.Lgs. 209/2024, <a href="https://www.serviziocontrattipubblici.it/media/hnxnnlxj/allegato-i9.pdf" target="_blank" rel="noopener">link</a>; testo originale in Gazzetta Ufficiale, <a href="https://www.gazzettaufficiale.it/atto/serie_generale/caricaArticolo?art.codiceRedazionale=23G00044&amp;art.dataPubblicazioneGazzetta=2023-03-31&amp;art.flagTipoArticolo=10&amp;art.idArticolo=1&amp;art.idGruppo=46&amp;art.idSottoArticolo=1&amp;art.idSottoArticolo1=10&amp;art.progressivo=0&amp;art.versione=1" target="_blank" rel="noopener">link</a>.</li>
+    <li>Ministero delle infrastrutture e dei trasporti, «Linee Guida per la gestione informativa digitale per le stazioni appaltanti e gli enti concedenti», 23/2/2026, notizia <a href="https://www.mit.gov.it/comunicazione/news/pubblicate-le-linee-guida-per-la-gestione-informativa-digitale-per-le-stazioni-0" target="_blank" rel="noopener">link</a> e testo <a href="https://www.mit.gov.it/nfsmitgov/files/media/notizia/2026-02/2%20-%20Allegato%201_LG_23.02.2026.pdf" target="_blank" rel="noopener">link</a>.</li>
+  </ul>
+</section>
+
+<nav class="pn noprint" aria-label="Articoli della serie"><a class="btn ghost" href="problemi-11-cantiere-gestione.html">← 11 · Cantiere e gestione</a><span></span></nav>
+<p class="foot">BIM News · I problemi della progettazione · 12 · Competenze, ruoli e responsabilità · bozza, dicembre 2026</p>
+</main>
+</div>
+
+</body>
+</html>

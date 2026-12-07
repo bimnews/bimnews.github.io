@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>L'ACDat non è una cartella condivisa: stati, revisioni e il file che fa fede · I manuali di BIM News</title>
+<meta name="description" content="Quando l'ambiente di condivisione dei dati è usato come una cartella, le versioni si moltiplicano e nessuno sa qual è il file buono. Che cosa dicono ISO 19650, Allegato I.9 e Linee guida MIT 2026, come lavorano Regno Unito, Germania e Agenzia del Demanio, e una proposta pratica per uno studio.">
+<link rel="stylesheet" href="manuale.css">
+<script>try{var t=localStorage.getItem("tema-2026");if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<style>
+.btn.ghost,:root[data-theme="dark"] .btn.ghost{color:var(--accent)}
+.formula{font-family:var(--mono);background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:.9rem 1.1rem;margin:.6rem 0 1rem;font-size:.95rem;line-height:1.75;overflow-x:auto}
+.fig-frame{width:100%;border:0;min-height:640px;display:block;background:transparent;margin:.4rem 0 1rem}
+.fig-alt{margin:.4rem 0 1rem}
+.series{display:flex;flex-wrap:wrap;gap:.35rem;margin:.4rem 0 0}
+.series span,.series a{font-family:var(--mono);font-size:.72rem;border:1px solid var(--line);border-radius:999px;padding:.15rem .55rem;color:var(--muted);text-decoration:none}
+.series a{color:var(--accent);border-color:color-mix(in srgb,var(--accent) 45%,var(--line))}
+.series span.on{background:var(--accent);border-color:var(--accent);color:#fff}
+:root[data-theme="dark"] .series span.on{color:#10141b}
+.num td:nth-child(n+2){font-family:var(--mono);white-space:nowrap}
+.pn{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;margin:1.4rem 0 .6rem}
+</style>
+</head>
+<body>
+<div class="topbar"><div class="in"><a class="back" href="../#studio">← BIM News · Nello studio</a><span class="sp"></span><a class="btn noprint" href="#c5">La mia proposta</a></div></div>
+<div class="layout">
+<nav class="toc" aria-label="Indice">
+  <b>Indice</b>
+  <ol><li><a href="#c1">1 · Il problema, con i numeri</a></li><li><a href="#c2">2 · Perché succede</a></li><li><a href="#c3">3 · Che cosa fanno gli altri</a></li><li><a href="#c4">4 · Che cosa dicono le norme</a></li><li><a href="#c5">5 · La mia proposta per uno studio</a></li><li><a href="#c6">6 · Nel sito</a></li><li><a href="#fonti">Fonti</a></li></ol>
+</nav>
+<main>
+<header class="cover">
+  <div>
+    <span class="kick">I problemi della progettazione · 6</span>
+    <h1>L'ACDat non è una cartella condivisa: stati, revisioni e il file che fa fede</h1>
+    <p>Un ambiente di condivisione dei dati non è un software: è un insieme di regole su chi può fare che cosa con quale informazione, e quando. Senza queste regole anche la piattaforma più costosa diventa una cartella condivisa con un nome più lungo.</p>
+    <div class="series" aria-label="La serie"><a href="problemi-01-coordinamento.html">1 Coordinamento</a><a href="problemi-02-requisiti.html">2 Requisiti</a><a href="problemi-03-tempi.html">3 Tempi</a><a href="problemi-04-esistente.html">4 Esistente</a><a href="problemi-05-interoperabilita.html">5 Interoperabilità</a><span class="on">6 ACDat</span><a href="problemi-07-modelli-vuoti.html">7 Modelli vuoti</a><a href="problemi-08-verifiche.html">8 Verifiche</a><a href="problemi-09-costi.html">9 Costi</a><a href="problemi-10-sicurezza.html">10 Sicurezza</a><a href="problemi-11-cantiere-gestione.html">11 Cantiere e gestione</a><a href="problemi-12-ruoli.html">12 Ruoli</a></div>
+  </div>
+  <svg viewBox="0 0 360 240" role="img" aria-label="Quattro riquadri in fila collegati da cancelli: lavorazione, condiviso, pubblicato, archiviato"><rect class="s-as" x="10" y="10" width="340" height="220" rx="22"/><rect x="28" y="80" width="64" height="64" rx="8" style="fill:var(--soft);stroke:var(--ink);stroke-width:2"/><rect x="110" y="80" width="64" height="64" rx="8" style="fill:var(--a2s);stroke:var(--a2);stroke-width:2"/><rect x="192" y="80" width="64" height="64" rx="8" style="fill:var(--a5s);stroke:var(--a5);stroke-width:2"/><rect x="274" y="80" width="58" height="64" rx="8" style="fill:none;stroke:var(--ink);stroke-width:2;stroke-dasharray:4 4"/><rect class="s-a" x="97" y="98" width="8" height="28" rx="2"/><rect class="s-a" x="179" y="98" width="8" height="28" rx="2"/><path d="M261 112H270" style="stroke:var(--ink);stroke-width:2"/><text class="s-tm" x="44" y="166">WIP</text><text class="s-tm" x="120" y="166">shared</text><text class="s-tm" x="194" y="166">published</text><text class="s-tm" x="280" y="166">archive</text><text class="s-tm" x="46" y="116">P01.1</text><text class="s-tm" x="128" y="116">P01</text><text class="s-tm" x="210" y="116">C01</text></svg>
+</header>
+<div class="box tip"><b>Bozza</b><p>Questo articolo è una prima stesura: i fatti sono presi dalle fonti citate, le proposte sono opinioni dell'autore.</p></div>
+
+<section class="ch" id="c1">
+  <div class="ch-h"><span class="ch-n">1</span><h2>Il problema, con i numeri</h2></div>
+  <p class="lead">Cercare il file giusto e lavorare su quello sbagliato costa tempo e rilavorazioni; le misure disponibili sono poche, ma vanno nella stessa direzione.</p>
+  <p>Una delle indagini più citate è «Construction Disconnected» (2018), condotta dalla società di consulenza FMI per PlanGrid, un produttore di software per il cantiere: va quindi letta sapendo chi l'ha commissionata. Ha intervistato 599 dirigenti del settore, 500 negli Stati Uniti e 99 tra Australia, Nuova Zelanda, Regno Unito e Canada, per il 49% di imprese generali, il 36% di imprese specialistiche e il 15% di committenti.</p>
+  <div class="tbl"><table>
+    <tr><th>Dato dichiarato dagli intervistati</th><th>Valore</th></tr>
+    <tr><td>Ore alla settimana per cercare dati di progetto</td><td>5,5</td></tr>
+    <tr><td>Ore alla settimana per risolvere conflitti</td><td>4,7</td></tr>
+    <tr><td>Ore alla settimana per errori e rilavorazioni</td><td>3,9</td></tr>
+    <tr><td>Quota delle rilavorazioni dovuta a dati inesatti, inaccessibili o incompatibili e a cattiva comunicazione (Stati Uniti)</td><td>48%</td></tr>
+    <tr><td>La stessa quota, media globale del campione</td><td>52%</td></tr>
+  </table></div>
+  <p class="src">Fonte: FMI e PlanGrid, «Construction Disconnected», 2018, <a href="http://pg.plangrid.com/rs/572-JSV-775/images/Construction_Disconnected.pdf" target="_blank" rel="noopener">PDF</a> (inglese). Sono stime degli stessi intervistati, non misure.</p>
+  <p>Il rapporto non parla solo di ambienti di condivisione, e i numeri sono autodichiarati. Il dato che conta per questo articolo è un altro: tra le attività «non ottimali» la più pesante non è rifare il lavoro, ma cercare le informazioni. Anche lo studio del NIST del 2004 sui costi dell'interoperabilità inadeguata includeva esplicitamente la gestione ridondante degli archivi cartacei tra le voci di costo.</p>
+  <p class="src">Fonte: Gallaher e altri, NIST GCR 04-867, 2004, <a href="https://doi.org/10.6028/NIST.GCR.04-867" target="_blank" rel="noopener">DOI</a>.</p>
+  <p>Non esistono, per l'Italia, misure pubbliche paragonabili. Esistono invece regole precise, che descrivono proprio il problema da evitare: le Linee guida del MIT del 2026 chiedono che l'ambiente di condivisione eviti «la frammentazione delle informazioni su canali informali o strumenti non governati».</p>
+</section>
+
+<section class="ch" id="c2">
+  <div class="ch-h"><span class="ch-n">2</span><h2>Perché succede</h2></div>
+  <p class="lead">Si compra una piattaforma e si pensa di avere un ACDat. Ma l'ACDat è prima di tutto un flusso di lavoro; la piattaforma viene dopo.</p>
+  <p>La guida del UK BIM Framework sull'ambiente di condivisione lo scrive in apertura: c'è un fraintendimento diffuso secondo cui l'ACDat riguarda più la tecnologia che i flussi di lavoro, mentre è fondamentale definire prima i flussi e poi scegliere le soluzioni che li supportano. La stessa guida ricorda che quasi mai una sola soluzione gestisce tutte le informazioni: documenti, contratti, corrispondenza e dati di cantiere stanno spesso in strumenti diversi.</p>
+  <ol class="steps">
+    <li><b>Lo stato è nel nome del file, o da nessuna parte.</b> «Pianta_def», «Pianta_def2», «Pianta_def_ok_rev». Se lo stato (in lavorazione, condiviso, approvato) non è un dato registrato, ognuno lo deduce dal nome o dalla data, e sbaglia.</li>
+    <li><b>Nessun cancello tra gli stati.</b> In una cartella condivisa un file passa da «mio» a «di tutti» trascinandolo. Nessuno controlla che sia completo, coordinato e adatto allo scopo prima che altri ci lavorino sopra.</li>
+    <li><b>Revisione e versione confuse.</b> Ogni salvataggio diventa una «revisione», oppure nessuna lo diventa. Chi riceve non sa se il file è un passaggio intermedio o una consegna.</li>
+    <li><b>I canali paralleli.</b> L'allegato via email, la chiavetta in riunione, la cartella personale sincronizzata. Ogni copia fuori dall'ambiente è un ramo che nessuno aggiorna.</li>
+    <li><b>Più ambienti senza regole tra loro.</b> Il committente ha il suo, il progettista il suo, l'impresa il suo. L'esperto di BIM Deutschland interpellato nel 2026 risponde senza giri di parole: sì, il rischio di nuovi silos di dati esiste, quando file, metadati, versioni, approvazioni e osservazioni non passano in modo tracciabile da un sistema all'altro.</li>
+  </ol>
+</section>
+
+<section class="ch" id="c3">
+  <div class="ch-h"><span class="ch-n">3</span><h2>Che cosa fanno gli altri</h2></div>
+  <p class="lead">Ovunque funzioni, l'ACDat ha quattro stati, metadati obbligatori, cancelli con un responsabile e una regola su quale sistema comanda.</p>
+  <p><b>La base comune: ISO 19650.</b> La ISO 19650-1 (clausola 12) descrive l'informazione in quattro stati: in lavorazione (work in progress), condivisa (shared), pubblicata (published) e archiviata (archived), con l'archivio che registra continuamente la storia. Ogni contenitore informativo porta come metadati lo stato, la revisione e la classificazione.</p>
+  <p><b>Regno Unito: i codici di stato.</b> L'appendice nazionale britannica alla ISO 19650-2 dà un elenco di codici che dicono a che cosa può servire un file. Nella versione del 2018: S0 in lavorazione; S1 adatto al coordinamento, S2 per informazione, S3 per revisione e commenti, S4 per l'approvazione di fase; A1, A2… autorizzato e accettato, con revisione contrattuale. La revisione distingue P01.1, P01.2 (versioni in lavorazione), P01, P02 (revisioni preliminari condivise) e C01, C02 (revisioni contrattuali). La guida avverte: un file in S3, cioè in revisione, non va usato per ordinare materiali, concordare costi o costruire. L'appendice è stata rivista nel febbraio 2021; nella versione aggiornata della guida sono S4 e S5 i codici usati verso la fine di una fase o per le consegne formali al committente. Un progetto deve dichiarare quale edizione segue.</p>
+  <p class="src">Fonte: UK BIM Framework, «Guidance Part C: Facilitating the common data environment», edizione 1, settembre 2020, §2 e §6, <a href="https://www.ukbimframework.org/wp-content/uploads/2021/02/Guidance-Part-C_Facilitating-the-common-data-environment-workflow-and-technical-solutions_Edition-1.pdf" target="_blank" rel="noopener">PDF</a>; versione aggiornata alla revisione 2021, <a href="https://nottingham-repository.worktribe.com/OutputFile/21366165.pdf" target="_blank" rel="noopener">PDF</a> (inglese).</p>
+  <p><b>Germania: i requisiti scritti e le interfacce.</b> La DIN SPEC 91391 (aprile 2019), scaricabile gratis, ha due parti: la prima elenca circa 200 requisiti per le funzioni di un ACDat, divisi tra obbligatori e facoltativi; la seconda descrive i requisiti per lo scambio aperto di dati tra ambienti diversi. Per la «Bundes.CDE» dell'amministrazione federale, i requisiti della DIN SPEC 91391 sono stati trasformati in un catalogo e confrontati punto per punto con il sistema; lo scambio con il software di verifica dei modelli usa le API openCDE di buildingSMART. Nelle risposte pubblicate da BIM Deutschland nell'ottobre 2026 la raccomandazione è concreta: per ogni tipo di informazione stabilire quale sistema è quello che comanda, con identificativi univoci, metadati, regole di versione e di stato, formati e momenti di consegna; e nei bandi non scrivere solo «conforme alla ISO 19650», ma requisiti verificabili.</p>
+  <p><b>buildingSMART: le API openCDE.</b> Sono interfacce standard per far parlare i software con gli ambienti di condivisione: la Foundation API comune, la Documents API 1.0 per caricare e scaricare documenti con i loro metadati, la BCF API per le segnalazioni. Come precisa BIM Deutschland, la Documents API attuale non copre ancora una sincronizzazione automatica generale tra più ambienti.</p>
+  <p><b>Italia: l'Agenzia del Demanio.</b> La piattaforma upDATe dell'Agenzia organizza ogni servizio in quattro aree con livelli di condivisione: WIP [L0], dove ogni responsabile di disciplina carica e modifica i propri file e, dopo una prima verifica, li rende non più modificabili; Shared [L1], dove il responsabile del processo BIM coordina, verifica e approva, oppure rimanda indietro in WIP; Published [L2], con i modelli in formato proprietario e aperto, verificati dal RUP o dal DEC; Archive [L3], riservata all'Agenzia. Ogni modello e ogni nuvola di punti ha un codice in sette campi separati da trattini.</p>
+  <p class="src">Fonte: Agenzia del Demanio, BIMMS Method Statement, ADD2023, §4.1.1 e §5.1, <a href="https://www.agenziademanio.it/export/sites/demanio/download/documentigare_2024_3/ADD2023-ADD-METHODSTP-XX-MS-Z-G00001.pdf" target="_blank" rel="noopener">PDF</a>.</p>
+</section>
+
+<section class="ch" id="c4">
+  <div class="ch-h"><span class="ch-n">4</span><h2>Che cosa dicono le norme</h2></div>
+  <p class="lead">Nel codice dei contratti l'ACDat è della stazione appaltante, ha un gestore con nome e cognome, ed è il luogo in cui l'informazione fa fede.</p>
+  <ul>
+    <li><b>Allegato I.9, art. 1, comma 3.</b> Le stazioni appaltanti che adottano il BIM nominano un gestore dell'ambiente di condivisione dei dati, almeno un gestore dei processi digitali e, per ogni intervento, un coordinatore dei flussi informativi.</li>
+    <li><b>Comma 4.</b> Le stazioni appaltanti adottano un proprio ambiente di condivisione dati, definendone caratteristiche e prestazioni, proprietà dei dati e modalità di gestione.</li>
+    <li><b>Comma 5.</b> Le informazioni sono gestite tramite flussi digitalizzati all'interno dell'ambiente di condivisione e condivise tra tutti i partecipanti; i dati sono organizzati in contenitori informativi strutturati e non strutturati.</li>
+    <li><b>Comma 10.</b> La documentazione di gara è messa a disposizione tramite l'ambiente di condivisione (lettera a); la consegna di tutti i contenuti informativi avviene tramite l'ambiente della stazione appaltante (lettera d); con l'obbligo in vigore, la prevalenza contrattuale è dei modelli informativi «nei limiti in cui ciò sia praticabile tecnologicamente», e i contenuti informativi vanno comunque relazionati ai modelli dentro l'ambiente di condivisione (lettera i).</li>
+    <li><b>UNI EN ISO 19650-1 e -2</b> sono le norme di riferimento richiamate dall'allegato; la serie <b>UNI 11337</b> (in particolare la parte 5 sui flussi informativi) è indicata come riferimento utile.</li>
+  </ul>
+  <p>Le Linee guida del MIT del 20 febbraio 2026 dedicano un capitolo all'ACDat. La definizione introdotta dal correttivo nell'Allegato I.1 parla di «ecosistema digitale di piattaforme interoperabili», non di una piattaforma unica. Tra le caratteristiche richieste: la gestione dei contenuti per stati (in elaborazione, condivisi, validati o approvati, archiviati), la tracciabilità di ogni modifica, attribuita a un soggetto e collocata nel tempo, i profili di accesso coerenti con i ruoli, i formati aperti e la conservazione almeno fino alla fine del contratto. Il gestore dell'ACDat (il «CDE manager») configura l'ambiente, gestisce accessi e abilitazioni, imposta i flussi di caricamento, revisione, validazione e pubblicazione.</p>
+  <p class="src">Fonti: <a href="https://www.serviziocontrattipubblici.it/media/hnxnnlxj/allegato-i9.pdf" target="_blank" rel="noopener">Allegato I.9, testo aggiornato al D.Lgs. 209/2024</a>; <a href="https://assets-eu-01.kc-usercontent.com/e9919b4d-1ae9-0168-4763-5ecd5c8178f0/ca59c043-7189-499a-9af1-64a399a856bc/Linee%20guida%20MIT%2020.2.2026_EV.pdf" target="_blank" rel="noopener">Linee guida MIT, pubblicate il 23/2/2026</a>, §2.4.2 e §2.8.</p>
+  <p>In provincia di Bolzano l'Agenzia per i contratti pubblici (AOV/ACP) ha pubblicato le stesse linee guida con una nota sul regime transitorio: l'esonero dall'obbligo BIM vale solo per gli interventi già avviati entro il 31 dicembre 2024 nei casi indicati; negli altri casi si applica l'art. 43.</p>
+  <p class="src">Fonte: Agenzia per i contratti pubblici della Provincia autonoma di Bolzano, notizia del 20/3/2026, <a href="https://oeffentliche-vertraege.provinz.bz.it/de/news/einfuhrung-von-methoden-und-instrumenten-fur-das-digitale-informationsmanagement-im-bauwesen-bim-moglichkeit-einer-befreiung-news-vom-24-02-2026-leitlinien-des-mit-fur-das-digitale-informationsmanagement" target="_blank" rel="noopener">link</a> (tedesco; disponibile anche in italiano).</p>
+  <div class="box idea"><b>Che cosa vuol dire per un progettista</b><p>L'ACDat che conta, nei lavori pubblici, è quello del committente. Lo studio però lavora prima, e di più, nel proprio ambiente. Se dentro lo studio i file vivono in una cartella senza stati, il disordine arriva intatto nell'ambiente del committente, solo con qualche giorno di ritardo.</p></div>
+</section>
+
+<section class="ch" id="c5">
+  <div class="ch-h"><span class="ch-n">5</span><h2>La mia proposta per uno studio</h2></div>
+  <p class="lead">La mia proposta: un ACDat di studio fatto di poche regole scritte, che funzioni anche con strumenti semplici e che si colleghi pulito a quello del committente.</p>
+  <ol class="steps">
+    <li><b>Una sola fonte, dichiarata.</b> Per ogni commessa si scrive dove sta l'informazione che fa fede. Tutto il resto (email, chiavette, copie locali) è una copia e non vale. Un file ricevuto per email entra nell'ambiente prima di essere usato.</li>
+    <li><b>Quattro stati, non quaranta cartelle.</b> In lavorazione, condiviso, pubblicato, archiviato. Se lo strumento non gestisce gli stati come metadati, si usano quattro aree con permessi diversi: in lavorazione scrive solo l'autore, in condiviso nessuno modifica, in pubblicato carica solo il responsabile.</li>
+    <li><b>Un codice per ogni contenitore, e lo stato fuori dal nome.</b> Un codice a campi fissi separati da trattini, sul modello britannico o del Demanio, deciso all'avvio. Lo stato e la revisione stanno in un registro (anche un semplice foglio di calcolo, esportabile in CSV), non nel nome del file: il nome non cambia, la riga del registro sì.</li>
+    <li><b>Cancelli con una firma.</b> Da lavorazione a condiviso: controllo dell'autore (completezza, coordinate, esportazione IFC verificata). Da condiviso a pubblicato: controllo del coordinatore (interferenze, requisiti del capitolato). Ogni passaggio lascia nel registro chi, quando e con quale esito.</li>
+    <li><b>Revisioni e versioni distinte.</b> P01.1, P01.2 mentre si lavora; P01 quando si condivide; C01 quando il committente accetta. Si contano le revisioni, non i salvataggi.</li>
+    <li><b>Le segnalazioni con l'oggetto.</b> Le osservazioni di coordinamento viaggiano in BCF, legate agli oggetti e alle viste, e restano nell'ambiente con il loro stato (aperta, risolta, chiusa).</li>
+    <li><b>La tabella di corrispondenza con il committente.</b> Nel piano di gestione informativa una tabella dice come gli stati e i codici dello studio si traducono in quelli dell'ACDat del committente. Così la consegna è una copia ordinata, non una ricostruzione.</li>
+    <li><b>Archivio come memoria.</b> Nulla si cancella: si supera. Alla chiusura, l'archivio contiene la sequenza delle revisioni pubblicate in formato aperto (IFC, PDF/A, CSV), leggibile anche senza i software di oggi.</li>
+  </ol>
+  <div class="box tip"><b>Ruoli</b><p>Un gestore dell'ambiente di studio (anche a tempo parziale) configura aree, permessi e registro; il BIM coordinator firma il cancello verso il pubblicato; ogni progettista è responsabile del cancello verso il condiviso per i propri file. Sono le stesse tre figure che l'Allegato I.9 chiede al committente, in scala ridotta.</p></div>
+  <div class="box idea"><b>Strumenti</b><p>Le regole vengono prima del prodotto: la DIN SPEC 91391-1, gratuita, è una buona lista per capire che cosa chiedere a una piattaforma prima di sceglierla. Se la piattaforma supporta le API openCDE, i software possono caricare e scaricare documenti con i metadati senza passaggi manuali.</p></div>
+</section>
+
+<section class="ch" id="c6">
+  <div class="ch-h"><span class="ch-n">6</span><h2>Nel sito</h2></div>
+  <div class="box bim"><b>Nel sito</b><p>I controlli da fare prima di condividere un modello impiantistico e la revisione di fine progetto sono nella <a href="checklist-bim-mep.html">Checklist BIM-MEP</a>. Il controllo delle coordinate, che va fatto prima di ogni passaggio di stato, è in <a href="georeferenziazione-ifc.html">Georeferenziazione BIM tra software diversi</a>. Per i requisiti che un modello deve rispettare per essere accettato, con regole IDS controllabili in automatico, c'è la proposta <a href="dati-pubblici.html">Un dizionario nazionale dei dati BIM pubblici</a>; per le classi IFC dei contenitori che si consegnano, <a href="libreria-ifc.html">La libreria IFC</a>. Come l'obbligo BIM, e con esso l'ACDat, si è diffuso nel mondo è in <a href="../#b5-obbligo">La strada verso l'obbligo</a>, e le notizie nuove nella <a href="../#bim-news">rassegna</a>.</p></div>
+</section>
+
+<section class="ch" id="fonti">
+  <div class="ch-h"><span class="ch-n">·</span><h2>Fonti</h2></div>
+  <ul class="src">
+    <li>FMI e PlanGrid, «Construction Disconnected: Rethinking the management of project data and mobile collaboration to reduce costs and improve schedules», 2018, <a href="http://pg.plangrid.com/rs/572-JSV-775/images/Construction_Disconnected.pdf" target="_blank" rel="noopener">link</a> (inglese; indagine commissionata da un produttore di software).</li>
+    <li>M. P. Gallaher e altri, «Cost Analysis of Inadequate Interoperability in the U.S. Capital Facilities Industry», NIST GCR 04-867, 2004, <a href="https://nvlpubs.nist.gov/nistpubs/gcr/2004/nist.gcr.04-867.pdf" target="_blank" rel="noopener">link</a> (inglese).</li>
+    <li>UK BIM Framework, «Information management according to BS EN ISO 19650 – Guidance Part C: Facilitating the common data environment (workflow and technical solutions)», edizione 1, settembre 2020, <a href="https://www.ukbimframework.org/wp-content/uploads/2021/02/Guidance-Part-C_Facilitating-the-common-data-environment-workflow-and-technical-solutions_Edition-1.pdf" target="_blank" rel="noopener">link</a> (inglese).</li>
+    <li>UK BIM Framework, «ISO 19650 Guidance C», versione con l'appendice nazionale del febbraio 2021, copia nell'archivio dell'Università di Nottingham, <a href="https://nottingham-repository.worktribe.com/OutputFile/21366165.pdf" target="_blank" rel="noopener">link</a> (inglese).</li>
+    <li>UK BIM Framework, «Guidance Part 2: Processes for Project Delivery», 4ª edizione, aprile 2020, §2.6, <a href="https://ukbimframework.org/wp-content/uploads/2020/05/ISO19650-2Edition4.pdf" target="_blank" rel="noopener">link</a> (inglese).</li>
+    <li>DIN, «DIN SPEC 91391 – Gemeinsame Datenumgebungen für BIM-Projekte», scheda, <a href="https://www.din.de/resource/blob/330526/102ed7e2a7ddbc56b387119edddc397e/din-spec-91391-data.pdf" target="_blank" rel="noopener">link</a> (tedesco).</li>
+    <li>BIM Deutschland, «Offene Fragen aus der Veranstaltung: Gemeinsame Datenumgebung (CDE) in der öffentlichen Verwaltung für BIM-Projekte», risposte del 20/10/2026 all'evento dell'8/10/2026, <a href="https://www.bimdeutschland.de/fileadmin/media/Downloads/Online-Veranstaltungen/2026/2026-10-08_CDE/2026-10-20_OVa22_beantwortete_Fragen.pdf" target="_blank" rel="noopener">link</a> (tedesco).</li>
+    <li>buildingSMART International, Documents API (openCDE), <a href="https://github.com/buildingSMART/documents-API" target="_blank" rel="noopener">link</a>, e server degli standard, <a href="https://standards.buildingsmart.org/" target="_blank" rel="noopener">link</a> (inglese).</li>
+    <li>Agenzia del Demanio, «BIMMS – Method Statement», 2023, §4.1.1 e §5.1, <a href="https://www.agenziademanio.it/export/sites/demanio/download/documentigare_2024_3/ADD2023-ADD-METHODSTP-XX-MS-Z-G00001.pdf" target="_blank" rel="noopener">link</a>.</li>
+    <li>D.Lgs. 36/2023, Allegato I.9, testo aggiornato al D.Lgs. 209/2024, Servizio contratti pubblici del MIT, <a href="https://www.serviziocontrattipubblici.it/media/hnxnnlxj/allegato-i9.pdf" target="_blank" rel="noopener">link</a>.</li>
+    <li>Ministero delle infrastrutture e dei trasporti, «Linee Guida per la gestione informativa digitale per le stazioni appaltanti e gli enti concedenti», pubblicate il 23/2/2026, §2.4 e §2.8, PDF pubblicato dall'Agenzia per i contratti pubblici della Provincia autonoma di Bolzano, <a href="https://assets-eu-01.kc-usercontent.com/e9919b4d-1ae9-0168-4763-5ecd5c8178f0/ca59c043-7189-499a-9af1-64a399a856bc/Linee%20guida%20MIT%2020.2.2026_EV.pdf" target="_blank" rel="noopener">link</a>.</li>
+    <li>Agenzia per i contratti pubblici della Provincia autonoma di Bolzano, «Einführung von Methoden und Instrumenten für das digitale Informationsmanagement im Bauwesen (BIM) – Möglichkeit einer Befreiung», 20/3/2026, <a href="https://oeffentliche-vertraege.provinz.bz.it/de/news/einfuhrung-von-methoden-und-instrumenten-fur-das-digitale-informationsmanagement-im-bauwesen-bim-moglichkeit-einer-befreiung-news-vom-24-02-2026-leitlinien-des-mit-fur-das-digitale-informationsmanagement" target="_blank" rel="noopener">link</a> (tedesco).</li>
+  </ul>
+</section>
+
+<nav class="pn noprint" aria-label="Articoli della serie"><a class="btn ghost" href="problemi-05-interoperabilita.html">← 5 · Interoperabilità</a><a class="btn" href="problemi-07-modelli-vuoti.html">7 · Modelli vuoti →</a></nav>
+<p class="foot">BIM News · I problemi della progettazione · 6 · L'ACDat non è una cartella condivisa: stati, revisioni e il file che fa fede · bozza, dicembre 2026</p>
+</main>
+</div>
+
+</body>
+</html>

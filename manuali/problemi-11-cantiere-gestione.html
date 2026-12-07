@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dal progetto al cantiere e alla gestione · I manuali di BIM News</title>
+<meta name="description" content="Perché le informazioni si perdono tra progetto, cantiere e gestione, quanto costa al proprietario, che cosa chiedono l'Allegato I.9, la ISO 19650-3 e il golden thread britannico, e come uno studio può consegnare un modello as-built che serva davvero.">
+<link rel="stylesheet" href="manuale.css">
+<script>try{var t=localStorage.getItem("tema-2026");if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<style>
+.btn.ghost,:root[data-theme="dark"] .btn.ghost{color:var(--accent)}
+.formula{font-family:var(--mono);background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:.9rem 1.1rem;margin:.6rem 0 1rem;font-size:.95rem;line-height:1.75;overflow-x:auto}
+.fig-frame{width:100%;border:0;min-height:640px;display:block;background:transparent;margin:.4rem 0 1rem}
+.fig-alt{margin:.4rem 0 1rem}
+.series{display:flex;flex-wrap:wrap;gap:.35rem;margin:.4rem 0 0}
+.series span,.series a{font-family:var(--mono);font-size:.72rem;border:1px solid var(--line);border-radius:999px;padding:.15rem .55rem;color:var(--muted);text-decoration:none}
+.series a{color:var(--accent);border-color:color-mix(in srgb,var(--accent) 45%,var(--line))}
+.series span.on{background:var(--accent);border-color:var(--accent);color:#fff}
+:root[data-theme="dark"] .series span.on{color:#10141b}
+.num td:nth-child(n+2){font-family:var(--mono);white-space:nowrap}
+.pn{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;margin:1.4rem 0 .6rem}
+</style>
+</head>
+<body>
+<div class="topbar"><div class="in"><a class="back" href="../#studio">← BIM News · Nello studio</a><span class="sp"></span><a class="btn noprint" href="#c5">La mia proposta</a></div></div>
+<div class="layout">
+<nav class="toc" aria-label="Indice">
+  <b>Indice</b>
+  <ol><li><a href="#c1">1 · Il problema, con i dati</a></li><li><a href="#c2">2 · Perché succede</a></li><li><a href="#c3">3 · Che cosa fanno gli altri</a></li><li><a href="#c4">4 · Che cosa dicono le norme</a></li><li><a href="#c5">5 · La mia proposta per uno studio</a></li><li><a href="#c6">6 · Nel sito</a></li><li><a href="#fonti">Fonti</a></li></ol>
+</nav>
+<main>
+<header class="cover">
+  <div>
+    <span class="kick">I problemi della progettazione · 11</span>
+    <h1>Dal progetto al cantiere e alla gestione</h1>
+    <p>Il progetto produce un modello ricco; l'impresa ridisegna per costruire; alla fine il gestore riceve cartelle di PDF. A ogni passaggio qualcosa si perde, e chi paga di più è chi dovrà mantenere l'opera per decenni. Dal 2025 in Italia il modello di ciò che è stato costruito è un obbligo di collaudo: ecco che cosa significa e come prepararlo dall'inizio.</p>
+    <div class="series" aria-label="La serie"><a href="problemi-01-coordinamento.html">1 Coordinamento</a><a href="problemi-02-requisiti.html">2 Requisiti</a><a href="problemi-03-tempi.html">3 Tempi</a><a href="problemi-04-esistente.html">4 Esistente</a><a href="problemi-05-interoperabilita.html">5 Interoperabilità</a><a href="problemi-06-acdat.html">6 ACDat</a><a href="problemi-07-modelli-vuoti.html">7 Modelli vuoti</a><a href="problemi-08-verifiche.html">8 Verifiche</a><a href="problemi-09-costi.html">9 Costi</a><a href="problemi-10-sicurezza.html">10 Sicurezza</a><span class="on">11 Cantiere e gestione</span><a href="problemi-12-ruoli.html">12 Ruoli</a></div>
+  </div>
+  <svg viewBox="0 0 360 240" role="img" aria-label="Tre blocchi in fila, progetto, cantiere e gestione, con frecce: i punti di dati diminuiscono a ogni passaggio"><rect class="s-as" x="8" y="8" width="344" height="224" rx="18"/><g style="fill:var(--a2s);stroke:var(--a2)" stroke-width="1.5"><rect x="30" y="70" width="80" height="90" rx="10"/><rect x="140" y="70" width="80" height="90" rx="10"/><rect x="250" y="70" width="80" height="90" rx="10"/></g><g style="stroke:var(--ink)" stroke-width="2" fill="none"><path d="M112 115 H136 M130 109 L136 115 L130 121"/><path d="M222 115 H246 M240 109 L246 115 L240 121"/></g><g class="s-a"><circle cx="50" cy="92" r="5"/><circle cx="70" cy="92" r="5"/><circle cx="90" cy="92" r="5"/><circle cx="50" cy="114" r="5"/><circle cx="70" cy="114" r="5"/><circle cx="90" cy="114" r="5"/><circle cx="50" cy="136" r="5"/><circle cx="70" cy="136" r="5"/><circle cx="90" cy="136" r="5"/><circle cx="160" cy="92" r="5"/><circle cx="180" cy="92" r="5"/><circle cx="200" cy="114" r="5"/><circle cx="160" cy="136" r="5"/><circle cx="290" cy="114" r="5"/></g><g style="fill:none;stroke:var(--a5)" stroke-width="1.5" stroke-dasharray="3 3"><circle cx="200" cy="92" r="5"/><circle cx="160" cy="114" r="5"/><circle cx="180" cy="136" r="5"/><circle cx="270" cy="92" r="5"/><circle cx="310" cy="136" r="5"/></g><text x="30" y="184" class="s-tm">progetto</text><text x="140" y="184" class="s-tm">cantiere</text><text x="250" y="184" class="s-tm">gestione</text></svg>
+</header>
+<div class="box tip"><b>Bozza</b><p>Questo articolo è una prima stesura: i fatti sono presi dalle fonti citate, le proposte sono opinioni dell'autore.</p></div>
+<section class="ch" id="c1">
+  <div class="ch-h"><span class="ch-n">1</span><h2>Il problema, con i dati</h2></div>
+  <p class="lead">Un'opera vive decenni dopo il collaudo, ma le sue informazioni si perdono quasi sempre nei pochi mesi tra progetto, cantiere e consegna.</p>
+  <p>Lo studio più citato su questo tema è statunitense e ha più di vent'anni, ma i suoi numeri spiegano ancora bene dove sta il problema. Nel 2004 il NIST, l'istituto federale per gli standard, ha stimato in 15,8 miliardi di dollari all'anno il costo della scarsa interoperabilità nel settore delle opere statunitensi (edifici commerciali, istituzionali e industriali), sulla base di interviste e questionari, con dati riferiti al 2002. Due terzi di quel costo ricadono su proprietari e gestori, soprattutto durante l'esercizio e la manutenzione: dei circa 10,6 miliardi a loro carico, l'85% si spende nella fase di gestione.</p>
+  <p class="src">NIST GCR 04-867, «Cost Analysis of Inadequate Interoperability in the U.S. Capital Facilities Industry», preparato da RTI International e Logistic Management Institute per il NIST, 2004.</p>
+  <p>Il rapporto descrive anche il meccanismo. I disegni come costruito non vengono forniti in modo sistematico, quelli di archivio non vengono aggiornati, e le informazioni sullo stato dell'opera, sui ricambi e sui contratti sono difficili da trovare. Per la fase di dismissione gli autori non sono riusciti a stimare i costi, ma riportano che la mancanza di informazioni affidabili come costruito porta a rifare rilievi e indagini. Gli stessi autori definiscono la stima prudente, perché lascia fuori le perdite di efficienza e le occasioni mancate.</p>
+  <div class="box tip"><b>Come leggere questo dato</b><p>È una stima di un paese e di un anno precisi, fatta prima della diffusione del BIM. Non va trasformata in una percentuale valida ovunque. Quello che resta vero è la distribuzione: chi gestisce paga la parte maggiore del costo delle informazioni perse, e la paga per tutta la vita dell'opera.</p></div>
+  <p>In un progetto tipico le perdite avvengono in tre punti. L'impresa riceve il modello di progetto ma lo ridisegna, perché le serve un livello costruttivo diverso. Le varianti di cantiere finiscono nei disegni di officina e nei verbali, non nel modello. Al collaudo il gestore riceve manuali, certificati e tavole in PDF, ma non un modello con i dati dei componenti realmente installati.</p>
+</section>
+<section class="ch" id="c2">
+  <div class="ch-h"><span class="ch-n">2</span><h2>Perché succede</h2></div>
+  <p class="lead">Ogni soggetto produce le informazioni per il proprio compito; nessuno, se non viene scritto nel contratto, le produce per il soggetto successivo.</p>
+  <ol class="steps">
+    <li><b>Il gestore entra per ultimo.</b> Chi userà i dati per decenni non partecipa quando si decide quali dati produrre. I requisiti per la gestione non vengono scritti, oppure vengono scritti come «modello as-built in formato IFC», senza dire quali oggetti e quali proprietà.</li>
+    <li><b>Il modello di progetto non è un modello costruttivo.</b> Il progettista modella per descrivere e verificare; l'impresa ha bisogno di fasi, lotti, prefabbricati, dettagli di officina. Se il capitolato non prevede come passare da uno all'altro, la soluzione più veloce per l'impresa è ricominciare.</li>
+    <li><b>L'aggiornamento non ha un responsabile.</b> Le varianti si decidono in cantiere tra direzione lavori e impresa. Se nessuno è incaricato di riportarle nel modello, il modello resta quello di progetto.</li>
+    <li><b>I dati dei prodotti arrivano alla fine.</b> Marca, modello, numero di serie, garanzie e manuali si conoscono solo dopo gli acquisti e l'installazione. Raccoglierli tutti al collaudo è il momento peggiore: l'impresa sta smobilitando.</li>
+    <li><b>Il controllo è visivo.</b> Si apre il modello, sembra completo, si firma. Senza un controllo automatico delle proprietà richieste, i campi vuoti non si vedono.</li>
+  </ol>
+</section>
+<section class="ch" id="c3">
+  <div class="ch-h"><span class="ch-n">3</span><h2>Che cosa fanno gli altri</h2></div>
+  <p class="lead">Chi ha risolto meglio il problema ha fatto due cose: ha dato al proprietario la responsabilità dei requisiti e ha chiesto una consegna verificabile.</p>
+  <p><b>Regno Unito, il «golden thread».</b> Il rapporto indipendente «Building a safer future» di Judith Hackitt ha raccomandato, e il Building Safety Act 2022 ha introdotto, il «filo d'oro» delle informazioni per gli edifici ad alto rischio (almeno 7 piani o 18 metri, con almeno due unità residenziali, oppure ospedali e case di cura). La guida dell'autorità di controllo, pubblicata il 29 febbraio 2024, chiede che le informazioni siano tenute in forma digitale, protette, disponibili quando servono, comprensibili e che siano l'unica fonte di verità dell'edificio. Il committente deve fornire un sistema di archiviazione con il controllo delle versioni; progettista principale e impresa principale lo tengono aggiornato durante i lavori. Alla fine, per ottenere il certificato di completamento, il committente deve dimostrare di aver consegnato le informazioni a chi gestirà l'edificio, e chi le riceve deve confermare di averle ricevute in un formato che può usare.</p>
+  <p class="src">Building Safety Regulator, «Keeping information about a higher-risk building: the golden thread», 29/2/2024, aggiornata il 18/9/2024 (Inghilterra); Building Regulations Advisory Committee, «Golden thread report».</p>
+  <p><b>Regno Unito, la «soft landing».</b> La Government Soft Landings, pubblicata dal Centre for Digital Built Britain, guida le amministrazioni pubbliche ad applicare la BS 8536 parti 1 e 2 insieme alla serie ISO 19650: le esigenze di chi userà e gestirà l'opera si considerano dall'inizio del progetto, e il passaggio dalla costruzione all'esercizio viene accompagnato invece di essere un taglio netto.</p>
+  <p class="src">Centre for Digital Built Britain, «Government Soft Landings».</p>
+  <p><b>Italia, Agenzia del Demanio.</b> Il «BIMMS – Method Statement» allegato alle gare dell'Agenzia del Demanio descrive l'obiettivo di un «Patrimonio Digitale», cioè l'insieme dei modelli e delle informazioni degli immobili gestiti, aggiornabili lungo la vita del bene. Il documento distingue il modello dell'esistente (AIM, Asset Information Model) dai modelli di progetto, fissa una struttura gerarchica (aree, beni, fabbricati, blocchi funzionali), le regole per la georeferenziazione dei modelli IFC e una tabella di tolleranze geometriche ammesse per i modelli as-built, disciplina per disciplina. Precisa anche che alcune informazioni documentali non vanno nel modello ma direttamente nell'ambiente di condivisione dei dati.</p>
+  <p class="src">Agenzia del Demanio, «BIMMS – Method Statement», ADD2023-ADD-METHODSTP-XX-MS-Z-G00001, documento di gara 2024.</p>
+  <p><b>La norma internazionale.</b> La ISO 19650-3:2020 fissa i requisiti per la gestione delle informazioni nella fase di esercizio dei beni, per ogni tipo di bene e di organizzazione, con attenzione agli scambi informativi. È il pezzo che chiude il ciclo iniziato con la ISO 19650-2 sulla fase di realizzazione.</p>
+  <p class="src">ISO 19650-3:2020, scheda ISO.</p>
+</section>
+<section class="ch" id="c4">
+  <div class="ch-h"><span class="ch-n">4</span><h2>Che cosa dicono le norme in Italia</h2></div>
+  <p class="lead">Dal 2025 il modello di ciò che è stato realizzato è un obbligo di collaudo nelle opere pubbliche sopra soglia, e decide come si farà la manutenzione negli anni successivi.</p>
+  <div class="tbl"><table>
+    <tr><th>Riferimento</th><th>Che cosa dice</th></tr>
+    <tr><td>D.Lgs. 36/2023, art. 43 c. 1</td><td>Dal 1° gennaio 2025 metodi e strumenti di gestione informativa digitale per opere nuove e interventi su costruzioni esistenti oltre 2 milioni di euro (soglia diversa per i beni culturali). Sono esclusi gli interventi di manutenzione ordinaria e straordinaria, salvo che riguardino opere eseguite con questi metodi.</td></tr>
+    <tr><td>All. I.9, art. 1 c. 11</td><td>Per il collaudo o la verifica di conformità l'affidatario consegna i modelli informativi aggiornati durante la realizzazione e corrispondenti a quanto realizzato, con una relazione specialistica che attesti il rispetto del capitolato informativo. La verifica spetta all'organo di collaudo. Se il direttore dei lavori non ha le competenze, nel suo ufficio si nomina un coordinatore dei flussi informativi.</td></tr>
+    <tr><td>All. I.9, art. 1 c. 10 lett. g–i</td><td>Fino all'obbligo prevalgono gli elaborati grafici e documentali; dall'obbligo prevalgono i modelli informativi, nei limiti di ciò che è tecnologicamente praticabile.</td></tr>
+    <tr><td>All. I.9, art. 1 c. 12 lett. l, q, r</td><td>Sono premiabili in gara le proposte per passare dalla progettazione esecutiva a quella costruttiva con il modello, per consegnare a fine lavori il corredo informativo utile all'avvio del funzionamento, e per supportare digitalmente la gestione dell'opera.</td></tr>
+    <tr><td>D.Lgs. 81/2008, art. 91 e All. XVI</td><td>Il fascicolo con le caratteristiche dell'opera, preparato in progettazione, si usa per i lavori successivi: descrive l'opera, i rischi e le misure per la manutenzione e rimanda alla documentazione di supporto.</td></tr>
+  </table></div>
+  <p class="src">Allegato I.9 al D.Lgs. 36/2023, testo aggiornato al D.Lgs. 209/2024; MIT, Linee guida per la gestione informativa digitale, 23/2/2026, § 1.2.3 e § 1.2.6; D.Lgs. 81/2008, art. 91 e Allegato XVI.</p>
+  <p>Le linee guida del MIT del 23 febbraio 2026 aggiungono un commento utile: lo sviluppo progressivo di modelli as-built che rispecchiano lo stato finale dell'intervento permette alle strutture di gestione di avere informazioni affidabili e aggiornabili fin dalla messa in esercizio, e riduce il rischio di contenziosi. Nei moduli di formazione per chi collauda, le stesse linee guida indicano il controllo della coerenza tra modello e opera realizzata e dei livelli informativi richiesti per la gestione.</p>
+  <div class="box tip"><b>La conseguenza pratica dell'art. 43</b><p>Un'opera consegnata con un modello informativo porta il metodo digitale anche nella sua manutenzione futura. Un as-built sbagliato o vuoto non è un problema solo del collaudo: diventa il punto di partenza di ogni intervento successivo.</p></div>
+</section>
+<section class="ch" id="c5">
+  <div class="ch-h"><span class="ch-n">5</span><h2>La mia proposta per uno studio</h2></div>
+  <p class="lead">La mia proposta: progettare la consegna finale il primo giorno, come si progetta un impianto, e controllarla a ogni tappa invece che alla fine.</p>
+  <ol class="steps">
+    <li><b>Partire dal gestore.</b> Prima di modellare, chiedere al committente chi gestirà l'opera e con quale sistema (anche un foglio di calcolo). Da lì si ricava l'elenco breve degli oggetti da gestire (macchine, terminali, quadri, serramenti, presidi antincendio) e delle proprietà minime: codice, locale, sistema, marca e modello, data di installazione, documenti collegati, frequenza di manutenzione.</li>
+    <li><b>Scrivere i requisiti in forma controllabile.</b> Le proprietà richieste diventano un file IDS, lo standard buildingSMART per descrivere i requisiti informativi in modo che un programma li verifichi. Lo stesso file serve al progettista, all'impresa e al collaudatore.</li>
+    <li><b>Dividere le proprietà per autore.</b> Quelle di progetto (prestazioni, dimensioni, sistema) le compila il progettista; quelle di prodotto (marca, numero di serie, garanzia) l'impresa dopo l'acquisto. Ogni proprietà ha un responsabile e una fase in cui deve essere piena.</li>
+    <li><b>Aggiornare durante il cantiere, non dopo.</b> Nel piano di gestione informativa si fissano consegne intermedie del modello aggiornato, per esempio insieme agli stati di avanzamento, con le varianti approvate. Il controllo IDS gira a ogni consegna.</li>
+    <li><b>Collegare i documenti agli oggetti.</b> Manuali, certificati e dichiarazioni di conformità si caricano nell'ambiente di condivisione con un codice che rimanda all'oggetto del modello. Il gestore deve poter partire da un oggetto e trovare i suoi documenti.</li>
+    <li><b>Fare una prova di consegna.</b> Qualche mese prima della fine dei lavori si consegna al gestore un estratto del modello e gli si chiede di usarlo davvero, come nella conferma richiesta dal golden thread. Gli errori trovati lì costano poco.</li>
+    <li><b>Scrivere la relazione specialistica come un verbale di prova.</b> Non una dichiarazione generica, ma l'esito dei controlli: quali requisiti, quanti oggetti, quante non conformità, come sono state chiuse.</li>
+  </ol>
+  <div class="box idea"><b>La mia proposta: tre domande al collaudo</b><p>Se cerco una macchina nel modello, trovo dove sta, che cosa alimenta e il suo manuale? Se confronto il modello con un locale scelto a caso, corrisponde? Se apro il modello con un programma diverso da quello di chi l'ha fatto, le proprietà ci sono ancora? Tre risposte positive valgono più di cento pagine di relazione.</p></div>
+  <div class="box tip"><b>Coordinate e fascicolo</b><p>Un as-built non georeferenziato non si federa con i rilievi futuri: le coordinate condivise vanno fissate all'inizio e controllate alla consegna. Anche il fascicolo dell'opera previsto dal D.Lgs. 81/2008 può vivere nello stesso ambiente, legato agli oggetti che riguarda.</p></div>
+</section>
+<section class="ch" id="c6">
+  <div class="ch-h"><span class="ch-n">6</span><h2>Nel sito</h2></div>
+  <div class="box bim"><b>Nel sito</b><p>La proposta di <a href="dati-pubblici.html">dizionario nazionale dei dati BIM pubblici</a> mostra un esempio concreto di requisiti scritti in IDS 1.0, pronti per il controllo automatico. Per sapere in quale classe e con quale tipo far uscire un oggetto serve <a href="libreria-ifc.html">la libreria IFC</a>; per mettere le proprietà nei Property Set giusti c'è l'articolo sui <a href="property-set-ifc-revit.html">Property Set IFC in Revit</a>. L'ultimo articolo della serie termosanitaria, <a href="termosanitario-11-nel-modello.html">dal progetto al modello</a>, applica questi principi a un impianto. La <a href="checklist-bim-mep.html">checklist BIM-MEP</a> include la revisione di fine progetto. Per le coordinate condivise c'è l'articolo sulla <a href="georeferenziazione-ifc.html">georeferenziazione</a>. Il passo successivo, un modello che riceve dati dall'opera in esercizio, è il tema della sezione sul <a href="../#b5-twin">digital twin</a>.</p></div>
+</section>
+<section class="ch" id="fonti">
+  <div class="ch-h"><span class="ch-n">·</span><h2>Fonti</h2></div>
+  <ul class="src">
+    <li>NIST, GCR 04-867, «Cost Analysis of Inadequate Interoperability in the U.S. Capital Facilities Industry», 2004, <a href="https://nvlpubs.nist.gov/nistpubs/gcr/2004/NIST.GCR.04-867.pdf" target="_blank" rel="noopener">link</a> (inglese).</li>
+    <li>Building Safety Regulator, «Keeping information about a higher-risk building: the golden thread», 29/2/2024, <a href="https://www.gov.uk/guidance/keeping-information-about-a-higher-risk-building-the-golden-thread" target="_blank" rel="noopener">link</a> (inglese).</li>
+    <li>Building Regulations Advisory Committee, «Golden thread report», <a href="https://www.gov.uk/government/publications/building-regulations-advisory-committee-golden-thread-report/building-regulations-advisory-committee-golden-thread-report" target="_blank" rel="noopener">link</a> (inglese).</li>
+    <li>Centre for Digital Built Britain, «Government Soft Landings», <a href="https://www.cdbb.cam.ac.uk/BIM/government-soft-landings" target="_blank" rel="noopener">link</a> (inglese).</li>
+    <li>Agenzia del Demanio, «BIMMS – Method Statement», documento di gara 2024, <a href="https://www.agenziademanio.it/export/sites/demanio/download/documentigare_2024_3/ADD2023-ADD-METHODSTP-XX-MS-Z-G00001.pdf" target="_blank" rel="noopener">link</a>.</li>
+    <li>ISO, ISO 19650-3:2020, «Part 3: Operational phase of the assets», <a href="https://www.iso.org/standard/75109.html" target="_blank" rel="noopener">link</a> (inglese).</li>
+    <li>Allegato I.9 al D.Lgs. 36/2023, testo aggiornato al D.Lgs. 209/2024, <a href="https://www.serviziocontrattipubblici.it/media/hnxnnlxj/allegato-i9.pdf" target="_blank" rel="noopener">link</a>.</li>
+    <li>Ministero delle infrastrutture e dei trasporti, «Linee Guida per la gestione informativa digitale per le stazioni appaltanti e gli enti concedenti», 23/2/2026, <a href="https://www.mit.gov.it/nfsmitgov/files/media/notizia/2026-02/2%20-%20Allegato%201_LG_23.02.2026.pdf" target="_blank" rel="noopener">link</a>.</li>
+    <li>D.Lgs. 81/2008, art. 91, <a href="https://tussl.it/titolo-iv-cantieri-temporanei-o-mobili/capo-i-misure-per-la-salute-e-sicurezza-nei-cantieri-temporanei-o-mobili/art-91" target="_blank" rel="noopener">link</a>, e Allegato XVI, <a href="https://tussl.it/allegati/allegato-xvi" target="_blank" rel="noopener">link</a>.</li>
+  </ul>
+</section>
+
+<nav class="pn noprint" aria-label="Articoli della serie"><a class="btn ghost" href="problemi-10-sicurezza.html">← 10 · Sicurezza</a><a class="btn" href="problemi-12-ruoli.html">12 · Ruoli →</a></nav>
+<p class="foot">BIM News · I problemi della progettazione · 11 · Dal progetto al cantiere e alla gestione · bozza, dicembre 2026</p>
+</main>
+</div>
+
+</body>
+</html>

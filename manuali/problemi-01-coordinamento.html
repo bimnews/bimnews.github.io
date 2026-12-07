@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Coordinamento tra discipline: le interferenze si trovano prima del cantiere · I manuali di BIM News</title>
+<meta name="description" content="Perché architettura, strutture e impianti si scontrano in cantiere, che cosa chiedono le linee guida pubbliche di Singapore, Australia, Nuova Zelanda ed Emilia-Romagna e come impostare il coordinamento LC1-LC2-LC3 della UNI 11337-5 in uno studio.">
+<link rel="stylesheet" href="manuale.css">
+<script>try{var t=localStorage.getItem("tema-2026");if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<style>
+.btn.ghost,:root[data-theme="dark"] .btn.ghost{color:var(--accent)}
+.formula{font-family:var(--mono);background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:.9rem 1.1rem;margin:.6rem 0 1rem;font-size:.95rem;line-height:1.75;overflow-x:auto}
+.fig-frame{width:100%;border:0;min-height:640px;display:block;background:transparent;margin:.4rem 0 1rem}
+.fig-alt{margin:.4rem 0 1rem}
+.series{display:flex;flex-wrap:wrap;gap:.35rem;margin:.4rem 0 0}
+.series span,.series a{font-family:var(--mono);font-size:.72rem;border:1px solid var(--line);border-radius:999px;padding:.15rem .55rem;color:var(--muted);text-decoration:none}
+.series a{color:var(--accent);border-color:color-mix(in srgb,var(--accent) 45%,var(--line))}
+.series span.on{background:var(--accent);border-color:var(--accent);color:#fff}
+:root[data-theme="dark"] .series span.on{color:#10141b}
+.num td:nth-child(n+2){font-family:var(--mono);white-space:nowrap}
+.pn{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;margin:1.4rem 0 .6rem}
+</style>
+</head>
+<body>
+<div class="topbar"><div class="in"><a class="back" href="../#studio">← BIM News · Nello studio</a><span class="sp"></span><a class="btn noprint" href="#c5">La mia proposta</a></div></div>
+<div class="layout">
+<nav class="toc" aria-label="Indice">
+  <b>Indice</b>
+  <ol><li><a href="#c1">1 · Il problema, con i numeri che reggono</a></li><li><a href="#c2">2 · Perché succede</a></li><li><a href="#c3">3 · Che cosa fanno gli altri</a></li><li><a href="#c4">4 · Che cosa dicono le norme</a></li><li><a href="#c5">5 · La mia proposta per uno studio</a></li><li><a href="#c6">6 · Nel sito</a></li><li><a href="#fonti">Fonti</a></li></ol>
+</nav>
+<main>
+<header class="cover">
+  <div>
+    <span class="kick">I problemi della progettazione · 1</span>
+    <h1>Coordinamento tra discipline: le interferenze si trovano prima del cantiere</h1>
+    <p>Architettura, strutture e impianti si progettano in parallelo, ma spesso si guardano insieme solo alla fine. Le interferenze che sfuggono arrivano in cantiere, dove costano di più. Qui raccolgo i dati che esistono davvero, le regole che enti pubblici di diversi paesi hanno già scritto e un metodo pratico per uno studio.</p>
+    <div class="series" aria-label="La serie"><span class="on">1 Coordinamento</span><a href="problemi-02-requisiti.html">2 Requisiti</a><a href="problemi-03-tempi.html">3 Tempi</a><a href="problemi-04-esistente.html">4 Esistente</a><a href="problemi-05-interoperabilita.html">5 Interoperabilità</a><a href="problemi-06-acdat.html">6 ACDat</a><a href="problemi-07-modelli-vuoti.html">7 Modelli vuoti</a><a href="problemi-08-verifiche.html">8 Verifiche</a><a href="problemi-09-costi.html">9 Costi</a><a href="problemi-10-sicurezza.html">10 Sicurezza</a><a href="problemi-11-cantiere-gestione.html">11 Cantiere e gestione</a><a href="problemi-12-ruoli.html">12 Ruoli</a></div>
+  </div>
+  <svg viewBox="0 0 360 240" role="img" aria-label="Tre fasce colorate, architettura, strutture e impianti, che si incrociano in un punto segnato come interferenza"><rect class="s-as" x="0" y="0" width="360" height="240" rx="18"/><rect x="40" y="60" width="280" height="26" rx="6" style="fill:var(--a2s);stroke:var(--a2)"/><rect x="160" y="30" width="30" height="180" rx="6" style="fill:var(--a5s);stroke:var(--a5)"/><path d="M40 150 H150 Q175 150 175 125 V95" style="fill:none;stroke:var(--accent);stroke-width:10;stroke-linecap:round"/><circle cx="175" cy="73" r="22" style="fill:none;stroke:var(--ink);stroke-width:2.5;stroke-dasharray:5 4"/><circle class="s-a" cx="175" cy="73" r="5"/><text class="s-tm" x="40" y="52">ARC</text><text class="s-tm" x="198" y="205">STR</text><text class="s-tm" x="40" y="172">MEP</text><text class="s-tm" x="210" y="78" style="fill:var(--ink)">LC2</text></svg>
+</header>
+<div class="box tip"><b>Bozza</b><p>Questo articolo è una prima stesura: i fatti sono presi dalle fonti citate, le proposte sono opinioni dell'autore.</p></div>
+<section class="ch" id="c1">
+  <div class="ch-h"><span class="ch-n">1</span><h2>Il problema, con i numeri che reggono</h2></div>
+  <p class="lead">Un'interferenza trovata nel modello si risolve spostando un oggetto; la stessa interferenza trovata in cantiere coinvolge l'impresa, il progettista, la direzione lavori e spesso il committente.</p>
+  <p>Chi lavora in uno studio la conosce bene: il canale dell'aria che non passa sotto la trave, lo scarico che attraversa un pilastro, il controsoffitto che deve scendere di venti centimetri dopo che l'architetto ha già fissato le altezze. Ognuna di queste situazioni, presa da sola, è piccola. Il problema è quando vengono scoperte.</p>
+  <p>Sui costi circolano numeri molto diversi, e conviene sapere da dove vengono prima di usarli.</p>
+  <div class="tbl"><table>
+    <tr><th>Studio</th><th>Che cosa misura</th><th>Risultato</th></tr>
+    <tr><td>Chahrour e altri, Construction Management and Economics, 2021</td><td>Stima, fatta in due workshop con i tecnici del progetto, del costo delle interferenze all'interfaccia tra due grandi opere infrastrutturali se non fossero state risolte nel modello</td><td>74 interferenze (3 gravi, 25 medie, 46 lievi); circa 15,3 milioni di dollari, pari a circa il 20% dei 75 milioni della parte considerata</td></tr>
+    <tr><td>Love e altri, Production Planning &amp; Control, 2018</td><td>Costi reali delle rilavorazioni registrati da un'impresa su 346 progetti (2009–2015)</td><td>Rilavorazioni pari in media allo 0,39% del valore del contratto (98 progetti con dati completi), ma utile annuo medio ridotto del 28%; 88 eventi su 19.605 (0,45%) valgono il 34% del costo totale</td></tr>
+    <tr><td>Love, Journal of Construction Engineering and Management, 2026</td><td>Costi reali delle rilavorazioni in campo rilevati dai responsabili qualità di un'impresa</td><td>Costi sottostimati del 300% nei registri; in media 0,38% del contratto prima della consegna, circa 0,76% includendo le correzioni dopo la consegna (massimo 7,34%)</td></tr>
+    <tr><td>Get It Right Initiative, Regno Unito, 2016</td><td>Stima con metodo Delphi tra esperti del costo totale dell'errore nelle costruzioni (diretto, indiretto, sprechi non registrati, difetti latenti)</td><td>Circa il 21% della spesa totale, partendo da un costo diretto registrato di circa il 5%</td></tr>
+  </table></div>
+  <p class="src">Fonti: DOI 10.1080/01446193.2020.1802768; DOI 10.1080/09537287.2018.1513177; DOI 10.1061/JCEMD4.COENG-17026; GIRI Research Report rev. 3, aprile 2016. Tutti i DOI controllati su Crossref.</p>
+  <p>Messi insieme, questi numeri dicono due cose. La prima: le stime «quanto avremmo speso» sono molto più alte dei costi registrati, perché i registri delle imprese vedono solo una parte del danno (lo studio del 2026 parla di una sottostima del 300%). La seconda: anche quando la media è bassa, pochi errori gravi pesano moltissimo. Per questo il coordinamento serve soprattutto a trovare presto le poche interferenze che costano tanto, non a contare migliaia di contatti.</p>
+  <p>Tra le cause principali di errore, il rapporto britannico della Get It Right Initiative elenca proprio «informazioni di progetto mal coordinate e sbagliate» e «cattiva gestione e progettazione delle interfacce».</p>
+  <div class="box tip"><b>Attenzione al «30%»</b><p>La cifra del 30% di rilavorazioni viene dal rapporto Egan del 1998 (Regno Unito) ed è citata dal GIRI come termine di confronto storico. Non è una misura di oggi e non riguarda solo le interferenze: meglio non usarla per giustificare un servizio di clash detection.</p></div>
+</section>
+<section class="ch" id="c2">
+  <div class="ch-h"><span class="ch-n">2</span><h2>Perché succede</h2></div>
+  <p class="lead">Le interferenze non nascono dal software: nascono da come il lavoro è diviso nel tempo e tra le persone.</p>
+  <p><b>Le discipline viaggiano a velocità diverse.</b> L'architettura fissa le altezze presto, le strutture dimensionano dopo, gli impianti arrivano per ultimi, quando lo spazio è già stato assegnato. La guida nazionale BIM australiana (NATSPEC, 2022) lo dice in modo chiaro: il coordinamento comincia nelle prime fasi, lasciando spazio sufficiente agli impianti e decidendo come le reti attraverseranno l'edificio. Se lo spazio non è stato riservato, la clash detection arriva tardi per definizione.</p>
+  <p><b>Non è chiaro chi modella che cosa.</b> La guida tecnica di Singapore per la consegna dei modelli (2022) segnala un caso tipico: lo stesso elemento disegnato da due discipline, per esempio i pilastri sia nel modello architettonico sia in quello strutturale. Due copie dello stesso pilastro producono interferenze finte e, peggio, due verità diverse. La guida chiede di modellare gli elementi strutturali solo nel modello strutturale e di indicare quale modello prevale in caso di differenze.</p>
+  <p><b>Troppi risultati, poche decisioni.</b> Lo studio di Chahrour e colleghi ricorda che i software producono molte interferenze, alcune irrilevanti, e che separarle richiede tempo. La guida dell'ente per l'edilizia popolare di Singapore (HDB) fa un esempio concreto: un tubo che attraversa una trave può comparire come 20 interferenze, ma è un solo problema.</p>
+  <p><b>Si parte prima di aver capito.</b> Il GIRI riassume le cause principali dell'errore (pianificazione carente, cambiamenti, comunicazione, progetto sbagliato) con una frase: si comincia ad agire prima di aver capito abbastanza i requisiti.</p>
+  <p><b>Modelli che non stanno nello stesso posto.</b> Se i modelli non condividono lo stesso sistema di coordinate, la federazione mostra interferenze che non esistono e nasconde quelle vere. La checklist di coordinamento delle linee guida dell'Emilia-Romagna mette infatti tra i primi controlli l'unità di misura e la georeferenziazione di ogni modello.</p>
+</section>
+<section class="ch" id="c3">
+  <div class="ch-h"><span class="ch-n">3</span><h2>Che cosa fanno gli altri</h2></div>
+  <p class="lead">Gli enti pubblici che hanno scritto regole sul coordinamento chiedono quasi le stesse cose: chi fa che cosa, che cosa si controlla, con quale tolleranza, ogni quanto, e come si chiude ogni problema.</p>
+  <div class="tbl"><table>
+    <tr><th>Chi</th><th>Che cosa chiede</th></tr>
+    <tr><td>Singapore, BCA, Singapore BIM Guide v2 (2013)</td><td>Un piano di qualità del BIM manager; ogni disciplina controlla il proprio modello prima di condividerlo; controllo delle interferenze con software dedicato; regole per i file da coordinare (pulizia, nomi, comunicazione delle modifiche). Nei progetti tradizionali le interferenze si risolvono nelle riunioni di coordinamento prima di preparare i documenti di gara.</td></tr>
+    <tr><td>Singapore, BIM Handover Technical Guide (2022)</td><td>Prima della gara tutti i modelli vanno validati: nessuna interferenza o problema di spazio significativo, allineamento tra discipline, attenzione agli elementi modellati da più discipline, sessioni di lavoro congiunte per i problemi tra discipline.</td></tr>
+    <tr><td>Australia, NATSPEC National BIM Guide (2022)</td><td>«Il coordinamento è molto più della sola clash detection.» Il BIM manager guida il coordinamento 3D secondo una matrice e tolleranze concordate, con una frequenza concordata; segue ogni interferenza finché non arriva a una soluzione condivisa; le riunioni con il modello sono il modo preferito per coordinare.</td></tr>
+    <tr><td>Nuova Zelanda, BIM Handbook, appendice B (v4.1, 2023)</td><td>Un ciclo preciso: le discipline consegnano i modelli, il BIM manager li federa e lancia il controllo, il rapporto va alle discipline prima della riunione, in riunione si decidono i problemi gravi, poi gli autori aggiornano i modelli. Il coordinamento 3D formale va fatto dopo il preliminare, quando i modelli sono abbastanza stabili.</td></tr>
+    <tr><td>Hong Kong, ArchSD, BIM Guide for Architectural Design v4.0 (2024)</td><td>Il coordinamento 3D comprende anche le altezze libere e gli spazi per manutenzione; si consegnano rapporti delle interferenze per zona o per piano e un piano d'azione con date per eliminarle.</td></tr>
+    <tr><td>Regione Emilia-Romagna, Linee guida BIM, allegato K.5</td><td>Matrice di clash detection tra entità dei modelli architettonico, strutturale e impiantistico, con «x» o una tolleranza in millimetri; sei passi ripetuti fino all'annullamento delle interferenze; checklist distinte per LC1, LC2 e LC3; LV1 e LV2 al gruppo di progettazione, LV3 al committente.</td></tr>
+  </table></div>
+  <p class="src">Fonti: guide citate, aperte il 7/12/2026 (link nelle fonti).</p>
+  <p>Per gestire i problemi, buildingSMART ha reso standard aperto il <b>BCF</b> (BIM Collaboration Format): ogni segnalazione porta con sé la vista, le coordinate e i GUID IFC degli oggetti coinvolti, e passa da un software all'altro come file <code>.bcfzip</code> o tramite un servizio web. Tra gli usi previsti da buildingSMART c'è proprio l'identificazione dei problemi di coordinamento tra i modelli delle discipline.</p>
+  <div class="box tip"><b>Che cosa hanno in comune</b><p>Nessuna di queste guide si limita a «fare la clash detection». Tutte chiedono prima una divisione chiara delle responsabilità, poi un controllo interno di ogni disciplina, poi il controllo incrociato, e infine una traccia scritta di come ogni problema è stato chiuso.</p></div>
+</section>
+<section class="ch" id="c4">
+  <div class="ch-h"><span class="ch-n">4</span><h2>Che cosa dicono le norme</h2></div>
+  <p class="lead">In Italia il coordinamento ha già un nome, tre livelli e un posto preciso nei documenti di progetto.</p>
+  <p><b>UNI 11337-5:2017.</b> Definisce tre livelli di coordinamento e tre di verifica. Con le parole delle linee guida dell'Emilia-Romagna, che li riprendono:</p>
+  <div class="tbl"><table>
+    <tr><th>Livello</th><th>Che cosa riguarda</th></tr>
+    <tr><td>LC1</td><td>Dati e informazioni dentro un singolo modello disciplinare</td></tr>
+    <tr><td>LC2</td><td>Dati e informazioni tra più modelli aggregati</td></tr>
+    <tr><td>LC3</td><td>Modelli rispetto a dati e documenti non generati dai modelli (per esempio un disegno CAD o una relazione di calcolo)</td></tr>
+    <tr><td>LV1</td><td>Verifica interna formale</td></tr>
+    <tr><td>LV2</td><td>Verifica interna sostanziale</td></tr>
+    <tr><td>LV3</td><td>Verifica indipendente, formale e sostanziale</td></tr>
+  </table></div>
+  <p>La stessa norma distingue l'<b>analisi delle interferenze geometriche</b> (clash detection) dall'<b>analisi delle incoerenze</b> (model e code checking), cioè il controllo rispetto a regole e regolamenti.</p>
+  <p><b>D.Lgs. 36/2023, Allegato I.9, art. 1, comma 10</b> (testo dopo il D.Lgs. 209/2024): l'affidatario «cura il coordinamento della gestione informativa digitale» nel rispetto del capitolato informativo e del piano di gestione informativa (lettera e); la verifica della progettazione dell'art. 42 si fa con i metodi e gli strumenti della gestione informativa digitale (lettera f).</p>
+  <p><b>D.Lgs. 36/2023, Allegato I.7, art. 32-bis</b> (introdotto dal D.Lgs. 209/2024): la relazione specialistica sulla modellazione informativa del progetto esecutivo indica, tra l'altro, «le procedure di coordinamento e verifica della modellazione informativa, compresa la descrizione analitica dei processi di analisi e risoluzione delle interferenze e delle incoerenze informative oltre che i report delle risultanze dei controlli effettuati sui modelli informativi» (lettera e), e il sistema di coordinate di riferimento (lettera c). Lo stesso contenuto è richiesto per il progetto di fattibilità tecnica ed economica (art. 13).</p>
+  <p><b>Linee guida MIT del 23/2/2026</b> per le stazioni appaltanti: tra i vantaggi della gestione informativa indicano la possibilità di «identificare in modo anticipato incoerenze, interferenze e criticità tra discipline, riducendo il rischio di modifiche in corso d'opera».</p>
+  <div class="box bim"><b>In pratica</b><p>Per un incarico pubblico il rapporto delle interferenze non è un extra: è un contenuto della relazione specialistica. Conviene quindi impostare il coordinamento in modo che produca, già durante il lavoro, i rapporti che alla fine andranno allegati.</p></div>
+</section>
+<section class="ch" id="c5">
+  <div class="ch-h"><span class="ch-n">5</span><h2>La mia proposta per uno studio</h2></div>
+  <p class="lead">Questa è la mia proposta, non una norma: un metodo leggero che uno studio di medie dimensioni può applicare dal primo progetto.</p>
+  <ol class="steps">
+    <li><b>Matrice di chi modella che cosa.</b> Prima di modellare, una tabella con ogni categoria di elemento e una sola disciplina autrice: pilastri, travi e solai nello strutturale; murature e controsoffitti nell'architettonico; ogni rete nel suo modello impiantistico. Chi ha bisogno di vedere un elemento lo collega, non lo ridisegna.</li>
+    <li><b>Spazio impianti nel PFTE.</b> Già nel progetto di fattibilità si modellano volumi semplici «riservati agli impianti»: cavedi, fasce nei controsoffitti, zone sopra i corridoi. Non sono impianti, sono spazio promesso. Le interferenze con questi volumi si trovano subito, quando spostare un muro costa poco.</li>
+    <li><b>Una sola origine, verificata.</b> Tutti i modelli con le stesse coordinate e la stessa unità, controllate su un punto noto prima della prima federazione.</li>
+    <li><b>Matrice delle interferenze con priorità.</b> Per ogni coppia di categorie si decide se controllare, con quale tolleranza e con quale gravità. Esempio: struttura contro canali e tubazioni con diametro sopra una certa soglia, gravità alta; controsoffitto contro corpi illuminanti, gravità bassa. Le interferenze di gravità bassa si risolvono nel modello di disciplina, senza riunione.</li>
+    <li><b>LC1 prima di ogni consegna.</b> Ogni disciplina controlla il proprio modello (duplicati, oggetti sul piano giusto, classi IFC corrette) prima di metterlo nell'ambiente di condivisione.</li>
+    <li><b>LC2 a cadenza fissa.</b> Una federazione con controllo a intervalli regolari durante la progettazione definitiva ed esecutiva, sempre nello stesso giorno, con il rapporto inviato prima della riunione.</li>
+    <li><b>Un problema, una scheda.</b> Ogni interferenza vera diventa una segnalazione BCF con autore, responsabile, scadenza e stato (aperta, in lavorazione, chiusa, accettata). Si raggruppano i contatti dello stesso problema: un tubo che attraversa una trave è una scheda, non venti.</li>
+    <li><b>Riunione breve, sul modello.</b> Si discutono solo le schede gravi o quelle che coinvolgono più discipline. Le decisioni si scrivono nella scheda.</li>
+    <li><b>Indicatori semplici.</b> Numero di schede aperte per gravità e da quanto tempo sono aperte. Una scheda grave aperta da tre riunioni è un segnale per il coordinatore.</li>
+    <li><b>Rapporto pronto per la relazione.</b> Alla fine di ogni fase si esporta l'elenco delle schede chiuse e accettate: è la base dei «report delle risultanze dei controlli» chiesti dall'Allegato I.7.</li>
+  </ol>
+  <div class="tbl"><table>
+    <tr><th>Ruolo</th><th>Che cosa fa nel coordinamento</th></tr>
+    <tr><td>BIM coordinator di disciplina</td><td>LC1 sul proprio modello, risoluzione delle schede assegnate</td></tr>
+    <tr><td>BIM coordinator di commessa</td><td>Federazione, matrice, LC2, rapporti, gestione delle schede, riunioni</td></tr>
+    <tr><td>Progettisti responsabili</td><td>Decisioni sulle soluzioni che cambiano il progetto (non solo il modello)</td></tr>
+    <tr><td>BIM manager o direzione tecnica</td><td>LV2 sul processo: le regole sono state applicate? i rapporti sono completi?</td></tr>
+  </table></div>
+  <div class="box idea"><b>La mia proposta: strumenti aperti</b><p>Per chi vuole partire senza licenze aggiuntive esistono strumenti aperti: IfcOpenShell offre IfcClash, una libreria e un programma da riga di comando che confronta due file IFC secondo «insiemi di interferenze» descritti in un file JSON. Le segnalazioni possono poi viaggiare in formato BCF, leggibile dai principali visualizzatori. Il metodo conta più dello strumento: la matrice e le schede funzionano con qualsiasi software.</p></div>
+  <div class="box tip"><b>Una regola pratica</b><p>Non lanciare il controllo su tutto contro tutto. Un rapporto con migliaia di risultati non viene letto. Meglio pochi controlli mirati, ripetuti spesso.</p></div>
+</section>
+<section class="ch" id="c6">
+  <div class="ch-h"><span class="ch-n">6</span><h2>Nel sito</h2></div>
+  <div class="box bim"><b>Nel sito</b><p>Se i modelli non coincidono, il coordinamento parte male: <a href="georeferenziazione-ifc.html">Georeferenziazione BIM tra software diversi</a> spiega come impostare le coordinate condivise, con il <a href="convertitore-georeferenziazione.html">convertitore</a> per controllarle. Per filtrare la matrice servono classi IFC corrette: la <a href="libreria-ifc.html">libreria IFC</a> aiuta a scegliere classe e tipo, e <a href="ifc-da-zero.html">Un IFC scritto a mano</a> mostra dove stanno nel file le posizioni e le geometrie che il software confronta. Per gli impianti, la <a href="checklist-bim-mep.html">checklist BIM-MEP</a> ha i controlli per disciplina e la revisione di fine progetto, e l'ultimo articolo della serie termosanitario, <a href="termosanitario-11-nel-modello.html">Dal progetto al modello</a>, descrive classi e sistemi da usare. Le regole per costruire bene gli oggetti sono in <a href="famiglie-revit.html">Il metodo per le famiglie Revit</a>.</p></div>
+</section>
+<section class="ch" id="fonti">
+  <div class="ch-h"><span class="ch-n">·</span><h2>Fonti</h2></div>
+  <ul class="src">
+    <li>R. Chahrour e altri, «Cost-benefit analysis of BIM-enabled design clash detection and resolution», Construction Management and Economics 39(1), 2021, pp. 55–72, DOI 10.1080/01446193.2020.1802768, <a href="https://doi.org/10.1080/01446193.2020.1802768" target="_blank" rel="noopener">link</a> (inglese); testo dell'autore: <a href="https://research.tees.ac.uk/ws/files/24800290/Cost_benefit_analysis_of_BIM_enabled_design_clash_detection_and_resolution.pdf" target="_blank" rel="noopener">PDF Teesside University</a>.</li>
+    <li>P.E.D. Love, J. Smith, F. Ackermann, Z. Irani, P. Teo, «The costs of rework: insights from construction and opportunities for learning», Production Planning &amp; Control 29(13), 2018, pp. 1082–1095, DOI 10.1080/09537287.2018.1513177, <a href="https://doi.org/10.1080/09537287.2018.1513177" target="_blank" rel="noopener">link</a> (inglese).</li>
+    <li>P.E.D. Love, «Quantifying the Costs of Field Rework in Construction», Journal of Construction Engineering and Management 152(1), 2026, DOI 10.1061/JCEMD4.COENG-17026; sintesi ASCE del 22/1/2026, <a href="https://www.asce.org/publications-and-news/civil-engineering-source/article/2026/01/22/how-much-does-field-rework-in-construction-actually-cost" target="_blank" rel="noopener">link</a> (inglese).</li>
+    <li>Get It Right Initiative (Expedition Engineering), Research Report Revision 3, aprile 2016, <a href="https://getitright.uk.com/live/files/reports/3-giri-research-report-revision-3-284.pdf" target="_blank" rel="noopener">link</a> (inglese).</li>
+    <li>NATSPEC, National BIM Guide, ottobre 2022, § 6.7 Model coordination, <a href="https://bim.natspec.org/images/NATSPEC_Documents/NATSPEC_National_BIM_Guide_2022-10_Web.pdf" target="_blank" rel="noopener">link</a> (inglese).</li>
+    <li>BCA Singapore, Singapore BIM Guide Version 2, 2013, § 4.5–4.7, <a href="https://info.corenet.gov.sg/docs/default-source/bim-guides/singapore/singapore-bim-guide_v2.pdf?Status=Master&amp;sfvrsn=1d65e75d_2" target="_blank" rel="noopener">link</a> (inglese).</li>
+    <li>Singapore, BIM Handover Technical Guide Version 1, 2022, cap. 5 e 8, <a href="https://isomer-user-content.by.gov.sg/338/2d571a74-0532-4ce6-9990-5d7dacfad474/bim-handover-technical-guide-version-1%20(3).pdf" target="_blank" rel="noopener">link</a> (inglese).</li>
+    <li>HDB Singapore, HDB BIM Guide v2, 2015, cap. 4, <a href="https://km.hkacid.com/assets/hdb-bim-guide-v2.pdf" target="_blank" rel="noopener">link</a> (inglese).</li>
+    <li>New Zealand BIM Handbook v4.1, 2023, Appendix B – Model coordination, <a href="https://static1.squarespace.com/static/57390d2c8259b53089bcf066/t/6584af63c3bfa04ad2dca72f/1749781940807/BIM+Handbook_(APPENDIX_B).v4.pdf" target="_blank" rel="noopener">link</a> (inglese).</li>
+    <li>Architectural Services Department di Hong Kong, BIM Guide for Architectural Design Ver. 4.0, dicembre 2024, § 3.6, <a href="https://www.archsd.gov.hk/media/reports/practices-and-guidelines/BIM-guides/BIM_Guide_for_Architectural_Design_Ver4.0_Dec24_FINAL.pdf" target="_blank" rel="noopener">link</a> (inglese).</li>
+    <li>Regione Emilia-Romagna, Linee guida BIM – Standard tecnici settore edifici, allegato K.5 «Procedure di coordinamento e verifica informativa», <a href="https://finanze.regione.emilia-romagna.it/patrimonio-regionale/in-questa-sezione/lavori-pubblici/gestionebim/k-5_verifica.pdf/@@download/file/K.5_VERIFICA.pdf" target="_blank" rel="noopener">link</a>.</li>
+    <li>buildingSMART International, BIM Collaboration Format (BCF), <a href="https://technical.buildingsmart.org/standards/bcf/" target="_blank" rel="noopener">link</a> (inglese).</li>
+    <li>D.Lgs. 36/2023, Allegato I.9, art. 1, testo coordinato con il D.Lgs. 209/2024, <a href="https://www.lavoripubblici.it/decreto-legislativo-31-marzo-2023-n-36/allegato-i-9-metodi-e-strumenti-di-gestione-informativa-digitale-delle-costruzioni-articolo-43-244" target="_blank" rel="noopener">link</a>.</li>
+    <li>D.Lgs. 36/2023, Allegato I.7, art. 32-bis «Relazione specialistica sulla modellazione informativa», <a href="https://www.puntoappalti.it/codice-dei-contratti-pubblici/allegato-i/allegato-i-7/art-32-bisrelazionespecialistica-sulla-modellazione-informativa/" target="_blank" rel="noopener">link</a>.</li>
+    <li>Ministero delle Infrastrutture e dei Trasporti, «Linee Guida per la gestione informativa digitale per le stazioni appaltanti e gli enti concedenti», 23/2/2026, <a href="https://www.mit.gov.it/comunicazione/news/pubblicate-le-linee-guida-per-la-gestione-informativa-digitale-per-le-stazioni-0" target="_blank" rel="noopener">link</a>.</li>
+    <li>UNI, «Guida alle norme per le costruzioni digitali», 2024 (definizioni UNI 11337-5:2017), <a href="https://www.uni.com/wp-content/uploads/BrochureBIM2024-1.pdf" target="_blank" rel="noopener">link</a>.</li>
+    <li>IfcOpenShell, documentazione di IfcClash, <a href="https://docs.ifcopenshell.org/ifcclash.html" target="_blank" rel="noopener">link</a> (inglese).</li>
+  </ul>
+</section>
+
+<nav class="pn noprint" aria-label="Articoli della serie"><span></span><a class="btn" href="problemi-02-requisiti.html">2 · Requisiti →</a></nav>
+<p class="foot">BIM News · I problemi della progettazione · 1 · Coordinamento tra discipline: le interferenze si trovano prima del cantiere · bozza, dicembre 2026</p>
+</main>
+</div>
+
+</body>
+</html>

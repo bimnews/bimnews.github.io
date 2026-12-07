@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Progettare sull'esistente: il rilievo che dice anche che cosa non sa · I manuali di BIM News</title>
+<meta name="description" content="Negli interventi di riqualificazione si progetta spesso su rilievi incompleti o datati. Dati, cause, soluzioni adottate da GSA, RICS, Bund e Agenzia del Demanio, le regole italiane (D.Lgs. 36/2023, NTC 2018) e una proposta concreta per uno studio.">
+<link rel="stylesheet" href="manuale.css">
+<script>try{var t=localStorage.getItem("tema-2026");if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<style>
+.btn.ghost,:root[data-theme="dark"] .btn.ghost{color:var(--accent)}
+.formula{font-family:var(--mono);background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:.9rem 1.1rem;margin:.6rem 0 1rem;font-size:.95rem;line-height:1.75;overflow-x:auto}
+.fig-frame{width:100%;border:0;min-height:640px;display:block;background:transparent;margin:.4rem 0 1rem}
+.fig-alt{margin:.4rem 0 1rem}
+.series{display:flex;flex-wrap:wrap;gap:.35rem;margin:.4rem 0 0}
+.series span,.series a{font-family:var(--mono);font-size:.72rem;border:1px solid var(--line);border-radius:999px;padding:.15rem .55rem;color:var(--muted);text-decoration:none}
+.series a{color:var(--accent);border-color:color-mix(in srgb,var(--accent) 45%,var(--line))}
+.series span.on{background:var(--accent);border-color:var(--accent);color:#fff}
+:root[data-theme="dark"] .series span.on{color:#10141b}
+.num td:nth-child(n+2){font-family:var(--mono);white-space:nowrap}
+.pn{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;margin:1.4rem 0 .6rem}
+</style>
+</head>
+<body>
+<div class="topbar"><div class="in"><a class="back" href="../#studio">← BIM News · Nello studio</a><span class="sp"></span><a class="btn noprint" href="#c5">La mia proposta</a></div></div>
+<div class="layout">
+<nav class="toc" aria-label="Indice">
+  <b>Indice</b>
+  <ol><li><a href="#c1">1 · Il problema, con i numeri</a></li><li><a href="#c2">2 · Perché succede</a></li><li><a href="#c3">3 · Che cosa fanno gli altri</a></li><li><a href="#c4">4 · Che cosa dicono le norme</a></li><li><a href="#c5">5 · La mia proposta per uno studio</a></li><li><a href="#c6">6 · Nel sito</a></li><li><a href="#fonti">Fonti</a></li></ol>
+</nav>
+<main>
+<header class="cover">
+  <div>
+    <span class="kick">I problemi della progettazione · 4</span>
+    <h1>Progettare sull'esistente: il rilievo che dice anche che cosa non sa</h1>
+    <p>In una riqualificazione il progetto parte da un'immagine dell'edificio, non dall'edificio. Quando l'immagine è vecchia o incompleta, le sorprese arrivano in cantiere, sotto forma di varianti. Il rimedio non è rilevare tutto: è dichiarare che cosa si sa, con quale precisione, e che cosa invece si presume.</p>
+    <div class="series" aria-label="La serie"><a href="problemi-01-coordinamento.html">1 Coordinamento</a><a href="problemi-02-requisiti.html">2 Requisiti</a><a href="problemi-03-tempi.html">3 Tempi</a><span class="on">4 Esistente</span><a href="problemi-05-interoperabilita.html">5 Interoperabilità</a><a href="problemi-06-acdat.html">6 ACDat</a><a href="problemi-07-modelli-vuoti.html">7 Modelli vuoti</a><a href="problemi-08-verifiche.html">8 Verifiche</a><a href="problemi-09-costi.html">9 Costi</a><a href="problemi-10-sicurezza.html">10 Sicurezza</a><a href="problemi-11-cantiere-gestione.html">11 Cantiere e gestione</a><a href="problemi-12-ruoli.html">12 Ruoli</a></div>
+  </div>
+  <svg viewBox="0 0 360 240" role="img" aria-label="Una pianta: metà disegnata a linee piene, metà a punti e tratteggi"><rect class="s-as" x="10" y="10" width="340" height="220" rx="22"/><path d="M60 60H180V180H60Z" style="fill:none;stroke:var(--ink);stroke-width:3"/><path d="M180 60H300V180H180" style="fill:none;stroke:var(--accent);stroke-width:3;stroke-dasharray:6 6"/><path d="M120 60V120H180" style="fill:none;stroke:var(--ink);stroke-width:2"/><path d="M240 120H300M240 60V180" style="fill:none;stroke:var(--a2);stroke-width:2;stroke-dasharray:2 5"/><g style="fill:var(--a5)"><circle cx="200" cy="80" r="2.5"/><circle cx="214" cy="94" r="2.5"/><circle cx="226" cy="76" r="2.5"/><circle cx="262" cy="98" r="2.5"/><circle cx="280" cy="142" r="2.5"/><circle cx="206" cy="150" r="2.5"/><circle cx="256" cy="162" r="2.5"/></g><circle cx="240" cy="120" r="14" style="fill:var(--a2s);stroke:var(--a2)"/><text class="s-tm" x="235" y="125">?</text><rect class="s-a" x="60" y="196" width="120" height="6" rx="3"/><text class="s-tm" x="62" y="50">misurato</text><text class="s-tm" x="236" y="50">presunto</text></svg>
+</header>
+<div class="box tip"><b>Bozza</b><p>Questo articolo è una prima stesura: i fatti sono presi dalle fonti citate, le proposte sono opinioni dell'autore.</p></div>
+
+<section class="ch" id="c1">
+  <div class="ch-h"><span class="ch-n">1</span><h2>Il problema, con i numeri</h2></div>
+  <p class="lead">Gran parte del lavoro dei prossimi decenni sarà su edifici che esistono già, e proprio lì le informazioni di partenza sono le più deboli.</p>
+  <p>La Commissione europea, nella comunicazione sulla «Renovation Wave» del 2020, scrive che oltre 220 milioni di unità immobiliari, l'85% del patrimonio edilizio dell'Unione, sono state costruite prima del 2001, e che tra l'85 e il 95% degli edifici di oggi sarà ancora in piedi nel 2050. Il progetto sull'esistente non è un caso particolare: è il caso normale.</p>
+  <p class="src">Fonte: Commissione europea, COM(2020) 662, <a href="https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:52020DC0662" target="_blank" rel="noopener">EUR-Lex</a>.</p>
+  <p>Quanto costa partire da un'immagine sbagliata? Due studi statunitensi danno un ordine di grandezza, ciascuno nel suo contesto.</p>
+  <div class="tbl"><table>
+    <tr><th>Studio</th><th>Campione</th><th>Risultato</th></tr>
+    <tr><td>Shrestha e Zeleke, 2018</td><td>161 ristrutturazioni di scuole nella Las Vegas Valley (Nevada), circa 1 miliardo di dollari</td><td>Le varianti hanno aumentato il costo in media del 3,56% del contratto. Le varianti per condizioni impreviste (1,45%) e quelle legate al progetto (1,36%) sono costate significativamente più di quelle chieste dal committente (0,75%). Circa il 40% dei progetti ha sforato i tempi a causa delle varianti.</td></tr>
+    <tr><td>Kim, Miller e Kim, 2020</td><td>517 varianti di 27 ristrutturazioni di edifici</td><td>Le varianti dovute a condizioni esistenti impreviste hanno un impatto sui costi significativamente maggiore delle altre e un costo medio più alto. Il calcestruzzo è la lavorazione più colpita; quella con l'impatto economico più alto sono gli impianti di riscaldamento, ventilazione e condizionamento.</td></tr>
+  </table></div>
+  <p class="src">Fonti: Shrestha e Zeleke, J. Leg. Aff. Dispute Resolut. Eng. Constr. 10(4), 2018, <a href="https://doi.org/10.1061/(ASCE)LA.1943-4170.0000271" target="_blank" rel="noopener">DOI</a>; Kim, Miller e Kim, J. Constr. Eng. Manage. 146(8), 2020, <a href="https://doi.org/10.1061/(ASCE)CO.1943-7862.0001888" target="_blank" rel="noopener">DOI</a>. Dati dagli abstract.</p>
+  <p>Sono numeri americani, su campioni precisi: non vanno trasportati tali e quali in Italia. Dicono però due cose utili anche qui. La prima: le sorprese sull'esistente pesano più delle altre varianti. La seconda: gli impianti sono il punto in cui pesano di più, cioè proprio dove il rilievo di solito è più povero, perché tubazioni e canali stanno dentro muri e controsoffitti.</p>
+  <p>Anche il BIM, sull'esistente, è indietro. Una rassegna di oltre 180 pubblicazioni (Volk, Stengel e Schultmann, 2014) ha trovato un'applicazione ancora scarsa negli edifici esistenti, per tre ragioni: lo sforzo di trasformare i dati rilevati in oggetti con significato, l'aggiornamento delle informazioni nel tempo e la gestione di dati, oggetti e relazioni incerti.</p>
+  <p class="src">Fonte: Volk, Stengel e Schultmann, Automation in Construction 38, 2014, 109–127, <a href="https://doi.org/10.1016/j.autcon.2013.10.023" target="_blank" rel="noopener">DOI</a>.</p>
+</section>
+
+<section class="ch" id="c2">
+  <div class="ch-h"><span class="ch-n">2</span><h2>Perché succede</h2></div>
+  <p class="lead">Il rilievo non sbaglia quasi mai ciò che misura. Sbaglia ciò che non può vedere, e il modello lo nasconde.</p>
+  <ol class="steps">
+    <li><b>Documenti che non corrispondono all'edificio.</b> Progetti originali mai aggiornati, varianti in corso d'opera non registrate, interventi successivi fatti senza disegni. Il disegno d'archivio descrive l'intenzione, non il costruito.</li>
+    <li><b>Ciò che conta sta dietro le superfici.</b> Un laser scanner restituisce con precisione millimetrica intonaci, pavimenti e controsoffitti. Non vede le armature, lo spessore reale di un solaio, il percorso di una colonna di scarico o il materiale di un tramezzo.</li>
+    <li><b>Le indagini costano e arrivano tardi.</b> I saggi distruttivi spesso non si possono fare in un edificio occupato, come una scuola in esercizio, e vengono rimandati al cantiere. Il progetto intanto va avanti su ipotesi.</li>
+    <li><b>Il rilievo è commissionato senza dire a che cosa serve.</b> «Rilievo completo» non è una specifica. Senza tolleranze, densità, zone e scopo, si ottiene o troppo (e costa) o troppo poco (e non basta).</li>
+    <li><b>Il modello non sa dire «non lo so».</b> Un muro modellato da una nuvola di punti e un muro disegnato copiando una pianta del 1970 hanno lo stesso aspetto. Chi riceve il modello non può distinguerli, e lo tratta come certo. È la terza difficoltà indicata dalla rassegna di Volk e colleghi: i dati incerti.</li>
+  </ol>
+  <p>Le norme strutturali italiane conoscono il problema da tempo: con i livelli di conoscenza e i fattori di confidenza trasformano l'incertezza in un numero che entra nel calcolo (capitolo 4). Per l'architettura e per gli impianti non esiste un equivalente così diretto, e l'incertezza resta implicita.</p>
+</section>
+
+<section class="ch" id="c3">
+  <div class="ch-h"><span class="ch-n">3</span><h2>Che cosa fanno gli altri</h2></div>
+  <p class="lead">Gli enti più avanti non chiedono «un rilievo»: chiedono una precisione, una densità e uno scopo, e controllano il risultato.</p>
+  <p><b>Stati Uniti, GSA.</b> La General Services Administration, che gestisce gli edifici federali, ha pubblicato nel 2009 la «BIM Guide for 3D Imaging» (serie 03, versione 1.0, scritta con il NIST). La guida lega quattro livelli di dettaglio a una tolleranza e a una dimensione minima dell'oggetto rilevabile, e ricorda che tolleranze più strette costano più tempo di scansione:</p>
+  <div class="tbl"><table>
+    <tr><th>Livello</th><th>Tolleranza</th><th>Oggetto minimo</th></tr>
+    <tr><td>1</td><td>± 51 mm</td><td>152 × 152 mm</td></tr>
+    <tr><td>2</td><td>± 13 mm</td><td>25 × 25 mm</td></tr>
+    <tr><td>3</td><td>± 6 mm</td><td>13 × 13 mm</td></tr>
+    <tr><td>4</td><td>± 3 mm</td><td>13 × 13 mm</td></tr>
+  </table></div>
+  <p class="src">Fonte: GSA, BIM Guide Series 03, tabella 2 «Deliverable Selection Matrix», 2009 (copia allegata a un bando GSA del 2018, <a href="https://govtribe.com/file/government-file/47pa0118r0006-attachment-4-gsa-bim-guide-series-03-dot-pdf" target="_blank" rel="noopener">GovTribe</a>).</p>
+  <p>Il NIST ha poi provato un metodo per accettare o respingere i disegni ricavati dalle scansioni: 285 misure fatte a mano su un edificio GSA, confrontate con le piante e i modelli consegnati, per fissare tolleranze, numero di campioni e percentuale ammessa fuori tolleranza (NISTIR 7659). Il punto è semplice: il rilievo si collauda come un'opera.</p>
+  <p><b>Regno Unito, RICS.</b> Lo standard «Measured surveys of land, buildings and utilities» (3ª edizione, in vigore dall'8 dicembre 2014, ripubblicato come standard professionale) serve proprio a far dire al committente che cosa vuole ricevere: dettaglio, precisione, sistema di coordinate, consegne. Introduce le «fasce di precisione» (survey accuracy band) e contiene un modello di specifica per i rilievi destinati al BIM. Per gli edifici storici, Historic England pubblica le «Geospatial Survey Specifications for Cultural Heritage», che sono anche la specifica dei suoi contratti quadro per i rilievi, con una parte dedicata alla scansione laser.</p>
+  <p><b>Germania, edifici federali.</b> Il «Masterplan BIM für Bundesbauten» (2021) mette tra i casi d'uso del primo livello, obbligatorio per i nuovi interventi federali dalla fine del 2022, l'AWF 010 «Bestandserfassung und -modellierung»: un modello dell'edificio esistente costruito combinando documenti disponibili e indagini integrative (rilievo, scansioni 3D, fotogrammetria), con contenuti e dettaglio commisurati allo scopo. Il testo aggiunge una clausola di buon senso: per i lavori di manutenzione complessi il BIM si applica, salvo che lo sforzo di modellare l'esistente non sia sproporzionato rispetto al beneficio.</p>
+  <p><b>Italia, Agenzia del Demanio.</b> Le linee guida di produzione informativa dell'Agenzia (BIMMS, edizione 2023) chiedono che i modelli dell'esistente nascano da nuvole di punti, da laser scanner o fotogrammetria, consegnate anche in formato aperto. Fissano tre classi di densità (per gli immobili: da 50–30 mm fino a ≤ 10 mm tra i punti) e uno scostamento massimo tra superfici modellate e nuvola (per gli immobili: ≤ 10 mm, 10–15 mm o 15–20 mm secondo la classe). Ci sono anche tabelle di tolleranze tra discipline per lo stato di fatto, il progetto e l'as built, e un sistema di coordinate condiviso per tutti i modelli.</p>
+  <p class="src">Fonte: Agenzia del Demanio, BIMMS Method Statement, ADD2023, §3.1 e §3.4.2, <a href="https://www.agenziademanio.it/export/sites/demanio/download/documentigare_2024_3/ADD2023-ADD-METHODSTP-XX-MS-Z-G00001.pdf" target="_blank" rel="noopener">PDF</a>.</p>
+  <div class="box tip"><b>Che cosa hanno in comune</b><p>Nessuno di questi enti chiede «tutto al massimo dettaglio». Tutti legano la precisione a uno scopo, la scrivono in numeri e prevedono un controllo. È la parte che manca nella maggior parte degli incarichi di rilievo.</p></div>
+</section>
+
+<section class="ch" id="c4">
+  <div class="ch-h"><span class="ch-n">4</span><h2>Che cosa dicono le norme</h2></div>
+  <p class="lead">In Italia le regole ci sono già: chiedono di descrivere lo stato di consistenza e il livello di conoscenza, non solo di disegnarlo.</p>
+  <ul>
+    <li><b>D.Lgs. 36/2023, art. 43.</b> Dal 1° gennaio 2025 i metodi e gli strumenti di gestione informativa digitale sono obbligatori anche per gli interventi su costruzioni esistenti con costo presunto dei lavori oltre 2 milioni di euro (soglia europea per gli edifici tutelati dal Codice dei beni culturali). Restano esclusi la manutenzione ordinaria e straordinaria, salvo che riguardino opere già eseguite con questi metodi.</li>
+    <li><b>Allegato I.7.</b> L'analisi dello stato di fatto, negli interventi su opere esistenti, è «integrabile» da modelli informativi che riflettano lo stato dei luoghi e dei cespiti. La relazione descrive lo stato di consistenza, il livello di conoscenza e le caratteristiche tipologiche, strutturali e impiantistiche; le indagini sullo stato di consistenza vanno estese, se serve, anche alle parti nel sottosuolo.</li>
+    <li><b>Allegato I.9, art. 1, comma 8, lettera b).</b> Il capitolato informativo può includere i modelli informativi e le strutture di dati relativi allo stato attuale. Il committente può quindi consegnare il rilievo come dato di partenza, e dovrebbe dire quanto è affidabile.</li>
+    <li><b>NTC 2018, §8.5.4, e Circolare 7/2019, §C8.5.4.</b> Tre livelli di conoscenza ordinati per informazione crescente (LC1, LC2, LC3) con fattori di confidenza 1,35, 1,20 e 1,00 per gli edifici in calcestruzzo armato e in acciaio; con LC1 sono ammesse solo analisi lineari. Tutti i livelli richiedono il rilievo geometrico completo; LC3 lo chiede «completo ed accurato in ogni sua parte».</li>
+    <li><b>UNI EN ISO 19650 e UNI 11337.</b> Sono le norme di riferimento richiamate dall'Allegato I.9; la parte 4 della UNI 11337 tratta l'evoluzione e lo sviluppo delle informazioni negli oggetti, nei modelli e nei documenti.</li>
+  </ul>
+  <p>Le Linee guida del Ministero delle infrastrutture e dei trasporti, pubblicate il 23 febbraio 2026, riportano la motivazione con cui il correttivo ha alzato la soglia dell'obbligo: anche la «complessità della digitalizzazione delle informazioni relative ad edifici esistenti monumentali», giudicata onerosa per le stazioni appaltanti piccole e meno attrezzate.</p>
+  <p class="src">Fonti: <a href="https://www.gazzettaufficiale.it/eli/gu/2019/02/11/35/so/5/sg/pdf" target="_blank" rel="noopener">Circolare 7/2019, G.U. n. 35 dell'11/2/2019</a>; <a href="https://assets-eu-01.kc-usercontent.com/e9919b4d-1ae9-0168-4763-5ecd5c8178f0/ca59c043-7189-499a-9af1-64a399a856bc/Linee%20guida%20MIT%2020.2.2026_EV.pdf" target="_blank" rel="noopener">Linee guida MIT, pubblicate il 23/2/2026, pubblicate dall'Agenzia per i contratti pubblici della Provincia di Bolzano</a>.</p>
+  <div class="box idea"><b>Un'osservazione</b><p>Per le strutture, la norma fa pagare la mancanza di conoscenza con un fattore che riduce le resistenze. Per il resto dell'edificio non c'è un fattore: la mancanza di conoscenza si paga in cantiere. È un motivo in più per rendere esplicita l'incertezza anche nel modello architettonico e impiantistico.</p></div>
+</section>
+
+<section class="ch" id="c5">
+  <div class="ch-h"><span class="ch-n">5</span><h2>La mia proposta per uno studio</h2></div>
+  <p class="lead">La mia proposta: decidere che cosa serve sapere prima di decidere come rilevarlo, e scrivere nel modello quanto è certo ogni elemento.</p>
+  <ol class="steps">
+    <li><b>Partire dalle decisioni, non dal rilievo.</b> Prima di commissionare qualsiasi cosa, una tabella di una pagina: quali scelte di progetto dipendono dall'esistente (passaggi impiantistici, demolizioni, carichi sui solai, nuove aperture), che informazione serve per ciascuna e con quale precisione. Da qui nascono le zone da rilevare meglio e quelle dove basta poco.</li>
+    <li><b>Ricerca d'archivio e analisi storico-critica.</b> Progetti originali, pratiche edilizie, collaudi, interventi successivi, schede di manutenzione. Serve comunque per le NTC e costa poco rispetto ai saggi.</li>
+    <li><b>Specifica del rilievo in numeri.</b> Tolleranza, densità della nuvola, scostamento ammesso tra modello e nuvola, sistema di coordinate, formati di consegna (la nuvola anche in E57, che le linee guida del MIT elencano tra i formati aperti). Le tabelle della GSA e del Demanio sono un buon punto di partenza per non inventare classi nuove.</li>
+    <li><b>Un dato di affidabilità per ogni elemento.</b> Nel modello, un parametro semplice con tre valori: <i>misurato</i> (dalla nuvola o da misura diretta), <i>dedotto</i> (da documenti o da analogia con elementi indagati), <i>presunto</i> (ipotesi da verificare), con la fonte e la data. Si esporta in IFC in un Property Set di progetto e si colora in una vista dedicata.</li>
+    <li><b>Saggi mirati, programmati nel progetto.</b> Dove restano elementi presunti su cui si regge una decisione, si prevede il saggio: se possibile prima della gara, altrimenti come lavorazione del cantiere, con la scelta progettuale alternativa già pensata.</li>
+    <li><b>Collaudo del rilievo.</b> Prima di modellare, qualche misura di controllo fatta a mano su punti scelti, confrontata con la nuvola o con i disegni. È il metodo del NIST in piccolo.</li>
+    <li><b>Aggiornare durante i lavori.</b> Ciò che il cantiere scopre torna nel modello, e l'elemento passa da presunto a misurato. È anche la base di un as built credibile.</li>
+  </ol>
+  <div class="box tip"><b>Ruoli</b><p>Il BIM coordinator scrive la tabella delle decisioni con i progettisti di disciplina; lo strutturista fissa il livello di conoscenza; il topografo o il rilevatore firma la specifica e il collaudo; il progettista impiantistico indica i passaggi critici, perché è lì che le sorprese costano di più.</p></div>
+  <div class="box idea"><b>Strumenti aperti</b><p>Per confrontare nuvola e modello esistono programmi open source per le nuvole di punti (per esempio CloudCompare) e librerie aperte per leggere e scrivere IFC (per esempio IfcOpenShell). Il parametro di affidabilità si controlla poi con una regola IDS, lo stesso standard usato nella proposta di dizionario dei dati pubblici.</p></div>
+</section>
+
+<section class="ch" id="c6">
+  <div class="ch-h"><span class="ch-n">6</span><h2>Nel sito</h2></div>
+  <div class="box bim"><b>Nel sito</b><p>Il rilievo va consegnato nelle stesse coordinate dei modelli di progetto: come si fa, e che cosa succede quando le unità si confondono, è spiegato in <a href="georeferenziazione-ifc.html">Georeferenziazione BIM tra software diversi</a>, con il <a href="convertitore-georeferenziazione.html">convertitore</a>. Per scegliere la classe IFC giusta per gli elementi rilevati c'è <a href="libreria-ifc.html">La libreria IFC</a>; per aggiungere il parametro di affidabilità in un Property Set di progetto, <a href="property-set-ifc-revit.html">Property Set IFC in Revit</a>. Le regole IDS sono spiegate nella proposta <a href="dati-pubblici.html">Un dizionario nazionale dei dati BIM pubblici</a>. Sugli impianti esistenti, la <a href="checklist-bim-mep.html">Checklist BIM-MEP</a> aiuta a non dimenticare i passaggi; il rapporto tra modello e oggetto reale torna nella sezione <a href="../#b5-twin">Il digital twin: gemello o ritratto?</a></p></div>
+</section>
+
+<section class="ch" id="fonti">
+  <div class="ch-h"><span class="ch-n">·</span><h2>Fonti</h2></div>
+  <ul class="src">
+    <li>Commissione europea, «A Renovation Wave for Europe», COM(2020) 662, 14/10/2020, <a href="https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:52020DC0662" target="_blank" rel="noopener">link</a> (inglese).</li>
+    <li>P. P. Shrestha, H. Zeleke, «Effect of Change Orders on Cost and Schedule Overruns of School Building Renovation Projects», J. Leg. Aff. Dispute Resolut. Eng. Constr. 10(4), 2018, <a href="https://doi.org/10.1061/(ASCE)LA.1943-4170.0000271" target="_blank" rel="noopener">link</a> (inglese).</li>
+    <li>J. J. Kim, J. A. Miller, S. Kim, «Cost Impacts of Change Orders due to Unforeseen Existing Conditions in Building Renovation Projects», J. Constr. Eng. Manage. 146(8), 2020, <a href="https://doi.org/10.1061/(ASCE)CO.1943-7862.0001888" target="_blank" rel="noopener">link</a> (inglese).</li>
+    <li>R. Volk, J. Stengel, F. Schultmann, «Building Information Modeling (BIM) for existing buildings — Literature review and future needs», Automation in Construction 38, 2014, 109–127, <a href="https://doi.org/10.1016/j.autcon.2013.10.023" target="_blank" rel="noopener">link</a> (inglese).</li>
+    <li>U.S. General Services Administration, «BIM Guide for 3D Imaging», BIM Guide Series 03, versione 1.0, gennaio 2009, copia allegata al bando 47PA0118R0006, <a href="https://govtribe.com/file/government-file/47pa0118r0006-attachment-4-gsa-bim-guide-series-03-dot-pdf" target="_blank" rel="noopener">link</a> (inglese).</li>
+    <li>G. S. Cheok, M. Franaszek, «Phase III: Evaluation of an Acceptance Sampling Method for 2D/3D Building Plans», NISTIR 7659, NIST, <a href="https://nvlpubs.nist.gov/nistpubs/Legacy/IR/nistir7659.pdf" target="_blank" rel="noopener">link</a> (inglese).</li>
+    <li>RICS, «Measured surveys of land, buildings and utilities», 3ª edizione, novembre 2014, <a href="https://www.rics.org/profession-standards/rics-standards-and-guidance/sector-standards/land-standards/measured-surveys-of-land-buildings-and-utilities" target="_blank" rel="noopener">link</a> (inglese).</li>
+    <li>Historic England, «Geospatial Survey Specifications for Cultural Heritage», <a href="https://historicengland.org.uk/images-books/publications/geospatial-survey-specifications-cultural-heritage/" target="_blank" rel="noopener">link</a> (inglese).</li>
+    <li>Bundesministerien (BMWSB/BMVg), «Masterplan BIM für Bundesbauten – Erläuterungsbericht», 2021, cap. 3, <a href="https://www.fib-bund.de/Inhalt/Themen/BIM_fuer_Bundesbauten/2021-11-01_BIM_Masterplan.pdf" target="_blank" rel="noopener">link</a> (tedesco).</li>
+    <li>Agenzia del Demanio, «BIMMS – Method Statement», linee guida di produzione informativa, 2023, <a href="https://www.agenziademanio.it/export/sites/demanio/download/documentigare_2024_3/ADD2023-ADD-METHODSTP-XX-MS-Z-G00001.pdf" target="_blank" rel="noopener">link</a>.</li>
+    <li>D.Lgs. 36/2023, art. 43 e Allegato I.7, testo vigente, <a href="https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2023-03-31;36" target="_blank" rel="noopener">Normattiva</a>.</li>
+    <li>D.Lgs. 36/2023, Allegato I.9, testo aggiornato al D.Lgs. 209/2024, Servizio contratti pubblici del MIT, <a href="https://www.serviziocontrattipubblici.it/media/hnxnnlxj/allegato-i9.pdf" target="_blank" rel="noopener">link</a>.</li>
+    <li>Ministero delle infrastrutture e dei trasporti, Circolare 21 gennaio 2019 n. 7, cap. C8, G.U. n. 35 dell'11/2/2019, s.o. 5, <a href="https://www.gazzettaufficiale.it/eli/gu/2019/02/11/35/so/5/sg/pdf" target="_blank" rel="noopener">link</a>.</li>
+    <li>Ministero delle infrastrutture e dei trasporti, «Linee Guida per la gestione informativa digitale per le stazioni appaltanti e gli enti concedenti», pubblicate il 23/2/2026, pubblicate dall'Agenzia per i contratti pubblici (ACP) della Provincia autonoma di Bolzano (PDF), <a href="https://assets-eu-01.kc-usercontent.com/e9919b4d-1ae9-0168-4763-5ecd5c8178f0/ca59c043-7189-499a-9af1-64a399a856bc/Linee%20guida%20MIT%2020.2.2026_EV.pdf" target="_blank" rel="noopener">link</a>.</li>
+    <li>UNI, UNI 11337-4:2017, scheda del catalogo, <a href="https://store.uni.com/en/uni-11337-4-2017" target="_blank" rel="noopener">link</a>.</li>
+  </ul>
+</section>
+
+<nav class="pn noprint" aria-label="Articoli della serie"><a class="btn ghost" href="problemi-03-tempi.html">← 3 · Tempi</a><a class="btn" href="problemi-05-interoperabilita.html">5 · Interoperabilità →</a></nav>
+<p class="foot">BIM News · I problemi della progettazione · 4 · Progettare sull'esistente: il rilievo che dice anche che cosa non sa · bozza, dicembre 2026</p>
+</main>
+</div>
+
+</body>
+</html>
