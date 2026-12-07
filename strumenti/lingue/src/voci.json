@@ -11975,5 +11975,40 @@
 "h": "<span class=\"tag ok\">Pubblicato</span><a class=\"man-btn\" href=\"manuali/futuro-edilizia-zen.html\">Leggi l'articolo</a><a class=\"man-btn ghost\" href=\"manuali/futuro-edilizia-zen.html#c-norme\">Le norme</a>",
 "tag": "P",
 "id": "v1834"
+},
+{
+"k": "A un'assemblea nazionale del CNGEI, a Roma, il presidente ci ha posto una domanda che non mi ha più lasciato: che cosa possiamo fare noi, oggi, per il futuro?",
+"m": "html",
+"h": "A un'assemblea nazionale del <span translate=\"no\">CNGEI</span>, a Roma, il presidente ci ha posto una domanda che non mi ha più lasciato: che cosa possiamo fare noi, oggi, per il futuro?",
+"tag": "P",
+"id": "v1835"
+},
+{
+"k": "Per un'associazione che ha scelto l'educazione dei giovani, la risposta sta nel suo stesso scopo. Io mi sono chiesto quale sia per chi progetta. Si dice che il momento migliore per piantare un albero era vent'anni fa, e il secondo è adesso: la frase viene spesso chiamata proverbio cinese, ma la sua origine è incerta.",
+"m": "text",
+"h": "Per un'associazione che ha scelto l'educazione dei giovani, la risposta sta nel suo stesso scopo. Io mi sono chiesto quale sia per chi progetta. Si dice che il momento migliore per piantare un albero era vent'anni fa, e il secondo è adesso: la frase viene spesso chiamata proverbio cinese, ma la sua origine è incerta.",
+"tag": "P",
+"id": "v1836"
+},
+{
+"k": "Prima di piantare, però, bisogna fare un passo indietro e capire che cosa possiamo davvero tramandare. La tecnologia cambia in fretta: i floppy sono già estinti, la carta sta pian piano scomparendo. Che cosa pensiamo di trovare dei nostri modelli tra 100 o 200 anni? Ci saranno nuovi modi di conservare le informazioni? Un disegno di Michelangelo si guarda ancora oggi: un nostro file si potrà ancora aprire? Forse si entra nella fantascienza, ma serve a capire la direzione che stiamo prendendo, in un mondo che corre verso l'automazione totale.",
+"m": "text",
+"h": "Prima di piantare, però, bisogna fare un passo indietro e capire che cosa possiamo davvero tramandare. La tecnologia cambia in fretta: i floppy sono già estinti, la carta sta pian piano scomparendo. Che cosa pensiamo di trovare dei nostri modelli tra 100 o 200 anni? Ci saranno nuovi modi di conservare le informazioni? Un disegno di Michelangelo si guarda ancora oggi: un nostro file si potrà ancora aprire? Forse si entra nella fantascienza, ma serve a capire la direzione che stiamo prendendo, in un mondo che corre verso l'automazione totale.",
+"tag": "P",
+"id": "v1837"
+},
+{
+"k": "Si lega all'articolo Un IFC scritto a mano →",
+"m": "html",
+"h": "Si lega all'articolo <a href=\"#studio\" data-goto-art=\"man-pro-14\">Un IFC scritto a mano →</a>",
+"tag": "P",
+"id": "v1838"
+},
+{
+"k": "Il mondo oltre noi, il futuro dell'edilizia",
+"m": "text",
+"h": "Il mondo oltre noi, il futuro dell'edilizia",
+"tag": "#rest",
+"id": "v1839"
 }
 ]
