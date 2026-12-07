@@ -21,3 +21,6 @@ Dona con PayPal ↗	تبرّع عبر PayPal ↗
 Posso sostenere il sito?	هل يمكنني دعم الموقع؟
 Sì, se vuoi, con una donazione libera tramite PayPal: il pulsante «Dona con PayPal» è in fondo a ogni pagina. È un contributo volontario, non un pagamento: non dà accesso a contenuti riservati, pubblicità o servizi, e il sito resta gratis per tutti. Le donazioni aiutano a coprire le spese, come il piano di Claude con cui il sito viene generato e aggiornato.	نعم، إن أردت، بتبرّع حر عبر PayPal: زر «تبرّع عبر PayPal» موجود في أسفل كل صفحة. إنها مساهمة طوعية وليست دفعًا: لا تمنح وصولًا إلى محتوى خاص أو إعلانات أو خدمات، ويبقى الموقع مجانيًا للجميع. تساعد التبرعات على تغطية التكاليف، مثل اشتراك Claude الذي يُنشأ به الموقع ويُحدَّث.
 Per domande sulle donazioni scrivimi su	لأي سؤال عن التبرعات، راسلني على
+Il sito è gratis e resta gratis per tutti.	الموقع مجاني وسيبقى مجانيًا للجميع.
+Vuoi sostenerlo?	هل تريد دعمه؟
+Se ti è utile, puoi lasciare un contributo libero con PayPal: è una donazione, non un acquisto, e non dà nulla in cambio, né contenuti riservati né servizi.	إذا وجدته مفيدًا، يمكنك تقديم مساهمة حرة عبر PayPal: إنها تبرّع وليست شراءً، ولا تمنح أي شيء في المقابل، لا محتوى خاصًا ولا خدمات.

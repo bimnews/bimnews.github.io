@@ -6,7 +6,7 @@
 <title>BIM News · Un sito a cura di Marco Scigliuolo</title>
 <!-- hreflang:inizio --><link rel="canonical" href="https://bimnews.github.io/"><link rel="alternate" hreflang="it" href="https://bimnews.github.io/"><link rel="alternate" hreflang="en" href="https://bimnews.github.io/en/"><link rel="alternate" hreflang="fr" href="https://bimnews.github.io/fr/"><link rel="alternate" hreflang="de" href="https://bimnews.github.io/de/"><link rel="alternate" hreflang="es" href="https://bimnews.github.io/es/"><link rel="alternate" hreflang="pt" href="https://bimnews.github.io/pt/"><link rel="alternate" hreflang="ru" href="https://bimnews.github.io/ru/"><link rel="alternate" hreflang="ar" href="https://bimnews.github.io/ar/"><link rel="alternate" hreflang="zh-Hans" href="https://bimnews.github.io/zh/"><link rel="alternate" hreflang="ja" href="https://bimnews.github.io/ja/"><link rel="alternate" hreflang="ko" href="https://bimnews.github.io/ko/"><link rel="alternate" hreflang="x-default" href="https://bimnews.github.io/"><!-- hreflang:fine -->
 <meta name="description" content="BIM News: le novità sul BIM dall'Alto Adige al resto del mondo, ogni settimana, con sintesi in italiano e link alle fonti. Mappa, filtri, archivio per mese, BIM in breve e timeline delle norme. A cura di Marco Scigliuolo.">
-<meta name="revisione" content="179 · 07/12/2026">
+<meta name="revisione" content="180 · 07/12/2026">
 <script>/* lingua del browser: regola di Marco (24/11/2026). Senza scelta salvata si usa la prima lingua del browser tra le 11 del sito; se nessuna è disponibile, l'inglese */window.BROWSER_LANG=(function(){var ok=["it","en","fr","de","es","pt","ru","ar","zh","ja","ko"],l=(navigator.languages&&navigator.languages.length?navigator.languages:[navigator.language||""]);for(var i=0;i<l.length;i++){var c=String(l[i]||"").toLowerCase().slice(0,2);if(ok.indexOf(c)>=0)return c}return "en"})();</script>
 <meta name="google-site-verification" content="bjOU_7z5lD6JSPxu8zu7hukgAVaRDDZoFKwbb3HMQpM">
 <meta name="color-scheme" content="dark light">
@@ -524,10 +524,19 @@ footer{padding-block:1.6rem 3rem}
 /* donazioni PayPal (#sostieni): solo un link a paypal.com, nessuno script di terzi */
 .foot-don .don-btn{display:inline-block;padding:.45rem .9rem;border:1px solid var(--line);border-radius:6px;background:var(--surface);color:var(--ink);font-family:var(--mono);font-size:.8rem;text-decoration:none}
 .foot-don .don-btn:hover,.foot-don .don-btn:focus-visible{border-color:var(--accent);color:var(--accent)}
-.foot-don p{flex:1 1 28rem}
 [data-don][hidden]{display:none!important}
-.foot-don .don-act{display:flex;flex-direction:column;align-items:center;gap:.6rem}
-.foot-don .don-qr{width:150px;height:auto;border-radius:10px;background:#fff}
+.foot-don .don-det{flex:1 1 20rem;font-size:1rem}
+.foot-don summary{cursor:pointer;list-style:none;display:flex;flex-wrap:wrap;gap:.2rem .5rem;align-items:baseline}
+.foot-don summary::-webkit-details-marker{display:none}
+.foot-don summary b{font-weight:500;color:var(--accent)}
+.foot-don summary b::after{content:"▸";display:inline-block;margin-left:.35em;transition:transform .2s}
+.foot-don details[open] summary b::after{transform:rotate(90deg)}
+.foot-don .don-body{display:flex;flex-wrap:wrap;gap:1rem 1.4rem;align-items:center;margin-top:.9rem;padding:1rem;border:1px solid var(--line);border-radius:10px;background:var(--surface);max-width:46rem}
+.foot-don .don-txt{flex:1 1 16rem}
+.foot-don .don-txt p{margin:0 0 .7rem;font-size:.95rem}
+.foot-don .don-q{margin:.8rem 0 0!important;font-size:.85rem!important;color:var(--muted)}
+.foot-don .don-qr{width:120px;height:auto;border-radius:8px;background:#fff}
+@media (max-width:600px){.foot-don .don-qr{display:none}}
 .lite .foot-don .don-qr{display:none}
 .cartiglio{background:var(--surface);display:grid;grid-template-columns:2fr repeat(3,minmax(0,1fr));border:1px solid var(--line);font-family:var(--mono);font-size:.72rem}
 .cartiglio div{padding:.55rem .7rem;border-left:1px solid var(--line);display:grid;gap:.15rem;min-width:0}
@@ -3032,7 +3041,7 @@ di stelle –
 
 <footer class="wrap">
   <div class="foot-contact" id="contatti"><span class="f-lab">Contatti</span><p>Segnalazioni, correzioni o domande? Scrivimi su <a href="https://www.linkedin.com/in/marco-scigliuolo/" rel="noopener">LinkedIn ↗</a></p></div>
-  <div class="foot-contact foot-don" id="sostieni" data-don hidden><span class="f-lab">Sostieni il sito</span><p>Il sito è gratis e resta gratis per tutti. Se ti è utile, puoi lasciare un contributo libero con PayPal: è una donazione, non un acquisto, e non dà nulla in cambio, né contenuti riservati né servizi.<br>Per domande sulle donazioni scrivimi su <a href="https://www.linkedin.com/in/marco-scigliuolo/" target="_blank" rel="noopener">LinkedIn ↗</a></p><div class="don-act"><a class="don-btn" data-don-link href="#" target="_blank" rel="noopener">Dona con PayPal ↗</a><img class="don-qr" src="assets/paypal-qr.webp" width="180" height="226" loading="lazy" alt="QR PayPal"></div></div>
+  <div class="foot-contact foot-don" id="sostieni" data-don hidden><span class="f-lab">Sostieni il sito</span><details class="don-det"><summary><span>Il sito è gratis e resta gratis per tutti.</span> <b>Vuoi sostenerlo?</b></summary><div class="don-body"><img class="don-qr" src="assets/paypal-qr.webp" width="180" height="226" loading="lazy" alt="QR PayPal"><div class="don-txt"><p>Se ti è utile, puoi lasciare un contributo libero con PayPal: è una donazione, non un acquisto, e non dà nulla in cambio, né contenuti riservati né servizi.</p><a class="don-btn" data-don-link href="#" target="_blank" rel="noopener">Dona con PayPal ↗</a><p class="don-q">Per domande sulle donazioni scrivimi su <a href="https://www.linkedin.com/in/marco-scigliuolo/" target="_blank" rel="noopener">LinkedIn ↗</a></p></div></div></details></div>
   <p class="foot-dates"><span>Online dal</span> <time id="fd-born" datetime="2026-11-09">9 novembre 2026</time> · <span>Sito aggiornato il</span> <time id="fd-upd"></time></p>
   <div class="foot-links"><a href="privacy.html">Privacy</a><span>Nessun cookie. <a href="#mappa" data-goto-art="visite">Statistiche anonime</a> con GoatCounter.</span></div>
 </footer>
