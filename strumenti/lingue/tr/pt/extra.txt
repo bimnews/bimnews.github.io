@@ -20,3 +20,4 @@ Il sito è gratis e resta gratis per tutti. Se ti è utile, puoi lasciare un con
 Dona con PayPal ↗	Doe com PayPal ↗
 Posso sostenere il sito?	Posso apoiar o site?
 Sì, se vuoi, con una donazione libera tramite PayPal: il pulsante «Dona con PayPal» è in fondo a ogni pagina. È un contributo volontario, non un pagamento: non dà accesso a contenuti riservati, pubblicità o servizi, e il sito resta gratis per tutti. Le donazioni aiutano a coprire le spese, come il piano di Claude con cui il sito viene generato e aggiornato.	Sim, se quiser, com uma doação livre pelo PayPal: o botão «Doe com PayPal» está no fim de cada página. É uma contribuição voluntária, não um pagamento: não dá acesso a conteúdos reservados, publicidade ou serviços, e o site continua gratuito para todos. As doações ajudam a cobrir as despesas, como o plano do Claude com que o site é gerado e atualizado.
+Per domande sulle donazioni scrivimi su	Dúvidas sobre as doações? Escreva-me no
