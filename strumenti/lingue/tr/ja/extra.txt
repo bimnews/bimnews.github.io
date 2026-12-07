@@ -20,3 +20,4 @@ Il sito è gratis e resta gratis per tutti. Se ti è utile, puoi lasciare un con
 Dona con PayPal ↗	PayPal で寄付する ↗
 Posso sostenere il sito?	サイトを支援できますか？
 Sì, se vuoi, con una donazione libera tramite PayPal: il pulsante «Dona con PayPal» è in fondo a ogni pagina. È un contributo volontario, non un pagamento: non dà accesso a contenuti riservati, pubblicità o servizi, e il sito resta gratis per tutti. Le donazioni aiutano a coprire le spese, come il piano di Claude con cui il sito viene generato e aggiornato.	はい、よろしければ PayPal での任意の寄付で支援できます。「PayPal で寄付する」ボタンは各ページの一番下にあります。支払いではなく自発的な寄付で、限定コンテンツ・広告・サービスへのアクセスは得られず、サイトは誰にとっても無料のままです。寄付は、サイトの作成と更新に使う Claude のプランなどの費用に充てられます。
+Per domande sulle donazioni scrivimi su	寄付についての質問は、こちらへ：
