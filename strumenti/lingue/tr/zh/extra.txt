@@ -15,3 +15,8 @@ Legge su pianificazione e costruzioni (2023): documentazione tecnica in BIM per 
 La libreria IFC	IFC 库
 Tre versioni dello schema: IFC 4.3 ADD2 (214 classi, 1422 combinazioni di classe e sottotipo), IFC 4 e IFC 2x3, con la gerarchia, i tipi (IfcWallType…), i Property Set, le classi deprecate e i valori pronti per IfcExportAs e IfcExportType. Si esplorano come una mappa mentale apribile e si scaricano gratis in Excel o in JSON.	三个版本的模式：IFC 4.3 ADD2（214 个类，1422 个类与子类型组合）、IFC 4 和 IFC 2x3，包含层级、类型（IfcWallType…）、属性集、已弃用的类以及可直接用于 IfcExportAs 和 IfcExportType 的值。可以像可展开的思维导图一样浏览，并免费下载 Excel 或 JSON。
 Il browser non ha caricato le statistiche: di solito le blocca un'estensione contro la pubblicità o la protezione antitracciamento. Il contatore non usa cookie né dati personali: per vederle, consenti goatcounter.com su questo sito.	浏览器未能加载统计数据：通常是广告拦截插件或防跟踪功能拦截了它。计数器不使用 Cookie，也不收集个人数据：如需查看，请在本网站允许 goatcounter.com。
+Sostieni il sito	支持本站
+Il sito è gratis e resta gratis per tutti. Se ti è utile, puoi lasciare un contributo libero con PayPal: è una donazione, non un acquisto, e non dà nulla in cambio, né contenuti riservati né servizi.	本站免费，并对所有人永久免费。如果它对你有用，你可以通过 PayPal 自愿捐助：这是捐赠，不是购买，不会换取任何东西，既没有专属内容，也没有服务。
+Dona con PayPal ↗	通过 PayPal 捐赠 ↗
+Posso sostenere il sito?	我可以支持本站吗？
+Sì, se vuoi, con una donazione libera tramite PayPal: il pulsante «Dona con PayPal» è in fondo a ogni pagina. È un contributo volontario, non un pagamento: non dà accesso a contenuti riservati, pubblicità o servizi, e il sito resta gratis per tutti. Le donazioni aiutano a coprire le spese, come il piano di Claude con cui il sito viene generato e aggiornato.	可以，如果你愿意，可以通过 PayPal 自愿捐赠：「通过 PayPal 捐赠」按钮在每个页面的底部。这是自愿的捐助，不是付款：不会获得专属内容、广告或服务，本站对所有人依然免费。捐赠用于支付各项费用，例如用于生成和更新本站的 Claude 订阅。
