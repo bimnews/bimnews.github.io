@@ -21,3 +21,6 @@ Dona con PayPal ↗	Пожертвовать через PayPal ↗
 Posso sostenere il sito?	Могу ли я поддержать сайт?
 Sì, se vuoi, con una donazione libera tramite PayPal: il pulsante «Dona con PayPal» è in fondo a ogni pagina. È un contributo volontario, non un pagamento: non dà accesso a contenuti riservati, pubblicità o servizi, e il sito resta gratis per tutti. Le donazioni aiutano a coprire le spese, come il piano di Claude con cui il sito viene generato e aggiornato.	Да, если хотите, добровольным пожертвованием через PayPal: кнопка «Пожертвовать через PayPal» есть внизу каждой страницы. Это добровольный взнос, а не оплата: он не даёт доступа к закрытым материалам, рекламе или услугам, и сайт остаётся бесплатным для всех. Пожертвования помогают покрывать расходы, например тариф Claude, с помощью которого сайт создаётся и обновляется.
 Per domande sulle donazioni scrivimi su	Вопросы о пожертвованиях? Напишите мне в
+Il sito è gratis e resta gratis per tutti.	Сайт бесплатный и останется бесплатным для всех.
+Vuoi sostenerlo?	Хотите поддержать?
+Se ti è utile, puoi lasciare un contributo libero con PayPal: è una donazione, non un acquisto, e non dà nulla in cambio, né contenuti riservati né servizi.	Если он вам полезен, вы можете сделать добровольный взнос через PayPal: это пожертвование, а не покупка, и оно ничего не даёт взамен — ни закрытых материалов, ни услуг.
