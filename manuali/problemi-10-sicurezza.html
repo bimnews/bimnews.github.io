@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sicurezza scollegata dal progetto · I manuali di BIM News</title>
+<meta name="description" content="Perché il piano di sicurezza nasce spesso a valle del progetto, che cosa chiedono la direttiva 92/57/CEE, il D.Lgs. 81/2008, le CDM 2015, le regole di Singapore e la ISO 19650-6, e come uno studio può usare il modello per progettare anche il cantiere.">
+<link rel="stylesheet" href="manuale.css">
+<script>try{var t=localStorage.getItem("tema-2026");if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<style>
+.btn.ghost,:root[data-theme="dark"] .btn.ghost{color:var(--accent)}
+.formula{font-family:var(--mono);background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:.9rem 1.1rem;margin:.6rem 0 1rem;font-size:.95rem;line-height:1.75;overflow-x:auto}
+.fig-frame{width:100%;border:0;min-height:640px;display:block;background:transparent;margin:.4rem 0 1rem}
+.fig-alt{margin:.4rem 0 1rem}
+.series{display:flex;flex-wrap:wrap;gap:.35rem;margin:.4rem 0 0}
+.series span,.series a{font-family:var(--mono);font-size:.72rem;border:1px solid var(--line);border-radius:999px;padding:.15rem .55rem;color:var(--muted);text-decoration:none}
+.series a{color:var(--accent);border-color:color-mix(in srgb,var(--accent) 45%,var(--line))}
+.series span.on{background:var(--accent);border-color:var(--accent);color:#fff}
+:root[data-theme="dark"] .series span.on{color:#10141b}
+.num td:nth-child(n+2){font-family:var(--mono);white-space:nowrap}
+.pn{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;margin:1.4rem 0 .6rem}
+</style>
+</head>
+<body>
+<div class="topbar"><div class="in"><a class="back" href="../#studio">← BIM News · Nello studio</a><span class="sp"></span><a class="btn noprint" href="#c5">La mia proposta</a></div></div>
+<div class="layout">
+<nav class="toc" aria-label="Indice">
+  <b>Indice</b>
+  <ol><li><a href="#c1">1 · Il problema, con i dati</a></li><li><a href="#c2">2 · Perché succede</a></li><li><a href="#c3">3 · Che cosa fanno gli altri</a></li><li><a href="#c4">4 · Che cosa dicono le norme</a></li><li><a href="#c5">5 · La mia proposta per uno studio</a></li><li><a href="#c6">6 · Nel sito</a></li><li><a href="#fonti">Fonti</a></li></ol>
+</nav>
+<main>
+<header class="cover">
+  <div>
+    <span class="kick">I problemi della progettazione · 10</span>
+    <h1>Sicurezza scollegata dal progetto</h1>
+    <p>La legge chiede al coordinatore di lavorare durante la progettazione, non dopo. Nella pratica il piano di sicurezza arriva spesso quando le scelte sono già fatte, e il modello BIM non viene aperto da chi pianifica il cantiere. Qui i dati, le regole adottate in Europa e in Asia e un metodo per riportare la sicurezza dentro il progetto.</p>
+    <div class="series" aria-label="La serie"><a href="problemi-01-coordinamento.html">1 Coordinamento</a><a href="problemi-02-requisiti.html">2 Requisiti</a><a href="problemi-03-tempi.html">3 Tempi</a><a href="problemi-04-esistente.html">4 Esistente</a><a href="problemi-05-interoperabilita.html">5 Interoperabilità</a><a href="problemi-06-acdat.html">6 ACDat</a><a href="problemi-07-modelli-vuoti.html">7 Modelli vuoti</a><a href="problemi-08-verifiche.html">8 Verifiche</a><a href="problemi-09-costi.html">9 Costi</a><span class="on">10 Sicurezza</span><a href="problemi-11-cantiere-gestione.html">11 Cantiere e gestione</a><a href="problemi-12-ruoli.html">12 Ruoli</a></div>
+  </div>
+  <svg viewBox="0 0 360 240" role="img" aria-label="Un edificio in costruzione con un bordo senza parapetto evidenziato e una linea del tempo sotto"><rect class="s-as" x="8" y="8" width="344" height="224" rx="18"/><g fill="none" style="stroke:var(--ink)" stroke-width="1.6" opacity=".8"><path d="M70 170 H230 V70 H70 Z"/><path d="M70 136 H230 M70 103 H230"/><path d="M110 70 V170 M150 70 V170 M190 70 V170"/></g><path d="M230 70 H262" style="stroke:var(--accent)" stroke-width="4" stroke-linecap="round"/><circle cx="262" cy="70" r="9" class="s-a"/><path d="M258 66 L266 74 M266 66 L258 74" style="stroke:var(--soft)" stroke-width="2"/><g style="stroke:var(--a2)" stroke-width="2"><path d="M285 170 V44 H215"/><path d="M285 44 L300 44"/><path d="M232 44 V62"/></g><rect x="60" y="192" width="240" height="8" rx="4" style="fill:var(--a5s)"/><rect x="60" y="192" width="130" height="8" rx="4" style="fill:var(--a5)"/><circle cx="190" cy="196" r="7" class="s-a"/><text x="60" y="222" class="s-tm">progetto · cantiere · manutenzione</text></svg>
+</header>
+<div class="box tip"><b>Bozza</b><p>Questo articolo è una prima stesura: i fatti sono presi dalle fonti citate, le proposte sono opinioni dell'autore.</p></div>
+<section class="ch" id="c1">
+  <div class="ch-h"><span class="ch-n">1</span><h2>Il problema, con i dati</h2></div>
+  <p class="lead">Molti infortuni in cantiere hanno una causa che nasce prima del cantiere: nelle scelte di progetto e nella pianificazione dei lavori.</p>
+  <p>Non è un'opinione recente. La direttiva europea sui cantieri temporanei o mobili, del 1992, lo scrive nelle premesse: le scelte architettoniche o organizzative non adeguate, o una pianificazione carente dei lavori al momento della progettazione, «hanno influito su più della metà degli infortuni del lavoro nei cantieri nella Comunità». Da quella constatazione nasce la figura del coordinatore per la sicurezza in fase di progettazione.</p>
+  <p class="src">Direttiva 92/57/CEE del Consiglio, 24 giugno 1992, considerando.</p>
+  <p>Una ricerca statunitense ha misurato lo stesso legame su casi concreti. Michael Behm ha esaminato 224 rapporti d'indagine su incidenti mortali nelle costruzioni: nel 42% dei casi il rischio che ha contribuito all'incidente sarebbe stato ridotto o eliminato se la sicurezza del cantiere fosse stata considerata nel progetto.</p>
+  <p class="src">M. Behm, «Linking construction fatalities to the design for construction safety concept», Safety Science 43(8), 2005, pp. 589–611, DOI 10.1016/j.ssci.2005.04.002.</p>
+  <p>In Italia il settore resta tra i più colpiti. Secondo l'INAIL, nel 2024 le denunce di infortunio nelle costruzioni sono state 43.931 (2,6% in meno rispetto al 2023) e i casi mortali denunciati 210.</p>
+  <p class="src">INAIL, «Dati Inail», approfondimento sulle Costruzioni, notizia del 12 gennaio 2026.</p>
+  <p>Questi numeri non dicono che il progettista sia colpevole degli infortuni. Dicono che una parte importante del rischio si decide quando si sceglie una soluzione costruttiva, una sequenza o un ingombro, e che quella parte si può ridurre solo in quel momento. Il problema pratico è che il piano di sicurezza e coordinamento (PSC) viene spesso scritto quando il progetto è già chiuso: descrive il cantiere che il progetto impone, invece di contribuire a sceglierlo.</p>
+</section>
+<section class="ch" id="c2">
+  <div class="ch-h"><span class="ch-n">2</span><h2>Perché succede</h2></div>
+  <p class="lead">Il coordinatore per la progettazione è previsto dalla legge, ma entra spesso tardi, con pochi strumenti e senza accesso al modello.</p>
+  <ol class="steps">
+    <li><b>L'incarico arriva tardi.</b> Il D.Lgs. 81/2008 chiede di redigere il PSC durante la progettazione e comunque prima della richiesta delle offerte. «Prima delle offerte» diventa spesso, nei fatti, «dopo il progetto esecutivo».</li>
+    <li><b>Il PSC viene trattato come un documento.</b> Il testo di legge lo descrive come il risultato di scelte progettuali e organizzative; nella pratica diventa una relazione con allegati standard, scollegata dalle tavole e dal cronoprogramma del progetto.</li>
+    <li><b>Il modello resta ai progettisti.</b> Il coordinatore riceve PDF. Il modello, che contiene già quote, aperture, spessori e fasi, non viene usato per studiare l'area di cantiere, le interferenze tra lavorazioni o i lavori in quota.</li>
+    <li><b>Il ciclo di revisione non lo comprende.</b> Le revisioni di progetto passano tra architettura, strutture e impianti. Il PSC non viene aggiornato a ogni revisione, quindi si allontana dal progetto vero.</li>
+    <li><b>Manca un linguaggio comune.</b> Il progettista ragiona per oggetti e quote, il coordinatore per fasi e rischi. Senza un registro condiviso, le informazioni sui rischi residui non tornano nel progetto e non arrivano a chi farà la manutenzione.</li>
+  </ol>
+  <div class="box tip"><b>Una domanda utile</b><p>Alla prima riunione di progetto conviene chiedere: quali scelte di questo edificio saranno difficili o pericolose da costruire, da mantenere o da pulire? Se nessuno sa rispondere, il coordinatore è entrato troppo tardi.</p></div>
+</section>
+<section class="ch" id="c3">
+  <div class="ch-h"><span class="ch-n">3</span><h2>Che cosa fanno gli altri</h2></div>
+  <p class="lead">I paesi più avanti hanno spostato il dovere sul progettista e hanno chiesto un registro dei rischi che segue l'opera per tutta la vita.</p>
+  <p><b>Regno Unito.</b> Le Construction (Design and Management) Regulations 2015 danno obblighi diretti a ogni progettista, non solo al coordinatore. Il regolamento 9 dice che, quando prepara o modifica un progetto, il progettista deve eliminare per quanto ragionevolmente possibile i rischi prevedibili per chi costruisce, per chi farà manutenzione e pulizia e per chi userà l'opera come luogo di lavoro; se non può eliminarli, deve ridurli o controllarli, passare le informazioni al principal designer e farle entrare nel fascicolo dell'opera (health and safety file). Il principal designer pianifica e coordina la fase prima della costruzione e prepara il fascicolo. L'ente di controllo britannico precisa che per «progetto» si intendono anche disegni, dettagli, specifiche, computi e calcoli.</p>
+  <p class="src">The Construction (Design and Management) Regulations 2015, reg. 9, 11 e 12, legislation.gov.uk; HSE, «Designers: roles and responsibilities».</p>
+  <p><b>Singapore.</b> Le Workplace Safety and Health (Design for Safety) Regulations 2015 si applicano ai progetti di uno sviluppatore con importo contrattuale da 10 milioni di dollari in su, quando il progettista è stato incaricato dal 1° agosto 2016. Committente, progettisti e imprese devono lavorare insieme dalle prime fasi per eliminare o ridurre i rischi lungo tutta la vita dell'opera, fino alla demolizione. Lo strumento centrale è il DfS Register: un registro dei rischi individuati e delle misure, che si consegna al proprietario e passa ai proprietari successivi. Le linee guida del 2022 includono espressamente il modello BIM nel «design plan» e, tra i criteri per scegliere il gruppo di revisione, la capacità di usare la tecnologia e il BIM per gestire la sicurezza.</p>
+  <p class="src">Workplace Safety and Health Council, «Workplace Safety and Health Guidelines – Design for Safety», 2022 (sostituisce le versioni 2008, 2011 e 2016).</p>
+  <p><b>Germania.</b> La Baustellenverordnung, che recepisce la stessa direttiva europea, chiede al coordinatore di preparare già durante la progettazione dell'esecuzione il piano di sicurezza (SiGe-Plan) e un documento con le informazioni per i lavori successivi sull'opera.</p>
+  <p class="src">Baustellenverordnung (BaustellV), § 3 comma 2, gesetze-im-internet.de (in tedesco).</p>
+  <p><b>Ricerca.</b> Il controllo automatico dei rischi sul modello è studiato da più di dieci anni. Un gruppo del Georgia Institute of Technology ha costruito un motore di regole che analizza il modello e il cronoprogramma, individua i rischi di caduta dall'alto (bordi di solaio, aperture) e propone le protezioni, con prove su casi reali.</p>
+  <p class="src">S. Zhang, J. Teizer, J.-K. Lee, C. Eastman, M. Venugopal, «Building Information Modeling (BIM) and Safety: Automatic Safety Checking of Construction Models and Schedules», Automation in Construction 29, 2013, pp. 183–195, DOI 10.1016/j.autcon.2012.05.006.</p>
+  <p><b>Una norma internazionale.</b> Da gennaio 2025 esiste la ISO 19650-6, dedicata alle informazioni sulla salute e sicurezza nella gestione informativa. Chiede di identificare, registrare, usare e condividere in forma strutturata le informazioni sui rischi lungo tutto il ciclo di vita, dalla committenza alla manutenzione e alla dismissione, e vale anche nei processi senza BIM. Un passaggio dell'introduzione descrive bene il problema: queste informazioni sono una responsabilità collettiva, non un elaborato di una sola parte incaricata. Nel Regno Unito la ISO 19650-6 ha sostituito la PAS 1192-6:2018.</p>
+  <p class="src">ISO 19650-6:2025, scheda ISO (pubblicata il 13/1/2025, 24 pagine); BS EN ISO 19650-6:2025, anteprima con la premessa nazionale.</p>
+</section>
+<section class="ch" id="c4">
+  <div class="ch-h"><span class="ch-n">4</span><h2>Che cosa dicono le norme in Italia</h2></div>
+  <p class="lead">Le regole italiane chiedono già un PSC nato dal progetto; il codice dei contratti aggiunge la possibilità di premiare chi usa il modello per la sicurezza.</p>
+  <div class="tbl"><table>
+    <tr><th>Riferimento</th><th>Che cosa dice</th></tr>
+    <tr><td>D.Lgs. 81/2008, art. 90 c. 1</td><td>Il committente o il responsabile dei lavori, nelle fasi di progettazione, si attiene ai principi e alle misure generali di tutela dell'art. 15.</td></tr>
+    <tr><td>D.Lgs. 81/2008, art. 91</td><td>Durante la progettazione, e comunque prima della richiesta delle offerte, il coordinatore per la progettazione redige il PSC e predispone il fascicolo con le caratteristiche dell'opera, che si usa nei lavori successivi.</td></tr>
+    <tr><td>Allegato XV, 2.1.1</td><td>Il PSC è specifico per ogni cantiere, di concreta fattibilità, e i suoi contenuti sono il risultato di scelte progettuali e organizzative.</td></tr>
+    <tr><td>Allegato XV, 2.1.2 e 2.1.4</td><td>Contenuti minimi: descrizione dell'opera e delle scelte progettuali, valutazione dei rischi, misure per area, organizzazione e lavorazioni, interferenze, cronoprogramma con l'entità in uomini-giorno, costi della sicurezza; tavole esplicative con almeno una planimetria.</td></tr>
+    <tr><td>D.Lgs. 36/2023, All. I.9, art. 1 c. 12 lett. m)</td><td>Tra i requisiti e le proposte premiabili nell'offerta economicamente più vantaggiosa ci sono quelli che, in fase di esecuzione, incrementano digitalmente le condizioni di salute e sicurezza nei cantieri.</td></tr>
+    <tr><td>UNI/PdR 168:2024</td><td>Prassi di riferimento sulla gestione digitale della documentazione di salute e sicurezza nei cantieri temporanei o mobili, pubblicata a settembre 2024.</td></tr>
+  </table></div>
+  <p class="src">D.Lgs. 81/2008, artt. 90–91 e Allegato XV (testo vigente); Allegato I.9 al D.Lgs. 36/2023, testo aggiornato al D.Lgs. 209/2024 (serviziocontrattipubblici.it); INAIL, Piano triennale per la prevenzione 2025–2027, che cita anche la ISO 19650-6.</p>
+  <p>Le «Linee guida per la gestione informativa digitale» del MIT, pubblicate il 23 febbraio 2026 dopo il parere del Consiglio superiore dei lavori pubblici, citano il coordinamento della sicurezza tra le attività che possono lavorare sui modelli nell'ambiente di condivisione dei dati, e ricordano che l'aggiornamento periodico dei modelli in cantiere può servire anche a valutare l'effetto delle modifiche sulla sicurezza.</p>
+  <p class="src">MIT, «Linee Guida per la gestione informativa digitale per le stazioni appaltanti e gli enti concedenti», 23/2/2026.</p>
+  <div class="box tip"><b>Che cosa manca</b><p>Nessuna di queste regole obbliga a usare il modello per il PSC. La legge chiede il risultato (un piano che nasce dalle scelte di progetto); il modello è il modo più diretto per ottenerlo, ma resta una scelta di chi progetta e di chi coordina.</p></div>
+</section>
+<section class="ch" id="c5">
+  <div class="ch-h"><span class="ch-n">5</span><h2>La mia proposta per uno studio</h2></div>
+  <p class="lead">La mia proposta: trattare la sicurezza come una disciplina del modello federato, con un proprio registro, un proprio modello di cantiere e un posto fisso nelle revisioni.</p>
+  <p>Quello che segue è un metodo, non una regola di legge. Prende l'idea del registro di Singapore e del fascicolo britannico e la applica con gli strumenti che uno studio usa già.</p>
+  <ol class="steps">
+    <li><b>Coinvolgere il coordinatore dal progetto di fattibilità.</b> Anche poche ore all'inizio valgono più di molte alla fine. Il primo compito è una lista dei punti critici: lavori in quota, demolizioni, scavi vicino a edifici, coperture da mantenere, impianti in cavedi stretti, accessi stretti al lotto.</li>
+    <li><b>Aprire un registro dei rischi di progetto.</b> Una tabella con codice, descrizione, scelta di progetto collegata, misura (eliminato, ridotto, residuo), responsabile e stato. Ogni riga punta agli oggetti del modello tramite un parametro condiviso con il codice del rischio. È lo stesso principio del DfS Register.</li>
+    <li><b>Fare un modello di cantiere separato.</b> Recinzione, accessi, viabilità, gru con il raggio di manovra, depositi, baraccamenti, impianti di cantiere: un modello disciplinare leggero, federato con gli altri. Le tavole del PSC, compresa la planimetria richiesta dall'Allegato XV, si estraggono da qui.</li>
+    <li><b>Collegare il cronoprogramma.</b> Le fasi del PSC si associano ai gruppi di oggetti (fondazioni, strutture per piano, involucro, impianti). Anche senza un programma 4D dedicato, filtri di fase nel modello bastano per vedere chi lavora dove e quando, e quindi le interferenze.</li>
+    <li><b>Mettere la sicurezza nelle revisioni.</b> A ogni consegna intermedia il coordinatore controlla il modello federato con una checklist breve e aggiorna il registro. Un rischio nuovo apre una segnalazione come un'interferenza geometrica.</li>
+    <li><b>Chiudere con il fascicolo collegato.</b> I rischi residui per la manutenzione (accesso alle coperture, sostituzione di macchine pesanti, pulizia delle vetrate) diventano parte del fascicolo dell'opera e restano legati agli oggetti, così chi gestirà l'edificio li ritrova.</li>
+  </ol>
+  <div class="box idea"><b>La mia proposta: la checklist minima</b><p>Bordi e aperture dei solai in ogni fase · parapetti definitivi montabili presto · ancoraggi e linee vita in copertura · accesso sicuro a macchine e filtri · pesi e vie di trasporto delle apparecchiature grandi · scavi e distanze dagli edifici vicini · interferenze tra gru e linee elettriche · aree di stoccaggio e percorsi dei mezzi · spazi confinati (vasche, cunicoli) · lavori di più imprese nello stesso spazio.</p></div>
+  <div class="box tip"><b>Ruoli chiari</b><p>Il progettista risponde delle scelte di progetto; il coordinatore le esamina e propone alternative; il BIM coordinator garantisce che il modello di cantiere e il registro siano nel modello federato e nell'ambiente di condivisione. Sono tre responsabilità diverse anche quando, in uno studio piccolo, due le ha la stessa persona.</p></div>
+  <p>Gli strumenti possono restare semplici: i parametri condivisi e i filtri del software di modellazione, un visualizzatore IFC gratuito per la federazione, un foglio di calcolo per il registro. Il valore sta nel fatto che il rischio ha un codice e un oggetto a cui riferirsi.</p>
+</section>
+<section class="ch" id="c6">
+  <div class="ch-h"><span class="ch-n">6</span><h2>Nel sito</h2></div>
+  <div class="box bim"><b>Nel sito</b><p>La <a href="checklist-bim-mep.html">checklist BIM-MEP</a> contiene già controlli sugli spazi di manutenzione di macchine, filtri e accumuli: è lo stesso tipo di verifica che serve per la sicurezza di chi farà manutenzione. Il metodo per le <a href="famiglie-revit.html">famiglie Revit</a> spiega come aggiungere parametri condivisi, utili per il codice del rischio. La <a href="libreria-ifc.html">libreria IFC</a> aiuta a scegliere la classe giusta per gli oggetti di cantiere che si esportano. Per la sicurezza antincendio dell'opera finita c'è la <a href="antincendio.html">guida alla progettazione antincendio</a>. Il tema del modello di cantiere collegato ai sensori torna nella sezione sul <a href="../#b5-twin">digital twin</a>.</p></div>
+</section>
+<section class="ch" id="fonti">
+  <div class="ch-h"><span class="ch-n">·</span><h2>Fonti</h2></div>
+  <ul class="src">
+    <li>Consiglio delle Comunità europee, Direttiva 92/57/CEE del 24 giugno 1992, cantieri temporanei o mobili, <a href="https://eur-lex.europa.eu/legal-content/IT/TXT/HTML/?uri=CELEX:31992L0057" target="_blank" rel="noopener">link</a>.</li>
+    <li>M. Behm, «Linking construction fatalities to the design for construction safety concept», Safety Science 43(8), 2005, <a href="https://doi.org/10.1016/j.ssci.2005.04.002" target="_blank" rel="noopener">link</a> (inglese).</li>
+    <li>INAIL, «Nelle Costruzioni trend in calo per gli infortuni in occasione di lavoro, ma aumentano quelli in itinere», 12/1/2026, <a href="https://www.inail.it/portale/it/inail-comunica/news/notizia.2026.01.nelle-costruzioni-trend-in-calo-per-gli-infortuni-in-occasione-di-lavoro-ma-aumentano-quelli-in-itinere.html" target="_blank" rel="noopener">link</a>.</li>
+    <li>The Construction (Design and Management) Regulations 2015, regolamento 9, <a href="https://www.legislation.gov.uk/uksi/2015/51/regulation/9" target="_blank" rel="noopener">link</a>, regolamento 11, <a href="https://www.legislation.gov.uk/uksi/2015/51/regulation/11" target="_blank" rel="noopener">link</a>, regolamento 12, <a href="https://www.legislation.gov.uk/uksi/2015/51/regulation/12" target="_blank" rel="noopener">link</a> (inglese).</li>
+    <li>Health and Safety Executive, «Designers: roles and responsibilities», <a href="https://www.hse.gov.uk/Construction/cdm/2015/designers.htm" target="_blank" rel="noopener">link</a> (inglese).</li>
+    <li>Workplace Safety and Health Council (Singapore), «Workplace Safety and Health Guidelines – Design for Safety», 2022, <a href="https://www.tal.sg/wshc/-/media/tal/wshc/resources/publications/wsh-guidelines/files/wsh-guidelines-design-for-safety-2026.pdf" target="_blank" rel="noopener">link</a>; scheda «About Design for Safety», <a href="https://www.tal.sg/wshc/topics/design-for-safety/about-design-for-safety" target="_blank" rel="noopener">link</a> (inglese).</li>
+    <li>Baustellenverordnung, § 3 «Koordinierung», <a href="https://www.gesetze-im-internet.de/baustellv/__3.html" target="_blank" rel="noopener">link</a> (tedesco).</li>
+    <li>S. Zhang et al., «Building Information Modeling (BIM) and Safety: Automatic Safety Checking of Construction Models and Schedules», Automation in Construction 29, 2013, <a href="https://doi.org/10.1016/j.autcon.2012.05.006" target="_blank" rel="noopener">link</a> (inglese).</li>
+    <li>ISO, ISO 19650-6:2025, «Part 6: Health and safety information», <a href="https://www.iso.org/standard/82705.html" target="_blank" rel="noopener">link</a> (inglese).</li>
+    <li>D.Lgs. 81/2008, art. 91 (testo vigente), <a href="https://tussl.it/titolo-iv-cantieri-temporanei-o-mobili/capo-i-misure-per-la-salute-e-sicurezza-nei-cantieri-temporanei-o-mobili/art-91" target="_blank" rel="noopener">link</a>; art. 90, <a href="https://tussl.it/titolo-iv-cantieri-temporanei-o-mobili/capo-i-misure-per-la-salute-e-sicurezza-nei-cantieri-temporanei-o-mobili/art-90" target="_blank" rel="noopener">link</a>; Allegato XV, <a href="https://tussl.it/allegati/allegato-xv" target="_blank" rel="noopener">link</a>.</li>
+    <li>Allegato I.9 al D.Lgs. 36/2023, testo aggiornato al D.Lgs. 209/2024, <a href="https://www.serviziocontrattipubblici.it/media/hnxnnlxj/allegato-i9.pdf" target="_blank" rel="noopener">link</a>.</li>
+    <li>INAIL, Piano triennale per la prevenzione 2025–2027 (UNI/PdR 168 e ISO 19650-6), <a href="https://www.inail.it/content/dam/prevenzione-e-sicurezza/documenti/2025/05/1_Copertina_Piano%20triennale%202025_2027_Completo.pdf" target="_blank" rel="noopener">link</a>.</li>
+    <li>Ministero delle infrastrutture e dei trasporti, «Linee Guida per la gestione informativa digitale per le stazioni appaltanti e gli enti concedenti», 23/2/2026, <a href="https://www.mit.gov.it/comunicazione/news/pubblicate-le-linee-guida-per-la-gestione-informativa-digitale-per-le-stazioni-0" target="_blank" rel="noopener">link</a>.</li>
+  </ul>
+</section>
+
+<nav class="pn noprint" aria-label="Articoli della serie"><a class="btn ghost" href="problemi-09-costi.html">← 9 · Costi</a><a class="btn" href="problemi-11-cantiere-gestione.html">11 · Cantiere e gestione →</a></nav>
+<p class="foot">BIM News · I problemi della progettazione · 10 · Sicurezza scollegata dal progetto · bozza, dicembre 2026</p>
+</main>
+</div>
+
+</body>
+</html>
