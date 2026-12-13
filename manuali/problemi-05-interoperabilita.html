@@ -73,6 +73,8 @@
     <li><b>Il viaggio di ritorno.</b> L'IFC nasce per scambiare e consultare, non per essere rimodificato come un file nativo. Importare un IFC e riesportarlo (il caso misurato da Lai e Deng) somma due traduzioni e due perdite.</li>
     <li><b>Nessun requisito scritto, nessun controllo.</b> Se il capitolato dice solo «consegna in IFC», non c'è un elenco di ciò che deve esserci, e quindi non c'è un modo oggettivo per dire che manca qualcosa. Si scopre in cantiere o in gestione: è per questo che nello studio del NIST la parte più grande del conto la pagano i gestori.</li>
   </ol>
+  <p>Muovendo il puntatore si accendono le impostazioni di esportazione e si vede quali proprietà arrivano, quali si perdono e quali cambiano nome; con un clic un controllo IDS colora ogni requisito di verde o di rosso.</p>
+  <div id="fig-box" class="noprint"></div>
 </section>
 
 <section class="ch" id="c3">
@@ -144,6 +146,11 @@
 <p class="foot">BIM News · I problemi della progettazione · 5 · Interoperabilità: quando il modello passa di mano e perde i pezzi · edizione dicembre 2026</p>
 </main>
 </div>
-
+<script>
+window.addEventListener("message",function(e){ if(e.data&&e.data.figH&&e.data.fig==="pb-05"){ var g=document.getElementById("fig-frame"); if(g)g.style.height=(e.data.figH+4)+"px"; } });
+(function(){ var box=document.getElementById("fig-box"); if(!box)return; var lite=false; try{ var m=localStorage.getItem("versione"),c=navigator.connection,a=matchMedia("(prefers-reduced-motion: reduce)").matches||(c&&(c.saveData||/(^|-)2g$/.test(c.effectiveType||""))); lite=m?m==="essenziale":a; }catch(x){}
+  if(lite){ box.innerHTML='<p class="fig-alt"><a href="figure/pb-05.html">Apri la figura interattiva</a> (pagina a parte).</p>'; return; }
+  var f=document.createElement("iframe"); f.id="fig-frame"; f.className="fig-frame"; f.title="Figura interattiva: che cosa arriva dall'altra parte"; f.loading="lazy"; f.src="figure/pb-05.html?embed=1"; box.appendChild(f); })();
+</script>
 </body>
 </html>

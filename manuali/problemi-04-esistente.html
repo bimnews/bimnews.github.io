@@ -108,6 +108,8 @@
 <section class="ch" id="c5">
   <div class="ch-h"><span class="ch-n">5</span><h2>La mia proposta per uno studio</h2></div>
   <p class="lead">La mia proposta: decidere che cosa serve sapere prima di decidere come rilevarlo, e scrivere nel modello quanto è certo ogni elemento.</p>
+  <p>Muovendo il puntatore si aggiungono le indagini, dall'archivio alle prove sui materiali, e ogni elemento del modello cambia colore secondo quanto è certo; con un clic si vede l'edificio vero e le sorprese che restano per il cantiere.</p>
+  <div id="fig-box" class="noprint"></div>
   <ol class="steps">
     <li><b>Partire dalle decisioni, non dal rilievo.</b> Prima di commissionare qualsiasi cosa, una tabella di una pagina: quali scelte di progetto dipendono dall'esistente (passaggi impiantistici, demolizioni, carichi sui solai, nuove aperture), che informazione serve per ciascuna e con quale precisione. Da qui nascono le zone da rilevare meglio e quelle dove basta poco.</li>
     <li><b>Ricerca d'archivio e analisi storico-critica.</b> Progetti originali, pratiche edilizie, collaudi, interventi successivi, schede di manutenzione. Serve comunque per le NTC e costa poco rispetto ai saggi.</li>
@@ -151,6 +153,11 @@
 <p class="foot">BIM News · I problemi della progettazione · 4 · Progettare sull'esistente: il rilievo che dice anche che cosa non sa · edizione dicembre 2026</p>
 </main>
 </div>
-
+<script>
+window.addEventListener("message",function(e){ if(e.data&&e.data.figH&&e.data.fig==="pb-04"){ var g=document.getElementById("fig-frame"); if(g)g.style.height=(e.data.figH+4)+"px"; } });
+(function(){ var box=document.getElementById("fig-box"); if(!box)return; var lite=false; try{ var m=localStorage.getItem("versione"),c=navigator.connection,a=matchMedia("(prefers-reduced-motion: reduce)").matches||(c&&(c.saveData||/(^|-)2g$/.test(c.effectiveType||""))); lite=m?m==="essenziale":a; }catch(x){}
+  if(lite){ box.innerHTML='<p class="fig-alt"><a href="figure/pb-04.html">Apri la figura interattiva</a> (pagina a parte).</p>'; return; }
+  var f=document.createElement("iframe"); f.id="fig-frame"; f.className="fig-frame"; f.title="Figura interattiva: misurato, dedotto, presunto"; f.loading="lazy"; f.src="figure/pb-04.html?embed=1"; box.appendChild(f); })();
+</script>
 </body>
 </html>

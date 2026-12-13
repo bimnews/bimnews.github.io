@@ -101,6 +101,8 @@
     <li><b>Punti di congelamento dichiarati.</b> Alla fine di ogni fase si fissa per scritto che cosa è deciso. Dopo quel punto ogni modifica passa dal punto 6.</li>
     <li><b>Ogni modifica con il suo perimetro.</b> Prima di accettare una richiesta tardiva si scrive una scheda: che cosa cambia, quali modelli ed elaborati tocca, quali verifiche vanno rifatte (antincendio, energia, strutture), quanto tempo serve. È la stessa logica che la commissione tedesca raccomanda per le grandi opere: approvare solo dopo aver valutato costi, rischi e tempi.</li>
   </ol>
+  <p>Muovendo il puntatore si risponde, una alla volta, alle cinque domande; con un clic si passa dall'esempio della gestione a quello del PFTE: con tutte e cinque le risposte il requisito diventa verificabile.</p>
+  <div id="fig-box" class="noprint"></div>
   <div class="tbl"><table>
     <tr><th>Requisito vago</th><th>Requisito verificabile (esempio)</th></tr>
     <tr><td>«Il modello deve contenere le informazioni utili alla gestione.»</td><td>«Ogni terminale d'impianto (classi IfcAirTerminal, IfcSanitaryTerminal, IfcLightFixture) ha codice inventario, locale di appartenenza e data di installazione, consegnati nel modello as-built in IFC 4.3.»</td></tr>
@@ -139,6 +141,11 @@
 <p class="foot">BIM News · I problemi della progettazione · 2 · Requisiti del committente vaghi o mutevoli: scriverli bene prima di disegnare · edizione dicembre 2026</p>
 </main>
 </div>
-
+<script>
+window.addEventListener("message",function(e){ if(e.data&&e.data.figH&&e.data.fig==="pb-02"){ var g=document.getElementById("fig-frame"); if(g)g.style.height=(e.data.figH+4)+"px"; } });
+(function(){ var box=document.getElementById("fig-box"); if(!box)return; var lite=false; try{ var m=localStorage.getItem("versione"),c=navigator.connection,a=matchMedia("(prefers-reduced-motion: reduce)").matches||(c&&(c.saveData||/(^|-)2g$/.test(c.effectiveType||""))); lite=m?m==="essenziale":a; }catch(x){}
+  if(lite){ box.innerHTML='<p class="fig-alt"><a href="figure/pb-02.html">Apri la figura interattiva</a> (pagina a parte).</p>'; return; }
+  var f=document.createElement("iframe"); f.id="fig-frame"; f.className="fig-frame"; f.title="Figura interattiva: dal vago al verificabile"; f.loading="lazy"; f.src="figure/pb-02.html?embed=1"; box.appendChild(f); })();
+</script>
 </body>
 </html>

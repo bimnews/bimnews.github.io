@@ -1,0 +1,25 @@
+v1843	Two parts: my work, meaning the projects I have worked on and those I am working on now, and the personal projects I build with Claude, with a link to use or download them when they are ready.
+v1844	My work
+v1845	The projects I have worked on and those I am working on now, with the stage each one is at.
+v1846	Personal projects with Claude
+v1847	Websites, programs and apps I build with Claude: for each one, its status and, when it is ready, the link to use or download it.
+v1848	The worldwide BIM review you are reading: news with sources, BIM Academy, manuals and articles, in 11 languages.
+v1849	<span class="tag ok">Published</span><a class="man-btn" href="#home">Go to the home page</a>
+v1850	The mathematics project
+v1851	A personal project devoted to mathematics.
+v1852	<span class="tag">Work in progress</span> In preparation.
+v1853	The effects software
+v1854	Software for guitar and bass effects.
+v1855	The software for drawing building services
+v1856	A tool for drawing building services.
+v1857	The Japanese app
+v1858	An app for studying Japanese.
+v1859	The German app
+v1860	An app for studying German.
+v1861	Website · news review
+v1862	Mathematics
+v1863	Music · software
+v1864	Building services · software
+v1865	Languages · app
+v1866	My work and personal projects with Claude
+v1867	My work and projects with Claude

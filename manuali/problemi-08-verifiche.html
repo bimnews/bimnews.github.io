@@ -110,6 +110,8 @@
   </ol>
   <div class="box idea"><b>La mia proposta: partire dall'antincendio</b><p>Inizierei dall'antincendio perché il Codice di prevenzione incendi è già scritto per livelli di prestazione e tabelle. Classi di resistenza al fuoco su pareti, porte e solai, compartimenti come gruppi di locali, destinazioni d'uso dei locali: sono dati che il modello può portare e che oggi si ricontrollano a mano. L'acustica e l'energia vengono dopo, quando le stratigrafie del modello sono affidabili.</p></div>
   <div class="box tip"><b>Che cosa non aspettarsi</b><p>L'esperienza estone dice che si automatizza una parte minoritaria delle regole. Va bene così: sono le regole che si ripetono a ogni revisione, e toglierle dal lavoro manuale lascia più tempo per quelle che richiedono giudizio.</p></div>
+  <p>Muovendo il puntatore si sceglie una modifica (spostare una porta, allargare un'aula, cambiare la parete esterna); con un clic si passa da come si verifica oggi alle verifiche sul modello.</p>
+  <div id="fig-box" class="noprint"></div>
 </section>
 <section class="ch" id="c6">
   <div class="ch-h"><span class="ch-n">6</span><h2>Nel sito</h2></div>
@@ -140,6 +142,11 @@
 <p class="foot">BIM News · I problemi della progettazione · 8 · Verifiche normative frammentate · edizione dicembre 2026</p>
 </main>
 </div>
-
+<script>
+window.addEventListener("message",function(e){ if(e.data&&e.data.figH&&e.data.fig==="pb-08"){ var g=document.getElementById("fig-frame"); if(g)g.style.height=(e.data.figH+4)+"px"; } });
+(function(){ var box=document.getElementById("fig-box"); if(!box)return; var lite=false; try{ var m=localStorage.getItem("versione"),c=navigator.connection,a=matchMedia("(prefers-reduced-motion: reduce)").matches||(c&&(c.saveData||/(^|-)2g$/.test(c.effectiveType||""))); lite=m?m==="essenziale":a; }catch(x){}
+  if(lite){ box.innerHTML='<p class="fig-alt"><a href="figure/pb-08.html">Apri la figura interattiva</a> (pagina a parte).</p>'; return; }
+  var f=document.createElement("iframe"); f.id="fig-frame"; f.className="fig-frame"; f.title="Figura interattiva: una modifica, quante verifiche"; f.loading="lazy"; f.src="figure/pb-08.html?embed=1"; box.appendChild(f); })();
+</script>
 </body>
 </html>
