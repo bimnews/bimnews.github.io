@@ -6,7 +6,7 @@
 <title>BIM News · Un sito a cura di Marco Scigliuolo</title>
 <!-- hreflang:inizio --><link rel="canonical" href="https://bimnews.github.io/"><link rel="alternate" hreflang="it" href="https://bimnews.github.io/"><link rel="alternate" hreflang="en" href="https://bimnews.github.io/en/"><link rel="alternate" hreflang="fr" href="https://bimnews.github.io/fr/"><link rel="alternate" hreflang="de" href="https://bimnews.github.io/de/"><link rel="alternate" hreflang="es" href="https://bimnews.github.io/es/"><link rel="alternate" hreflang="pt" href="https://bimnews.github.io/pt/"><link rel="alternate" hreflang="ru" href="https://bimnews.github.io/ru/"><link rel="alternate" hreflang="ar" href="https://bimnews.github.io/ar/"><link rel="alternate" hreflang="zh-Hans" href="https://bimnews.github.io/zh/"><link rel="alternate" hreflang="ja" href="https://bimnews.github.io/ja/"><link rel="alternate" hreflang="ko" href="https://bimnews.github.io/ko/"><link rel="alternate" hreflang="x-default" href="https://bimnews.github.io/"><!-- hreflang:fine -->
 <meta name="description" content="BIM News: le novità sul BIM dall'Alto Adige al resto del mondo, ogni settimana, con sintesi in italiano e link alle fonti. Mappa, filtri, archivio per mese, BIM in breve e timeline delle norme. A cura di Marco Scigliuolo.">
-<meta name="revisione" content="183 · 07/12/2026">
+<meta name="revisione" content="184 · 13/12/2026">
 <script>/* lingua del browser: regola di Marco (24/11/2026). Senza scelta salvata si usa la prima lingua del browser tra le 11 del sito; se nessuna è disponibile, l'inglese */window.BROWSER_LANG=(function(){var ok=["it","en","fr","de","es","pt","ru","ar","zh","ja","ko"],l=(navigator.languages&&navigator.languages.length?navigator.languages:[navigator.language||""]);for(var i=0;i<l.length;i++){var c=String(l[i]||"").toLowerCase().slice(0,2);if(ok.indexOf(c)>=0)return c}return "en"})();</script>
 <meta name="google-site-verification" content="bjOU_7z5lD6JSPxu8zu7hukgAVaRDDZoFKwbb3HMQpM">
 <meta name="color-scheme" content="dark light">
@@ -970,6 +970,7 @@ body{transition:background-color .3s}
 .vis{margin:1.6rem 0;padding:1.1rem 1.3rem;border:1px solid var(--line);border-radius:var(--r);background:var(--surface);display:grid;gap:.7rem}
 .vis h3{margin:0;font-family:var(--display)}.vis h4{margin:.3rem 0 0;font-family:var(--display);font-size:1rem}
 .vis-lead,.vis-note{margin:0;font-size:.92rem;color:var(--muted)}
+.vis-go{margin:.6rem 0 0;font-size:.92rem;color:var(--muted)}.vis-go button{font:inherit;padding:.35rem .8rem;border-radius:6px;border:1px solid var(--line,#888);background:none;color:inherit;cursor:pointer}
 .vis-tot{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.7rem}
 .vis-tot>div{border:1px solid var(--line);border-radius:10px;padding:.7rem .9rem;display:grid}
 .vis-n{font-family:var(--display);font-weight:800;font-size:clamp(1.6rem,3.5vw,2.4rem);color:var(--accent);font-variant-numeric:tabular-nums}
@@ -2175,10 +2176,11 @@ section:has(>.pg-hero)>.content{position:relative;z-index:1}
       <div class="vis" id="visite">
         <h3>Le visite del sito</h3>
         <p class="vis-lead">Contiamo le visite con GoatCounter, senza cookie e senza dati personali: qui trovi gli stessi numeri, per tutti. I conteggi si aggiornano ogni quattro ore circa.</p>
-        <div class="vis-tot"><div><span class="vis-n" id="vis-all">…</span><span class="vis-l">visite in totale</span></div><div><span class="vis-n" id="vis-30">…</span><span class="vis-l">negli ultimi 30 giorni</span></div></div>
+        <div class="vis-tot"><div><span class="vis-n" id="vis-all">–</span><span class="vis-l">visite in totale</span></div><div><span class="vis-n" id="vis-30">–</span><span class="vis-l">negli ultimi 30 giorni</span></div></div>
         <h4 id="vis-h">Le pagine più visitate</h4>
         <ol class="vis-list" id="vis-list"></ol>
         <p class="vis-note" id="vis-note" hidden></p>
+        <p class="vis-go"><button type="button" id="vis-go">Mostra i numeri</button> <span>I numeri arrivano da goatcounter.com: si caricano solo se premi il pulsante.</span></p>
       </div>
       <div class="credits" id="crediti">
         <h3>Crediti delle immagini e dei caratteri</h3>
@@ -3462,8 +3464,7 @@ function load(){if(done)return;done=true;
     var L=P.map(function(p,i){return{h:"#"+(p[0]||"home"),t:p[1],v:c[i]}}).filter(function(x){return x.v>0}).sort(function(a,b){return b.v-a.v}).slice(0,10),M=L.length?L[0].v:1;
     $("vis-list").innerHTML=L.map(function(x){return'<li><a href="'+x.h+'">'+esc(x.t)+'</a><span class="vis-bar"><i style="width:'+Math.max(2,Math.round(x.v/M*100))+'%"></i></span><b>'+fmt(x.v)+'</b></li>'}).join("")})
   .catch(function(){done=false;$("vis-all").textContent="–";$("vis-30").textContent="–";var no=$("vis-note");no.hidden=false;$("vis-h").hidden=true;no.textContent="Il browser non ha caricato le statistiche: di solito le blocca un\'estensione contro la pubblicità o la protezione antitracciamento. Il contatore non usa cookie né dati personali: per vederle, consenti goatcounter.com su questo sito."})}
-function check(){if((document.documentElement.dataset.view||"")==="mappa")load()}
-new MutationObserver(check).observe(document.documentElement,{attributes:true,attributeFilter:["data-view"]});check()})();
+$("vis-go").addEventListener("click",function(){this.parentNode.hidden=true;load()})})();
 // 01 · il muro BIM: lunghezza e altezza sono parametri, superficie e volume si calcolano
 (function(){var g=$("bim-wall");if(!g)return;var rl=$("bd-rl"),rh=$("bd-rh"),S=.3;
 function f(v){return v.toFixed(2).replace(".",",")}
@@ -3921,7 +3922,7 @@ document.querySelectorAll('.rc-stat .rc-num[data-u="%"]').forEach(function(n){va
 })();
 }
 </script>
-<script data-goatcounter="https://mscigliuolo.goatcounter.com/count" data-goatcounter-settings='{"no_onload":true}' async src="//gc.zgo.at/count.js"></script>
+<script data-goatcounter="https://mscigliuolo.goatcounter.com/count" data-goatcounter-settings='{"no_onload":true}' async src="assets/goatcounter/count.js"></script>
 <script>
 // lingue: traduce tutte le scritte fisse del sito (assets/lingue/<lingua>.json); notizie, agenda e articoli restano nella lingua originale
 (function(){var sel=document.getElementById("lang-sel");if(!sel)return;
