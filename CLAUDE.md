@@ -224,6 +224,8 @@ Sito di Marco Scigliuolo (ingegnere civile, provincia di Bolzano), pubblicato co
 
 ## Fatto di recente
 
+- **13/12/2026, revisione 187:** Portfolio → Progetti personali con Claude: la scheda della matematica diventa **FriendlyMath** (https://friendlymath.github.io/, secondo pulsante alla pagina «Il tuo modo di studiare» /studio/ mandata da Marco; descrizione dalle meta description del sito). Traduzioni nel pacchetto `p37`. Mancano ancora i link di effettistica, software impianti e app di tedesco.
+
 - **13/12/2026, revisione 186:** nel Portfolio → Progetti personali con Claude, la scheda dell'app di giapponese diventa **Japan Hero** (https://japan-hero.marco-scigliuolo.workers.dev, app web installabile: manifest e service worker verificati; descrizione presa dal manifest dell'app) con «Apri l'app» e le istruzioni d'installazione per Android, iPhone/iPad e computer (Chrome/Edge, Safari su Mac «Aggiungi al Dock»). Nuova scheda «Il software BIM» in Work in progress (Marco ci sta ancora lavorando). Traduzioni nel pacchetto `p36`. Mancano ancora i link di matematica, effettistica, software impianti e app di tedesco.
 
 - **13/12/2026, revisione 185 (richieste di Marco):**

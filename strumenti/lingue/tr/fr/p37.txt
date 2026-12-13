@@ -1,0 +1,3 @@
+v1878	Mathématiques · site
+v1879	Les mathématiques pour tous : un Livre avec tous les sujets, une Salle d'exercices et un Chemin de héros dans le Royaume de Numeria. Il s'adapte à la façon d'apprendre de chacun, de la dyslexie au TDAH aux simples préférences, et les données restent sur l'appareil.
+v1880	<span class="tag ok">Publié</span><a class="man-btn" href="https://friendlymath.github.io/" target="_blank" rel="noopener">Ouvrir le site ↗</a><a class="man-btn ghost" href="https://friendlymath.github.io/studio/" target="_blank" rel="noopener">Votre façon d'étudier ↗</a>

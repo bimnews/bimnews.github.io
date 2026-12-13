@@ -1,0 +1,3 @@
+v1878	Математика · сайт
+v1879	Математика для всех: Книга со всеми темами, Спортзал с упражнениями и Путь героя по Королевству Нумерия. Сайт подстраивается под то, как учится каждый, — от дислексии и СДВГ до простых предпочтений, — а данные остаются на устройстве.
+v1880	<span class="tag ok">Опубликовано</span><a class="man-btn" href="https://friendlymath.github.io/" target="_blank" rel="noopener">Открыть сайт ↗</a><a class="man-btn ghost" href="https://friendlymath.github.io/studio/" target="_blank" rel="noopener">Твой способ учиться ↗</a>

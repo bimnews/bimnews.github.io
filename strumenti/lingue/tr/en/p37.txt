@@ -1,0 +1,3 @@
+v1878	Mathematics · website
+v1879	Mathematics for everyone: a Book with every topic, a Gym of exercises and a hero's Path through the Kingdom of Numeria. It adapts to how each person learns, from dyslexia to ADHD to simple preferences, and the data stays on the device.
+v1880	<span class="tag ok">Published</span><a class="man-btn" href="https://friendlymath.github.io/" target="_blank" rel="noopener">Open the website ↗</a><a class="man-btn ghost" href="https://friendlymath.github.io/studio/" target="_blank" rel="noopener">Your way of studying ↗</a>
