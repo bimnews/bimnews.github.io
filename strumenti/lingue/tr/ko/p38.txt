@@ -1,0 +1,3 @@
+v1881	<b>Android</b>(휴대폰과 태블릿): Chrome으로 링크를 열고 ⋮ 메뉴에서 앱 설치 또는 홈 화면에 추가를 고른다. Samsung Internet, Edge, Firefox, Opera처럼 메뉴에 같은 항목이 있는 다른 브라우저도 된다. 명령 이름은 브라우저마다 조금 다르다.
+v1882	<b>iPhone과 iPad</b>: Safari로 링크를 열고 공유 버튼을 눌러 ‘홈 화면에 추가’를 고른다. iOS 16.4부터는 Chrome과 Edge의 공유 버튼에도 같은 명령이 있다.
+v1883	<b>컴퓨터</b>(Windows, Mac, Linux): Chrome, Edge, Brave 중 하나로 링크를 열고 주소창의 설치 아이콘을 누르거나 메뉴에서 Japan Hero 설치를 고른다. Windows에서는 Firefox도 되며, 주소창의 웹 앱 버튼을 쓴다. Mac의 Safari에서는 파일 메뉴의 ‘Dock에 추가’. 컴퓨터용 Opera는 웹 앱을 설치하지 못하므로 브라우저에서 그대로 쓰거나 위의 브라우저 중 하나로 설치한다.

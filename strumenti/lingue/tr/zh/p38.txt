@@ -1,0 +1,3 @@
+v1881	<b>Android</b>（手机和平板）：用 Chrome 打开链接，点按 ⋮ 菜单，选择安装应用或添加到主屏幕。菜单里有这一选项的其他浏览器也可以，例如 Samsung Internet、Edge、Firefox 或 Opera，只是命令名称略有不同。
+v1882	<b>iPhone 和 iPad</b>：用 Safari 打开链接，点按“共享”按钮，选择“添加到主屏幕”。自 iOS 16.4 起，Chrome 和 Edge 的“共享”按钮里也有同样的命令。
+v1883	<b>电脑</b>（Windows、Mac、Linux）：用 Chrome、Edge 或 Brave 打开链接，点击地址栏中的安装图标，或在菜单中选择安装 Japan Hero。在 Windows 上也可以用 Firefox，点击地址栏中的网页应用按钮。Mac 上用 Safari：“文件”菜单，“添加到程序坞”。电脑版 Opera 不能安装网页应用：可以直接在浏览器中使用 Japan Hero，或用上面列出的浏览器安装。
