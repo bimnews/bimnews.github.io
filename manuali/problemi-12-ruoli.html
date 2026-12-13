@@ -96,6 +96,8 @@
     <li><b>Formazione a piccole dosi, documentata.</b> Un'ora alla settimana su un problema della commessa in corso vale più di un corso all'anno. Si tiene un registro: argomento, data, persone, esempio di commessa. Serve allo studio per crescere e alla persona per dimostrare la propria competenza.</li>
     <li><b>Un manuale interno breve.</b> Convenzioni di nomi, coordinate condivise, struttura dei modelli, regole di esportazione IFC, flusso di approvazione. Una decina di pagine che tutti hanno letto valgono più di cento che nessuno apre.</li>
   </ol>
+  <p>Muovendo il puntatore cambia il numero di persone dello studio, da 2 a 5, e le figure si distribuiscono tra loro; con un clic si applicano le regole di separazione e le caselle in cui la stessa persona fa e approva spariscono.</p>
+  <div id="fig-box" class="noprint"></div>
   <div class="box idea"><b>La mia proposta: tre regole di separazione</b><p>Chi produce un modello non lo approva da solo per la consegna. Chi verifica le interferenze non decide da solo come risolverle: le porta a chi progetta. Chi firma la relazione specialistica allega gli esiti dei controlli automatici. Valgono anche in uno studio di due persone.</p></div>
   <div class="box tip"><b>Per chi lavora con le stazioni appaltanti</b><p>Conviene chiedere all'inizio della commessa chi è il coordinatore dei flussi informativi del committente e chi decide sulle non conformità. Se la risposta non c'è, scriverla nel piano di gestione informativa come domanda aperta evita molte discussioni al collaudo.</p></div>
 </section>
@@ -120,6 +122,11 @@
 <p class="foot">BIM News · I problemi della progettazione · 12 · Competenze, ruoli e responsabilità · edizione dicembre 2026</p>
 </main>
 </div>
-
+<script>
+window.addEventListener("message",function(e){ if(e.data&&e.data.figH&&e.data.fig==="pb-12"){ var g=document.getElementById("fig-frame"); if(g)g.style.height=(e.data.figH+4)+"px"; } });
+(function(){ var box=document.getElementById("fig-box"); if(!box)return; var lite=false; try{ var m=localStorage.getItem("versione"),c=navigator.connection,a=matchMedia("(prefers-reduced-motion: reduce)").matches||(c&&(c.saveData||/(^|-)2g$/.test(c.effectiveType||""))); lite=m?m==="essenziale":a; }catch(x){}
+  if(lite){ box.innerHTML='<p class="fig-alt"><a href="figure/pb-12.html">Apri la figura interattiva</a> (pagina a parte).</p>'; return; }
+  var f=document.createElement("iframe"); f.id="fig-frame"; f.className="fig-frame"; f.title="Figura interattiva: chi fa, chi approva"; f.loading="lazy"; f.src="figure/pb-12.html?embed=1"; box.appendChild(f); })();
+</script>
 </body>
 </html>

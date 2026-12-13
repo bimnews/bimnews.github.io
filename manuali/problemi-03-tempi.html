@@ -94,6 +94,8 @@
     <li><b>Dichiarare ciò che non è stato verificato.</b> Se la scadenza costringe a consegnare con controlli incompleti, si consegna anche l'elenco di ciò che non è stato verificato, con le verifiche previste. Il RUP e il verificatore sanno dove guardare; il progettista non nasconde un rischio.</li>
     <li><b>Tagliare il perimetro, non la qualità.</b> Quando il tempo non basta, meglio concordare per scritto che cosa si sposta alla fase successiva (per esempio un livello di dettaglio di alcune parti) piuttosto che consegnare tutto con meno controlli.</li>
   </ol>
+  <p>Muovendo il puntatore le attese amministrative si allungano e la scadenza resta ferma; con un clic i controlli passano dalla fine del progetto a un calendario fissato per primo.</p>
+  <div id="fig-box" class="noprint"></div>
   <div class="tbl"><table>
     <tr><th>Controllo</th><th>Chi</th><th>Quando</th><th>Come</th></tr>
     <tr><td>Proprietà e classi richieste dal capitolato</td><td>BIM coordinator di disciplina</td><td>Ogni consegna interna</td><td>Regole automatiche (per esempio un file IDS)</td></tr>
@@ -133,6 +135,11 @@
 <p class="foot">BIM News · I problemi della progettazione · 3 · Tempi compressi: consegnare in tempo senza rimandare la qualità · edizione dicembre 2026</p>
 </main>
 </div>
-
+<script>
+window.addEventListener("message",function(e){ if(e.data&&e.data.figH&&e.data.fig==="pb-03"){ var g=document.getElementById("fig-frame"); if(g)g.style.height=(e.data.figH+4)+"px"; } });
+(function(){ var box=document.getElementById("fig-box"); if(!box)return; var lite=false; try{ var m=localStorage.getItem("versione"),c=navigator.connection,a=matchMedia("(prefers-reduced-motion: reduce)").matches||(c&&(c.saveData||/(^|-)2g$/.test(c.effectiveType||""))); lite=m?m==="essenziale":a; }catch(x){}
+  if(lite){ box.innerHTML='<p class="fig-alt"><a href="figure/pb-03.html">Apri la figura interattiva</a> (pagina a parte).</p>'; return; }
+  var f=document.createElement("iframe"); f.id="fig-frame"; f.className="fig-frame"; f.title="Figura interattiva: la scadenza non si sposta"; f.loading="lazy"; f.src="figure/pb-03.html?embed=1"; box.appendChild(f); })();
+</script>
 </body>
 </html>

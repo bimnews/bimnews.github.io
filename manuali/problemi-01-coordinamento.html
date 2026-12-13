@@ -55,6 +55,8 @@
   <p>Messi insieme, questi numeri dicono due cose. La prima: le stime «quanto avremmo speso» sono molto più alte dei costi registrati, perché i registri delle imprese vedono solo una parte del danno (lo studio del 2026 parla di una sottostima del 300%). La seconda: anche quando la media è bassa, pochi errori gravi pesano moltissimo. Per questo il coordinamento serve soprattutto a trovare presto le poche interferenze che costano tanto, non a contare migliaia di contatti.</p>
   <p>Tra le cause principali di errore, il rapporto britannico della Get It Right Initiative elenca proprio «informazioni di progetto mal coordinate e sbagliate» e «cattiva gestione e progettazione delle interfacce».</p>
   <div class="box tip"><b>Attenzione al «30%»</b><p>La cifra del 30% di rilavorazioni viene dal rapporto Egan del 1998 (Regno Unito) ed è citata dal GIRI come termine di confronto storico. Non è una misura di oggi e non riguarda solo le interferenze: meglio non usarla per giustificare un servizio di clash detection.</p></div>
+  <p>Muovendo il puntatore si passa dal PFTE al cantiere; con un clic si attiva o si toglie il coordinamento LC2 a cadenza fissa: la stessa interferenza tra canale e trave si chiude nel modello oppure arriva in cantiere.</p>
+  <div id="fig-box" class="noprint"></div>
 </section>
 <section class="ch" id="c2">
   <div class="ch-h"><span class="ch-n">2</span><h2>Perché succede</h2></div>
@@ -156,6 +158,11 @@
 <p class="foot">BIM News · I problemi della progettazione · 1 · Coordinamento tra discipline: le interferenze si trovano prima del cantiere · edizione dicembre 2026</p>
 </main>
 </div>
-
+<script>
+window.addEventListener("message",function(e){ if(e.data&&e.data.figH&&e.data.fig==="pb-01"){ var g=document.getElementById("fig-frame"); if(g)g.style.height=(e.data.figH+4)+"px"; } });
+(function(){ var box=document.getElementById("fig-box"); if(!box)return; var lite=false; try{ var m=localStorage.getItem("versione"),c=navigator.connection,a=matchMedia("(prefers-reduced-motion: reduce)").matches||(c&&(c.saveData||/(^|-)2g$/.test(c.effectiveType||""))); lite=m?m==="essenziale":a; }catch(x){}
+  if(lite){ box.innerHTML='<p class="fig-alt"><a href="figure/pb-01.html">Apri la figura interattiva</a> (pagina a parte).</p>'; return; }
+  var f=document.createElement("iframe"); f.id="fig-frame"; f.className="fig-frame"; f.title="Figura interattiva: nel modello o in cantiere"; f.loading="lazy"; f.src="figure/pb-01.html?embed=1"; box.appendChild(f); })();
+</script>
 </body>
 </html>

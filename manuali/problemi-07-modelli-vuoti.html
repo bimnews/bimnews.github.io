@@ -53,6 +53,8 @@
   <div class="ch-h"><span class="ch-n">2</span><h2>Perché succede</h2></div>
   <p class="lead">Si chiede «un LOD» invece di chiedere dati precisi per usi precisi, e il software premia la geometria.</p>
   <p><b>Una scala unica per due cose diverse.</b> In Italia la UNI 11337-4:2017 definisce una scala comune di livelli di sviluppo degli oggetti, da LOD A (oggetto simbolico) a LOD G (oggetto aggiornato), composta da attributi geometrici (LOG) e informativi (LOI). Molti capitolati informativi si limitano a scrivere «LOD D per il progetto esecutivo». Una sigla così dice poco: quali proprietà, per quali oggetti, in quale formato, per farne che cosa? Altri paesi usano scale diverse (LOD 100–500 negli Stati Uniti, livelli 1–7 nel Regno Unito) che non si corrispondono.</p>
+  <p>Muovendo il puntatore il progetto passa da PFTE a esecutivo a consegna finale; con un clic il requisito passa da una sigla di livello ai dati chiesti per uso: si vede che la geometria e i dati utili crescono in modo indipendente.</p>
+  <div id="fig-box" class="noprint"></div>
   <p>La ISO 7817-1:2024 lo dice nella sua introduzione: esistono a livello internazionale termini, concetti e usi in conflitto che ostacolano una comprensione comune, e per questo è utile <i>non</i> usare un acronimo per indicare il livello di fabbisogno informativo, perché semplifica troppo il concetto. La stessa introduzione indica uno degli scopi: evitare la consegna di troppa informazione.</p>
   <p class="src">ISO 7817-1:2024, Introduzione (anteprima pubblica del testo).</p>
   <p><b>Il software produce geometria da solo, i dati no.</b> Disegnare un muro genera lunghezza, altezza, aree e volumi senza sforzo. Il codice del materiale, la classe di resistenza al fuoco o il riferimento alla voce di prezzario richiedono una decisione e qualcuno che la scriva. Se nessuno chiede quel dato in modo preciso, nessuno lo inserisce.</p>
@@ -133,6 +135,11 @@
 <p class="foot">BIM News · I problemi della progettazione · 7 · Modelli belli ma vuoti · edizione dicembre 2026</p>
 </main>
 </div>
-
+<script>
+window.addEventListener("message",function(e){ if(e.data&&e.data.figH&&e.data.fig==="pb-07"){ var g=document.getElementById("fig-frame"); if(g)g.style.height=(e.data.figH+4)+"px"; } });
+(function(){ var box=document.getElementById("fig-box"); if(!box)return; var lite=false; try{ var m=localStorage.getItem("versione"),c=navigator.connection,a=matchMedia("(prefers-reduced-motion: reduce)").matches||(c&&(c.saveData||/(^|-)2g$/.test(c.effectiveType||""))); lite=m?m==="essenziale":a; }catch(x){}
+  if(lite){ box.innerHTML='<p class="fig-alt"><a href="figure/pb-07.html">Apri la figura interattiva</a> (pagina a parte).</p>'; return; }
+  var f=document.createElement("iframe"); f.id="fig-frame"; f.className="fig-frame"; f.title="Figura interattiva: geometria e dati"; f.loading="lazy"; f.src="figure/pb-07.html?embed=1"; box.appendChild(f); })();
+</script>
 </body>
 </html>

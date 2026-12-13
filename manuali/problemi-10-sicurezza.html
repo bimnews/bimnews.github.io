@@ -108,6 +108,8 @@
   <div class="box idea"><b>La mia proposta: la checklist minima</b><p>Bordi e aperture dei solai in ogni fase · parapetti definitivi montabili presto · ancoraggi e linee vita in copertura · accesso sicuro a macchine e filtri · pesi e vie di trasporto delle apparecchiature grandi · scavi e distanze dagli edifici vicini · interferenze tra gru e linee elettriche · aree di stoccaggio e percorsi dei mezzi · spazi confinati (vasche, cunicoli) · lavori di più imprese nello stesso spazio.</p></div>
   <div class="box tip"><b>Ruoli chiari</b><p>Il progettista risponde delle scelte di progetto; il coordinatore le esamina e propone alternative; il BIM coordinator garantisce che il modello di cantiere e il registro siano nel modello federato e nell'ambiente di condivisione. Sono tre responsabilità diverse anche quando, in uno studio piccolo, due le ha la stessa persona.</p></div>
   <p>Gli strumenti possono restare semplici: i parametri condivisi e i filtri del software di modellazione, un visualizzatore IFC gratuito per la federazione, un foglio di calcolo per il registro. Il valore sta nel fatto che il rischio ha un codice e un oggetto a cui riferirsi.</p>
+  <p>Muovendo il puntatore l'edificio cresce piano per piano e si accendono in rosso i rischi che il modello rende visibili; con un clic si applicano le scelte di progetto e del modello di cantiere.</p>
+  <div id="fig-box" class="noprint"></div>
 </section>
 <section class="ch" id="c6">
   <div class="ch-h"><span class="ch-n">6</span><h2>Nel sito</h2></div>
@@ -136,6 +138,11 @@
 <p class="foot">BIM News · I problemi della progettazione · 10 · Sicurezza scollegata dal progetto · edizione dicembre 2026</p>
 </main>
 </div>
-
+<script>
+window.addEventListener("message",function(e){ if(e.data&&e.data.figH&&e.data.fig==="pb-10"){ var g=document.getElementById("fig-frame"); if(g)g.style.height=(e.data.figH+4)+"px"; } });
+(function(){ var box=document.getElementById("fig-box"); if(!box)return; var lite=false; try{ var m=localStorage.getItem("versione"),c=navigator.connection,a=matchMedia("(prefers-reduced-motion: reduce)").matches||(c&&(c.saveData||/(^|-)2g$/.test(c.effectiveType||""))); lite=m?m==="essenziale":a; }catch(x){}
+  if(lite){ box.innerHTML='<p class="fig-alt"><a href="figure/pb-10.html">Apri la figura interattiva</a> (pagina a parte).</p>'; return; }
+  var f=document.createElement("iframe"); f.id="fig-frame"; f.className="fig-frame"; f.title="Figura interattiva: i rischi nel modello"; f.loading="lazy"; f.src="figure/pb-10.html?embed=1"; box.appendChild(f); })();
+</script>
 </body>
 </html>

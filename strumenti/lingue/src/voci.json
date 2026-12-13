@@ -12031,5 +12031,180 @@
 "h": "Leggi la bozza",
 "tag": "P",
 "id": "v1842"
+},
+{
+"k": "Due parti: il mio lavoro, cioè i progetti a cui ho lavorato e quelli su cui sto lavorando adesso, e i progetti personali che costruisco con Claude, con il link per usarli o scaricarli quando sono pronti.",
+"m": "text",
+"h": "Due parti: il mio lavoro, cioè i progetti a cui ho lavorato e quelli su cui sto lavorando adesso, e i progetti personali che costruisco con Claude, con il link per usarli o scaricarli quando sono pronti.",
+"tag": "P",
+"id": "v1843"
+},
+{
+"k": "Il mio lavoro",
+"m": "text",
+"h": "Il mio lavoro",
+"tag": "H4",
+"id": "v1844"
+},
+{
+"k": "I progetti a cui ho lavorato e quelli su cui sto lavorando adesso, con la fase in cui si trovano.",
+"m": "text",
+"h": "I progetti a cui ho lavorato e quelli su cui sto lavorando adesso, con la fase in cui si trovano.",
+"tag": "P",
+"id": "v1845"
+},
+{
+"k": "Progetti personali con Claude",
+"m": "text",
+"h": "Progetti personali con Claude",
+"tag": "H4",
+"id": "v1846"
+},
+{
+"k": "Siti, programmi e app che costruisco con Claude: per ognuno lo stato e, quando è pronto, il link per usarlo o scaricarlo.",
+"m": "text",
+"h": "Siti, programmi e app che costruisco con Claude: per ognuno lo stato e, quando è pronto, il link per usarlo o scaricarlo.",
+"tag": "P",
+"id": "v1847"
+},
+{
+"k": "La rassegna mondiale sul BIM che stai leggendo: notizie con la fonte, BIM Accademia, manuali e articoli, in 11 lingue.",
+"m": "text",
+"h": "La rassegna mondiale sul BIM che stai leggendo: notizie con la fonte, BIM Accademia, manuali e articoli, in 11 lingue.",
+"tag": "P",
+"id": "v1848"
+},
+{
+"k": "PubblicatoVai alla home",
+"m": "html",
+"h": "<span class=\"tag ok\">Pubblicato</span><a class=\"man-btn\" href=\"#home\">Vai alla home</a>",
+"tag": "P",
+"id": "v1849"
+},
+{
+"k": "Il progetto sulla matematica",
+"m": "text",
+"h": "Il progetto sulla matematica",
+"tag": "H3",
+"id": "v1850"
+},
+{
+"k": "Un progetto personale dedicato alla matematica.",
+"m": "text",
+"h": "Un progetto personale dedicato alla matematica.",
+"tag": "P",
+"id": "v1851"
+},
+{
+"k": "Work in progress In preparazione.",
+"m": "html",
+"h": "<span class=\"tag\">Work in progress</span> In preparazione.",
+"tag": "P",
+"id": "v1852"
+},
+{
+"k": "Il software per l'effettistica",
+"m": "text",
+"h": "Il software per l'effettistica",
+"tag": "H3",
+"id": "v1853"
+},
+{
+"k": "Un software per gli effetti di chitarra e basso.",
+"m": "text",
+"h": "Un software per gli effetti di chitarra e basso.",
+"tag": "P",
+"id": "v1854"
+},
+{
+"k": "Il software per disegnare gli impianti",
+"m": "text",
+"h": "Il software per disegnare gli impianti",
+"tag": "H3",
+"id": "v1855"
+},
+{
+"k": "Uno strumento per disegnare gli impianti.",
+"m": "text",
+"h": "Uno strumento per disegnare gli impianti.",
+"tag": "P",
+"id": "v1856"
+},
+{
+"k": "L'app per il giapponese",
+"m": "text",
+"h": "L'app per il giapponese",
+"tag": "H3",
+"id": "v1857"
+},
+{
+"k": "Un'app per studiare il giapponese.",
+"m": "text",
+"h": "Un'app per studiare il giapponese.",
+"tag": "P",
+"id": "v1858"
+},
+{
+"k": "L'app per il tedesco",
+"m": "text",
+"h": "L'app per il tedesco",
+"tag": "H3",
+"id": "v1859"
+},
+{
+"k": "Un'app per studiare il tedesco.",
+"m": "text",
+"h": "Un'app per studiare il tedesco.",
+"tag": "P",
+"id": "v1860"
+},
+{
+"k": "Sito · rassegna",
+"m": "text",
+"h": "Sito · rassegna",
+"tag": "SPAN",
+"id": "v1861"
+},
+{
+"k": "Matematica",
+"m": "text",
+"h": "Matematica",
+"tag": "SPAN",
+"id": "v1862"
+},
+{
+"k": "Musica · software",
+"m": "text",
+"h": "Musica · software",
+"tag": "SPAN",
+"id": "v1863"
+},
+{
+"k": "Impianti · software",
+"m": "text",
+"h": "Impianti · software",
+"tag": "SPAN",
+"id": "v1864"
+},
+{
+"k": "Lingue · app",
+"m": "text",
+"h": "Lingue · app",
+"tag": "SPAN",
+"id": "v1865"
+},
+{
+"k": "Il mio lavoro e i progetti personali con Claude",
+"m": "text",
+"h": "Il mio lavoro e i progetti personali con Claude",
+"tag": "#rest",
+"id": "v1866"
+},
+{
+"k": "Il mio lavoro e i progetti con Claude",
+"m": "text",
+"h": "Il mio lavoro e i progetti con Claude",
+"tag": "SMALL",
+"id": "v1867"
 }
 ]

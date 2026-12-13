@@ -70,6 +70,8 @@
   <p><b>Stati Uniti: uno scambio standard per le quantità.</b> Lo standard nazionale BIM statunitense (NBIMS-US V3) contiene uno scambio IFC dedicato, «Design to Quantity Takeoff for Cost Estimating», nato dai programmi BIM dei grandi committenti pubblici come la GSA, per stimare i costi già durante la progettazione.</p>
   <p class="src">National Institute of Building Sciences, NBIMS-US V3, sezione 4.5, 2015.</p>
   <p><b>Le quantità base dell'IFC.</b> Per ogni classe IFC esiste un insieme di quantità standard. Per i muri, Qto_WallBaseQuantities comprende lunghezza, spessore, altezza, area laterale lorda (senza togliere le aperture) e netta (togliendole), volumi e pesi lordi e netti. Sono definizioni pubbliche: dire «la voce X si misura con NetSideArea» è una regola chiara per chiunque.</p>
+  <p>Muovendo il puntatore si allarga la finestra e la riga di computo si aggiorna subito; con un clic si sceglie se la voce si misura sull'area lorda o su quella netta.</p>
+  <div id="fig-box" class="noprint"></div>
   <p class="src">buildingSMART, IFC 4.3.2.0, Qto_WallBaseQuantities.</p>
 </section>
 <section class="ch" id="c4">
@@ -129,6 +131,11 @@
 <p class="foot">BIM News · I problemi della progettazione · 9 · Computi e costi scollegati dal modello · edizione dicembre 2026</p>
 </main>
 </div>
-
+<script>
+window.addEventListener("message",function(e){ if(e.data&&e.data.figH&&e.data.fig==="pb-09"){ var g=document.getElementById("fig-frame"); if(g)g.style.height=(e.data.figH+4)+"px"; } });
+(function(){ var box=document.getElementById("fig-box"); if(!box)return; var lite=false; try{ var m=localStorage.getItem("versione"),c=navigator.connection,a=matchMedia("(prefers-reduced-motion: reduce)").matches||(c&&(c.saveData||/(^|-)2g$/.test(c.effectiveType||""))); lite=m?m==="essenziale":a; }catch(x){}
+  if(lite){ box.innerHTML='<p class="fig-alt"><a href="figure/pb-09.html">Apri la figura interattiva</a> (pagina a parte).</p>'; return; }
+  var f=document.createElement("iframe"); f.id="fig-frame"; f.className="fig-frame"; f.title="Figura interattiva: la riga collegata"; f.loading="lazy"; f.src="figure/pb-09.html?embed=1"; box.appendChild(f); })();
+</script>
 </body>
 </html>

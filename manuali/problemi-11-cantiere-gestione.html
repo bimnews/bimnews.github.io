@@ -58,6 +58,8 @@
     <li><b>I dati dei prodotti arrivano alla fine.</b> Marca, modello, numero di serie, garanzie e manuali si conoscono solo dopo gli acquisti e l'installazione. Raccoglierli tutti al collaudo è il momento peggiore: l'impresa sta smobilitando.</li>
     <li><b>Il controllo è visivo.</b> Si apre il modello, sembra completo, si firma. Senza un controllo automatico delle proprietà richieste, i campi vuoti non si vedono.</li>
   </ol>
+  <p>Muovendo il puntatore i dati di una pompa passano dal progetto all'impresa, alla direzione lavori, al collaudo e al gestore; con un clic si applicano le regole scritte all'inizio (requisiti IDS, controllo a ogni consegna, un responsabile in cantiere).</p>
+  <div id="fig-box" class="noprint"></div>
 </section>
 <section class="ch" id="c3">
   <div class="ch-h"><span class="ch-n">3</span><h2>Che cosa fanno gli altri</h2></div>
@@ -124,6 +126,11 @@
 <p class="foot">BIM News · I problemi della progettazione · 11 · Dal progetto al cantiere e alla gestione · edizione dicembre 2026</p>
 </main>
 </div>
-
+<script>
+window.addEventListener("message",function(e){ if(e.data&&e.data.figH&&e.data.fig==="pb-11"){ var g=document.getElementById("fig-frame"); if(g)g.style.height=(e.data.figH+4)+"px"; } });
+(function(){ var box=document.getElementById("fig-box"); if(!box)return; var lite=false; try{ var m=localStorage.getItem("versione"),c=navigator.connection,a=matchMedia("(prefers-reduced-motion: reduce)").matches||(c&&(c.saveData||/(^|-)2g$/.test(c.effectiveType||""))); lite=m?m==="essenziale":a; }catch(x){}
+  if(lite){ box.innerHTML='<p class="fig-alt"><a href="figure/pb-11.html">Apri la figura interattiva</a> (pagina a parte).</p>'; return; }
+  var f=document.createElement("iframe"); f.id="fig-frame"; f.className="fig-frame"; f.title="Figura interattiva: il filo dei dati"; f.loading="lazy"; f.src="figure/pb-11.html?embed=1"; box.appendChild(f); })();
+</script>
 </body>
 </html>
