@@ -24,3 +24,5 @@ Per domande sulle donazioni scrivimi su	关于捐赠有疑问？请在以下平�
 Il sito è gratis e resta gratis per tutti.	本站免费，并对所有人永久免费。
 Vuoi sostenerlo?	想支持本站吗？
 Se ti è utile, puoi lasciare un contributo libero con PayPal: è una donazione, non un acquisto, e non dà nulla in cambio, né contenuti riservati né servizi.	如果它对你有用，你可以通过 PayPal 自愿捐助：这是捐赠，不是购买，不会换取任何东西，既没有专属内容，也没有服务。
+Mostra i numeri	显示数据
+I numeri arrivano da goatcounter.com: si caricano solo se premi il pulsante.	数据来自 goatcounter.com：只有点击按钮后才会加载。

@@ -24,3 +24,5 @@ Per domande sulle donazioni scrivimi su	寄付についての質問は、こち�
 Il sito è gratis e resta gratis per tutti.	このサイトは無料で、これからも誰にとっても無料です。
 Vuoi sostenerlo?	支援しますか？
 Se ti è utile, puoi lasciare un contributo libero con PayPal: è una donazione, non un acquisto, e non dà nulla in cambio, né contenuti riservati né servizi.	役に立ったら、PayPal で任意の寄付ができます。購入ではなく寄付なので、見返りはありません。限定コンテンツやサービスもありません。
+Mostra i numeri	数値を表示
+I numeri arrivano da goatcounter.com: si caricano solo se premi il pulsante.	数値は goatcounter.com から取得します。ボタンを押したときだけ読み込みます。
