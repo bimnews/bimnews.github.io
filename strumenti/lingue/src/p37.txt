@@ -1,0 +1,3 @@
+v1878	Matematica · sito
+v1879	La matematica per chiunque: un Libro con tutti gli argomenti, una Palestra di esercizi e un Cammino da eroe nel Regno di Numeria. Si adatta al modo di imparare di ciascuno, dalla dislessia all'ADHD alle semplici preferenze, e i dati restano sul dispositivo.
+v1880	<span class="tag ok">Pubblicato</span><a class="man-btn" href="https://friendlymath.github.io/" target="_blank" rel="noopener">Apri il sito ↗</a><a class="man-btn ghost" href="https://friendlymath.github.io/studio/" target="_blank" rel="noopener">Il tuo modo di studiare ↗</a>

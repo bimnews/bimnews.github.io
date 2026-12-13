@@ -1,0 +1,3 @@
+v1878	数学 · サイト
+v1879	だれもが学べる数学：すべての単元をまとめた本、練習のジム、ヌメリア王国をめぐる勇者の道。ディスレクシアや ADHD から単なる好みまで、一人ひとりの学び方に合わせて変えられ、データは端末の中に残る。
+v1880	<span class="tag ok">公開済み</span><a class="man-btn" href="https://friendlymath.github.io/" target="_blank" rel="noopener">サイトを開く ↗</a><a class="man-btn ghost" href="https://friendlymath.github.io/studio/" target="_blank" rel="noopener">あなたの学び方 ↗</a>

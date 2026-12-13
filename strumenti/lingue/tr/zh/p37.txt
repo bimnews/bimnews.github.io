@@ -1,0 +1,3 @@
+v1878	数学 · 网站
+v1879	人人都能学的数学：一本涵盖所有主题的书、一个练习馆，以及穿越努梅里亚王国的英雄之路。它会适应每个人的学习方式，从阅读障碍、多动症到简单的个人偏好，数据只保存在设备上。
+v1880	<span class="tag ok">已发布</span><a class="man-btn" href="https://friendlymath.github.io/" target="_blank" rel="noopener">打开网站 ↗</a><a class="man-btn ghost" href="https://friendlymath.github.io/studio/" target="_blank" rel="noopener">你的学习方式 ↗</a>

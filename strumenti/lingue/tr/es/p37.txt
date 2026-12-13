@@ -1,0 +1,3 @@
+v1878	Matemáticas · sitio
+v1879	Las matemáticas para todos: un Libro con todos los temas, un Gimnasio de ejercicios y un Camino de héroe por el Reino de Numeria. Se adapta a la forma de aprender de cada uno, de la dislexia al TDAH a las simples preferencias, y los datos se quedan en el dispositivo.
+v1880	<span class="tag ok">Publicado</span><a class="man-btn" href="https://friendlymath.github.io/" target="_blank" rel="noopener">Abrir el sitio ↗</a><a class="man-btn ghost" href="https://friendlymath.github.io/studio/" target="_blank" rel="noopener">Tu forma de estudiar ↗</a>
