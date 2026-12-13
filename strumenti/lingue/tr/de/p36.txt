@@ -1,0 +1,10 @@
+v1868	Die Reise vom ersten Hiragana bis JLPT N1: kostenlos, funktioniert auch offline und sammelt keine Daten.
+v1869	<span class="tag ok">Veröffentlicht</span><a class="man-btn" href="https://japan-hero.marco-scigliuolo.workers.dev" target="_blank" rel="noopener">App öffnen ↗</a>
+v1870	So installierst du sie
+v1871	<b>Android</b> (Smartphone und Tablet): Link in Chrome öffnen, auf das Menü ⋮ tippen und die Option zum Installieren der App bzw. zum Hinzufügen zum Startbildschirm wählen.
+v1872	<b>iPhone und iPad</b>: Link in Safari öffnen, auf Teilen tippen und „Zum Home-Bildschirm“ wählen.
+v1873	<b>Computer</b> (Windows, Mac, Linux): Link in Chrome oder Edge öffnen und auf das Installationssymbol in der Adressleiste klicken oder im Menü Japan Hero installieren. Auf dem Mac mit Safari: Menü Ablage, „Zum Dock hinzufügen“.
+v1874	Nach dem ersten Start öffnet sich die App wie jede andere über ihr Symbol und funktioniert auch offline.
+v1875	Die BIM-Software
+v1876	Ein BIM-Projekt mit freien Werkzeugen, für Revit und für Civil.
+v1877	BIM · Software

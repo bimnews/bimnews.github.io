@@ -12206,5 +12206,75 @@
 "h": "Il mio lavoro e i progetti con Claude",
 "tag": "SMALL",
 "id": "v1867"
+},
+{
+"k": "Il viaggio dal primo hiragana al JLPT N1: gratis, funziona anche senza connessione e non raccoglie dati.",
+"m": "text",
+"h": "Il viaggio dal primo hiragana al JLPT N1: gratis, funziona anche senza connessione e non raccoglie dati.",
+"tag": "P",
+"id": "v1868"
+},
+{
+"k": "PubblicatoApri l'app ↗",
+"m": "html",
+"h": "<span class=\"tag ok\">Pubblicato</span><a class=\"man-btn\" href=\"https://japan-hero.marco-scigliuolo.workers.dev\" target=\"_blank\" rel=\"noopener\">Apri l'app ↗</a>",
+"tag": "P",
+"id": "v1869"
+},
+{
+"k": "Come installarla",
+"m": "text",
+"h": "Come installarla",
+"tag": "SUMMARY",
+"id": "v1870"
+},
+{
+"k": "Android (telefono e tablet): apri il link con Chrome, tocca il menu ⋮ e scegli «Installa app» o «Aggiungi a schermata Home».",
+"m": "html",
+"h": "<b>Android</b> (telefono e tablet): apri il link con Chrome, tocca il menu ⋮ e scegli «Installa app» o «Aggiungi a schermata Home».",
+"tag": "LI",
+"id": "v1871"
+},
+{
+"k": "iPhone e iPad: apri il link con Safari, tocca il pulsante Condividi e scegli «Aggiungi alla schermata Home».",
+"m": "html",
+"h": "<b>iPhone e iPad</b>: apri il link con Safari, tocca il pulsante Condividi e scegli «Aggiungi alla schermata Home».",
+"tag": "LI",
+"id": "v1872"
+},
+{
+"k": "Computer (Windows, Mac, Linux): apri il link con Chrome o Edge e clicca l'icona di installazione nella barra degli indirizzi, oppure apri il menu e scegli «Installa Japan Hero». Su Mac con Safari: menu File, «Aggiungi al Dock».",
+"m": "html",
+"h": "<b>Computer</b> (Windows, Mac, Linux): apri il link con Chrome o Edge e clicca l'icona di installazione nella barra degli indirizzi, oppure apri il menu e scegli «Installa Japan Hero». Su Mac con Safari: menu File, «Aggiungi al Dock».",
+"tag": "LI",
+"id": "v1873"
+},
+{
+"k": "Dopo il primo avvio l'app si apre dalla sua icona, come le altre, e funziona anche offline.",
+"m": "text",
+"h": "Dopo il primo avvio l'app si apre dalla sua icona, come le altre, e funziona anche offline.",
+"tag": "LI",
+"id": "v1874"
+},
+{
+"k": "Il software BIM",
+"m": "text",
+"h": "Il software BIM",
+"tag": "H3",
+"id": "v1875"
+},
+{
+"k": "Un progetto sul BIM con strumenti liberi, per Revit e per Civil.",
+"m": "text",
+"h": "Un progetto sul BIM con strumenti liberi, per Revit e per Civil.",
+"tag": "P",
+"id": "v1876"
+},
+{
+"k": "BIM · software",
+"m": "text",
+"h": "BIM · software",
+"tag": "SPAN",
+"id": "v1877"
 }
 ]
