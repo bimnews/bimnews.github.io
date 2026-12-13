@@ -1,0 +1,10 @@
+v1868	从第一个平假名到 JLPT N1 的旅程：免费，离线也能用，不收集任何数据。
+v1869	<span class="tag ok">已发布</span><a class="man-btn" href="https://japan-hero.marco-scigliuolo.workers.dev" target="_blank" rel="noopener">打开应用 ↗</a>
+v1870	如何安装
+v1871	<b>Android</b>（手机和平板）：用 Chrome 打开链接，点按 ⋮ 菜单，选择安装应用或添加到主屏幕。
+v1872	<b>iPhone 和 iPad</b>：用 Safari 打开链接，点按“共享”按钮，选择“添加到主屏幕”。
+v1873	<b>电脑</b>（Windows、Mac、Linux）：用 Chrome 或 Edge 打开链接，点击地址栏中的安装图标，或在菜单中选择安装 Japan Hero。Mac 上用 Safari：“文件”菜单，“添加到程序坞”。
+v1874	首次启动后，应用可以像其他应用一样从图标打开，离线也能使用。
+v1875	BIM 软件
+v1876	一个使用自由工具的 BIM 项目，面向 Revit 和 Civil。
+v1877	BIM · 软件

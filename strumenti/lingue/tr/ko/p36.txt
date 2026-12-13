@@ -1,0 +1,10 @@
+v1868	첫 히라가나부터 JLPT N1까지의 여정: 무료이고, 오프라인에서도 작동하며, 데이터를 수집하지 않는다.
+v1869	<span class="tag ok">게시됨</span><a class="man-btn" href="https://japan-hero.marco-scigliuolo.workers.dev" target="_blank" rel="noopener">앱 열기 ↗</a>
+v1870	설치 방법
+v1871	<b>Android</b>(휴대폰과 태블릿): Chrome으로 링크를 열고 ⋮ 메뉴에서 앱 설치 또는 홈 화면에 추가를 고른다.
+v1872	<b>iPhone과 iPad</b>: Safari로 링크를 열고 공유 버튼을 눌러 ‘홈 화면에 추가’를 고른다.
+v1873	<b>컴퓨터</b>(Windows, Mac, Linux): Chrome이나 Edge로 링크를 열고 주소창의 설치 아이콘을 누르거나 메뉴에서 Japan Hero 설치를 고른다. Mac의 Safari에서는 파일 메뉴의 ‘Dock에 추가’.
+v1874	처음 실행한 뒤에는 다른 앱처럼 아이콘으로 열리고 오프라인에서도 작동한다.
+v1875	BIM 소프트웨어
+v1876	Revit와 Civil을 위한, 자유 도구를 활용한 BIM 프로젝트.
+v1877	BIM · 소프트웨어
