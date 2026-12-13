@@ -224,6 +224,8 @@ Sito di Marco Scigliuolo (ingegnere civile, provincia di Bolzano), pubblicato co
 
 ## Fatto di recente
 
+- **13/12/2026, revisione 188:** istruzioni d'installazione di Japan Hero estese agli altri browser (richiesta di Marco): Android anche Samsung Internet, Edge, Firefox, Opera (non verificati uno per uno: scritto «gli altri browser che hanno questa voce nel menu»); iPhone/iPad anche Chrome ed Edge da iOS 16.4; computer Chrome, Edge, Brave (pagina di supporto Brave), Firefox solo su Windows (pagina di supporto Mozilla «Use web apps in Firefox for Windows»), Safari su Mac; Opera sul computer NON installa le app web (forum Opera). Traduzioni nel pacchetto `p38`.
+
 - **13/12/2026, revisione 187:** Portfolio → Progetti personali con Claude: la scheda della matematica diventa **FriendlyMath** (https://friendlymath.github.io/, secondo pulsante alla pagina «Il tuo modo di studiare» /studio/ mandata da Marco; descrizione dalle meta description del sito). Traduzioni nel pacchetto `p37`. Mancano ancora i link di effettistica, software impianti e app di tedesco.
 
 - **13/12/2026, revisione 186:** nel Portfolio → Progetti personali con Claude, la scheda dell'app di giapponese diventa **Japan Hero** (https://japan-hero.marco-scigliuolo.workers.dev, app web installabile: manifest e service worker verificati; descrizione presa dal manifest dell'app) con «Apri l'app» e le istruzioni d'installazione per Android, iPhone/iPad e computer (Chrome/Edge, Safari su Mac «Aggiungi al Dock»). Nuova scheda «Il software BIM» in Work in progress (Marco ci sta ancora lavorando). Traduzioni nel pacchetto `p36`. Mancano ancora i link di matematica, effettistica, software impianti e app di tedesco.

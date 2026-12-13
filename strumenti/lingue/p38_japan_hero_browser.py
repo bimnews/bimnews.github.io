@@ -1,0 +1,52 @@
+# Pacchetto p38: istruzioni d'installazione di Japan Hero estese ad altri browser (13/12/2026).
+# Fonti: supporto Mozilla «Use web apps in Firefox for Windows», supporto Brave «Install and use Web Apps», forum Opera (niente PWA sul computer),
+# discussione firefox-ios su «Add to Home Screen» da iOS 16.4. Uso: python3 strumenti/lingue/p38_japan_hero_browser.py
+import json,os,re
+B=os.path.dirname(os.path.abspath(__file__))
+L=['en','fr','de','es','pt','ru','ar','zh','ja','ko']
+AND_IT="<b>Android</b> (telefono e tablet): apri il link con Chrome, tocca il menu ⋮ e scegli «Installa app» o «Aggiungi a schermata Home». Vanno bene anche gli altri browser che hanno questa voce nel menu, come Samsung Internet, Edge, Firefox o Opera: il nome del comando cambia un po' da browser a browser."
+IOS_IT="<b>iPhone e iPad</b>: apri il link con Safari, tocca il pulsante Condividi e scegli «Aggiungi alla schermata Home». Da iOS 16.4 lo stesso comando c'è anche in Chrome ed Edge, sempre nel pulsante Condividi."
+PC_IT="<b>Computer</b> (Windows, Mac, Linux): apri il link con Chrome, Edge o Brave e clicca l'icona di installazione nella barra degli indirizzi, oppure apri il menu e scegli «Installa Japan Hero». Su Windows va bene anche Firefox, con il pulsante delle web app nella barra degli indirizzi. Su Mac con Safari: menu File, «Aggiungi al Dock». Opera, sul computer, non installa le app web: lì Japan Hero si usa nel browser, oppure si installa con uno dei browser indicati."
+AND=["<b>Android</b> (phone and tablet): open the link in Chrome, tap the ⋮ menu and choose the option to install the app or add it to the home screen. Other browsers with this menu option work too, such as Samsung Internet, Edge, Firefox or Opera: the name of the command varies a little from browser to browser.",
+"<b>Android</b> (téléphone et tablette) : ouvrez le lien avec Chrome, touchez le menu ⋮ et choisissez l'option pour installer l'application ou l'ajouter à l'écran d'accueil. Les autres navigateurs qui ont cette option conviennent aussi, comme Samsung Internet, Edge, Firefox ou Opera : le nom de la commande change un peu d'un navigateur à l'autre.",
+"<b>Android</b> (Smartphone und Tablet): Link in Chrome öffnen, auf das Menü ⋮ tippen und die Option zum Installieren bzw. zum Hinzufügen zum Startbildschirm wählen. Auch andere Browser mit dieser Menüoption funktionieren, etwa Samsung Internet, Edge, Firefox oder Opera; der Name des Befehls unterscheidet sich etwas.",
+"<b>Android</b> (teléfono y tableta): abre el enlace con Chrome, toca el menú ⋮ y elige la opción para instalar la app o añadirla a la pantalla de inicio. También sirven otros navegadores con esa opción en el menú, como Samsung Internet, Edge, Firefox u Opera: el nombre del comando cambia un poco de uno a otro.",
+"<b>Android</b> (telemóvel e tablet): abre o link no Chrome, toca no menu ⋮ e escolhe a opção para instalar a app ou adicioná-la ao ecrã principal. Também servem outros navegadores com essa opção no menu, como Samsung Internet, Edge, Firefox ou Opera: o nome do comando muda um pouco de um para outro.",
+"<b>Android</b> (телефон и планшет): откройте ссылку в Chrome, нажмите меню ⋮ и выберите установку приложения или добавление на главный экран. Подходят и другие браузеры с таким пунктом меню — Samsung Internet, Edge, Firefox или Opera; название команды немного отличается.",
+"<b>Android</b> (الهاتف والجهاز اللوحي): افتح الرابط في Chrome، واضغط على القائمة ⋮ واختر تثبيت التطبيق أو إضافته إلى الشاشة الرئيسية. تصلح أيضًا متصفحات أخرى فيها هذا الخيار، مثل Samsung Internet وEdge وFirefox وOpera، ويختلف اسم الأمر قليلًا بين متصفح وآخر.",
+"<b>Android</b>（手机和平板）：用 Chrome 打开链接，点按 ⋮ 菜单，选择安装应用或添加到主屏幕。菜单里有这一选项的其他浏览器也可以，例如 Samsung Internet、Edge、Firefox 或 Opera，只是命令名称略有不同。",
+"<b>Android</b>（スマートフォンとタブレット）：Chrome でリンクを開き、⋮ メニューからアプリのインストール、またはホーム画面への追加を選ぶ。Samsung Internet、Edge、Firefox、Opera など、メニューに同じ項目があるブラウザでもよい。項目名はブラウザによって少し違う。",
+"<b>Android</b>(휴대폰과 태블릿): Chrome으로 링크를 열고 ⋮ 메뉴에서 앱 설치 또는 홈 화면에 추가를 고른다. Samsung Internet, Edge, Firefox, Opera처럼 메뉴에 같은 항목이 있는 다른 브라우저도 된다. 명령 이름은 브라우저마다 조금 다르다."]
+IOS=["<b>iPhone and iPad</b>: open the link in Safari, tap the Share button and choose «Add to Home Screen». Since iOS 16.4 the same command is also in Chrome and Edge, again under the Share button.",
+"<b>iPhone et iPad</b> : ouvrez le lien avec Safari, touchez le bouton Partager et choisissez « Sur l'écran d'accueil ». Depuis iOS 16.4, la même commande existe aussi dans Chrome et Edge, toujours dans le bouton Partager.",
+"<b>iPhone und iPad</b>: Link in Safari öffnen, auf Teilen tippen und „Zum Home-Bildschirm“ wählen. Seit iOS 16.4 gibt es denselben Befehl auch in Chrome und Edge, ebenfalls unter Teilen.",
+"<b>iPhone y iPad</b>: abre el enlace con Safari, toca el botón Compartir y elige «Añadir a pantalla de inicio». Desde iOS 16.4 el mismo comando está también en Chrome y Edge, siempre en el botón Compartir.",
+"<b>iPhone e iPad</b>: abre o link no Safari, toca no botão Partilhar e escolhe «Adicionar ao ecrã principal». Desde o iOS 16.4 o mesmo comando existe também no Chrome e no Edge, sempre no botão Partilhar.",
+"<b>iPhone и iPad</b>: откройте ссылку в Safari, нажмите «Поделиться» и выберите «На экран «Домой»». Начиная с iOS 16.4 та же команда есть в Chrome и Edge, тоже в меню «Поделиться».",
+"<b>iPhone وiPad</b>: افتح الرابط في Safari، واضغط على زر المشاركة واختر الإضافة إلى الشاشة الرئيسية. منذ iOS 16.4 يوجد الأمر نفسه أيضًا في Chrome وEdge، داخل زر المشاركة.",
+"<b>iPhone 和 iPad</b>：用 Safari 打开链接，点按“共享”按钮，选择“添加到主屏幕”。自 iOS 16.4 起，Chrome 和 Edge 的“共享”按钮里也有同样的命令。",
+"<b>iPhone と iPad</b>：Safari でリンクを開き、共有ボタンから「ホーム画面に追加」を選ぶ。iOS 16.4 以降は Chrome と Edge の共有ボタンにも同じ項目がある。",
+"<b>iPhone과 iPad</b>: Safari로 링크를 열고 공유 버튼을 눌러 ‘홈 화면에 추가’를 고른다. iOS 16.4부터는 Chrome과 Edge의 공유 버튼에도 같은 명령이 있다."]
+PC=["<b>Computer</b> (Windows, Mac, Linux): open the link in Chrome, Edge or Brave and click the install icon in the address bar, or open the menu and choose to install Japan Hero. On Windows, Firefox works too, with the web apps button in the address bar. On a Mac with Safari: File menu, «Add to Dock». Opera on the computer does not install web apps: there, use Japan Hero in the browser or install it with one of the browsers above.",
+"<b>Ordinateur</b> (Windows, Mac, Linux) : ouvrez le lien avec Chrome, Edge ou Brave et cliquez sur l'icône d'installation dans la barre d'adresse, ou ouvrez le menu et choisissez d'installer Japan Hero. Sous Windows, Firefox convient aussi, avec le bouton des applications web dans la barre d'adresse. Sur Mac avec Safari : menu Fichier, « Ajouter au Dock ». Opera, sur ordinateur, n'installe pas les applications web : utilisez-y Japan Hero dans le navigateur, ou installez-la avec l'un des navigateurs indiqués.",
+"<b>Computer</b> (Windows, Mac, Linux): Link in Chrome, Edge oder Brave öffnen und auf das Installationssymbol in der Adressleiste klicken oder im Menü Japan Hero installieren. Unter Windows geht auch Firefox, mit der Web-App-Schaltfläche in der Adressleiste. Auf dem Mac mit Safari: Menü Ablage, „Zum Dock hinzufügen“. Opera installiert auf dem Computer keine Web-Apps: dort Japan Hero im Browser nutzen oder mit einem der genannten Browser installieren.",
+"<b>Ordenador</b> (Windows, Mac, Linux): abre el enlace con Chrome, Edge o Brave y haz clic en el icono de instalación de la barra de direcciones, o abre el menú y elige instalar Japan Hero. En Windows también sirve Firefox, con el botón de las aplicaciones web en la barra de direcciones. En Mac con Safari: menú Archivo, «Añadir al Dock». Opera, en el ordenador, no instala aplicaciones web: allí Japan Hero se usa en el navegador, o se instala con uno de los navegadores indicados.",
+"<b>Computador</b> (Windows, Mac, Linux): abre o link no Chrome, no Edge ou no Brave e clica no ícone de instalação na barra de endereço, ou abre o menu e escolhe instalar o Japan Hero. No Windows também serve o Firefox, com o botão das apps web na barra de endereço. No Mac com o Safari: menu Ficheiro, «Adicionar à Dock». O Opera, no computador, não instala apps web: aí o Japan Hero usa-se no navegador, ou instala-se com um dos navegadores indicados.",
+"<b>Компьютер</b> (Windows, Mac, Linux): откройте ссылку в Chrome, Edge или Brave и нажмите значок установки в адресной строке либо выберите в меню установку Japan Hero. В Windows подойдёт и Firefox — кнопка веб-приложений в адресной строке. На Mac в Safari: меню «Файл», «Добавить в Dock». Opera на компьютере не устанавливает веб-приложения: там Japan Hero можно использовать в браузере или установить через один из указанных браузеров.",
+"<b>الحاسوب</b> (Windows وMac وLinux): افتح الرابط في Chrome أو Edge أو Brave وانقر أيقونة التثبيت في شريط العنوان، أو افتح القائمة واختر تثبيت Japan Hero. على Windows يصلح أيضًا Firefox، بزر تطبيقات الويب في شريط العنوان. على Mac مع Safari: قائمة ملف، ثم الإضافة إلى Dock. متصفح Opera على الحاسوب لا يثبّت تطبيقات الويب: استخدم Japan Hero داخل المتصفح أو ثبّته بأحد المتصفحات المذكورة.",
+"<b>电脑</b>（Windows、Mac、Linux）：用 Chrome、Edge 或 Brave 打开链接，点击地址栏中的安装图标，或在菜单中选择安装 Japan Hero。在 Windows 上也可以用 Firefox，点击地址栏中的网页应用按钮。Mac 上用 Safari：“文件”菜单，“添加到程序坞”。电脑版 Opera 不能安装网页应用：可以直接在浏览器中使用 Japan Hero，或用上面列出的浏览器安装。",
+"<b>パソコン</b>（Windows、Mac、Linux）：Chrome、Edge、Brave のいずれかでリンクを開き、アドレスバーのインストールアイコンをクリックするか、メニューから Japan Hero をインストールする。Windows では Firefox も使え、アドレスバーのウェブアプリのボタンから追加できる。Mac の Safari では「ファイル」メニューの「Dock に追加」。パソコン版の Opera はウェブアプリをインストールできないので、ブラウザのまま使うか、上のいずれかのブラウザでインストールする。",
+"<b>컴퓨터</b>(Windows, Mac, Linux): Chrome, Edge, Brave 중 하나로 링크를 열고 주소창의 설치 아이콘을 누르거나 메뉴에서 Japan Hero 설치를 고른다. Windows에서는 Firefox도 되며, 주소창의 웹 앱 버튼을 쓴다. Mac의 Safari에서는 파일 메뉴의 ‘Dock에 추가’. 컴퓨터용 Opera는 웹 앱을 설치하지 못하므로 브라우저에서 그대로 쓰거나 위의 브라우저 중 하나로 설치한다."]
+V=json.load(open(B+'/src/voci.json',encoding='utf-8'))
+old={o['k'] for o in V}; nid=max(int(o['id'][1:]) for o in V)
+src=[];tr={l:[] for l in L}
+for h,vals in [(AND_IT,AND),(IOS_IT,IOS),(PC_IT,PC)]:
+    k=re.sub(r'<[^>]+>','',h)
+    if k in old: continue
+    nid+=1; i='v%04d'%nid; V.append({'k':k,'m':'html','h':h,'tag':'LI','id':i}); old.add(k)
+    src.append(i+'\t'+h)
+    for j,l in enumerate(L): tr[l].append(i+'\t'+vals[j])
+json.dump(V,open(B+'/src/voci.json','w',encoding='utf-8'),ensure_ascii=False,indent=0)
+open(B+'/src/p38.txt','w',encoding='utf-8').write('\n'.join(src)+'\n')
+for l in L: open(B+'/tr/%s/p38.txt'%l,'w',encoding='utf-8').write('\n'.join(tr[l])+'\n')
+print(len(src),'voci nuove')

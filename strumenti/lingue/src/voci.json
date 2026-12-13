@@ -12297,5 +12297,26 @@
 "h": "<span class=\"tag ok\">Pubblicato</span><a class=\"man-btn\" href=\"https://friendlymath.github.io/\" target=\"_blank\" rel=\"noopener\">Apri il sito ↗</a><a class=\"man-btn ghost\" href=\"https://friendlymath.github.io/studio/\" target=\"_blank\" rel=\"noopener\">Il tuo modo di studiare ↗</a>",
 "tag": "P",
 "id": "v1880"
+},
+{
+"k": "Android (telefono e tablet): apri il link con Chrome, tocca il menu ⋮ e scegli «Installa app» o «Aggiungi a schermata Home». Vanno bene anche gli altri browser che hanno questa voce nel menu, come Samsung Internet, Edge, Firefox o Opera: il nome del comando cambia un po' da browser a browser.",
+"m": "html",
+"h": "<b>Android</b> (telefono e tablet): apri il link con Chrome, tocca il menu ⋮ e scegli «Installa app» o «Aggiungi a schermata Home». Vanno bene anche gli altri browser che hanno questa voce nel menu, come Samsung Internet, Edge, Firefox o Opera: il nome del comando cambia un po' da browser a browser.",
+"tag": "LI",
+"id": "v1881"
+},
+{
+"k": "iPhone e iPad: apri il link con Safari, tocca il pulsante Condividi e scegli «Aggiungi alla schermata Home». Da iOS 16.4 lo stesso comando c'è anche in Chrome ed Edge, sempre nel pulsante Condividi.",
+"m": "html",
+"h": "<b>iPhone e iPad</b>: apri il link con Safari, tocca il pulsante Condividi e scegli «Aggiungi alla schermata Home». Da iOS 16.4 lo stesso comando c'è anche in Chrome ed Edge, sempre nel pulsante Condividi.",
+"tag": "LI",
+"id": "v1882"
+},
+{
+"k": "Computer (Windows, Mac, Linux): apri il link con Chrome, Edge o Brave e clicca l'icona di installazione nella barra degli indirizzi, oppure apri il menu e scegli «Installa Japan Hero». Su Windows va bene anche Firefox, con il pulsante delle web app nella barra degli indirizzi. Su Mac con Safari: menu File, «Aggiungi al Dock». Opera, sul computer, non installa le app web: lì Japan Hero si usa nel browser, oppure si installa con uno dei browser indicati.",
+"m": "html",
+"h": "<b>Computer</b> (Windows, Mac, Linux): apri il link con Chrome, Edge o Brave e clicca l'icona di installazione nella barra degli indirizzi, oppure apri il menu e scegli «Installa Japan Hero». Su Windows va bene anche Firefox, con il pulsante delle web app nella barra degli indirizzi. Su Mac con Safari: menu File, «Aggiungi al Dock». Opera, sul computer, non installa le app web: lì Japan Hero si usa nel browser, oppure si installa con uno dei browser indicati.",
+"tag": "LI",
+"id": "v1883"
 }
 ]
