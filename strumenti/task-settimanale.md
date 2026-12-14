@@ -225,14 +225,13 @@ Se non c'è tempo, segnalalo nel riepilogo.
 
 ## Riepilogo finale per Marco
 
-Breve, in italiano, con:
-- le notizie pubblicate (titolo, nazione o area, link, se è anche BIM & AI);
-- i paesi nuovi comparsi sulla mappa e i paesi cercati senza risultati;
+Il resoconto completo va in cima a `registro/aggiornamenti.md` (titolo «GG/MM/AAAA · revisione N · rassegna GG–GG/MM»), nello stesso commit della rassegna, e contiene:
+- le notizie pubblicate (titolo breve, nazione o area, se è anche BIM & AI);
+- i paesi nuovi sulla mappa e i paesi cercati senza risultati;
 - le lingue in verifica provate e l'esito;
-- gli eventi e i webinar aggiunti, e che cosa mostra ora la striscia della home;
-- le scadenze aggiunte o cambiate;
-- quanti articoli sono stati aggiunti a BIM Accademia (con i titoli italiani) e quanti ne restano secondo la tua stima;
+- eventi, webinar e scadenze aggiunti o cambiati;
+- quanti articoli sono entrati in BIM Accademia;
 - i video aggiunti;
-- le notizie scartate o dubbie, con il motivo;
-- le nazioni nuove da suddividere;
-- l'indirizzo https://bimnews.github.io/.
+- le notizie scartate o dubbie, con il motivo, e le nazioni da suddividere.
+
+A Marco in chat scrivi AL MASSIMO poche decine di parole: l'esito (pubblicata o no, quante notizie), ciò che deve decidere, e il link https://github.com/bimnews/bimnews.github.io/blob/main/registro/aggiornamenti.md. Se la rassegna NON è pubblicata, dillo chiaramente in chat e allega la patch.
