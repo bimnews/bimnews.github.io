@@ -51,6 +51,53 @@ md=re.sub(r'^## 29\. Registro aggiornamenti e trascrizioni\n.*?(?=^### Avvertenz
 md=md.replace('### Avvertenza','## Avvertenza')
 for bad in ['Da approfondire','pagina interattiva','prossime versioni','versioni precedenti','non ho trovato']:
     assert bad not in md, bad
+
+# ---- aggiunte del 14/12/2026 (strumenti/nucleare/aggiunte/): segnaposto @@FRAG:nome@@ sostituiti dopo pandoc
+A=B+'/aggiunte/'
+def rd(n): return open(A+n,encoding='utf-8').read()
+FR={}
+def put(before,name,after=False):
+    global md
+    assert md.count(before)==1, before
+    FR[name]=rd(name) if name.endswith('.html') else name
+    tag='\n\n@@FRAG:%s@@\n\n'%name
+    md=md.replace(before,(before+tag) if after else (tag+before))
+# 3.1: lo schema mermaid diventa un albero in HTML
+md,k=re.subn(r'```mermaid\n.*?```\n','\n@@FRAG:famiglie.html@@\n',md,flags=re.S); assert k==1
+FR['famiglie.html']=rd('famiglie.html')
+md,k=re.subn(r'^> Nota tecnica per il sito:[^\n]*\n','',md,flags=re.M); assert k==1
+put('## 2. Come funziona una centrale','mappa.html')
+put('## 4. Timeline: 1942–2040','taglie.html')
+put('### 27.3 I mix design','sezioni.html')
+put('### 17.3 Il ritorno: la legge delega','italia-rifiuti.html')
+put('### 17.4 La filiera industriale','italia-siti.html')
+# 4: la tabella della timeline diventa una linea del tempo
+m=re.search(r'(## 4\. Timeline: 1942–2040\n\n)(\| Anno \| Evento \|\n\|---\|---\|\n(?:\|[^\n]*\n)+)',md); assert m
+def cat(a,e):
+    if re.search(r'Three Mile Island|Chernobyl|Fukushima',e) and a in ('1979','1986','2011'): return 'incidente'
+    if re.match(r'(2030|2033|2039)',a): return 'futuro'
+    if 'Italia' in e or 'Nuclitalia' in e or 'italian' in e: return 'italia'
+    return 'mondo'
+it=[]
+for r in m.group(2).strip().split('\n')[2:]:
+    a,e=[c.strip() for c in r.strip('|').split('|',1)]
+    e=subprocess.run(['pandoc','-f','gfm','-t','html5','--wrap=none'],input=e,capture_output=True,text=True,check=True).stdout.strip()
+    e=re.sub(r'^<p>|</p>$','',e)
+    it.append('<div class="tl-i %s"><span class="tl-y">%s</span><p>%s</p></div>'%(cat(a,e),a,e))
+FR['timeline']=('<div class="tl-leg"><span style="--k:var(--accent)">Nel mondo</span><span style="--k:var(--a2)">In Italia</span>'
+ '<span style="--k:var(--a5)">Incidenti</span><span style="--k:var(--a4)">Previsioni</span></div>\n<div class="tl">\n'+'\n'.join(it)+'\n</div>')
+md=md.replace(m.group(0),m.group(1)+'@@FRAG:timeline@@\n\n')
+# 17.2: data della CNAI corretta (MASE: proposta 15/3/2022, elenco delle 51 aree 13/12/2023, VAS dal 26/11/2024)
+a=[l for l in md.split('\n') if l.startswith('- ✅ **Deposito Nazionale e Parco Tecnologico**')]; assert len(a)==1
+md=md.replace(a[0],'- ✅ **Deposito Nazionale e Parco Tecnologico**: Sogin ha trasmesso la proposta di Carta Nazionale delle Aree Idonee (CNAI) il 15 marzo 2022; il MASE ha pubblicato l\'elenco delle 51 aree il 13 dicembre 2023 e il 26 novembre 2024 è partita la VAS sulla proposta ([MASE](https://www.mase.gov.it/comunicati/nucleare-pubblicato-lelenco-delle-51-aree-idonee-alla-localizzazione-del-deposito); [MASE, VAS](https://mase.gov.it/comunicati/nucleare-mase-al-procedura-vas-su-localizzazione-deposito-nazionale)). 🟡 Secondo le stime di Sogin riferite dal ministro il 25 giugno 2025, l\'autorizzazione unica potrebbe arrivare nel 2029 e il deposito entrare in esercizio nel 2039 ([MASE](https://www.mase.gov.it/portale/-/rifiuti-radioattivi-pichetto-deposito-non-piu-rinviabile-strategia-condivisa-con-i-territori-)).')
+# rimandi alla Parte III
+for h,t in [('## 9. ','> ➜ Le paure più diffuse (bomba, guerra, terremoti) e il confronto con gli altri disastri industriali sono nel [capitolo 29](#29-rifiuti-radioattivi-e-paure-del-nucleare-le-risposte-con-i-numeri).\n\n'),
+            ('## 13. Quanto costano','> ➜ Che cosa succede ai rifiuti nel tempo, chi li ricicla e dove finiranno: [capitolo 29](#29-rifiuti-radioattivi-e-paure-del-nucleare-le-risposte-con-i-numeri).\n\n'),
+            ('## 14. ','> ➜ Il confronto con eolico e fotovoltaico (produzione, durata, costi di sistema e una calcolatrice) è nel [capitolo 30](#30-nucleare-o-rinnovabili-il-confronto-dei-costi).\n\n')]:
+    i=md.find('\n'+h); assert i>0,h; md=md[:i+1]+t+md[i+1:]
+# Parte III prima dell'avvertenza
+i=md.find('## Avvertenza'); assert i>0
+md=md[:i]+rd('cap29.md')+'\n\n'+rd('cap30.md')+'\n\n'+md[i:]
 html=subprocess.run(['pandoc','-f','gfm','-t','html5','--wrap=none'],input=md,capture_output=True,text=True,check=True).stdout
 S=BeautifulSoup(html,'html.parser')
 for hr in S.find_all('hr'): hr.decompose()
@@ -80,11 +127,16 @@ for o in out:
     body+=('\n'.join(o)+'\n</section>\n') if isinstance(o,list) else o+'\n'
 # h3/h4 numerati restano; i sottotitoli h4 diventano h4, gli h5 non servono
 tpl=open(B+'/modello.html',encoding='utf-8').read()
-page=tpl.replace('{{TOC}}','\n'.join(toc)).replace('{{BODY}}',body)
+for k,v in FR.items():
+    if k=='mappa.html': v=v.replace('{{CENTRALI}}',open(A+'centrali.json',encoding='utf-8').read().replace('</','<\\/'))
+    t='<p>@@FRAG:%s@@</p>'%k; assert body.count(t)==1,k; body=body.replace(t,v)
+assert '@@FRAG' not in body
+page=tpl.replace('{{TOC}}','\n'.join(toc)).replace('{{BODY}}',body).replace('{{STILE}}',open(A+'stile.css',encoding='utf-8').read())
 open(R+'/manuali/centrali-nucleari.html','w',encoding='utf-8').write(page)
 lab=open(B+'/animazioni.html',encoding='utf-8').read()
 k='<div class="kicker">BIM News · Manuale sulle centrali nucleari · allegato interattivo</div>'
 assert k in lab
 lab=lab.replace(k,'<div class="kicker"><a href="centrali-nucleari.html" style="color:inherit">← Centrali nucleari: il manuale</a> · laboratorio interattivo</div>')
+lab=lab.replace('<meta name="viewport"','<meta name="robots" content="noindex">\n<meta name="viewport"',1)  # nascosto finché Marco rilegge
 open(R+'/manuali/'+'centrali-nucleari-animazioni.html','w',encoding='utf-8').write(lab)
 print('scritto',len(page),'byte,',len([t for t in toc if 'href' in t]),'capitoli')

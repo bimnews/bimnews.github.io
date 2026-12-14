@@ -1,0 +1,67 @@
+<h4 id="272-sezioni">Le pareti disegnate, tipologia per tipologia</h4>
+<p>Le sezioni mostrano gli strati della parete che separa il reattore dall'esterno, dall'interno (a sinistra) verso l'esterno (a destra). Gli strati sottili (liner e lamiere, pochi millimetri o centimetri) sono ingranditi per renderli visibili e il disegno non è in scala; i numeri sotto ogni strato rimandano alla legenda; i numeri sono quelli della tabella qui sopra, con lo stesso grado di affidabilità.</p>
+<div class="sez" id="sez"></div>
+<p class="codecap">Fonti degli spessori: EPR parete interna 1,30 m e cupola 1,00 m (FSAR dell'US EPR, 4 ft 3 in; ✅); le altre misure sono quelle della tabella del §27.2 (🟡 dove indicato). Dove la fonte non dà lo spessore, il disegno non lo quota.</p>
+<script>
+(function(){var B=document.getElementById('sez');if(!B)return;var NS='http://www.w3.org/2000/svg';
+/* strati: [etichetta, spessore di disegno in px, materiale, quota] — materiali: s acciaio, c calcestruzzo, p calcestruzzo precompresso, a aria, w acqua, t terreno, x sconosciuto */
+var T=[["PWR di II generazione · contenimento «large dry»",[["liner d'acciaio",4,"s","pochi mm"],["c.a. precompresso",110,"p","0,9–1,3 m 🟡"]],"Un solo guscio: il liner garantisce la tenuta, il calcestruzzo precompresso la resistenza alla pressione (4–5 bar)."],
+["EPR · doppia parete (III+)",[["liner",4,"s",""],["parete interna c.a.p.",104,"p","1,30 m ✅"],["intercapedine in depressione",22,"a",""],["guscio esterno in c.a.",70,"c","dal progetto"]],"La parete interna tiene la pressione; il guscio esterno protegge dall'impatto aereo e dagli eventi esterni. Sotto c'è il core catcher e una platea di circa 6 m 🟡."],
+["AP1000 · contenimento d'acciaio e shield building",[["contenimento d'acciaio",8,"s","≈ 4,4 cm 🟡"],["aria (raffreddamento passivo)",40,"a",""],["lamiera",3,"s",""],["calcestruzzo SC",70,"c","parete composita"],["lamiera",3,"s",""]],"L'aria che sale tra contenimento e shield building porta via il calore senza pompe: anche le prese d'aria sono strutture di sicurezza."],
+["BWRX-300 · contenimento interrato (SMR)",[["lamiera",3,"s",""],["calcestruzzo",60,"c","SCCV"],["lamiera",3,"s",""],["terreno",80,"t","pozzo ≈ 35 m 🟡"]],"Il contenimento è una struttura composita acciaio-calcestruzzo (SCCV) dentro un pozzo profondo: conta di più la geotecnica (spinta delle terre e della falda)."],
+["NuScale · modulo immerso in piscina (SMR)",[["contenimento d'acciaio",8,"s","Ø 4,6 m"],["acqua della piscina",80,"w",""],["liner inox",3,"s",""],["parete della piscina in c.a.",60,"c",""]],"L'acqua della piscina è insieme schermo e pozzo di calore finale: tenuta e sloshing sismico sono i temi strutturali."],
+["AGR · recipiente in calcestruzzo precompresso (PCPV)",[["liner d'acciaio raffreddato",5,"s",""],["calcestruzzo precompresso",150,"p","diversi metri"]],"Il calcestruzzo è il recipiente in pressione: precompressione molto alta e temperature del calcestruzzo tenute sotto controllo."]];
+function col(k){var m={s:'--muted',c:'--line',p:'--a4',a:'--soft',w:'--accent',t:'--a3',x:'--line'};return getComputedStyle(document.documentElement).getPropertyValue(m[k]).trim()}
+function el(n,a,t){var e=document.createElementNS(NS,n);for(var k in a)e.setAttribute(k,a[k]);if(t!=null)e.textContent=t;return e}
+function draw(){B.innerHTML='';T.forEach(function(t,ti){var f=document.createElement('figure'),h=document.createElement('h5');h.textContent=t[0];f.appendChild(h);
+ var ol=document.createElement('ol');ol.className='sez-leg';var s=el('svg',{viewBox:'0 0 300 124',role:'img','aria-label':'Sezione: '+t[0]});s.style.color='var(--ink)';
+ var x=36;s.appendChild(el('rect',{x:4,y:24,width:32,height:76,fill:col('a'),'fill-opacity':.6}));s.appendChild(el('text',{x:20,y:66,'font-size':8,'text-anchor':'middle',"class":"svgm"},'interno'));
+ t[1].forEach(function(l,i){var w=l[1]*0.95,o=el('rect',{x:x,y:24,width:w,height:76,fill:col(l[2]),stroke:'currentColor','stroke-width':.4});
+  if(l[2]=='w'||l[2]=='a')o.setAttribute('fill-opacity',.35);s.appendChild(o);
+  if(l[2]=='p'){for(var k=0;k<3;k++)s.appendChild(el('circle',{cx:x+w/2,cy:40+k*22,r:2.2,fill:'currentColor'}))}
+  if(l[2]=='c'||l[2]=='p'){for(var q=0;q<w;q+=9)s.appendChild(el('circle',{cx:x+q+4,cy:30+((q*7+ti*13)%64),r:.9,fill:'currentColor','fill-opacity':.45}))}
+  var cx=x+w/2,n=String(i+1);s.appendChild(el('line',{x1:cx,y1:100,x2:cx,y2:106,stroke:'currentColor','stroke-width':.5}));
+  s.appendChild(el('circle',{cx:cx,cy:113,r:5.2,fill:'var(--surface)',stroke:'currentColor','stroke-width':.6}));
+  s.appendChild(el('text',{x:cx,y:116,'font-size':7,'text-anchor':'middle','font-weight':700,fill:'currentColor'},n));
+  var li=document.createElement('li'),sw=document.createElement('i');sw.style.background=col(l[2]);li.appendChild(sw);
+  li.appendChild(document.createTextNode(l[0]+(l[3]?' · '+l[3]:'')));ol.appendChild(li);
+  x+=w});
+ s.appendChild(el('text',{x:Math.min(x+4,296),y:66,'font-size':8,"class":"svgm",'text-anchor':x>260?'end':'start'},x>260?'':'esterno'));
+ f.appendChild(s);f.appendChild(ol);var p=document.createElement('p');p.textContent=t[2];f.appendChild(p);B.appendChild(f)})}
+draw();new MutationObserver(draw).observe(document.documentElement,{attributes:true,attributeFilter:['data-theme']});
+})();
+</script>
+<h4 id="272-radiazioni">Quanto ferma il calcestruzzo: l'animazione</h4>
+<p>Ogni puntino è un fotone gamma che entra nella parete da sinistra. In ogni centimetro di materiale una parte dei fotoni viene assorbita o deviata; la curva in alto mostra quanti ne restano, in scala logaritmica. Si sceglie la parete e la sorgente: il risultato sotto dice quanti fotoni, su un miliardo, arrivano dall'altra parte.</p>
+<figure class="fig-x rad" id="rad">
+<div class="ctr"><label>Parete <select id="rad-w"><option value="110|c">Contenimento PWR · 1,10 m di calcestruzzo</option><option value="130|c" selected>EPR · parete interna 1,30 m</option><option value="100|h">Schermo in calcestruzzo pesante · 1,00 m</option><option value="4.4|s">Solo il contenimento d'acciaio dell'AP1000 · 4,4 cm</option><option value="30|c">Muro di un edificio comune · 30 cm</option></select></label>
+<label>Sorgente <select id="rad-e"><option value="0">Cs-137 (0,66 MeV)</option><option value="1" selected>Co-60 (1,17 e 1,33 MeV)</option></select></label></div>
+<canvas width="720" height="300" aria-label="Animazione dei fotoni gamma che attraversano la parete"></canvas>
+<div class="rad-out" aria-live="polite"></div>
+<figcaption><b>Fig. 27.1 · Attenuazione dei raggi gamma in una parete.</b> Modello semplificato: fascio stretto, I = I₀ · 2<sup>−x/HVL</sup>, senza il contributo della radiazione diffusa (build-up), che in un calcolo di progetto aumenta la dose trasmessa. Spessori di dimezzamento (HVL) da <a href="https://www.osha.gov/ionizing-radiation/control-prevention" target="_blank" rel="noopener">OSHA</a>: calcestruzzo 4,8 cm (Cs-137) e 6,6 cm (Co-60); acciaio 1,6 e 2,1 cm; piombo 0,7 e 1,2 cm. Calcestruzzo pesante: stima, HVL del calcestruzzo ordinario ridotto in proporzione alla densità (ipotesi 2,35 → 3,5 t/m³) 🟡. I neutroni seguono un'altra fisica: li rallentano e li catturano soprattutto l'acqua e l'idrogeno legato nel calcestruzzo (§21.6). Il disegno non è in scala con i fotoni reali.</figcaption>
+</figure>
+<script>
+(function(){var F=document.getElementById('rad');if(!F)return;var cv=F.querySelector('canvas'),cx=cv.getContext('2d'),out=F.querySelector('.rad-out'),sw=document.getElementById('rad-w'),se=document.getElementById('rad-e');
+var HVL={c:[4.8,6.6],s:[1.6,2.1],l:[0.7,1.2],h:[4.8*2.35/3.5,6.6*2.35/3.5]},NOME={c:'calcestruzzo',s:'acciaio',l:'piombo',h:'calcestruzzo pesante'};
+var red=matchMedia('(prefers-reduced-motion: reduce)').matches,P=[],L,M,H,x0=150,wpx,last=0;
+function cssv(k){return getComputedStyle(document.documentElement).getPropertyValue(k).trim()}
+function setup(){var v=sw.value.split('|');L=+v[0];M=v[1];H=HVL[M][+se.value];wpx=Math.max(14,Math.min(440,L*3.4));
+ var n=L/H,fr=Math.pow(2,-n),per=fr*1e9;
+ out.innerHTML='Spessore '+String(L).replace('.',',')+' cm di '+NOME[M]+' · HVL '+H.toFixed(1).replace('.',',')+' cm → <b>'+n.toFixed(1).replace('.',',')+' dimezzamenti</b>; passa una frazione di 10<sup>'+Math.log10(fr).toFixed(1).replace('.',',')+'</sup>: su un miliardo di fotoni ne arrivano '+(per>=1?'circa <b>'+Math.round(per).toLocaleString('it-IT')+'</b>':'<b>meno di uno</b> (in media '+per.toExponential(1).replace('.',',')+')')+'.'}
+function frame(t){var dt=Math.min(50,t-last);last=t;var W=720,Hh=300;cx.clearRect(0,0,W,Hh);
+ var ink=cssv('--code-ink')||'#e3ebf7';cx.fillStyle='rgba(150,160,180,.35)';cx.fillRect(x0,110,wpx,170);
+ cx.strokeStyle=ink;cx.globalAlpha=.6;cx.strokeRect(x0,110,wpx,170);cx.globalAlpha=1;
+ cx.fillStyle=ink;cx.font='13px sans-serif';cx.fillText('sorgente',20,200);cx.fillText(NOME[M],x0+4,128);cx.fillText('esterno',Math.min(x0+wpx+12,650),200);
+ /* curva log: da 1 (y=20) a 1e-15 (y=100) */
+ cx.beginPath();cx.strokeStyle='#f0b955';cx.lineWidth=2;for(var x=0;x<=600;x+=2){var d=x<x0?0:Math.min(x-x0,wpx)/wpx*L,lg=-d/H*Math.LN2/Math.LN10;var y=20+Math.min(15,-lg)/15*80;x?cx.lineTo(x+20,y):cx.moveTo(20,y)}cx.stroke();
+ cx.fillStyle=ink;cx.font='11px monospace';cx.fillText('1',4,24);cx.fillText('10⁻¹⁵',2,104);
+ if(!red||!P.length){while(P.length<160)P.push({x:20+Math.random()*120,y:120+Math.random()*150,v:.15+Math.random()*.1,a:1})}
+ var k=Math.LN2/(H*wpx/L);
+ P.forEach(function(p){if(!p.a)return;p.x+=p.v*dt*(red?0:1);if(p.x>x0&&p.x<x0+wpx&&Math.random()<1-Math.exp(-k*p.v*dt))p.a=0;if(p.x>700)p.a=0;
+  cx.fillStyle=p.x<x0?'#7fb0ec':'#f09ab9';cx.beginPath();cx.arc(p.x,p.y,2.4,0,7);cx.fill()});
+ P=P.filter(function(p){return p.a});if(!red)while(P.length<160)P.push({x:20+Math.random()*20,y:120+Math.random()*150,v:.15+Math.random()*.1,a:1});
+ if(!red)requestAnimationFrame(frame)}
+sw.onchange=se.onchange=function(){setup();if(red){P=[];frame(0)}};setup();
+if(red)frame(0);else requestAnimationFrame(function(t){last=t;frame(t)});
+})();
+</script>

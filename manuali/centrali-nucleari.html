@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
 <title>Centrali nucleari: il manuale · Le mie proposte · BIM News</title>
 <meta name="description" content="Come funziona e come si progetta una centrale nucleare: tipologie di reattore, strutture e calcestruzzo armato, sicurezza, qualità e controlli, rifiuti, costi, leggi nei vari paesi e il caso Italia, con le fonti e il grado di affidabilità di ogni dato.">
 <link rel="stylesheet" href="manuale.css">
@@ -12,6 +13,76 @@
 section.ch h3{margin-top:1.6rem}
 section.ch h4{margin-top:1.2rem}
 .tbl td,.tbl th{vertical-align:top}
+/* aggiunte grafiche del manuale (schema per famiglie, taglie, linea del tempo, mappa, sezioni, schermi) */
+.fam{display:grid;gap:.8rem;margin:1rem 0 1.4rem}
+.fam-root{justify-self:center;font-weight:800;padding:.55rem 1.2rem;border-radius:999px;background:var(--accent);color:#fff;font-size:1rem}
+:root[data-theme="dark"] .fam-root{color:#0f1a2b}
+.fam-cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:.9rem}
+.fam-col{border:1px solid var(--line);border-radius:18px;padding:.9rem;background:var(--surface);box-shadow:var(--shadow);position:relative}
+.fam-col>h4{margin:0 0 .2rem;font-size:1.02rem}
+.fam-col>p{margin:0 0 .7rem;font-size:.85rem;color:var(--muted)}
+.fam-col.t{border-top:6px solid var(--a2)}.fam-col.v{border-top:6px solid var(--a5)}
+.fam-g{border-left:3px solid var(--line);padding:.1rem 0 .1rem .8rem;margin:.55rem 0}
+.fam-g b{display:block;font-size:.9rem}
+.fam-g small{color:var(--muted);font-size:.78rem}
+.fam-chips{display:flex;flex-wrap:wrap;gap:.35rem;margin-top:.35rem}
+.fam-chip{font-family:var(--mono);font-size:.74rem;padding:.2rem .55rem;border-radius:999px;border:1px solid var(--line);background:var(--soft)}
+.fam-chip i{font-style:normal;color:var(--muted)}
+.fam-chip.no{background:var(--a5s);border-color:transparent}
+.fam-size{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.6rem}
+.fam-size div{border-radius:14px;padding:.6rem .7rem;background:var(--a3s);text-align:center}
+.fam-size b{display:block}.fam-size span{font-size:.8rem;color:var(--muted)}
+@media(max-width:560px){.fam-size{grid-template-columns:1fr}}
+.tl{position:relative;margin:1.2rem 0 1.4rem;padding-left:1.6rem}
+.tl::before{content:"";position:absolute;left:.55rem;top:.3rem;bottom:.3rem;width:3px;border-radius:3px;background:linear-gradient(var(--a2),var(--accent),var(--a4))}
+.tl-i{position:relative;margin:0 0 .75rem;padding:.6rem .85rem;border:1px solid var(--line);border-radius:14px;background:var(--surface);box-shadow:var(--shadow)}
+.tl-i::before{content:"";position:absolute;left:-1.38rem;top:.9rem;width:.85rem;height:.85rem;border-radius:50%;background:var(--surface);border:3px solid var(--k,var(--accent))}
+.tl-y{font-family:var(--mono);font-weight:800;font-size:.85rem;color:var(--k,var(--accent));display:block}
+.tl-i p{margin:.15rem 0 0;font-size:.95rem}
+.tl-i.mondo{--k:var(--accent)}.tl-i.italia{--k:var(--a2);background:var(--a2s)}.tl-i.incidente{--k:var(--a5);background:var(--a5s)}.tl-i.futuro{--k:var(--a4);border-style:dashed}
+.tl-leg{display:flex;flex-wrap:wrap;gap:.8rem;font-size:.8rem;color:var(--muted);margin:.4rem 0 .6rem}
+.tl-leg span::before{content:"";display:inline-block;width:.7rem;height:.7rem;border-radius:50%;margin-right:.3rem;vertical-align:-1px;border:3px solid var(--k)}
+@media(min-width:900px){.tl{padding-left:0}.tl::before{left:50%;margin-left:-1.5px}.tl-i{width:calc(50% - 1.6rem)}.tl-i:nth-child(odd){margin-left:auto}.tl-i:nth-child(even)::before{left:auto;right:-2.08rem}.tl-i:nth-child(odd)::before{left:-2.08rem}}
+.fig-x{margin:1.2rem 0 1.6rem}
+.fig-x svg{display:block;width:100%;height:auto}
+.fig-x .ctr{display:flex;flex-wrap:wrap;gap:.4rem;margin:.2rem 0 .7rem}
+.fig-x .ctr button{font:700 .76rem var(--mono);padding:.35rem .75rem;border-radius:999px;border:1px solid var(--line);background:var(--surface);color:var(--ink);cursor:pointer}
+.fig-x .ctr button[aria-pressed="true"]{background:var(--accent);color:#fff;border-color:transparent}
+:root[data-theme="dark"] .fig-x .ctr button[aria-pressed="true"]{color:#0f1a2b}
+.fig-x .ctr label{font-size:.82rem;display:inline-flex;align-items:center;gap:.3rem;padding:.25rem .5rem;border:1px solid var(--line);border-radius:999px;background:var(--surface)}
+.svgt{font-family:var(--body);fill:var(--ink)}
+.svgm{font-family:var(--mono);fill:var(--muted)}
+.np-wrap{position:relative;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:var(--soft);touch-action:none}
+.np-wrap svg{cursor:grab}
+.np-wrap .ctry{fill:var(--surface);stroke:var(--line);stroke-width:.3}
+.np-tip{position:absolute;pointer-events:none;background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:.4rem .6rem;font-size:.8rem;box-shadow:var(--shadow);max-width:240px;display:none;z-index:2}
+.np-info{margin-top:.6rem;padding:.7rem .9rem;border:1px solid var(--line);border-radius:12px;background:var(--surface);font-size:.92rem;min-height:3rem}
+.np-info table{font-size:.82rem;margin-top:.4rem}
+.np-leg{display:flex;flex-wrap:wrap;gap:.6rem;font-size:.78rem;margin:.5rem 0}
+.np-leg span::before{content:"";display:inline-block;width:.7rem;height:.7rem;border-radius:50%;margin-right:.3rem;vertical-align:-1px;background:var(--k)}
+.sez{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));gap:.9rem;margin:1rem 0 1.4rem}
+.sez figure{margin:0}
+.sez h5{margin:.1rem 0 .4rem;font-size:.95rem}
+.sez p{font-size:.82rem;color:var(--muted);margin:.4rem 0 0}
+.rad canvas{display:block;width:100%;height:auto;border-radius:12px;background:var(--code)}
+.rad-out{font-family:var(--mono);font-size:.85rem;margin-top:.5rem}
+.rad-out b{color:var(--accent)}
+.box.marco{border-left:6px solid var(--a3);background:var(--a3s)}
+
+.calc-np{border:1px solid var(--line);border-radius:14px;padding:.9rem 1rem;background:var(--surface);margin:1rem 0}
+.calc-np h4{margin:0 0 .5rem}
+.calc-np .calc-row{display:grid;gap:.6rem;grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr))}
+.calc-np label{display:flex;flex-direction:column;gap:.2rem;font-size:.88rem;color:var(--muted)}
+.calc-np input{width:100%;font:inherit;color:var(--ink);padding:.35rem .5rem;border-radius:8px;border:1px solid var(--line);background:var(--soft,transparent)}
+.calc-out{border-left:3px solid var(--accent);padding:.2rem .8rem;margin:.6rem 0}
+.calc-out b{color:var(--accent)}
+.fig-x select{max-width:100%;min-width:0}
+.fig-x .ctr label{max-width:100%;min-width:0;flex-wrap:wrap}
+
+.sez-leg{margin:.3rem 0 .2rem;padding-left:1.4rem;font-size:.85rem;color:var(--muted)}
+.sez-leg li{margin:.1rem 0}
+.sez-leg i{display:inline-block;width:.75rem;height:.75rem;border-radius:3px;border:1px solid var(--line);margin-right:.35rem;vertical-align:-1px}
+
 </style>
 <script>try{var t=localStorage.getItem("tema-2026");if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
 </head>
@@ -50,6 +121,9 @@ section.ch h4{margin-top:1.2rem}
 <li><a href="#26-le-generazioni-dei-reattori-chi-le-ha-definite-e-con-quale-criterio">26 · Le "generazioni" dei reattori: chi le ha definite e con quale criterio</a></li>
 <li><a href="#27-requisiti-strutturali-e-architettonici-per-tipologia-di-impianto">27 · Requisiti strutturali e architettonici per tipologia di impianto</a></li>
 <li><a href="#28-leggi-e-autorità-nei-paesi-che-usano-o-vogliono-usare-il-nucleare">28 · Leggi e autorità nei paesi che usano (o vogliono usare) il nucleare</a></li>
+<li class="tp">Parte III — Le domande di tutti</li>
+<li><a href="#29-rifiuti-radioattivi-e-paure-del-nucleare-le-risposte-con-i-numeri">29 · Rifiuti radioattivi e paure del nucleare: le risposte con i numeri</a></li>
+<li><a href="#30-nucleare-o-rinnovabili-il-confronto-dei-costi">30 · Nucleare o rinnovabili? Il confronto dei costi</a></li>
 <li><a href="#avvertenza">≡ · Avvertenza</a></li>
   </ol>
 </nav>
@@ -58,12 +132,14 @@ section.ch h4{margin-top:1.2rem}
   <div>
     <span class="kick">Le mie proposte · Manuale</span>
     <h1>Centrali nucleari: il manuale</h1>
-    <p>Progettazione, tipologie di reattore, strutture, sicurezza, rifiuti, costi e il caso Italia. Un manuale tecnico e divulgativo per chi progetta, con le fonti di ogni dato e la distinzione tra fatti verificati, dati da confermare e opinioni.</p>
+    <p>Progettazione, tipologie di reattore, strutture, sicurezza, rifiuti, costi e il caso Italia. Un manuale tecnico e divulgativo per chi progetta e per chi ha dei dubbi, con le fonti di ogni dato e la distinzione tra fatti verificati, dati da confermare e opinioni.</p>
   </div>
   <svg viewBox="0 0 360 240" role="img" aria-label="Una torre di raffreddamento e l'edificio di contenimento a cupola, stilizzati"><path d="M70 200c14-40 14-90 0-140h80c-14 50-14 100 0 140z" fill="none" stroke="currentColor" stroke-width="6" stroke-linejoin="round" opacity=".75"/><path d="M92 52c-6-14 6-26 18-22 6-12 26-10 28 4 12 0 16 14 8 20" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" opacity=".45"/><path d="M190 200v-60a50 50 0 0 1 100 0v60z" fill="none" stroke="#d9822b" stroke-width="6" stroke-linejoin="round"/><circle cx="240" cy="160" r="14" fill="none" stroke="#3b82f6" stroke-width="5"/><path d="M40 200h290" stroke="currentColor" stroke-width="5" stroke-linecap="round" opacity=".6"/></svg>
 </header>
 
-<div class="box idea"><b>Che cosa è questo manuale</b><p>La Parte I (capitoli 1–19) copre l'impianto generale: come funziona una centrale, le tipologie, la progettazione, le strutture, la sicurezza, i controlli, i rifiuti, i costi e il caso Italia. La Parte II (capitoli 20–28) approfondisce la fisica del nocciolo, i materiali e il calcestruzzo armato, pro e contro con i numeri, le tecnologie in sperimentazione, le schede dei video del canale «L'Avvocato dell'Atomo», le lezioni del MIT, le generazioni dei reattori, i requisiti strutturali per tipologia e le leggi nei vari paesi. Le fonti sono state verificate a dicembre 2026; i dati che cambiano nel tempo (numero di reattori, costi, leggi, stato dei cantieri) sono datati: prima di citarli altrove, conviene ricontrollarli.</p></div>
+<div class="box marco"><b>Perché questo manuale</b><p>Sono un sostenitore del nucleare, e lo dico subito. Questo manuale serve a scardinare, uno per uno, i dubbi che si sentono più spesso sul nucleare: la bomba, le scorie, i disastri, la guerra, i costi. Lo fa con i numeri e con le fonti, non con gli slogan. Proprio perché ho una posizione, ogni dato ha la sua fonte e le opinioni sono separate dai fatti e segnate con 🧭: chi la pensa diversamente può controllare tutto.</p></div>
+
+<div class="box idea"><b>Che cosa è questo manuale</b><p>La Parte I (capitoli 1–19) copre l'impianto generale: come funziona una centrale, le tipologie, la progettazione, le strutture, la sicurezza, i controlli, i rifiuti, i costi e il caso Italia. La Parte II (capitoli 20–28) approfondisce la fisica del nocciolo, i materiali e il calcestruzzo armato, pro e contro con i numeri, le tecnologie in sperimentazione, le schede dei video del canale «L'Avvocato dell'Atomo», le lezioni del MIT, le generazioni dei reattori, i requisiti strutturali per tipologia e le leggi nei vari paesi. La Parte III (capitoli 29–30) risponde alle domande di tutti: rifiuti, bomba, guerra, terremoti, disastri a confronto e costi rispetto alle rinnovabili. Le fonti sono state verificate a dicembre 2026; i dati che cambiano nel tempo (numero di reattori, costi, leggi, stato dei cantieri) sono datati: prima di citarli altrove, conviene ricontrollarli.</p></div>
 
 <div class="box tip">
 <p><strong>Legenda affidabilità</strong></p>
@@ -88,6 +164,67 @@ section.ch h4{margin-top:1.2rem}
 <li>✅ <strong>Italia</strong>: legge delega sul "nucleare sostenibile" approvata definitivamente dal Senato il 23 settembre 2026; il Governo ha 12 mesi per i decreti attuativi (vedi <a href="#17-sezione-italia">§17</a>).</li>
 </ul>
 
+
+
+
+<h3 id="11-dove-sono-le-centrali">1.1 Dove sono le centrali: la mappa</h3>
+<p>Ogni punto è un sito con uno o più reattori; il colore indica la tipologia prevalente, la grandezza il numero di reattori. Con i filtri si scelgono gli stati (in esercizio, in costruzione, chiusi…); un clic su un punto mostra la scheda del sito. Si può ingrandire con i pulsanti o con la rotellina e spostare la mappa trascinandola.</p>
+<figure class="fig-x" id="np-map">
+<div class="ctr" role="group" aria-label="Filtri della mappa">
+<label><input type="checkbox" value="op" checked> In esercizio</label><label><input type="checkbox" value="uc" checked> In costruzione</label><label><input type="checkbox" value="pl"> Pianificati</label><label><input type="checkbox" value="so" checked> Esercizio sospeso</label><label><input type="checkbox" value="sh"> Chiusi</label>
+<button type="button" data-zm="1.6" aria-label="Ingrandisci">+</button><button type="button" data-zm="0.625" aria-label="Riduci">−</button><button type="button" data-zm="0" >Tutto il mondo</button><button type="button" data-eu>Europa</button>
+</div>
+<div class="np-wrap"><svg viewBox="0 0 720 350" role="img" aria-label="Mappa del mondo con le centrali nucleari"><g class="np-c"></g><g class="np-p"></g><g class="np-l"></g></svg><div class="np-tip"></div></div>
+<div class="np-leg" id="np-leg"></div>
+<div class="np-info" aria-live="polite">Seleziona un punto sulla mappa.</div>
+<figcaption><b>Fig. 1.1 · Le centrali nucleari nel mondo.</b> Dati: <a href="https://github.com/cristianst85/GeoNuclearData" target="_blank" rel="noopener">GeoNuclearData</a> (fonti WNA e IAEA PRIS), versione aggiornata al 3 marzo 2024, raggruppati per sito; coordinate approssimate. Lo stato dei singoli reattori può essere cambiato dopo quella data: per il dato aggiornato vale <a href="https://pris.iaea.org/pris/" target="_blank" rel="noopener">PRIS dell'IAEA</a>. Banca dati derivata distribuita con licenza <a href="https://opendatacommons.org/licenses/odbl/1-0/" target="_blank" rel="noopener">ODbL 1.0</a>. Confini dei paesi: la mappa di BIM News.</figcaption>
+</figure>
+<script type="application/json" id="np-data">[["Ågesta","Sweden",59.206,18.083,[["sh","PHWR","",9]]],["Akademik Lomonosov","Russia",69.71,170.306,[["op","PWR","KLT-40S 'Floating'",30],["op","PWR","KLT-40S 'Floating'",30]]],["Akkuyu","Türkiye",36.144,33.541,[["uc","PWR","VVER V-509",1114],["uc","PWR","VVER V-509",1114],["uc","PWR","VVER V-509",1114],["uc","PWR","VVER V-509",1114]]],["Aktau","Kazakhstan",43.607,51.283,[["sh","FBR","BN-350",52]]],["Almaraz","Spain",39.807,-5.698,[["op","PWR","WH 3LP",900],["op","PWR","WH 3LP",900]]],["Angra","Brazil",-23.008,-44.457,[["op","PWR","WH 2LP",609],["op","PWR","PRE KONVOI",1245],["uc","PWR","PRE KONVOI",1340]]],["APS-1 Obninsk","Russia",55.084,36.57,[["sh","LWGR","AM-1",5]]],["Arkansas Nuclear One","United States",35.31,-93.23,[["op","PWR","B&W LLP (DRYAMB)",850],["op","PWR","CE 2LP (DRYAMB)",912]]],["Armenian","Armenia",40.182,44.147,[["sh","PWR","VVER V-270",376],["op","PWR","VVER V-270",375],["pl","PWR","",0]]],["Asco","Spain",41.202,0.571,[["op","PWR","WH 3LP",888],["op","PWR","WH 3LP",888]]],["Atucha","Argentina",-33.967,-59.209,[["op","PHWR","PHWR KWU",319],["op","PHWR","PHWR KWU",692]]],["Balakovo","Russia",52.092,47.952,[["op","PWR","VVER V-320",950],["op","PWR","VVER V-320",950],["op","PWR","VVER V-320",950],["op","PWR","VVER V-320",950]]],["Baltic","Russia",54.939,22.162,[["uc","PWR","VVER V-491",1109]]],["Barakah","United Arab Emirates",23.953,52.193,[["op","PWR","APR-1400",1310],["op","PWR","APR-1400",1310],["op","PWR","APR-1400",1310],["uc","PWR","APR-1400",1310]]],["Barseback","Sweden",55.745,12.926,[["sh","BWR","AA-II",570],["sh","BWR","AA-II",570]]],["Beaver Valley","United States",40.624,-80.432,[["op","PWR","WH 3LP (DRYSUB)",835],["op","PWR","WH 3LP (DRYSUB)",836]]],["Belarusian","Belarus",54.767,26.117,[["op","PWR","VVER V-491",1110],["op","PWR","VVER V-491",1110]]],["Belleville","France",47.511,2.871,[["op","PWR","P4 REP 1300",1310],["op","PWR","P4 REP 1300",1310]]],["Beloyarsk","Russia",56.842,61.321,[["sh","LWGR","AMB-100",102],["sh","LWGR","AMB-200",146],["op","FBR","BN-600",560],["op","FBR","BN-800",820],["pl","FBR","BN-1200",0]]],["Berkeley","United Kingdom",51.692,-2.494,[["sh","GCR","MAGNOX",138],["sh","GCR","MAGNOX",138]]],["Beznau","Switzerland",47.552,8.229,[["op","PWR","WH 2LP",350],["op","PWR","WH 2LP",350]]],["Biblis-A","Germany",49.709,8.415,[["sh","PWR","PWR",1146]]],["Biblis-B","Germany",49.709,8.415,[["sh","PWR","PWR",1178]]],["Big Rock Point","United States",45.359,-85.195,[["sh","BWR","",72]]],["Bilibino","Russia",68.059,166.492,[["sh","LWGR","EGP-6",11],["op","LWGR","EGP-6",11],["op","LWGR","EGP-6",11],["op","LWGR","EGP-6",11]]],["Blayais","France",45.256,-0.691,[["op","PWR","CP1",910],["op","PWR","CP1",910],["op","PWR","CP1",910],["op","PWR","CP1",910]]],["Bohunice","Slovakia",48.494,17.687,[["sh","PWR","VVER V-230",408],["sh","PWR","VVER V-230",408],["op","PWR","VVER V-213",466],["op","PWR","VVER V-213",466]]],["Bohunice-A","Slovakia",48.494,17.687,[["sh","HWGCR","KS 150",110]]],["BONUS","United States",18.365,-67.268,[["sh","BWR","Superheater",17]]],["Borssele","Netherlands",51.431,3.719,[["op","PWR","KWU 2LP",495]]],["BR","Belgium",51.217,5.099,[["sh","PWR","Prototype",11]]],["Bradwell","United Kingdom",51.742,0.899,[["sh","GCR","MAGNOX",150],["sh","GCR","MAGNOX",150]]],["Braidwood","United States",41.247,-88.23,[["op","PWR","WH 4LP (DRYAMB)",1120],["op","PWR","WH 4LP (DRYAMB)",1120]]],["Brokdorf","Germany",53.85,9.345,[["sh","PWR","PWR",1307]]],["Browns Ferry","United States",34.704,-87.119,[["op","BWR","BWR-4 (Mark 1)",1065],["op","BWR","BWR-4 (Mark 1)",1065],["op","BWR","BWR-4 (Mark 1)",1065]]],["Bruce","Canada",44.341,-81.572,[["op","PHWR","CANDU 791",732],["op","PHWR","CANDU 791",732],["op","PHWR","CANDU 750A",750],["op","PHWR","CANDU 750A",750],["op","PHWR","CANDU 750B",822],["op","PHWR","CANDU 750B",822],["op","PHWR","CANDU 750B",822],["op","PHWR","CANDU 750B",795]]],["Brunsbuettel","Germany",53.891,9.202,[["sh","BWR","BWR-69",770]]],["Brunswick","United States",33.958,-78.007,[["op","BWR","BWR-4 (Mark 1)",821],["op","BWR","BWR-4 (Mark 1)",821]]],["Bugey","France",45.796,5.268,[["sh","GCR","UNGG",540],["op","PWR","CP0",920],["op","PWR","CP0",920],["op","PWR","CP0",900],["op","PWR","CP0",900]]],["Bushehr","Iran",28.831,50.887,[["op","PWR","VVER V-446",915],["uc","PWR","V-528 VVER-1000 AES-92 GIII+",974],["pl","?","",0],["pl","?","",0]]],["Byron","United States",42.074,-89.277,[["op","PWR","WH 4LP (DRYAMB)",1120],["op","PWR","WH 4LP (DRYAMB)",1120]]],["Calder Hall","United Kingdom",54.42,-3.491,[["sh","GCR","MAGNOX",35],["sh","GCR","MAGNOX",35],["sh","GCR","MAGNOX",35],["sh","GCR","MAGNOX",35]]],["Callaway","United States",38.763,-91.781,[["op","PWR","WH 4LP (DRYAMB)",1171]]],["Calvert Cliffs","United States",38.435,-76.439,[["op","PWR","CE 2LP (DRYAMB)",845],["op","PWR","CE 2LP (DRYAMB)",845]]],["Caorso","Italy",45.072,9.872,[["sh","BWR","BWR-4 (Mark 2)",840]]],["CAREM","Argentina",-33.967,-59.211,[["uc","PWR","CAREM Prototype (Integrated-PWR)",25]]],["Carolinas CVTR","United States",34.263,-81.33,[["sh","PHWR","Prototype",17]]],["Catawba","United States",35.053,-81.071,[["op","PWR","WH 4LP (ICECND)",1145],["op","PWR","WH 4LP (ICECND)",1145]]],["Cattenom","France",49.416,6.217,[["op","PWR","P4 REP 1300",1300],["op","PWR","P4 REP 1300",1300],["op","PWR","P4 REP 1300",1300],["op","PWR","P4 REP 1300",1300]]],["CEFR","China",39.739,116.03,[["op","FBR","BN-20",20]]],["Cernavoda","Romania",44.322,28.061,[["op","PHWR","CANDU 6",650],["op","PHWR","CANDU 6",650],["uc","PHWR","",655],["uc","PHWR","",655]]],["Changjiang","China",19.461,108.9,[["op","PWR","CNP-600",601],["op","PWR","CNP-600",601],["uc","PWR","HPR1000",1000],["uc","PWR","HPR1000",1000]]],["Chapelcross","United Kingdom",55.014,-3.223,[["sh","GCR","MAGNOX",35],["sh","GCR","MAGNOX",35],["sh","GCR","MAGNOX",35],["sh","GCR","MAGNOX",35]]],["CHASNUPP","Pakistan",32.392,71.463,[["op","PWR","CNP-300",300],["op","PWR","CNP-300",300],["op","PWR","CNP-300",315],["op","PWR","CNP-300",313]]],["Chernobyl","Ukraine",51.389,30.103,[["sh","LWGR","RBMK",925],["sh","LWGR","RBMK",925],["sh","LWGR","RBMK",925],["sh","LWGR","RBMK",925]]],["Chin Shan","Taiwan",25.292,121.567,[["sh","BWR","BWR-4 (Mark 1)",604],["sh","BWR","BWR-4 (Mark 1)",604]]],["Chinon-A","France",47.232,0.167,[["sh","GCR","UNGG",68],["sh","GCR","UNGG",170],["sh","GCR","UNGG",480]]],["Chinon-B","France",47.232,0.167,[["op","PWR","CP2",870],["op","PWR","CP2",870],["op","PWR","CP2",905],["op","PWR","CP2",905]]],["Chooz-A","France",50.086,4.792,[["sh","PWR","CHOOZ-A",280]]],["Chooz-B","France",50.086,4.792,[["op","PWR","N4 REP 1450",1455],["op","PWR","N4 REP 1450",1455]]],["Civaux","France",46.457,0.654,[["op","PWR","N4 REP 1450",1450],["op","PWR","N4 REP 1450",1450]]],["Clinton","United States",40.172,-88.834,[["op","BWR","BWR-6 (Mark 3)",950]]],["Cofrentes","Spain",39.216,-1.051,[["op","BWR","BWR-6 (Mark 3)",939]]],["Columbia","United States",46.471,-119.333,[["op","BWR","BWR-5 (Mark 2)",1100]]],["Comanche Peak","United States",32.301,-97.787,[["op","PWR","WH 4LP (DRYAMB)",1150],["op","PWR","WH 4LP (DRYAMB)",1150]]],["Cooper","United States",40.361,-95.643,[["op","BWR","BWR-4 (Mark 1)",778]]],["Cruas","France",44.634,4.757,[["op","PWR","CP2",880],["op","PWR","CP2",915],["op","PWR","CP2",880],["op","PWR","CP2",880]]],["Crystal River","United States",28.966,-82.697,[["sh","PWR","B&W LLP (DRYAMB)",825]]],["Dampierre","France",47.732,2.513,[["op","PWR","CP1",890],["op","PWR","CP1",890],["op","PWR","CP1",890],["op","PWR","CP1",890]]],["Darlington","Canada",43.867,-78.724,[["op","PHWR","CANDU 850",881],["op","PHWR","CANDU 850",881],["op","PHWR","CANDU 850",881],["op","PHWR","CANDU 850",881],["pl","PHWR","",0],["pl","PHWR","",0]]],["Davis Besse","United States",41.597,-83.092,[["op","PWR","B&W RLP (DRYAMB)",906]]],["Daya Bay","China",22.599,114.544,[["op","PWR","M310",930],["op","PWR","M310",930]]],["Diablo Canyon","United States",35.212,-120.854,[["op","PWR","WH 4LP (DRYAMB)",1084],["op","PWR","WH 4LP (DRYAMB)",1106]]],["Doel","Belgium",51.323,4.259,[["op","PWR","WH 2LP",392],["op","PWR","WH 2LP",445],["sh","PWR","WH 3LP",890],["op","PWR","WH 3LP",1000]]],["Donald Cook","United States",41.975,-86.564,[["op","PWR","WH 4LP (ICECDN)",1030],["op","PWR","WH 4LP (ICECDN)",1100]]],["Douglas Point","Canada",44.326,-81.601,[["sh","PHWR","CANDU 200",203]]],["Dounreay DFR","United Kingdom",58.577,-3.745,[["sh","FBR","",14]]],["Dounreay PFR","United Kingdom",58.577,-3.745,[["sh","FBR","",234]]],["Dresden","United States",41.353,-88.349,[["sh","BWR","",192],["op","BWR","BWR-3 (Mark 1)",794],["op","BWR","BWR-3 (Mark 1)",794]]],["Duane Arnold","United States",42.101,-91.776,[["sh","BWR","BWR-4 (Mark 1)",601]]],["Dukovany","Czechia",49.089,16.149,[["op","PWR","VVER V-213",420],["op","PWR","VVER V-213",420],["op","PWR","VVER V-213",420],["op","PWR","VVER V-213",420]]],["Dungeness-A","United Kingdom",50.914,0.962,[["sh","GCR","MAGNOX",275],["sh","GCR","MAGNOX",275]]],["Dungeness-B","United Kingdom",50.914,0.962,[["sh","GCR","AGR",607],["sh","GCR","AGR",607]]],["El Dabaa","Egypt",31.044,28.498,[["uc","PWR","VVER-1200",1100],["uc","PWR","VVER-1200",1100],["uc","PWR","VVER-1200",1100]]],["EL","France",48.35,-3.867,[["sh","HWGCR","Monts-D'Arree",70]]],["Elk River","United States",45.297,-93.557,[["sh","BWR","",22]]],["Embalse","Argentina",-32.232,-64.442,[["op","PHWR","CANDU 6",608]]],["Emsland","Germany",52.471,7.322,[["sh","PWR","Konvoi",1242]]],["Enrico Fermi","Italy",45.183,8.283,[["sh","PWR","WH 4LP",247]]],["Enrico Fermi","United States",41.96,-83.257,[["sh","FBR","Liquid Metal FBR",60],["op","BWR","BWR-4 (Mark 1)",1093]]],["Fangchenggang","China",21.6,108.3,[["op","PWR","CPR-1000",1000],["op","PWR","CPR-1000",1000],["op","PWR","HPR1000",1000],["uc","PWR","HPR1000",1000]]],["Fangjiashan","China",30.416,120.951,[["op","PWR","CPR-1000",1000],["op","PWR","CPR-1000",1000]]],["Farley","United States",31.223,-85.115,[["op","PWR","WH 3LP (DRYAMB)",829],["op","PWR","WH 3LP (DRYAMB)",829]]],["Fessenheim","France",47.903,7.564,[["sh","PWR","CP0",880],["sh","PWR","CP0",880]]],["FitzPatrick","United States",43.521,-76.403,[["op","BWR","BWR-4 (Mark 1)",821]]],["Flamanville","France",49.537,-1.881,[["op","PWR","P4 REP 1300",1330],["op","PWR","P4 REP 1300",1330],["uc","PWR","EPR",1630]]],["Forsmark","Sweden",60.405,18.168,[["op","BWR","AA-III, BWR-2500",900],["op","BWR","AA-III, BWR-2500",900],["op","BWR","AA-IV, BWR-3000",1050]]],["Fort Calhoun","United States",41.52,-96.076,[["sh","PWR","CE 2LP",478]]],["Fort St. Vrain","United States",40.244,-104.874,[["sh","HTGR","",330]]],["Fugen ATR","Japan",35.751,136.02,[["sh","HWLWR","ATR",148]]],["Fukushima Daiichi","Japan",37.423,141.032,[["sh","BWR","BWR-3",439],["sh","BWR","BWR-4",760],["sh","BWR","BWR-4",760],["sh","BWR","BWR-4",760],["sh","BWR","BWR-4",760],["sh","BWR","BWR-5",1067]]],["Fukushima Daini","Japan",37.315,141.024,[["sh","BWR","BWR-5",1067],["sh","BWR","BWR-5",1067],["sh","BWR","BWR-5",1067],["sh","BWR","BWR-5",1067]]],["Fuqing","China",25.443,119.453,[["op","PWR","CNP-1000",1000],["op","PWR","CNP-1000",1000],["op","PWR","CNP-1000",1000],["op","PWR","CNP-1000",1000],["op","PWR","HPR1000",1075],["op","PWR","HPR1000",1075]]],["G","France",44.142,4.713,[["sh","GCR","",36],["sh","GCR","",36]]],["Garigliano","Italy",41.258,13.835,[["sh","BWR","BWR-1",150]]],["GE Vallecitos","United States",37.613,-121.84,[["sh","BWR","25",24]]],["Genkai","Japan",33.518,129.837,[["sh","PWR","M (2-loop)",529],["sh","PWR","M (2-loop)",529],["op","PWR","M (4-loop)",1127],["op","PWR","M (4-loop)",1127]]],["Gentilly","Canada",46.395,-72.357,[["sh","HWLWR","HW BLWR 250",250],["sh","PHWR","CANDU 6",645]]],["Dodewaard","Netherlands",51.899,5.687,[["sh","BWR","GE design",54]]],["Goesgen","Switzerland",47.366,7.969,[["op","PWR","PWR 3 Loop",920]]],["Golfech","France",44.105,0.845,[["op","PWR","P4 REP 1300",1310],["op","PWR","P4 REP 1300",1310]]],["Grafenrheinfeld","Germany",49.984,10.186,[["sh","PWR","PWR",1225]]],["Grand Gulf","United States",32.007,-91.045,[["op","BWR","BWR-6 (Mark 3)",1250]]],["Gravelines","France",51.014,2.138,[["op","PWR","CP1",910],["op","PWR","CP1",910],["op","PWR","CP1",910],["op","PWR","CP1",910],["op","PWR","CP1",910],["op","PWR","CP1",910]]],["Greifswald","Germany",54.143,13.668,[["sh","PWR","VVER V-230",440],["sh","PWR","VVER V-230",408],["sh","PWR","VVER V-230",408],["sh","PWR","VVER V-230",408],["sh","PWR","VVER V-213",408]]],["Grohnde","Germany",52.033,9.412,[["sh","PWR","PWR",1289]]],["Grosswelzheim","Germany",50.055,8.985,[["sh","BWR","Superheated steam reactor",23]]],["Gundremmingen-A","Germany",48.513,10.401,[["sh","BWR","",237]]],["Gundremmingen-B","Germany",48.513,10.401,[["sh","BWR","BWR-72",1244]]],["Gundremmingen-C","Germany",48.513,10.401,[["sh","BWR","BWR-72",1249]]],["H. B. Robinson","United States",34.402,-80.158,[["op","PWR","WH 3LP (DRYAMB)",700]]],["Haddam Neck","United States",41.483,-72.5,[["sh","PWR","",582]]],["Haiyang","China",36.704,121.382,[["op","PWR","AP-1000",1126],["op","PWR","AP-1000",1126],["uc","PWR","CAP1000",1161],["uc","PWR","CAP1000",1161]]],["Hallam","United States",40.559,-96.785,[["sh","OCR","LMGMR (SGR-Sodium cooled graphite moderated reactor)",75]]],["Hamaoka","Japan",34.621,138.141,[["sh","BWR","BWR-4",516],["sh","BWR","BWR-4",814],["so","BWR","BWR-5",1056],["so","BWR","BWR-5",1092],["so","BWR","ABWR",1325],["pl","ABWR","",0]]],["Hanbit","South Korea",35.405,126.41,[["op","PWR","WH F",903],["op","PWR","WH F",903],["op","PWR","OPR-1000",950],["op","PWR","OPR-1000",950],["op","PWR","OPR-1000",950],["op","PWR","OPR-1000",993]]],["Hanul","South Korea",37.09,129.384,[["op","PWR","France CPI",903],["op","PWR","France CPI",903],["op","PWR","OPR-1000",997],["op","PWR","OPR-1000",950],["op","PWR","OPR-1000",950],["op","PWR","OPR-1000",950]]],["Hartlepool-A","United Kingdom",54.634,-1.18,[["op","GCR","AGR",590],["op","GCR","AGR",595]]],["Hatch","United States",31.935,-82.346,[["op","BWR","BWR-4 (Mark 1)",777],["op","BWR","BWR-4 (Mark 1)",784]]],["Heysham-A","United Kingdom",54.029,-2.912,[["op","GCR","AGR",611],["op","GCR","AGR",611]]],["Heysham-B","United Kingdom",54.029,-2.912,[["op","GCR","AGR",615],["op","GCR","AGR",615]]],["Higashi Dori","Japan",41.188,141.393,[["so","BWR","BWR-5",1067],["pl","ABWR","",0],["pl","ABWR","",0],["pl","ABWR","",0]]],["Hinkley Point-A","United Kingdom",51.209,-3.131,[["sh","GCR","MAGNOX",250],["sh","GCR","MAGNOX",250]]],["Hinkley Point-B","United Kingdom",51.209,-3.131,[["sh","GCR","AGR",625],["sh","GCR","AGR",625]]],["Hinkley Point-C","United Kingdom",51.209,-3.131,[["uc","PWR","EPR-1750",1630],["uc","PWR","EPR-1750",1630]]],["Hongyanhe","China",39.797,121.477,[["op","PWR","CPR-1000",1061],["op","PWR","CPR-1000",1061],["op","PWR","CPR-1000",1061],["op","PWR","CPR-1000",1061],["op","PWR","ACPR-1000",1061],["op","PWR","ACPR-1000",1061]]],["Hope Creek","United States",39.467,-75.535,[["op","BWR","BWR-4 (Mark 1)",1067]]],["Humboldt Bay","United States",40.741,-124.21,[["sh","BWR","Natural cir.",65]]],["Hunterston-A","United Kingdom",55.722,-4.893,[["sh","GCR","MAGNOX",150],["sh","GCR","MAGNOX",150]]],["Hunterston-B","United Kingdom",55.722,-4.893,[["sh","GCR","AGR",624],["sh","GCR","AGR",624]]],["Ignalina","Lithuania",55.604,26.562,[["sh","LWGR","RBMK-1500",1500],["sh","LWGR","RBMK-1500",1500]]],["Ikata","Japan",33.491,132.309,[["sh","PWR","M (2-loop)",538],["sh","PWR","M (2-loop)",538],["op","PWR","M (3-loop)",846]]],["Indian Point","United States",41.27,-73.95,[["sh","PWR","PWR",265],["sh","PWR","WH 4LP (DRYAMB)",873],["sh","PWR","WH 4LP (DRYAMB)",965]]],["Isar","Germany",48.607,12.296,[["sh","BWR","BWR-69",870],["sh","PWR","Konvoi",1285]]],["Jaitapur","India",16.595,73.341,[["pl","PWR","",0],["pl","PWR","",0]]],["Jose Cabrera","Spain",40.362,-2.818,[["sh","PWR","WH 1LP",153]]],["JPDR","Japan",36.462,140.61,[["sh","BWR","BWR-1",10]]],["AVR Juelich","Germany",50.903,6.421,[["sh","HTGR","Pebble bed reactor prototype",13]]],["Kahl","Germany",50.059,8.987,[["sh","BWR","BWR",15]]],["Kaiga","India",14.865,74.438,[["op","PHWR","Horizontal Pressure Tube type",202],["op","PHWR","Horizontal Pressure Tube type",202],["op","PHWR","Horizontal Pressure Tube type",202],["op","PHWR","Horizontal Pressure Tube type",202],["pl","PWR","",0],["pl","PWR","",0]]],["Kakrapar","India",21.236,73.351,[["op","PHWR","Horizontal Pressure Tube type",202],["op","PHWR","Horizontal Pressure Tube type",202],["op","PHWR","PHWR-700",630],["uc","PHWR","PHWR-700",630]]],["Kalinin","Russia",57.903,35.057,[["op","PWR","VVER V-338",950],["op","PWR","VVER V-338",950],["op","PWR","VVER V-320",950],["op","PWR","VVER V-320",950]]],["Kalpakkam","India",12.553,80.174,[["uc","FBR","Prototype",470],["so","PHWR","Horizontal Pressure Tube type",202],["op","PHWR","Horizontal Pressure Tube type",202]]],["KANUPP","Pakistan",24.845,66.79,[["sh","PHWR","CANDU-137 MW",125],["op","PWR","ACP-1000",1017],["op","PWR","ACP-1000",1014]]],["MZFR","Germany",49.104,8.432,[["sh","PHWR","",50]]],["Kashiwazaki Kariwa","Japan",37.434,138.598,[["so","BWR","BWR-5",1067],["so","BWR","BWR-5",1067],["so","BWR","BWR-5",1067],["so","BWR","BWR-5",1067],["so","BWR","BWR-5",1067],["so","BWR","ABWR",1315],["so","BWR","ABWR",1315]]],["Kewaunee","United States",44.47,-87.498,[["sh","PWR","WH 2LP (DRYAMB)",535]]],["Khmelnitski","Ukraine",50.301,26.649,[["op","PWR","VVER V-320",950],["op","PWR","VVER V-320",950],["uc","PWR","VVER",1035],["uc","PWR","VVER",1035]]],["KNK-II","Germany",49.098,8.441,[["sh","FBR","Prototype",18]]],["Koeberg","South Africa",-33.677,18.433,[["op","PWR","CP1",921],["op","PWR","CP1",921]]],["Kola","Russia",67.467,32.491,[["op","PWR","VVER V-230",411],["op","PWR","VVER V-230",411],["op","PWR","VVER V-213",411],["op","PWR","VVER V-213",411]]],["Kori","South Korea",35.321,129.295,[["sh","PWR","WH 60",558],["op","PWR","WH F",618],["op","PWR","WH F",1001],["op","PWR","WH F",1012]]],["Kozloduy","Bulgaria",43.744,23.776,[["sh","PWR","VVER V-230",408],["sh","PWR","VVER V-230",408],["sh","PWR","VVER V-230",408],["sh","PWR","VVER V-230",408],["op","PWR","VVER V-320",953],["op","PWR","VVER V-320",1003]]],["Krsko","Slovenia",45.939,15.516,[["op","PWR","WH 2LP",632]]],["Kruemmel","Germany",53.41,10.41,[["sh","BWR","BWR-69",1260]]],["Kudankulam","India",8.167,77.713,[["op","PWR","VVER V-412",917],["op","PWR","VVER V-412",917],["uc","PWR","VVER V-412",917],["uc","PWR","VVER V-412",917],["uc","PWR","VVERV412",917],["uc","PWR","VVERV412",917]]],["Kuosheng","Taiwan",25.203,121.662,[["sh","BWR","BWR-6",948],["sh","BWR","BWR-6",948]]],["Kursk","Russia",51.674,35.607,[["sh","LWGR","RBMK-1000",925],["op","LWGR","RBMK-1000",925],["op","LWGR","RBMK-1000",925],["op","LWGR","RBMK-1000",925]]],["LaCrosse","United States",43.559,-91.23,[["sh","BWR","",50]]],["Laguna Verde","Mexico",19.719,-96.405,[["op","BWR","BWR-5",780],["op","BWR","BWR-5",780]]],["LaSalle","United States",41.246,-88.672,[["op","BWR","BWR-5 (Mark 2)",1078],["op","BWR","BWR-5 (Mark 2)",1078]]],["Latina","Italy",41.427,12.808,[["sh","GCR","MAGNOX",200]]],["Leibstadt","Switzerland",47.601,8.183,[["op","BWR","BWR-6",960]]],["Leningrad 2","Russia",59.837,29.039,[["op","PWR","VVER V-491",1066],["op","PWR","VVER V-491",1066],["pl","PWR","VVER V-491",1085],["pl","PWR","VVER V-491",1085]]],["Leningrad","Russia",59.837,29.039,[["sh","LWGR","RBMK-1000",925],["sh","LWGR","RBMK-1000",925],["op","LWGR","RBMK-1000",925],["op","LWGR","RBMK-1000",925]]],["Limerick","United States",40.225,-75.584,[["op","BWR","BWR-4 (Mark 2)",1055],["op","BWR","BWR-4 (Mark 2)",1055]]],["Lingao","China",22.606,114.55,[["op","PWR","M310",950],["op","PWR","M310",950],["op","PWR","CPR-1000",1007],["op","PWR","CPR-1000",1007]]],["Lingen","Germany",52.483,7.302,[["sh","BWR","BWR with fossil fuel-fired superheater",183]]],["Loviisa","Finland",60.372,26.342,[["op","PWR","VVER V-213",420],["op","PWR","VVER V-213",420]]],["Lucens","Switzerland",46.693,6.827,[["sh","HWGCR","HWGCR: 2-loops",6]]],["Lungmen","Taiwan",25.038,121.924,[["uc","BWR","ABWR",1300],["uc","BWR","ABWR",1300]]],["Maanshan","Taiwan",25.038,121.924,[["op","PWR","WH 3LP (WE 312)",936],["op","PWR","WH 3LP (WE 312)",938]]],["Maine Yankee","United States",43.951,-69.695,[["sh","PWR","",825]]],["McGuire","United States",35.433,-80.946,[["op","PWR","WH 4LP (ICECND)",1180],["op","PWR","WH 4LP (ICECND)",1180]]],["Mihama","Japan",35.701,135.962,[["sh","PWR","WH 2LP",320],["sh","PWR","M (2-loop)",470],["op","PWR","M (3-loop)",780]]],["Millstone","United States",41.312,-72.166,[["sh","BWR","",660],["op","PWR","CE 2LP (DRYAMB)",870],["op","PWR","WH 4LP (DRYSUB)",1159]]],["Mochovce","Slovakia",48.261,18.455,[["op","PWR","VVER V-213",408],["op","PWR","VVER V-213",408],["op","PWR","VVER V-213",440],["uc","PWR","VVER V-213",440]]],["Monju","Japan",35.739,135.988,[["sh","FBR","",246]]],["Monticello","United States",45.334,-93.85,[["op","BWR","BWR-3 (Mark 1)",545]]],["Muehleberg","Switzerland",46.969,7.266,[["sh","BWR","BWR-4",306]]],["Muelheim-Kaerlich","Germany",50.409,7.485,[["sh","PWR","PWR",1219]]],["Narora","India",28.156,78.409,[["op","PHWR","Horizontal Pressure Tube type",202],["op","PHWR","Horizontal Pressure Tube type",202]]],["Neckarwestheim","Germany",49.039,9.176,[["sh","PWR","PWR",805],["sh","PWR","Konvoi",1225]]],["Niederaichbach","Germany",48.604,12.304,[["sh","HWGCR","pressure tube reactor",100]]],["Nine Mile Point","United States",43.522,-76.412,[["op","BWR","BWR-2 (Mark 1)",620],["op","BWR","BWR-5 (Mark 2)",1100]]],["Ningde","China",27.046,120.287,[["op","PWR","CPR-1000",1018],["op","PWR","CPR-1000",1018],["op","PWR","CPR-1000",1018],["op","PWR","CPR-1000",1018],["pl","PWR","CPR-1000",0],["pl","PWR","CPR-1000",0]]],["Nizhny Novgorod","Russia",55.787,42.372,[["pl","PWR","",0],["pl","PWR","",0]]],["Nogent","France",48.517,3.52,[["op","PWR","P4 REP 1300",1310],["op","PWR","P4 REP 1300",1310]]],["North Anna","United States",38.061,-77.792,[["op","PWR","WH 3LP (DRYSUB)",907],["op","PWR","WH 3LP (DRYSUB)",907]]],["Novovoronezh 2","Russia",51.273,39.197,[["op","PWR","VVER V-392M",1114],["op","PWR","VVER V-392M",1114]]],["Novovoronezh","Russia",51.275,39.206,[["sh","PWR","VVER V-210",197],["sh","PWR","VVER V-365",336],["sh","PWR","VVER V-179",385],["op","PWR","VVER V-179",385],["op","PWR","VVER V-187",950]]],["Obrigheim","Germany",49.365,9.077,[["sh","PWR","",283]]],["Oconee","United States",34.796,-82.894,[["op","PWR","B&W LLP (DRYAMB)",887],["op","PWR","B&W LLP (DRYAMB)",887],["op","PWR","B&W LLP (DRYAMB)",887]]],["Ohi","Japan",35.544,135.652,[["sh","PWR","WH 4LP",1120],["sh","PWR","WH 4LP",1120],["op","PWR","M (4-loop)",1127],["op","PWR","M (4-loop)",1127]]],["Ohma","Japan",41.507,140.909,[["uc","BWR","ABWR",1328]]],["Oldbury-A","United Kingdom",51.649,-2.567,[["sh","GCR","MAGNOX",300],["sh","GCR","MAGNOX",300]]],["Olkiluoto","Finland",61.235,21.444,[["op","BWR","AA-III, BWR-2500",660],["op","BWR","AA-III, BWR-2500",660],["op","PWR","EPR",1600],["pl","?","",0]]],["Onagawa","Japan",38.4,141.504,[["sh","BWR","BWR-4",498],["so","BWR","BWR-5",796],["so","BWR","BWR-5",796]]],["Oskarshamn","Sweden",57.415,16.666,[["sh","BWR","AA-I",440],["sh","BWR","AA-II",580],["op","BWR","AA-IV, BWR-3000",1050]]],["Oyster Creek","United States",39.815,-74.208,[["sh","BWR","BWR-2 (Mark 1)",650]]],["Paks","Hungary",46.574,18.855,[["op","PWR","VVER V-213",408],["op","PWR","VVER V-213",410],["op","PWR","VVER V-213",410],["op","PWR","VVER V-213",410]]],["Palisades","United States",42.323,-86.316,[["sh","PWR","CE 2LP (DRYAMB)",805]]],["Palo Verde","United States",33.387,-112.863,[["op","PWR","CE80 2LP (DRYAMB)",1221],["op","PWR","CE80 2LP (DRYAMB)",1304],["op","PWR","CE80 2LP (DRYAMB)",1304]]],["Paluel","France",49.857,0.635,[["op","PWR","P4 REP 1300",1330],["op","PWR","P4 REP 1300",1330],["op","PWR","P4 REP 1300",1330],["op","PWR","P4 REP 1300",1330]]],["Pathfinder","United States",43.603,-96.636,[["sh","BWR","Prototype",59]]],["Peach Bottom","United States",39.759,-76.27,[["sh","HTGR","",40],["op","BWR","BWR-4 (Mark 1)",1065],["op","BWR","BWR-4 (Mark 1)",1065]]],["Penly","France",49.975,1.215,[["op","PWR","P4 REP 1300",1330],["op","PWR","P4 REP 1300",1330],["pl","PWR","",0]]],["Perry","United States",41.801,-81.147,[["op","BWR","BWR-6 (Mark 3)",1205]]],["Phenix","France",44.142,4.712,[["sh","FBR","PH-250",233]]],["Philippsburg","Germany",49.253,8.432,[["sh","BWR","BWR-69",864],["sh","PWR","PWR",1268]]],["Pickering","Canada",43.812,-79.07,[["op","PHWR","CANDU 500A",508],["sh","PHWR","CANDU 500A",508],["sh","PHWR","CANDU 500A",508],["op","PHWR","CANDU 500A",508],["op","PHWR","CANDU 500B",516],["op","PHWR","CANDU 500B",516],["op","PHWR","CANDU 500B",516],["op","PHWR","CANDU 500B",516]]],["Pilgrim","United States",41.945,-70.578,[["sh","BWR","BWR-3 (Mark 1)",655]]],["Piqua","United States",40.132,-84.235,[["sh","OCR","OCM (Organically Cooled and Moderated Reactor)",11]]],["Point Beach","United States",44.282,-87.534,[["op","PWR","WH 2LP (DRYAMB)",497],["op","PWR","WH 2LP (DRYAMB)",497]]],["Point Lepreau","Canada",45.068,-66.455,[["op","PHWR","CANDU 6",660],["pl","?","",0]]],["Prairie Island","United States",44.622,-92.631,[["op","PWR","WH 2LP (DRYAMB)",530],["op","PWR","WH 2LP (DRYAMB)",530]]],["Qinshan","China",30.44,120.95,[["op","PWR","CNP-300",289]]],["Qinshan-2","China",30.44,120.95,[["op","PWR","CNP-600",610],["op","PWR","CNP-600",610],["op","PWR","CNP-600",619],["op","PWR","CNP-600",619]]],["Qinshan-3","China",30.44,120.95,[["op","PHWR","CANDU 6",677],["op","PHWR","CANDU 6",677]]],["Quad Cities","United States",41.727,-90.308,[["op","BWR","BWR-3 (Mark 1)",789],["op","BWR","BWR-3 (Mark 1)",789]]],["R. E. Ginna","United States",43.279,-77.311,[["op","PWR","WH 2LP (DRYAMB)",470]]],["Rajasthan","India",24.876,75.608,[["so","PHWR","Horizontal Pressure Tube type",207],["op","PHWR","Horizontal Pressure Tube type",207],["op","PHWR","Horizontal Pressure Tube type",202],["op","PHWR","Horizontal Pressure Tube type",202],["op","PHWR","Horizontal Pressure Tube type",202],["op","PHWR","Horizontal Pressure Tube type",202],["uc","PHWR","Horizontal Pressure Tube type",630],["uc","PHWR","Horizontal Pressure Tube type",630]]],["Rancho Seco","United States",38.345,-121.12,[["sh","PWR","PWR",918]]],["Rheinsberg","Germany",53.147,12.991,[["sh","PWR","VVER-70",62]]],["Ringhals","Sweden",57.259,12.111,[["sh","BWR","AA-I",881],["sh","PWR","WH 3LP",820],["op","PWR","WH 3LP",915],["op","PWR","WH 3LP",1130]]],["River Bend","United States",30.727,-91.372,[["op","BWR","BWR-6 (Mark 3)",966]]],["Rolphton NPD","Canada",46.201,-77.705,[["sh","PHWR","CANDU",17]]],["Rostov","Russia",47.599,42.373,[["op","PWR","VVER V-320",950],["op","PWR","VVER V-320",950],["op","PWR","VVER V-320",950],["op","PWR","VVER V-320",950]]],["Rivne","Ukraine",51.326,25.9,[["op","PWR","VVER V-213",361],["op","PWR","VVER V-213",384],["op","PWR","VVER V-320",950],["op","PWR","VVER V-320",950]]],["Salem","United States",39.463,-75.534,[["op","PWR","WH 4LP (DRYAMB)",1090],["op","PWR","WH 4LP (DRYAMB)",1115]]],["San Onofre","United States",33.368,-117.556,[["sh","PWR","PWR",436],["sh","PWR","CE (2-loop) DRYAMB",1070],["sh","PWR","CE (2-loop) DRYAMB",1070]]],["Sanmen","China",29.101,121.642,[["op","PWR","AP-1000",1157],["op","PWR","AP-1000",1157],["uc","PWR","CAP1000",1163],["uc","PWR","CAP1000",1163]]],["Santa Maria de Garona","Spain",42.775,-3.205,[["sh","BWR","BWR-3",440]]],["Saxton","United States",40.227,-78.242,[["sh","PWR","25",3]]],["Seabrook","United States",42.897,-70.849,[["op","PWR","WH 4LP (DRYAMB)",1149]]],["Sendai","Japan",31.834,130.193,[["op","PWR","M (3-loop)",846],["op","PWR","M (3-loop)",846]]],["Sequoyah","United States",35.228,-85.094,[["op","PWR","WH 4LP (ICECND)",1148],["op","PWR","WH 4LP (ICECND)",1148]]],["Shearon Harris","United States",35.635,-78.955,[["op","PWR","WH 3LP (DRYAMB)",900]]],["Shidao Bay","China",36.979,122.531,[["op","HTGR","HTR-PM",200]]],["Shika","Japan",37.061,136.728,[["so","BWR","BWR-5",505],["so","BWR","ABWR",1304]]],["Shimane","Japan",35.537,132.999,[["sh","BWR","BWR-3",439],["so","BWR","BWR-5",789],["uc","BWR","ABWR",1325]]],["Shin-Wolsong","South Korea",35.722,129.479,[["op","PWR","OPR-1000",950],["op","PWR","OPR-1000",950]]],["Shin-Hanul","South Korea",37.084,129.392,[["op","PWR","APR-1400",1340],["op","PWR","APR-1400",1340]]],["Shin-Kori","South Korea",35.327,129.302,[["op","PWR","OPR-1000",998],["op","PWR","OPR-1000",995]]],["Saeul","South Korea",35.327,129.302,[["op","PWR","APR-1400",1340],["op","PWR","APR-1400",1340],["uc","PWR","APR-1400",1340],["uc","PWR","APR-1400",1340]]],["Shippingport","United States",40.63,-80.418,[["sh","PWR","PLWBR",60]]],["Shoreham","United States",40.96,-72.866,[["sh","BWR","BWR",809]]],["Sinop","Türkiye",42.0,35.0,[["pl","PWR","ATMEA-1",0],["pl","PWR","ATMEA-1",0],["pl","PWR","ATMEA-1",0],["pl","PWR","ATMEA-1",0]]],["Sizewell-A","United Kingdom",52.212,1.621,[["sh","GCR","MAGNOX",290],["sh","GCR","MAGNOX",290]]],["Sizewell-B","United Kingdom",52.212,1.621,[["op","PWR","SNUPPS",1188]]],["Sizewell-C","United Kingdom",52.219,1.623,[["pl","PWR","",0],["pl","PWR","",0]]],["Smolensk","Russia",54.169,33.245,[["op","LWGR","RBMK-1000",925],["op","LWGR","RBMK-1000",925],["op","LWGR","RBMK-1000",925]]],["South Texas","United States",28.797,-96.044,[["op","PWR","WH 4LP (DRYAMB)",1250],["op","PWR","WH 4LP (DRYAMB)",1250]]],["South Ukraine","Ukraine",47.811,31.22,[["op","PWR","VVER V-302",950],["op","PWR","VVER V-338",950],["op","PWR","VVER V-320",950]]],["St. Alban","France",45.404,4.754,[["op","PWR","P4 REP 1300",1335],["op","PWR","P4 REP 1300",1335]]],["St. Laurent-A","France",47.724,1.582,[["sh","GCR","UNGG",480],["sh","GCR","UNGG",515]]],["St. Laurent-B","France",47.724,1.582,[["op","PWR","CP2",915],["op","PWR","CP2",880]]],["St. Lucie","United States",27.348,-80.244,[["op","PWR","CE 2LP (DRYAMB)",830],["op","PWR","CE 2LP (DRYAMB)",830]]],["Stade","Germany",53.62,9.53,[["sh","PWR","",630]]],["Summer","United States",34.299,-81.314,[["op","PWR","WH 3LP (DRYAMB)",900],["uc","PWR","AP-1000",1117],["uc","PWR","AP-1000",1117]]],["Super-Phenix","France",45.76,5.474,[["sh","FBR","Na-1200",1200]]],["Surry","United States",37.166,-76.7,[["op","PWR","WH 3LP (DRYSUB)",788],["op","PWR","WH 3LP (DRYSUB)",788]]],["Susquehanna","United States",41.093,-76.143,[["op","BWR","BWR-4 (Mark 2)",1065],["op","BWR","BWR-4 (Mark 2)",1065]]],["Taishan","China",21.918,112.982,[["op","PWR","EPR-1750",1660],["op","PWR","EPR-1750",1660]]],["Takahama","Japan",35.52,135.503,[["op","PWR","M (3-loop)",780],["op","PWR","M (3-loop)",780],["op","PWR","M (3-loop)",830],["op","PWR","M (3-loop)",830]]],["Tarapur","India",19.834,72.657,[["so","BWR","BWR-1 (Mark 2)",200],["so","BWR","BWR-1 (Mark 2)",200],["op","PHWR","Horizontal Pressure Tube Type",502],["op","PHWR","Horizontal Pressure Tube Type",502]]],["Temelin","Czechia",49.181,14.377,[["op","PWR","VVER V-320",1027],["op","PWR","VVER V-320",1029]]],["Three Mile Island","United States",40.154,-76.727,[["sh","PWR","B&W LLP (DRYAMB)",819],["sh","PWR","PWR",906]]],["THTR","Germany",51.68,7.972,[["sh","HTGR","Pebble bed reactor",296]]],["Tianwan","China",34.69,119.456,[["op","PWR","VVER V-428",990],["op","PWR","VVER V-428",990],["op","PWR","VVER V-428M",1060],["op","PWR","VVER V-428M",1060],["op","PWR","CNP-1000",1000],["op","PWR","CNP-1000",1000],["uc","PWR","VVER-1200/V491",1171],["uc","PWR","VVER-1200/V491",1171]]],["Tihange","Belgium",50.533,5.271,[["op","PWR","Framatome 3 loops reactor",870],["sh","PWR","WH 3LP",900],["op","PWR","WH 3LP",1020]]],["Tokai","Japan",36.466,140.612,[["sh","GCR","MAGNOX",159],["so","BWR","BWR-5",1056]]],["Tomari","Japan",43.038,140.515,[["so","PWR","M (2-loop)",550],["so","PWR","M (2-loop)",550],["so","PWR","M (3-loop)",866]]],["Torness","United Kingdom",55.966,-2.399,[["op","GCR","AGR",645],["op","GCR","AGR",645]]],["Trawsfynydd","United Kingdom",52.923,-3.947,[["sh","GCR","MAGNOX",250],["sh","GCR","MAGNOX",250]]],["Tricastin","France",44.33,4.733,[["op","PWR","CP1",915],["op","PWR","CP1",915],["op","PWR","CP1",915],["op","PWR","CP1",915]]],["Trillo","Spain",40.699,-2.622,[["op","PWR","PWR 3 loops",990]]],["Trojan","United States",46.04,-122.887,[["sh","PWR","",1130]]],["Tsuruga","Japan",35.672,136.079,[["sh","BWR","BWR-2",341],["so","PWR","M (4-loop)",1115]]],["Turkey Point","United States",25.435,-80.33,[["op","PWR","WH 3LP (DRYAMB)",693],["op","PWR","WH 3LP (DRYAMB)",693]]],["Unterweser","Germany",53.429,8.477,[["sh","PWR","PWR",1230]]],["Vandellos","Spain",40.949,0.867,[["sh","GCR","",480],["op","PWR","WH 3LP",930]]],["Vermont Yankee","United States",42.779,-72.514,[["sh","BWR","BWR-4 (Mark 1)",514]]],["Visaginas","Lithuania",55.606,26.576,[["pl","?","",0],["pl","?","",0]]],["Vogtle","United States",33.143,-81.76,[["op","PWR","WH 4LP (DRYAMB)",1122],["op","PWR","WH 4LP (DRYAMB)",1101],["op","PWR","AP-1000",1117],["uc","PWR","AP-1000",1117]]],["Waterford","United States",29.994,-90.471,[["op","PWR","CE 2LP (DRYAMB)",1104]]],["Watts Bar","United States",35.601,-84.789,[["op","PWR","WH 4LP (ICECND)",1218],["op","PWR","WH 4LP (ICECND)",1165]]],["Windscale AGR","United Kingdom",54.426,-3.505,[["sh","GCR","AGR",32]]],["Winfrith SGHWR","United Kingdom",50.68,-2.272,[["sh","SGHWR","",92]]],["Wolf Creek","United States",38.239,-95.691,[["op","PWR","WH 4LP (DRYAMB)",1170]]],["Wolsong","South Korea",35.71,129.476,[["sh","PHWR","CANDU 6",629],["op","PHWR","CANDU 6",652],["op","PHWR","CANDU 6",665],["op","PHWR","CANDU 6",669],["pl","PHWR","",0],["pl","PHWR","",0]]],["Wuergassen","Germany",51.639,9.393,[["sh","BWR","",640]]],["Wylfa","United Kingdom",53.416,-4.48,[["sh","GCR","MAGNOX",550],["sh","GCR","MAGNOX",550]]],["Xianning","China",29.66,114.67,[["pl","PWR","AP-1000",0],["pl","PWR","AP-1000",0]]],["Yangjiang","China",21.706,112.256,[["op","PWR","CPR-1000",1021],["op","PWR","CPR-1000",1000],["op","PWR","CPR-1000",1000],["op","PWR","CPR-1000",1000],["op","PWR","ACPR-1000",1021],["op","PWR","ACPR-1000",1000]]],["Yankee Rowe","United States",42.728,-72.929,[["sh","PWR","PWR",175]]],["Zaporozhye","Ukraine",47.508,34.627,[["op","PWR","VVER V-320",950],["op","PWR","VVER V-320",950],["op","PWR","VVER V-320",950],["op","PWR","VVER V-320",950],["op","PWR","VVER V-320",950],["op","PWR","VVER V-320",950]]],["Zhangzhou","China",23.829,117.492,[["uc","PWR","HPR1000",1126],["uc","PWR","HPR-1000",1126]]],["Zion","United States",42.446,-87.801,[["sh","PWR","WH 4LP",1040],["sh","PWR","WH 4LP",1040]]],["Rooppur","Bangladesh",24.067,89.047,[["uc","PWR","VVER V-523",1080],["uc","PWR","VVER V-523",1080]]],["Kursk 2","Russia",51.674,35.607,[["uc","PWR","VVER V-510",1200],["uc","PWR","VVER V-510",1200]]],["Taipingling","China",22.693,114.983,[["uc","PWR","HPR1000",1116],["uc","PWR","HPR1000",1116]]],["Xiapu","China",26.804,120.155,[["uc","FBR","CFR600",642],["uc","FBR","CFR-600",600]]],["Sanaocun","China",27.201,120.518,[["uc","PWR","HRP1000",1117],["uc","PWR","HRP1000",1117]]],["CAP1400","China",36.966,122.52,[["uc","PWR","CAP1400",1534],["uc","PWR","CAP1400",1534]]],["Xudabu","China",40.351,120.546,[["uc","PWR","CAP1000",1000],["pl","PWR","CAP1000",1000],["uc","PWR","VVER-1200/V491",1200],["uc","PWR","VVER-1200/V491",1200]]],["Changjiang SMR","China",19.46,108.89,[["uc","PWR","ACP100",100]]],["BREST-OD","Russia",56.637,84.905,[["uc","FBR","BREST-OD-300",300]]]]</script>
+<script>
+(function(){var F=document.getElementById('np-map');if(!F)return;var NS='http://www.w3.org/2000/svg',svg=F.querySelector('svg'),gc=F.querySelector('.np-c'),gp=F.querySelector('.np-p'),gl=F.querySelector('.np-l'),tip=F.querySelector('.np-tip'),info=F.querySelector('.np-info');
+var D=JSON.parse(document.getElementById('np-data').textContent);
+var PAESI={"Argentina":"Argentina","Armenia":"Armenia","Austria":"Austria","Bangladesh":"Bangladesh","Belarus":"Bielorussia","Belgium":"Belgio","Brazil":"Brasile","Bulgaria":"Bulgaria","Canada":"Canada","China":"Cina","Czechia":"Cechia","Egypt":"Egitto","Finland":"Finlandia","France":"Francia","Germany":"Germania","Hungary":"Ungheria","India":"India","Indonesia":"Indonesia","Iran":"Iran","Italy":"Italia","Japan":"Giappone","Kazakhstan":"Kazakistan","Lithuania":"Lituania","Mexico":"Messico","Netherlands":"Paesi Bassi","Pakistan":"Pakistan","Romania":"Romania","Russia":"Russia","Slovakia":"Slovacchia","Slovenia":"Slovenia","South Africa":"Sudafrica","South Korea":"Corea del Sud","Spain":"Spagna","Sweden":"Svezia","Switzerland":"Svizzera","Taiwan":"Taiwan","Türkiye":"Turchia","Ukraine":"Ucraina","United Arab Emirates":"Emirati Arabi Uniti","United Kingdom":"Regno Unito","United States":"Stati Uniti"};
+var ST={op:"in esercizio",uc:"in costruzione",pl:"pianificato",so:"esercizio sospeso",sh:"chiuso"};
+var TIPI=[["PWR","PWR / VVER","accent",["PWR","APWR"]],["BWR","BWR","a2",["BWR","ABWR"]],["PHWR","Acqua pesante (PHWR)","a3",["PHWR","HWLWR","HWGCR","SGHWR"]],["GCR","Gas-grafite (Magnox, AGR)","a4",["GCR"]],["LWGR","RBMK (LWGR)","a5",["LWGR"]],["FBR","Veloci (FBR)","ink",["FBR"]],["HTGR","Alta temperatura (HTGR)","muted",["HTGR"]],["?","Altro o non indicato","line",["OCR","?"]]];
+function fam(t){for(var i=0;i<TIPI.length;i++)if(TIPI[i][3].indexOf(t)>=0)return i;return 7}
+function col(k){return getComputedStyle(document.documentElement).getPropertyValue('--'+k).trim()}
+/* proiezione Equal Earth, scala 130, traslazione (360,175): la stessa della mappa del sito */
+var A1=1.340264,A2=-0.081106,A3=0.000893,A4=0.003796,M=Math.sqrt(3)/2;
+function pr(la,lo){var p=la*Math.PI/180,l=lo*Math.PI/180,t=Math.asin(M*Math.sin(p)),t2=t*t,t6=t2*t2*t2;
+ var x=l*Math.cos(t)/(M*(A1+3*A2*t2+t6*(7*A3+9*A4*t2))),y=t*(A1+A2*t2+t6*(A3+A4*t2));return[360+130*x,175-130*y]}
+function el(n,a){var e=document.createElementNS(NS,n);for(var k in a)e.setAttribute(k,a[k]);return e}
+var vb=[0,0,720,350];function setVB(){svg.setAttribute('viewBox',vb.join(' '));draw()}
+function on(){return Array.prototype.filter.call(F.querySelectorAll('input:checked'),function(){return 1}).map(function(i){return i.value})}
+function draw(){var S=on(),k=720/vb[2];gp.innerHTML='';gl.innerHTML='';
+ D.forEach(function(s,ix){var r=s[4].filter(function(x){return S.indexOf(x[0])>=0});if(!r.length)return;
+  var c=[0,0,0,0,0,0,0,0];r.forEach(function(x){c[fam(x[1])]++});var f=c.indexOf(Math.max.apply(null,c));
+  var p=pr(s[2],s[3]),R=(1.3+1.1*Math.sqrt(r.length))/Math.sqrt(k);
+  var d=el('circle',{cx:p[0],cy:p[1],r:R,fill:col(TIPI[f][2]),'fill-opacity':.85,stroke:col('surface'),'stroke-width':.4/Math.sqrt(k),tabindex:0});d.dataset.i=ix;gp.appendChild(d);
+  if(k>=4){var t=el('text',{x:p[0]+R+1/k,y:p[1]+3/k,'font-size':8/k,"class":"svgt"});t.textContent=s[0]+' · '+TIPI[f][0];gl.appendChild(t)}});}
+function scheda(ix){var s=D[ix],S=on(),rows={};s[4].forEach(function(x){var k=x[0]+'|'+x[1]+'|'+x[2];rows[k]=rows[k]||[x[0],x[1],x[2],0,0];rows[k][3]++;rows[k][4]+=x[3]});
+ var h='<b>'+s[0]+'</b> · '+(PAESI[s[1]]||s[1])+'<table><tr><th>Stato</th><th>Tipo</th><th>Modello</th><th>Reattori</th><th>MWe</th></tr>';
+ Object.keys(rows).forEach(function(k){var r=rows[k];h+='<tr><td>'+ST[r[0]]+'</td><td>'+r[1]+'</td><td>'+(r[2]||'—')+'</td><td>'+r[3]+'</td><td>'+(r[4]?r[4].toLocaleString('it-IT'):'—')+'</td></tr>'});
+ info.innerHTML=h+'</table>'}
+gp.addEventListener('click',function(e){var i=e.target.dataset&&e.target.dataset.i;if(i!=null)scheda(+i)});
+gp.addEventListener('keydown',function(e){if(e.key=='Enter'&&e.target.dataset.i!=null)scheda(+e.target.dataset.i)});
+gp.addEventListener('pointermove',function(e){var i=e.target.dataset&&e.target.dataset.i;if(i==null){tip.style.display='none';return}var s=D[+i],b=F.querySelector('.np-wrap').getBoundingClientRect();tip.innerHTML='<b>'+s[0]+'</b><br>'+(PAESI[s[1]]||s[1])+' · '+s[4].length+' reattori';tip.style.display='block';tip.style.left=Math.min(e.clientX-b.left+12,b.width-170)+'px';tip.style.top=(e.clientY-b.top+12)+'px'});
+gp.addEventListener('pointerleave',function(){tip.style.display='none'});
+F.querySelectorAll('input').forEach(function(i){i.addEventListener('change',draw)});
+function zoom(f,cx,cy){if(!f){vb=[0,0,720,350];return setVB()}var w=Math.max(20,Math.min(720,vb[2]/f)),h=w*350/720;cx=cx==null?vb[0]+vb[2]/2:cx;cy=cy==null?vb[1]+vb[3]/2:cy;vb=[cx-w/2,cy-h/2,w,h];setVB()}
+F.querySelectorAll('[data-zm]').forEach(function(b){b.addEventListener('click',function(){zoom(+b.dataset.zm)})});
+F.querySelector('[data-eu]').addEventListener('click',function(){var a=pr(62,-12),b=pr(35,40);vb=[a[0],a[1],b[0]-a[0],(b[0]-a[0])*350/720];setVB()});
+svg.addEventListener('wheel',function(e){e.preventDefault();var r=svg.getBoundingClientRect(),cx=vb[0]+(e.clientX-r.left)/r.width*vb[2],cy=vb[1]+(e.clientY-r.top)/r.height*vb[3];zoom(e.deltaY<0?1.25:0.8,cx,cy)},{passive:false});
+var drag=null;svg.addEventListener('pointerdown',function(e){drag=[e.clientX,e.clientY,vb[0],vb[1]];svg.setPointerCapture(e.pointerId)});
+svg.addEventListener('pointermove',function(e){if(!drag)return;var r=svg.getBoundingClientRect();vb[0]=drag[2]-(e.clientX-drag[0])/r.width*vb[2];vb[1]=drag[3]-(e.clientY-drag[1])/r.height*vb[3];svg.setAttribute('viewBox',vb.join(' '))});
+svg.addEventListener('pointerup',function(){if(drag){drag=null;draw()}});
+var lg=document.getElementById('np-leg');TIPI.forEach(function(t){var s=document.createElement('span');s.style.setProperty('--k',col(t[2]));s.textContent=t[1];lg.appendChild(s)});
+draw();
+/* i confini dei paesi arrivano dalla mappa del sito (stesso dominio), solo quando la figura si avvicina */
+function carica(){fetch('../assets/mappa.svg').then(function(r){if(!r.ok)throw 0;return r.text()}).then(function(t){var d=new DOMParser().parseFromString(t,'image/svg+xml');d.querySelectorAll('path.ctry').forEach(function(p){var q=el('path',{d:p.getAttribute('d'),"class":"ctry"});gc.appendChild(q)})}).catch(function(){gc.appendChild(el('rect',{x:0,y:0,width:720,height:350,fill:'none',stroke:col('line')}))})}
+if('IntersectionObserver' in window){var io=new IntersectionObserver(function(e){if(e[0].isIntersecting){io.disconnect();carica()}},{rootMargin:'400px'});io.observe(F)}else carica();
+new MutationObserver(draw).observe(document.documentElement,{attributes:true,attributeFilter:['data-theme']});
+})();
+</script>
 
 
 
@@ -138,31 +275,26 @@ section.ch h4{margin-top:1.2rem}
 <h3 id="31-schema-per-famiglie">3.1 Schema per famiglie</h3>
 
 
-<pre class="mermaid"><code>flowchart TD
-    A[Reattori a fissione] --&gt; B[Neutroni termici&lt;br/&gt;con moderatore]
-    A --&gt; C[Neutroni veloci&lt;br/&gt;senza moderatore]
-    B --&gt; B1[Acqua leggera - LWR]
-    B1 --&gt; B1a[PWR / VVER&lt;br/&gt;acqua in pressione]
-    B1 --&gt; B1b[BWR&lt;br/&gt;acqua bollente]
-    B --&gt; B2[Acqua pesante - PHWR&lt;br/&gt;CANDU, uranio naturale]
-    B --&gt; B3[Grafite]
-    B3 --&gt; B3a[Gas - Magnox, AGR]
-    B3 --&gt; B3b[Acqua - RBMK]
-    B3 --&gt; B3c[Alta temperatura a gas - HTGR]
-    B --&gt; B4[Sali fusi termici - MSR]
-    C --&gt; C1[Sodio - SFR]
-    C --&gt; C2[Piombo o piombo-bismuto - LFR]
-    C --&gt; C3[Gas veloce - GFR]
-    C --&gt; C4[Sali fusi veloci]
-    A --&gt; D[Per taglia]
-    D --&gt; D1[Grandi: oltre 700 MWe]
-    D --&gt; D2[SMR: fino a circa 300 MWe]
-    D --&gt; D3[Micro: pochi MWe]</code></pre>
-
-
-<div class="box tip">
-<p>Nota tecnica per il sito: il blocco <code>mermaid</code> viene disegnato automaticamente se il file è visualizzato su GitHub; su GitHub Pages serve includere la libreria mermaid.js nel layout. Le tabelle qui sotto riportano gli stessi contenuti in forma testuale.</p>
+<div class="fam" role="figure" aria-label="Schema delle famiglie di reattori a fissione">
+<div class="fam-root">Reattori a fissione</div>
+<div class="fam-cols">
+<div class="fam-col t"><h4>Neutroni termici</h4><p>con moderatore, che rallenta i neutroni</p>
+<div class="fam-g"><b>Acqua leggera · LWR</b><small>la famiglia più diffusa</small><div class="fam-chips"><span class="fam-chip">PWR / VVER <i>acqua in pressione</i></span><span class="fam-chip">BWR <i>acqua bollente</i></span></div></div>
+<div class="fam-g"><b>Acqua pesante · PHWR</b><small>uranio naturale, ricarica in marcia</small><div class="fam-chips"><span class="fam-chip">CANDU</span></div></div>
+<div class="fam-g"><b>Grafite</b><small>il moderatore è un solido</small><div class="fam-chips"><span class="fam-chip">Gas · Magnox, AGR</span><span class="fam-chip no">Acqua · RBMK</span><span class="fam-chip">Elio ad alta temperatura · HTGR</span></div></div>
+<div class="fam-g"><b>Sali fusi termici · MSR</b><small>combustibile disciolto nel sale</small></div>
 </div>
+<div class="fam-col v"><h4>Neutroni veloci</h4><p>senza moderatore: si usano per chiudere il ciclo del combustibile</p>
+<div class="fam-g"><b>Sodio · SFR</b><div class="fam-chips"><span class="fam-chip">BN-800</span><span class="fam-chip">Superphénix</span></div></div>
+<div class="fam-g"><b>Piombo o piombo-bismuto · LFR</b><div class="fam-chips"><span class="fam-chip">BREST-300</span></div></div>
+<div class="fam-g"><b>Gas veloce · GFR</b></div>
+<div class="fam-g"><b>Sali fusi veloci</b></div>
+</div>
+</div>
+<div class="fam-size"><div><b>Grandi</b><span>oltre 700 MWe</span></div><div><b>SMR</b><span>fino a circa 300 MWe</span></div><div><b>Micro</b><span>pochi MWe</span></div></div>
+</div>
+<p class="codecap">In rosso l'RBMK, il reattore di Chernobyl: senza contenimento robusto e con coefficiente di vuoto positivo (§3.2, §25.3). La taglia è un criterio a parte: ogni famiglia può avere reattori grandi, SMR o micro (§3.4).</p>
+
 
 
 <h3 id="32-tabella-comparativa">3.2 Tabella comparativa</h3>
@@ -320,105 +452,70 @@ section.ch h4{margin-top:1.2rem}
 
 
 
+<h3 id="34-le-taglie-a-confronto">3.4 Le taglie a confronto: dalla palestra al grande sito</h3>
+<p>Il disegno mette in pianta, alla stessa scala, una palestra scolastica e gli impianti nucleari più piccoli e più grandi di cui i progettisti hanno pubblicato le misure. Con i pulsanti si cambia lo zoom: si parte dalla palestra e si allarga fino al sito di un SMR da 470 MWe.</p>
+<figure class="fig-x" id="fig-taglie">
+<div class="ctr" role="group" aria-label="Zoom del disegno"><button type="button" data-z="0" aria-pressed="true">La palestra e i microreattori</button><button type="button" data-z="1">Un SMR da 300 MWe</button><button type="button" data-z="2">Il sito più grande</button></div>
+<svg viewBox="0 0 420 340" style="color:var(--ink)" role="img" aria-labelledby="tg-t"><title id="tg-t">Pianta in scala di una palestra scolastica, di un microreattore, di un modulo NuScale, dell'edificio e del sito di un BWRX-300 e del sito di un Rolls-Royce SMR</title><g id="tg-g"></g></svg>
+<div class="np-leg" id="tg-leg"></div>
+<figcaption><b>Fig. 3.1 · Le impronte in pianta, alla stessa scala.</b> Palestra tipo A1 = 200 m² e tipo B1 = 600 m² (D.M. 18/12/1975, punto 3.5.1; il decreto dà le superfici, non le misure: nel disegno 20 × 10 m e 30 × 20 m). MARVEL (microreattore di ricerca da 15 kWe dell'Idaho National Laboratory): 8,9 m² (<a href="https://www.pnnl.gov/main/publications/external/technical_reports/PNNL-34156.pdf" target="_blank" rel="noopener">PNNL, 2023</a>). HOLOS-QUAD (10 MWe): 82 m², reattore in un container ISO più schermi esterni (<a href="https://aris.iaea.org/Publications/SMR_catalogue_2024.pdf" target="_blank" rel="noopener">catalogo SMR IAEA 2024</a>). Modulo NuScale (77 MWe): recipiente di contenimento di 4,6 m di diametro e 23,2 m di altezza (<a href="https://www.nuscalepower.com/hubfs/NPM-technical-specifications.pdf" target="_blank" rel="noopener">NuScale</a>). BWRX-300 (300 MWe): blocco degli edifici di circa 148 × 78 m e area recintata di 27.000 m² (<a href="https://aris.iaea.org/api/DSR/Download?DSRRequestId=60" target="_blank" rel="noopener">scheda ARIS IAEA</a>). Rolls-Royce SMR (fino a 470 MWe): sito dentro il terrapieno di 100.000 m², massimo 410 × 340 m (<a href="https://www.nrc.gov/docs/ML2521/ML25212A115.pdf" target="_blank" rel="noopener">Rolls-Royce SMR, documento all'NRC del 2025</a>). Le forme sono semplificate; le aree sono quelle delle fonti.</figcaption>
+</figure>
+<div class="box tip"><b>Ci sta in una palestra?</b><p>Il reattore sì, se è un <b>microreattore</b>: l'impronta di MARVEL o di HOLOS-QUAD è più piccola di una palestra tipo A1. Un SMR da 300 MWe invece no: solo il blocco degli edifici del BWRX-300 occupa circa 18 palestre tipo B1, e l'area recintata ne occupa 45. Il confronto serve a capire l'ordine di grandezza, non dice che un reattore si possa mettere in una scuola: anche il più piccolo ha bisogno di recinzione, sorveglianza, raffreddamento, collegamento alla rete e di un'autorizzazione che stabilisce le distanze. Per il BWRX-300 la zona di pianificazione delle emergenze coincide con il confine del sito, con un raggio di 0,35 km (<a href="https://www.gevernova.com/content/dam/gevernova-nuclear/global/en_us/documents/carbon-free-power/005N9751-BWRX-300-General-Description.pdf" target="_blank" rel="noopener">GE Vernova, descrizione generale rev. J, 2026</a>). Una grande centrale da 1.000 MWe e oltre occupa decine di ettari (§11).</p></div>
+<script>
+(function(){var g=document.getElementById('tg-g');if(!g)return;var NS='http://www.w3.org/2000/svg';
+/* misure in metri: [etichetta, larghezza, profondità, forma, colore] */
+var O=[["Palestra tipo A1 · 200 m²",20,10,"r","a3"],["Palestra tipo B1 · 600 m²",30,20,"r","a3"],["MARVEL · 8,9 m²",2.98,2.98,"r","a5"],["HOLOS-QUAD · 82 m²",9.06,9.06,"r","a5"],["Modulo NuScale · Ø 4,6 m",4.6,4.6,"c","a4"],["BWRX-300 · edifici 148 × 78 m",148,78,"r","accent"],["BWRX-300 · area recintata 27.000 m²",190,142.6,"r","accent"],["Rolls-Royce SMR · sito 100.000 m²",410,340,"r","a2"]];
+/* per ogni zoom: larghezza inquadrata in metri e posizione [x,y] in metri di ogni forma visibile */
+var Z=[{w:46,p:{0:[0,0],1:[0,13],2:[23,0],3:[28,0],4:[39,0]}},
+       {w:210,p:{6:[0,0],5:[21,32],1:[0,150],0:[34,150],3:[58,150],4:[71,150]}},
+       {w:640,p:{7:[0,0],6:[430,0],5:[451,32],1:[430,160]}}];
+function col(k){return getComputedStyle(document.documentElement).getPropertyValue('--'+k).trim()}
+function el(n,a,t){var e=document.createElementNS(NS,n);for(var k in a)e.setAttribute(k,a[k]);if(t)e.textContent=t;return e}
+var leg=document.getElementById('tg-leg');
+function draw(z){var Q=Z[z],sc=380/Q.w;g.innerHTML='';leg.innerHTML='';
+ Object.keys(Q.p).forEach(function(i){var o=O[i],X=20+Q.p[i][0]*sc,Y=36+Q.p[i][1]*sc,w=o[1]*sc,h=o[2]*sc,c=col(o[4]);
+  var f=o[3]=="c"?el('circle',{cx:X+w/2,cy:Y+h/2,r:Math.max(w/2,1)}):el('rect',{x:X,y:Y,width:Math.max(w,1.5),height:Math.max(h,1.5),rx:Math.min(3,w/6)});
+  f.setAttribute('fill',c);f.setAttribute('fill-opacity',(i==6||i==7)?.10:.4);f.setAttribute('stroke',c);f.setAttribute('stroke-width',1.3);if(i==6)f.setAttribute('stroke-dasharray','5 3');g.appendChild(f);
+  var li=document.createElement('span');li.style.setProperty('--k',c);li.textContent=o[0];leg.appendChild(li)});
+ var m=Q.w>300?100:Q.w>100?50:10;g.appendChild(el('line',{x1:20,y1:18,x2:20+m*sc,y2:18,stroke:'currentColor','stroke-width':2}));
+ g.appendChild(el('line',{x1:20,y1:13,x2:20,y2:23,stroke:'currentColor','stroke-width':2}));g.appendChild(el('line',{x1:20+m*sc,y1:13,x2:20+m*sc,y2:23,stroke:'currentColor','stroke-width':2}));
+ g.appendChild(el('text',{x:26+m*sc,y:22,'font-size':10,"class":"svgm"},m+' m'));}
+var bs=document.querySelectorAll('#fig-taglie button');bs.forEach(function(b){b.addEventListener('click',function(){bs.forEach(function(x){x.setAttribute('aria-pressed',x==b)});draw(+b.dataset.z)})});
+draw(0);new MutationObserver(function(){var a=document.querySelector('#fig-taglie button[aria-pressed="true"]');draw(+a.dataset.z)}).observe(document.documentElement,{attributes:true,attributeFilter:['data-theme']});
+})();
+</script>
+
+
+
 </section>
 <section class="ch" id="4-timeline-19422040">
 <div class="ch-h"><span class="ch-n">4</span><h2>Timeline: 1942–2040</h2></div>
 
 
-<div class="tbl"><table>
-<thead>
-<tr class="header">
-<th>Anno</th>
-<th>Evento</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td>1942</td>
-<td>Chicago Pile-1: Enrico Fermi ottiene la prima reazione a catena controllata</td>
-</tr>
-<tr class="even">
-<td>1951</td>
-<td>EBR-I (USA): prima elettricità da fonte nucleare</td>
-</tr>
-<tr class="odd">
-<td>1954</td>
-<td>Obninsk (URSS): primo impianto collegato a una rete elettrica</td>
-</tr>
-<tr class="even">
-<td>1956</td>
-<td>Calder Hall (Regno Unito): prima centrale su scala commerciale</td>
-</tr>
-<tr class="odd">
-<td>1957</td>
-<td>Nasce l'AIEA; Shippingport (USA), primo PWR commerciale</td>
-</tr>
-<tr class="even">
-<td>1963–64</td>
-<td>Italia: entrano in funzione Latina, Garigliano e Trino; per un breve periodo l'Italia è tra i primi produttori mondiali</td>
-</tr>
-<tr class="odd">
-<td>1973</td>
-<td>Primo shock petrolifero: grande ondata di ordini nucleari</td>
-</tr>
-<tr class="even">
-<td>1979</td>
-<td>Three Mile Island (USA): fusione parziale del nocciolo, rilasci limitati; nascono INPO e la cultura dell'esperienza operativa condivisa</td>
-</tr>
-<tr class="odd">
-<td>1986</td>
-<td>Chernobyl (URSS): incidente di livello 7 INES</td>
-</tr>
-<tr class="even">
-<td>1987</td>
-<td>Italia: referendum dell'8–9 novembre; seguono la chiusura di Latina (dicembre 1987) e poi di Caorso e Trino (1990)</td>
-</tr>
-<tr class="odd">
-<td>1990–2000</td>
-<td>Stagnazione in Occidente, prime estensioni di vita</td>
-</tr>
-<tr class="even">
-<td>2005</td>
-<td>Avvio del cantiere Olkiluoto 3 (Finlandia), primo EPR</td>
-</tr>
-<tr class="odd">
-<td>2011</td>
-<td>Fukushima Daiichi (Giappone): livello 7 INES; stress test europei; referendum italiano di giugno blocca il ritorno al nucleare</td>
-</tr>
-<tr class="even">
-<td>2014</td>
-<td>Direttiva Euratom 2014/87 rafforza la sicurezza degli impianti in UE</td>
-</tr>
-<tr class="odd">
-<td>2015–2024</td>
-<td>Entrano in esercizio i primi Gen III+: Taishan (EPR, Cina), Vogtle 3 e 4 (AP1000, USA), Olkiluoto 3 (2023)</td>
-</tr>
-<tr class="even">
-<td>2024</td>
-<td>Flamanville 3 collegato alla rete; ITER annuncia il nuovo piano: operazioni di ricerca dal 2034, deuterio-trizio dal 2039</td>
-</tr>
-<tr class="odd">
-<td>2025</td>
-<td>Nasce Nuclitalia (Enel, Ansaldo Energia, Leonardo); OPG riceve la licenza di costruzione del primo BWRX-300 a Darlington</td>
-</tr>
-<tr class="even">
-<td>2026</td>
-<td>Il governo finlandese rilascia la licenza d'esercizio a Onkalo, primo deposito geologico per combustibile esaurito; in Italia viene approvata la legge delega sul nucleare</td>
-</tr>
-<tr class="odd">
-<td>2030 circa</td>
-<td>Previsto l'avvio di Hinkley Point C unità 1 (Regno Unito) e del primo BWRX-300 (Canada) — entrambi soggetti a ritardi annunciati</td>
-</tr>
-<tr class="even">
-<td>2033–2035</td>
-<td>Primi SMR in Europa secondo la strategia UE; primo SMR italiano ipotizzato</td>
-</tr>
-<tr class="odd">
-<td>2039</td>
-<td>ITER: avvio previsto delle operazioni deuterio-trizio</td>
-</tr>
-</tbody>
-</table></div>
+<div class="tl-leg"><span style="--k:var(--accent)">Nel mondo</span><span style="--k:var(--a2)">In Italia</span><span style="--k:var(--a5)">Incidenti</span><span style="--k:var(--a4)">Previsioni</span></div>
+<div class="tl">
+<div class="tl-i mondo"><span class="tl-y">1942</span><p>Chicago Pile-1: Enrico Fermi ottiene la prima reazione a catena controllata</p></div>
+<div class="tl-i mondo"><span class="tl-y">1951</span><p>EBR-I (USA): prima elettricità da fonte nucleare</p></div>
+<div class="tl-i mondo"><span class="tl-y">1954</span><p>Obninsk (URSS): primo impianto collegato a una rete elettrica</p></div>
+<div class="tl-i mondo"><span class="tl-y">1956</span><p>Calder Hall (Regno Unito): prima centrale su scala commerciale</p></div>
+<div class="tl-i mondo"><span class="tl-y">1957</span><p>Nasce l'AIEA; Shippingport (USA), primo PWR commerciale</p></div>
+<div class="tl-i italia"><span class="tl-y">1963–64</span><p>Italia: entrano in funzione Latina, Garigliano e Trino; per un breve periodo l'Italia è tra i primi produttori mondiali</p></div>
+<div class="tl-i mondo"><span class="tl-y">1973</span><p>Primo shock petrolifero: grande ondata di ordini nucleari</p></div>
+<div class="tl-i incidente"><span class="tl-y">1979</span><p>Three Mile Island (USA): fusione parziale del nocciolo, rilasci limitati; nascono INPO e la cultura dell'esperienza operativa condivisa</p></div>
+<div class="tl-i incidente"><span class="tl-y">1986</span><p>Chernobyl (URSS): incidente di livello 7 INES</p></div>
+<div class="tl-i italia"><span class="tl-y">1987</span><p>Italia: referendum dell'8–9 novembre; seguono la chiusura di Latina (dicembre 1987) e poi di Caorso e Trino (1990)</p></div>
+<div class="tl-i mondo"><span class="tl-y">1990–2000</span><p>Stagnazione in Occidente, prime estensioni di vita</p></div>
+<div class="tl-i mondo"><span class="tl-y">2005</span><p>Avvio del cantiere Olkiluoto 3 (Finlandia), primo EPR</p></div>
+<div class="tl-i incidente"><span class="tl-y">2011</span><p>Fukushima Daiichi (Giappone): livello 7 INES; stress test europei; referendum italiano di giugno blocca il ritorno al nucleare</p></div>
+<div class="tl-i mondo"><span class="tl-y">2014</span><p>Direttiva Euratom 2014/87 rafforza la sicurezza degli impianti in UE</p></div>
+<div class="tl-i mondo"><span class="tl-y">2015–2024</span><p>Entrano in esercizio i primi Gen III+: Taishan (EPR, Cina), Vogtle 3 e 4 (AP1000, USA), Olkiluoto 3 (2023)</p></div>
+<div class="tl-i mondo"><span class="tl-y">2024</span><p>Flamanville 3 collegato alla rete; ITER annuncia il nuovo piano: operazioni di ricerca dal 2034, deuterio-trizio dal 2039</p></div>
+<div class="tl-i italia"><span class="tl-y">2025</span><p>Nasce Nuclitalia (Enel, Ansaldo Energia, Leonardo); OPG riceve la licenza di costruzione del primo BWRX-300 a Darlington</p></div>
+<div class="tl-i italia"><span class="tl-y">2026</span><p>Il governo finlandese rilascia la licenza d'esercizio a Onkalo, primo deposito geologico per combustibile esaurito; in Italia viene approvata la legge delega sul nucleare</p></div>
+<div class="tl-i futuro"><span class="tl-y">2030 circa</span><p>Previsto l'avvio di Hinkley Point C unità 1 (Regno Unito) e del primo BWRX-300 (Canada) — entrambi soggetti a ritardi annunciati</p></div>
+<div class="tl-i futuro"><span class="tl-y">2033–2035</span><p>Primi SMR in Europa secondo la strategia UE; primo SMR italiano ipotizzato</p></div>
+<div class="tl-i futuro"><span class="tl-y">2039</span><p>ITER: avvio previsto delle operazioni deuterio-trizio</p></div>
+</div>
 
 
 <p>Fonti principali: <a href="https://www.world-nuclear.org/information-library/country-profiles/countries-g-n/italy" rel="noopener" target="_blank">WNA – Italy</a>, <a href="https://www.iter.org/node/28514" rel="noopener" target="_blank">ITER</a>, <a href="https://www.ans.org/news/article-8280/onkalo-snf-repository-passes-safety-assessment/" rel="noopener" target="_blank">Posiva/STUK via ANS</a>, <a href="https://www.cnsc-ccsn.gc.ca/eng/reactors/new-reactor-power-plant-projects/new-reactor-power-plant-facilities/darlington-new-nuclear-project/" rel="noopener" target="_blank">CNSC – Darlington</a>. Le date storiche pre-2000 sono di dominio consolidato.</p>
@@ -739,6 +836,11 @@ section.ch h4{margin-top:1.2rem}
 
 
 
+<div class="box tip">
+<p>➜ Le paure più diffuse (bomba, guerra, terremoti) e il confronto con gli altri disastri industriali sono nel <a href="#29-rifiuti-radioattivi-e-paure-del-nucleare-le-risposte-con-i-numeri">capitolo 29</a>.</p>
+</div>
+
+
 </section>
 <section class="ch" id="9-qualità-controlli-e-certificazioni">
 <div class="ch-h"><span class="ch-n">9</span><h2>Qualità, controlli e certificazioni</h2></div>
@@ -1033,6 +1135,11 @@ section.ch h4{margin-top:1.2rem}
 
 
 
+<div class="box tip">
+<p>➜ Che cosa succede ai rifiuti nel tempo, chi li ricicla e dove finiranno: <a href="#29-rifiuti-radioattivi-e-paure-del-nucleare-le-risposte-con-i-numeri">capitolo 29</a>.</p>
+</div>
+
+
 </section>
 <section class="ch" id="13-quanto-costano">
 <div class="ch-h"><span class="ch-n">13</span><h2>Quanto costano</h2></div>
@@ -1157,6 +1264,11 @@ section.ch h4{margin-top:1.2rem}
 </ul>
 
 
+
+
+<div class="box tip">
+<p>➜ Il confronto con eolico e fotovoltaico (produzione, durata, costi di sistema e una calcolatrice) è nel <a href="#30-nucleare-o-rinnovabili-il-confronto-dei-costi">capitolo 30</a>.</p>
+</div>
 
 
 </section>
@@ -1468,10 +1580,20 @@ section.ch h4{margin-top:1.2rem}
 <li>✅ Quasi tutto il combustibile esaurito delle centrali italiane è stato inviato all'estero (Francia e Regno Unito) per il riprocessamento; i rifiuti risultanti devono rientrare in Italia.</li>
 <li>✅ <strong>Rifiuti presenti</strong>: al 31 dicembre 2024 in Italia c'erano <strong>33.766 m³</strong> di rifiuti radioattivi, circa il 3% in più dell'anno precedente (dati ISIN riportati da <a href="https://www.ilpost.it/2026/04/29/rinvio-rientro-scorie-nucleari-italia-stoccate-estero/" rel="noopener" target="_blank">Il Post</a>). Il futuro Deposito Nazionale dovrà accoglierne circa <strong>98.000 m³</strong> complessivi, compresi quelli futuri da smantellamento, medicina, industria e ricerca (<a href="https://it.euronews.com/my-europe/2026/06/24/italia-dal-reattore-galileo-ai-depositi-temporanei-che-fine-fanno-le-scorie-nucleari" rel="noopener" target="_blank">Euronews</a>).</li>
 <li>✅ <strong>Rientro dall'estero rinviato</strong>: ad aprile 2026 l'Italia ha concordato altri 15 anni per far rientrare i rifiuti oggi stoccati a La Hague e Sellafield, in attesa del Deposito Nazionale (<a href="https://www.ilpost.it/2026/04/29/rinvio-rientro-scorie-nucleari-italia-stoccate-estero/" rel="noopener" target="_blank">Il Post</a>).</li>
-<li>✅ <strong>Deposito Nazionale e Parco Tecnologico</strong>: Sogin ha trasmesso la Carta Nazionale delle Aree Idonee (CNAI) a dicembre 2024 e attende la conclusione della VAS (<a href="https://www.milanofinanza.it/news/sogin-a-che-punto-e-il-decommissioning-nucleare-italiano-202607271519218670" rel="noopener" target="_blank">Milano Finanza</a>). 🟡 Secondo stime riportate dalla stampa, l'autorizzazione unica è prevista per il 2029 e l'opera potrebbe essere pronta entro il 2039 (<a href="https://quifinanza.it/economia/nucleare-deposito-rifiuti-radioattivi/856892/amp/" rel="noopener" target="_blank">QuiFinanza</a>).</li>
+<li>✅ <strong>Deposito Nazionale e Parco Tecnologico</strong>: Sogin ha trasmesso la proposta di Carta Nazionale delle Aree Idonee (CNAI) il 15 marzo 2022; il MASE ha pubblicato l'elenco delle 51 aree il 13 dicembre 2023 e il 26 novembre 2024 è partita la VAS sulla proposta (<a href="https://www.mase.gov.it/comunicati/nucleare-pubblicato-lelenco-delle-51-aree-idonee-alla-localizzazione-del-deposito" rel="noopener" target="_blank">MASE</a>; <a href="https://mase.gov.it/comunicati/nucleare-mase-al-procedura-vas-su-localizzazione-deposito-nazionale" rel="noopener" target="_blank">MASE, VAS</a>). 🟡 Secondo le stime di Sogin riferite dal ministro il 25 giugno 2025, l'autorizzazione unica potrebbe arrivare nel 2029 e il deposito entrare in esercizio nel 2039 (<a href="https://www.mase.gov.it/portale/-/rifiuti-radioattivi-pichetto-deposito-non-piu-rinviabile-strategia-condivisa-con-i-territori-" rel="noopener" target="_blank">MASE</a>).</li>
 <li>⚠️ <strong>Criticità</strong>: l'ARERA, che controlla i costi del decommissioning pagati in bolletta (oneri nucleari), ha segnalato inefficienze di Sogin e sospeso alcuni acconti in attesa del "Piano a vita intera" del Deposito (<a href="https://www.regione.piemonte.it/web/media/57601/download" rel="noopener" target="_blank">Regione Piemonte – Osservatorio</a>, <a href="https://www.qualenergia.it/articoli/energia-nucleare/" rel="noopener" target="_blank">QualEnergia</a>).</li>
 <li>✅ <strong>Autorità di sicurezza</strong>: ISIN (Ispettorato nazionale per la sicurezza nucleare e la radioprotezione), istituito dal D.Lgs. 45/2014.</li>
 </ul>
+
+
+<div class="box bim"><b>Dove sono le aree per il Deposito Nazionale: le pagine ufficiali</b>
+<ul>
+<li><a href="https://www.mase.gov.it/comunicati/nucleare-pubblicato-lelenco-delle-51-aree-idonee-alla-localizzazione-del-deposito" target="_blank" rel="noopener">MASE, 13 dicembre 2023</a>: comunicato con l'elenco in PDF delle <b>51 aree</b> della proposta di Carta Nazionale delle Aree Idonee (CNAI), per il deposito dei rifiuti a bassa e media attività.</li>
+<li><a href="https://www.depositonazionale.it/" target="_blank" rel="noopener">depositonazionale.it</a> (Sogin): le carte, i criteri della Guida Tecnica n. 29, la storia della consultazione e lo stato della procedura.</li>
+<li><a href="https://va.mite.gov.it/it-IT/Procedure/VasElenco/102/7" target="_blank" rel="noopener">Portale delle valutazioni ambientali del MASE</a>: i documenti della VAS sulla proposta di CNAI.</li>
+</ul>
+<p>Le tappe, secondo <a href="https://www.depositonazionale.it/localizzazione/pagine/come-si-arriva-allapprovazione-della-carta-nazionale-delle-aree-idonee.aspx" target="_blank" rel="noopener">Sogin</a>: proposta di CNAI inviata al Ministero il 15 marzo 2022; elenco delle 51 aree pubblicato dal MASE il 13 dicembre 2023; nessuna autocandidatura entro il 12 marzo 2024; VAS avviata il 26 novembre 2024, con la fase di scoping chiusa dal parere del 21 agosto 2025. Nella risposta a un'interrogazione del 28 gennaio 2026 il Ministero ha confermato che la procedura è ancora in corso e che l'elenco delle 51 aree può cambiare (<a href="https://documenti.camera.it/leg19/resoconti/commissioni/bollettini/html/2026/01/28/08/allegato.htm" target="_blank" rel="noopener">Camera dei deputati, VIII Commissione</a>). La CNAI sarà definitiva solo con il decreto del MASE, dopo la VAS e il parere tecnico dell'ISIN.</p></div>
+
 
 
 <h3 id="173-il-ritorno-la-legge-delega">17.3 Il ritorno: la legge delega</h3>
@@ -1497,6 +1619,10 @@ section.ch h4{margin-top:1.2rem}
 <li><strong>Critiche da chi è favorevole al nucleare</strong>: alcuni parlamentari pro-nucleare (es. Italia Viva) ritengono la legge insufficiente a risolvere i problemi concreti (<a href="https://www.ilfattoquotidiano.it/2026/09/23/legge-nucleare-senato-approvazione-notizie/8516069/" rel="noopener" target="_blank">Il Fatto Quotidiano</a>).</li>
 <li><strong>Incognita referendaria</strong>: resta il tema di un possibile nuovo referendum (<a href="https://it.euronews.com/2026/09/23/litalia-torna-al-nucleare-approvata-la-legge-delega-quale-sara-la-tecnologia-lincognita-de" rel="noopener" target="_blank">Euronews</a>).</li>
 </ul>
+
+
+<div class="box tip"><b>E le aree per le nuove centrali?</b><p>A dicembre 2026 <b>non esiste un elenco ufficiale</b> dei siti per le nuove centrali. La Legge 169/2026 delega al Governo la disciplina della localizzazione e delle autorizzazioni, da scrivere nei decreti legislativi entro 12 mesi dal 15 ottobre 2026: fino ad allora non c'è una carta dei siti né una procedura per sceglierli. Gli elenchi che circolano sulla stampa (per esempio i siti delle vecchie centrali) sono ipotesi giornalistiche, non atti del Governo. L'unica carta ufficiale esistente riguarda il Deposito Nazionale dei rifiuti (§17.2).</p></div>
+
 
 
 <h3 id="174-la-filiera-industriale">17.4 La filiera industriale</h3>
@@ -5502,6 +5628,76 @@ section.ch h4{margin-top:1.2rem}
 </table></div>
 
 
+<h4 id="272-sezioni">Le pareti disegnate, tipologia per tipologia</h4>
+<p>Le sezioni mostrano gli strati della parete che separa il reattore dall'esterno, dall'interno (a sinistra) verso l'esterno (a destra). Gli strati sottili (liner e lamiere, pochi millimetri o centimetri) sono ingranditi per renderli visibili e il disegno non è in scala; i numeri sotto ogni strato rimandano alla legenda; i numeri sono quelli della tabella qui sopra, con lo stesso grado di affidabilità.</p>
+<div class="sez" id="sez"></div>
+<p class="codecap">Fonti degli spessori: EPR parete interna 1,30 m e cupola 1,00 m (FSAR dell'US EPR, 4 ft 3 in; ✅); le altre misure sono quelle della tabella del §27.2 (🟡 dove indicato). Dove la fonte non dà lo spessore, il disegno non lo quota.</p>
+<script>
+(function(){var B=document.getElementById('sez');if(!B)return;var NS='http://www.w3.org/2000/svg';
+/* strati: [etichetta, spessore di disegno in px, materiale, quota] — materiali: s acciaio, c calcestruzzo, p calcestruzzo precompresso, a aria, w acqua, t terreno, x sconosciuto */
+var T=[["PWR di II generazione · contenimento «large dry»",[["liner d'acciaio",4,"s","pochi mm"],["c.a. precompresso",110,"p","0,9–1,3 m 🟡"]],"Un solo guscio: il liner garantisce la tenuta, il calcestruzzo precompresso la resistenza alla pressione (4–5 bar)."],
+["EPR · doppia parete (III+)",[["liner",4,"s",""],["parete interna c.a.p.",104,"p","1,30 m ✅"],["intercapedine in depressione",22,"a",""],["guscio esterno in c.a.",70,"c","dal progetto"]],"La parete interna tiene la pressione; il guscio esterno protegge dall'impatto aereo e dagli eventi esterni. Sotto c'è il core catcher e una platea di circa 6 m 🟡."],
+["AP1000 · contenimento d'acciaio e shield building",[["contenimento d'acciaio",8,"s","≈ 4,4 cm 🟡"],["aria (raffreddamento passivo)",40,"a",""],["lamiera",3,"s",""],["calcestruzzo SC",70,"c","parete composita"],["lamiera",3,"s",""]],"L'aria che sale tra contenimento e shield building porta via il calore senza pompe: anche le prese d'aria sono strutture di sicurezza."],
+["BWRX-300 · contenimento interrato (SMR)",[["lamiera",3,"s",""],["calcestruzzo",60,"c","SCCV"],["lamiera",3,"s",""],["terreno",80,"t","pozzo ≈ 35 m 🟡"]],"Il contenimento è una struttura composita acciaio-calcestruzzo (SCCV) dentro un pozzo profondo: conta di più la geotecnica (spinta delle terre e della falda)."],
+["NuScale · modulo immerso in piscina (SMR)",[["contenimento d'acciaio",8,"s","Ø 4,6 m"],["acqua della piscina",80,"w",""],["liner inox",3,"s",""],["parete della piscina in c.a.",60,"c",""]],"L'acqua della piscina è insieme schermo e pozzo di calore finale: tenuta e sloshing sismico sono i temi strutturali."],
+["AGR · recipiente in calcestruzzo precompresso (PCPV)",[["liner d'acciaio raffreddato",5,"s",""],["calcestruzzo precompresso",150,"p","diversi metri"]],"Il calcestruzzo è il recipiente in pressione: precompressione molto alta e temperature del calcestruzzo tenute sotto controllo."]];
+function col(k){var m={s:'--muted',c:'--line',p:'--a4',a:'--soft',w:'--accent',t:'--a3',x:'--line'};return getComputedStyle(document.documentElement).getPropertyValue(m[k]).trim()}
+function el(n,a,t){var e=document.createElementNS(NS,n);for(var k in a)e.setAttribute(k,a[k]);if(t!=null)e.textContent=t;return e}
+function draw(){B.innerHTML='';T.forEach(function(t,ti){var f=document.createElement('figure'),h=document.createElement('h5');h.textContent=t[0];f.appendChild(h);
+ var ol=document.createElement('ol');ol.className='sez-leg';var s=el('svg',{viewBox:'0 0 300 124',role:'img','aria-label':'Sezione: '+t[0]});s.style.color='var(--ink)';
+ var x=36;s.appendChild(el('rect',{x:4,y:24,width:32,height:76,fill:col('a'),'fill-opacity':.6}));s.appendChild(el('text',{x:20,y:66,'font-size':8,'text-anchor':'middle',"class":"svgm"},'interno'));
+ t[1].forEach(function(l,i){var w=l[1]*0.95,o=el('rect',{x:x,y:24,width:w,height:76,fill:col(l[2]),stroke:'currentColor','stroke-width':.4});
+  if(l[2]=='w'||l[2]=='a')o.setAttribute('fill-opacity',.35);s.appendChild(o);
+  if(l[2]=='p'){for(var k=0;k<3;k++)s.appendChild(el('circle',{cx:x+w/2,cy:40+k*22,r:2.2,fill:'currentColor'}))}
+  if(l[2]=='c'||l[2]=='p'){for(var q=0;q<w;q+=9)s.appendChild(el('circle',{cx:x+q+4,cy:30+((q*7+ti*13)%64),r:.9,fill:'currentColor','fill-opacity':.45}))}
+  var cx=x+w/2,n=String(i+1);s.appendChild(el('line',{x1:cx,y1:100,x2:cx,y2:106,stroke:'currentColor','stroke-width':.5}));
+  s.appendChild(el('circle',{cx:cx,cy:113,r:5.2,fill:'var(--surface)',stroke:'currentColor','stroke-width':.6}));
+  s.appendChild(el('text',{x:cx,y:116,'font-size':7,'text-anchor':'middle','font-weight':700,fill:'currentColor'},n));
+  var li=document.createElement('li'),sw=document.createElement('i');sw.style.background=col(l[2]);li.appendChild(sw);
+  li.appendChild(document.createTextNode(l[0]+(l[3]?' · '+l[3]:'')));ol.appendChild(li);
+  x+=w});
+ s.appendChild(el('text',{x:Math.min(x+4,296),y:66,'font-size':8,"class":"svgm",'text-anchor':x>260?'end':'start'},x>260?'':'esterno'));
+ f.appendChild(s);f.appendChild(ol);var p=document.createElement('p');p.textContent=t[2];f.appendChild(p);B.appendChild(f)})}
+draw();new MutationObserver(draw).observe(document.documentElement,{attributes:true,attributeFilter:['data-theme']});
+})();
+</script>
+<h4 id="272-radiazioni">Quanto ferma il calcestruzzo: l'animazione</h4>
+<p>Ogni puntino è un fotone gamma che entra nella parete da sinistra. In ogni centimetro di materiale una parte dei fotoni viene assorbita o deviata; la curva in alto mostra quanti ne restano, in scala logaritmica. Si sceglie la parete e la sorgente: il risultato sotto dice quanti fotoni, su un miliardo, arrivano dall'altra parte.</p>
+<figure class="fig-x rad" id="rad">
+<div class="ctr"><label>Parete <select id="rad-w"><option value="110|c">Contenimento PWR · 1,10 m di calcestruzzo</option><option value="130|c" selected>EPR · parete interna 1,30 m</option><option value="100|h">Schermo in calcestruzzo pesante · 1,00 m</option><option value="4.4|s">Solo il contenimento d'acciaio dell'AP1000 · 4,4 cm</option><option value="30|c">Muro di un edificio comune · 30 cm</option></select></label>
+<label>Sorgente <select id="rad-e"><option value="0">Cs-137 (0,66 MeV)</option><option value="1" selected>Co-60 (1,17 e 1,33 MeV)</option></select></label></div>
+<canvas width="720" height="300" aria-label="Animazione dei fotoni gamma che attraversano la parete"></canvas>
+<div class="rad-out" aria-live="polite"></div>
+<figcaption><b>Fig. 27.1 · Attenuazione dei raggi gamma in una parete.</b> Modello semplificato: fascio stretto, I = I₀ · 2<sup>−x/HVL</sup>, senza il contributo della radiazione diffusa (build-up), che in un calcolo di progetto aumenta la dose trasmessa. Spessori di dimezzamento (HVL) da <a href="https://www.osha.gov/ionizing-radiation/control-prevention" target="_blank" rel="noopener">OSHA</a>: calcestruzzo 4,8 cm (Cs-137) e 6,6 cm (Co-60); acciaio 1,6 e 2,1 cm; piombo 0,7 e 1,2 cm. Calcestruzzo pesante: stima, HVL del calcestruzzo ordinario ridotto in proporzione alla densità (ipotesi 2,35 → 3,5 t/m³) 🟡. I neutroni seguono un'altra fisica: li rallentano e li catturano soprattutto l'acqua e l'idrogeno legato nel calcestruzzo (§21.6). Il disegno non è in scala con i fotoni reali.</figcaption>
+</figure>
+<script>
+(function(){var F=document.getElementById('rad');if(!F)return;var cv=F.querySelector('canvas'),cx=cv.getContext('2d'),out=F.querySelector('.rad-out'),sw=document.getElementById('rad-w'),se=document.getElementById('rad-e');
+var HVL={c:[4.8,6.6],s:[1.6,2.1],l:[0.7,1.2],h:[4.8*2.35/3.5,6.6*2.35/3.5]},NOME={c:'calcestruzzo',s:'acciaio',l:'piombo',h:'calcestruzzo pesante'};
+var red=matchMedia('(prefers-reduced-motion: reduce)').matches,P=[],L,M,H,x0=150,wpx,last=0;
+function cssv(k){return getComputedStyle(document.documentElement).getPropertyValue(k).trim()}
+function setup(){var v=sw.value.split('|');L=+v[0];M=v[1];H=HVL[M][+se.value];wpx=Math.max(14,Math.min(440,L*3.4));
+ var n=L/H,fr=Math.pow(2,-n),per=fr*1e9;
+ out.innerHTML='Spessore '+String(L).replace('.',',')+' cm di '+NOME[M]+' · HVL '+H.toFixed(1).replace('.',',')+' cm → <b>'+n.toFixed(1).replace('.',',')+' dimezzamenti</b>; passa una frazione di 10<sup>'+Math.log10(fr).toFixed(1).replace('.',',')+'</sup>: su un miliardo di fotoni ne arrivano '+(per>=1?'circa <b>'+Math.round(per).toLocaleString('it-IT')+'</b>':'<b>meno di uno</b> (in media '+per.toExponential(1).replace('.',',')+')')+'.'}
+function frame(t){var dt=Math.min(50,t-last);last=t;var W=720,Hh=300;cx.clearRect(0,0,W,Hh);
+ var ink=cssv('--code-ink')||'#e3ebf7';cx.fillStyle='rgba(150,160,180,.35)';cx.fillRect(x0,110,wpx,170);
+ cx.strokeStyle=ink;cx.globalAlpha=.6;cx.strokeRect(x0,110,wpx,170);cx.globalAlpha=1;
+ cx.fillStyle=ink;cx.font='13px sans-serif';cx.fillText('sorgente',20,200);cx.fillText(NOME[M],x0+4,128);cx.fillText('esterno',Math.min(x0+wpx+12,650),200);
+ /* curva log: da 1 (y=20) a 1e-15 (y=100) */
+ cx.beginPath();cx.strokeStyle='#f0b955';cx.lineWidth=2;for(var x=0;x<=600;x+=2){var d=x<x0?0:Math.min(x-x0,wpx)/wpx*L,lg=-d/H*Math.LN2/Math.LN10;var y=20+Math.min(15,-lg)/15*80;x?cx.lineTo(x+20,y):cx.moveTo(20,y)}cx.stroke();
+ cx.fillStyle=ink;cx.font='11px monospace';cx.fillText('1',4,24);cx.fillText('10⁻¹⁵',2,104);
+ if(!red||!P.length){while(P.length<160)P.push({x:20+Math.random()*120,y:120+Math.random()*150,v:.15+Math.random()*.1,a:1})}
+ var k=Math.LN2/(H*wpx/L);
+ P.forEach(function(p){if(!p.a)return;p.x+=p.v*dt*(red?0:1);if(p.x>x0&&p.x<x0+wpx&&Math.random()<1-Math.exp(-k*p.v*dt))p.a=0;if(p.x>700)p.a=0;
+  cx.fillStyle=p.x<x0?'#7fb0ec':'#f09ab9';cx.beginPath();cx.arc(p.x,p.y,2.4,0,7);cx.fill()});
+ P=P.filter(function(p){return p.a});if(!red)while(P.length<160)P.push({x:20+Math.random()*20,y:120+Math.random()*150,v:.15+Math.random()*.1,a:1});
+ if(!red)requestAnimationFrame(frame)}
+sw.onchange=se.onchange=function(){setup();if(red){P=[];frame(0)}};setup();
+if(red)frame(0);else requestAnimationFrame(function(t){last=t;frame(t)});
+})();
+</script>
+
+
+
 <h3 id="273-i-mix-design-come-si-compone-un-calcestruzzo-nucleare">27.3 I mix design: come si compone un calcestruzzo "nucleare"</h3>
 
 
@@ -6397,6 +6593,431 @@ section.ch h4{margin-top:1.2rem}
 </ol>
 
 
+
+
+</section>
+<div class="part"><span>Parte III — Le domande di tutti</span></div>
+<section class="ch" id="29-rifiuti-radioattivi-e-paure-del-nucleare-le-risposte-con-i-numeri">
+<div class="ch-h"><span class="ch-n">29</span><h2>Rifiuti radioattivi e paure del nucleare: le risposte con i numeri</h2></div>
+
+
+<p>Il capitolo 12 dice quanti sono i rifiuti e come si gestiscono. Questo capitolo risponde alle domande che si sentono più spesso quando si parla di nucleare: quanto sono pericolosi i rifiuti e per quanto tempo, se si possono riciclare, se una centrale può esplodere come una bomba, che cosa succede in guerra o con un terremoto, e come si confrontano gli incidenti nucleari con gli altri disastri industriali.</p>
+
+
+<h3 id="291-quanto-sono-pericolosi-i-rifiuti-e-per-quanto-tempo">29.1 Quanto sono pericolosi i rifiuti, e per quanto tempo</h3>
+
+
+<ul>
+<li>✅ Il combustibile esaurito è molto radiotossico per tre gruppi di elementi: <strong>uranio e plutonio</strong>, gli <strong>attinidi minori</strong> (nettunio, americio, curio) e i <strong>prodotti di fissione</strong>. I prodotti di fissione producono calore e pesano sulla radiotossicità soprattutto nei <strong>primi 100 anni circa</strong>; dopo contano gli attinidi a vita lunga (<a href="https://www.iaea.org/sites/default/files/publications/magazines/bulletin/bull55-3/55304622223.pdf" rel="noopener" target="_blank">IAEA Bulletin 55-3, 2014</a>).</li>
+<li>✅ Il metro di confronto usato dalle agenzie è l'<strong>uranio naturale</strong> estratto per fabbricare quel combustibile. Il combustibile smaltito così com'è torna a quel livello dopo un tempo che, secondo il riferimento scelto, va da circa <strong>130.000 anni</strong> (<a href="https://www-pub.iaea.org/MTCD/publications/PDF/TRS435_web.pdf" rel="noopener" target="_blank">IAEA, TRS-435, 2004</a>) a <strong>250.000–300.000 anni</strong> (<a href="https://www.iaea.org/sites/default/files/publications/magazines/bulletin/bull55-3/55304622223.pdf" rel="noopener" target="_blank">IAEA Bulletin 55-3</a>; <a href="https://www.oecd.org/content/dam/oecd/en/publications/reports/2021/03/strategies-and-considerations-for-the-back-end-of-the-fuel-cycle_8ca7b244/3d5dfbd9-en.pdf" rel="noopener" target="_blank">NEA, 2021</a>).</li>
+<li>✅ Se plutonio e attinidi minori vengono separati e "bruciati" in reattori veloci (<em>partitioning and transmutation</em>), il tempo scende a <strong>qualche centinaio di anni</strong>: 300–400 anni per l'IAEA e per la NEA, circa 500 anni nel calcolo del TRS-435 con un recupero del 99,5% del plutonio e del 99% di americio e curio.</li>
+<li>✅ Anche con il riciclo spinto resta necessario un <strong>deposito geologico</strong>: alcune sostanze a vita lunga rimangono comunque (<a href="https://publications.jrc.ec.europa.eu/repository/bitstream/JRC84826/jrc-report-anagement-spent-fuel-and-waste.pdf" rel="noopener" target="_blank">JRC, Commissione europea, 2014</a>).</li>
+</ul>
+
+
+<div class="box tip">
+<p>🧭 <strong>Valutazione.</strong> I rifiuti ad alta attività sono pericolosi, ma sono <strong>pochi, concentrati e tracciati uno per uno</strong>: si sa dove sta ogni contenitore. Per confronto, i metalli pesanti tossici dei rifiuti industriali non decadono mai, perché sono elementi stabili. La radioattività invece diminuisce nel tempo, sempre.</p>
+</div>
+
+
+<h3 id="292-che-cosa-si-fa-oggi-dove-vanno">29.2 Che cosa si fa oggi: dove vanno</h3>
+
+
+<div class="tbl"><table>
+<thead>
+<tr class="header">
+<th>Paese</th>
+<th>Opera</th>
+<th>Che cosa accoglie</th>
+<th>Stato</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Finlandia</td>
+<td><strong>Onkalo</strong>, deposito geologico a circa 450 m</td>
+<td>Combustibile esaurito</td>
+<td>✅ Licenza d'esercizio rilasciata nel 2026 (§12.3)</td>
+</tr>
+<tr class="even">
+<td>Francia</td>
+<td><strong>Cigéo</strong>, deposito geologico in argilla (Meuse/Haute-Marne)</td>
+<td>Rifiuti ad alta attività e a media attività a vita lunga</td>
+<td>✅ Domanda di autorizzazione depositata il 16 gennaio 2023 (<a href="https://www.andra.fr/depot-du-dossier-de-demande-dautorisation-de-creation-de-cigeo" rel="noopener" target="_blank">Andra</a>); parere finale dell'autorità di sicurezza ASNR il 4 dicembre 2025 (<a href="https://www.meuse.gouv.fr/Actions-de-l-Etat/CIGEO/Demande-d-autorisation-de-creation-de-Cigeo" rel="noopener" target="_blank">Prefettura della Meuse</a>); inchiesta pubblica dal 18 maggio 2026, poi la decisione del governo con un decreto (<a href="https://reglementation-controle.asnr.fr/information/dossiers-pedagogiques/projet-de-centre-de-stockage-en-couche-geologique-profonde-cigeo" rel="noopener" target="_blank">ASNR</a>)</td>
+</tr>
+<tr class="odd">
+<td>Italia</td>
+<td><strong>Deposito Nazionale e Parco Tecnologico</strong></td>
+<td>Smaltimento definitivo dei rifiuti a bassa e media attività; deposito provvisorio di lunga durata per quelli ad alta attività (<a href="https://www.mase.gov.it/portale/deposito-nazionale-1" rel="noopener" target="_blank">MASE</a>)</td>
+<td>✅ VAS sulla proposta di CNAI in corso (§17.2). Secondo le stime di Sogin riferite dal ministro il 25 giugno 2025, autorizzazione unica nel 2029 ed esercizio nel 2039 (<a href="https://www.mase.gov.it/portale/-/rifiuti-radioattivi-pichetto-deposito-non-piu-rinviabile-strategia-condivisa-con-i-territori-" rel="noopener" target="_blank">MASE</a>)</td>
+</tr>
+</tbody>
+</table></div>
+
+
+<h3 id="293-si-possono-riciclare">29.3 Si possono riciclare?</h3>
+
+
+<p>In parte sì, ed è già un'industria.</p>
+
+
+<ul>
+<li>✅ <strong>Che cosa si recupera.</strong> Nel combustibile esaurito il <strong>96%</strong> del materiale è riutilizzabile (95% uranio, 1% plutonio); il restante <strong>4%</strong> sono prodotti di fissione, il rifiuto finale, che viene vetrificato (<a href="https://www.orano.group/en/nuclear-expertise/from-exploration-to-recycling/world-leader-in-recycling-used-nuclear-fuels" rel="noopener" target="_blank">Orano</a>).</li>
+<li>✅ <strong>Come.</strong> A La Hague il combustibile, dopo un periodo in piscina, viene tagliato, sciolto in acido nitrico e separato chimicamente; il plutonio, mescolato con uranio impoverito, diventa combustibile <strong>MOX</strong> nello stabilimento Melox (<a href="https://www.orano.group/en/nuclear-expertise/from-exploration-to-recycling/world-leader-in-recycling-used-nuclear-fuels" rel="noopener" target="_blank">Orano</a>).</li>
+<li>✅ <strong>Quanto pesa oggi.</strong> In Francia 22 reattori da 900 MWe sono caricati in parte con MOX, che produce circa il <strong>10%</strong> dell'elettricità nucleare del paese (<a href="https://s3.amazonaws.com/cdn.sccommerce.com/scdoc-public/inline-files/Orano.pdf?VersionId=IxdntFkZZZ7biQbIOZv_NPNhRqAzOp1C" rel="noopener" target="_blank">Orano, presentazione dell'aprile 2026</a>). Nel suo rapporto alla Convenzione congiunta la Francia indica un risparmio del <strong>17%</strong> di uranio naturale (<a href="http://www.iaea.org/newscenter/newsances-efficiency-in-the-nuclear-fuel-cycle-what-can-oui-learn" rel="noopener" target="_blank">IAEA, 2019</a>).</li>
+<li>🟡 Orano dichiara che il riciclo riduce di <strong>5 volte</strong> il volume dei rifiuti e di <strong>10 volte</strong> la loro radiotossicità: è il dato del produttore.</li>
+<li>✅ <strong>Il limite.</strong> Riciclare una sola volta il plutonio accorcia poco i tempi: circa 100.000 anni invece di 200.000; con il ciclo completamente chiuso si scende a 30.000 anni e solo con la trasmutazione degli attinidi a circa 400 anni (<a href="https://publications.jrc.ec.europa.eu/repository/bitstream/JRC84826/jrc-report-anagement-spent-fuel-and-waste.pdf" rel="noopener" target="_blank">JRC, 2014</a>). La trasmutazione richiede reattori veloci (§16.3, §23) e nel 2014 era ancora a scala sperimentale.</li>
+</ul>
+
+
+<h3 id="294-una-centrale-può-esplodere-come-una-bomba">29.4 Una centrale può esplodere come una bomba?</h3>
+
+
+<p><strong>No.</strong> «Può un reattore esplodere come una bomba atomica? Assolutamente no», scriveva già l'IAEA nel 1988 (<a href="https://www.iaea.org/sites/default/files/publications/magazines/bulletin/bull30-4/30402381825.pdf" rel="noopener" target="_blank">IAEA Bulletin 30/4</a>). Il motivo è fisico.</p>
+
+
+<ul>
+<li>✅ <strong>Il combustibile è diverso.</strong> I reattori commerciali usano uranio arricchito al <strong>3–5%</strong> di uranio-235; le armi richiedono un arricchimento <strong>oltre il 90%</strong>; anche l'HALEU dei reattori avanzati si ferma al 5–20% (<a href="https://www.energy.gov/ne/articles/beyond-oppenheimer-how-nuclear-weapons-and-nuclear-reactors-are-different" rel="noopener" target="_blank">Dipartimento dell'Energia USA, 2023</a>). Un reattore può surriscaldarsi e fondere, ma non può esplodere come una bomba (<a href="https://world-nuclear.org/information-library/nuclear-fuel-cycle/introduction/what-is-uranium-how-does-it-work" rel="noopener" target="_blank">World Nuclear Association</a>).</li>
+<li>✅ <strong>Le esplosioni che sono avvenute non erano nucleari.</strong> A Chernobyl l'aumento improvviso di potenza ruppe il combustibile e provocò un'<strong>esplosione di vapore</strong> che distrusse il nocciolo e il tetto dell'edificio (<a href="http://www.oecd-nea.org/rp/chernobyl/c01.html" rel="noopener" target="_blank">NEA</a>). A Fukushima l'idrogeno prodotto dal combustibile surriscaldato provocò <strong>esplosioni chimiche</strong> negli edifici dei reattori 1, 3 e 4 (<a href="https://www-pub.iaea.org/MTCD/Publications/PDF/Pub1710-ReportByTheDG-Web.pdf" rel="noopener" target="_blank">IAEA, rapporto del Direttore generale, 2015</a>).</li>
+</ul>
+
+
+<h3 id="295-e-in-guerra">29.5 E in guerra?</h3>
+
+
+<p>Per la prima volta una guerra si combatte tra gli impianti di un grande programma nucleare: quello dell'Ucraina (<a href="https://www.iaea.org/newscenter/statements/iaea-director-general-briefs-united-nations-security-council-on-ukraine-nuclear-safety" rel="noopener" target="_blank">IAEA, 15 aprile 2024</a>).</p>
+
+
+<ul>
+<li>✅ <strong>Il diritto.</strong> Il Protocollo aggiuntivo I alle Convenzioni di Ginevra (1977), <strong>art. 56</strong>, vieta di attaccare le centrali elettronucleari, anche se sono obiettivi militari, quando l'attacco può liberare "forze pericolose" e causare gravi perdite tra i civili; la protezione cessa solo in casi molto ristretti e le rappresaglie sono sempre vietate (<a href="https://ihl-databases.icrc.org/en/ihl-treaties/api-1977/article-56" rel="noopener" target="_blank">CICR</a>).</li>
+<li>✅ <strong>Le regole dell'IAEA.</strong> Il 2 marzo 2022 l'IAEA ha fissato i <strong>sette pilastri</strong> della sicurezza in un conflitto: integrità fisica degli impianti; sistemi di sicurezza sempre funzionanti; personale libero di decidere senza pressioni; <strong>alimentazione elettrica esterna sicura</strong>; catene logistiche continue; monitoraggio delle radiazioni e piani di emergenza; comunicazione affidabile con l'autorità. Il 30 maggio 2023 si sono aggiunti <strong>cinque principi</strong> per Zaporizhzhia, il primo: nessun attacco da o contro la centrale (<a href="https://www.iaea.org/newscenter/statements/iaea-director-general-statement-to-united-nations-security-council-25-january-2024" rel="noopener" target="_blank">IAEA</a>).</li>
+<li>✅ <strong>Che cosa è successo.</strong> Il 7 aprile 2024 un drone ha colpito la sommità della cupola del contenimento dell'unità 6: danno superficiale (<a href="https://www.iaea.org/newscenter/statements/iaea-director-general-briefs-united-nations-security-council-on-ukraine-nuclear-safety" rel="noopener" target="_blank">IAEA</a>). A settembre 2024 l'IAEA non registrava rilasci oltre i limiti né danni al combustibile (<a href="http://www.iaea.org/sites/default/files/documents/two-years-of-iaea-continued-presence-at-the-zaporizhzhaya-nuclear-power-plant_7.pdf" rel="noopener" target="_blank">IAEA</a>). Nel 2026 la centrale ha perso più volte tutta l'alimentazione esterna (14, 16 e 26 aprile, 28 maggio) e il 30 maggio è stata colpita la sala turbine dell'unità 6 (<a href="https://www.iaea.org/sites/default/files/documents/gov2026-32.pdf" rel="noopener" target="_blank">IAEA, GOV/2026/32</a>).</li>
+<li>✅ <strong>Il progetto non considera la guerra.</strong> Negli Stati Uniti chi costruisce una centrale non è tenuto a progettarla contro gli attacchi di un nemico degli Stati Uniti (<a href="https://www.ecfr.gov/current/title-10/section-50.13" rel="noopener" target="_blank">10 CFR 50.13</a>); dal 2009 i nuovi progetti devono però resistere all'impatto di un grande aereo commerciale, con il nocciolo raffreddato o il contenimento integro (<a href="https://www.ecfr.gov/current/title-10/section-50.150" rel="noopener" target="_blank">10 CFR 50.150</a>).</li>
+</ul>
+
+
+<div class="box tip">
+<p>🧭 <strong>Valutazione.</strong> Il rischio vero in guerra non è un'esplosione nucleare, ma la <strong>perdita del raffreddamento</strong>: un reattore spento produce ancora calore residuo (§20.20) e senza elettricità esterna dipende dai generatori di emergenza. Le conseguenze vanno quindi dal danno economico (centrale ferma, rete indebolita) fino, nel caso peggiore, a un incidente grave con rilascio di radioattività, come a Fukushima. Per questo i pilastri dell'IAEA mettono al centro l'alimentazione esterna e il personale.</p>
+</div>
+
+
+<h3 id="296-terremoti-alluvioni-e-tsunami">29.6 Terremoti, alluvioni e tsunami</h3>
+
+
+<ul>
+<li>✅ <strong>Ogni centrale ha un "terremoto di progetto".</strong> Per esempio il BWRX-300 è progettato per un'accelerazione di 0,3 g allo spegnimento sicuro (<a href="https://www.gevernova.com/content/dam/gevernova-nuclear/global/en_us/documents/carbon-free-power/005N9751-BWRX-300-General-Description.pdf" rel="noopener" target="_blank">GE Vernova</a>). Il tema sismico italiano è nel §17.7.</li>
+<li>✅ <strong>La lezione di Fukushima è il margine.</strong> La seconda onda arrivò con un'altezza di risalita di <strong>14–15 m</strong>; i muri erano progettati per un massimo di <strong>5,5 m</strong> e le rivalutazioni del 2002 e del 2009 indicavano 5,7 e 6,1 m. L'acqua allagò le pompe dell'acqua di mare e i generatori diesel di tutte e sei le unità (<a href="https://www-pub.iaea.org/MTCD/Publications/PDF/AdditionalVolumes/P1710/Pub1710-TV1-Web.pdf" rel="noopener" target="_blank">IAEA, rapporto tecnico, 2015</a>).</li>
+<li>✅ <strong>Gli stress test europei.</strong> Dal 1° giugno 2011 le centrali dell'Unione sono state rivalutate contro terremoti, alluvioni, eventi estremi, perdita di alimentazione e incidenti gravi (<a href="https://ec.europa.eu/commission/presscorner/detail/en/ip_11_640" rel="noopener" target="_blank">Commissione europea</a>). Il rapporto finale, approvato da ENSREG e Commissione il 26 aprile 2012, chiede di <strong>rivalutare i rischi naturali almeno ogni 10 anni</strong> (<a href="https://www.ensreg.eu/EU-Stress-Tests" rel="noopener" target="_blank">ENSREG</a>).</li>
+</ul>
+
+
+<h3 id="297-i-disastri-peggiori-nucleari-e-non">29.7 I disastri peggiori, nucleari e non</h3>
+
+
+<div class="tbl"><table>
+<thead>
+<tr class="header">
+<th>Evento</th>
+<th>Anno</th>
+<th>Settore</th>
+<th>Morti</th>
+<th>Fonte</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Three Mile Island (USA)</td>
+<td>1979</td>
+<td>Nucleare</td>
+<td>Nessun morto né ferito; dose media alla popolazione circa 1 millirem oltre il fondo naturale</td>
+<td><a href="https://www.energy.gov/ne/articles/5-facts-know-about-three-mile-island" rel="noopener" target="_blank">DOE</a></td>
+</tr>
+<tr class="even">
+<td>Chernobyl (URSS)</td>
+<td>1986</td>
+<td>Nucleare</td>
+<td>2 nell'esplosione, 28 per sindrome acuta da radiazione nei primi quattro mesi; le stime a lungo termine sono discusse (§8.2, §25.5)</td>
+<td><a href="https://www.iaea.org/topics/chornobyl/faqs" rel="noopener" target="_blank">IAEA</a></td>
+</tr>
+<tr class="odd">
+<td>Fukushima Daiichi (Giappone)</td>
+<td>2011</td>
+<td>Nucleare</td>
+<td>Nessun morto diretto; un decesso attribuito alle radiazioni; 2.313 morti indiretti per lo stress e i disagi dell'evacuazione (stima del governo giapponese, settembre 2020), difficili da separare da quelli del terremoto e dello tsunami</td>
+<td><a href="https://ourworldindata.org/what-was-the-death-toll-from-chernobyl-and-fukushima" rel="noopener" target="_blank">Our World in Data</a></td>
+</tr>
+<tr class="even">
+<td>Diga del Vajont (Italia)</td>
+<td>1963</td>
+<td>Idroelettrico</td>
+<td>1.910 accertati all'anagrafe (1.917 nel conteggio più citato)</td>
+<td><a href="https://dgdighe.mit.gov.it/cat/Articolo/_i_disastri/vajont" rel="noopener" target="_blank">MIT, Direzione dighe</a>; <a href="https://servizio-nazionale.protezionecivile.gov.it/en/pagina-base/vajont-landslide" rel="noopener" target="_blank">Protezione civile</a></td>
+</tr>
+<tr class="odd">
+<td>Diga di Banqiao (Cina)</td>
+<td>1975</td>
+<td>Idroelettrico</td>
+<td>Circa 171.000 nella stima usata da Our World in Data; le stime variano molto</td>
+<td><a href="https://ourworldindata.org/safest-sources-of-energy" rel="noopener" target="_blank">Our World in Data</a></td>
+</tr>
+<tr class="even">
+<td>Bhopal (India)</td>
+<td>1984</td>
+<td>Chimico</td>
+<td>15.000–20.000 stimati, circa 500.000 intossicati</td>
+<td><a href="https://www.britannica.com/event/Bhopal-disaster" rel="noopener" target="_blank">Britannica</a></td>
+</tr>
+<tr class="odd">
+<td>Piper Alpha (Mare del Nord)</td>
+<td>1988</td>
+<td>Petrolifero</td>
+<td>167</td>
+<td><a href="https://www.hse.gov.uk//offshore/assets/docs/piper-alpha-public-inquiry-volume1.pdf" rel="noopener" target="_blank">HSE, inchiesta pubblica</a></td>
+</tr>
+<tr class="even">
+<td>Seveso (Italia)</td>
+<td>1976</td>
+<td>Chimico</td>
+<td>Nessun morto attribuito alla diossina; 736 persone evacuate dalla zona A</td>
+<td><a href="https://www.hse.gov.uk/comah/sragtech/caseseveso76.htm" rel="noopener" target="_blank">HSE</a>; <a href="https://www.aria.developpement-durable.gouv.fr/wp-content/files_mf/FD_5620_meda_Seveso_1976_ang.pdf" rel="noopener" target="_blank">ARIA</a></td>
+</tr>
+</tbody>
+</table></div>
+
+
+<p>E per unità di energia prodotta, contando incidenti e inquinamento dell'aria (<a href="https://ourworldindata.org/safest-sources-of-energy" rel="noopener" target="_blank">Our World in Data</a>, dati 2021):</p>
+
+
+<div class="tbl"><table>
+<thead>
+<tr class="header">
+<th>Fonte</th>
+<th>Morti per TWh</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Lignite</td>
+<td>32,72</td>
+</tr>
+<tr class="even">
+<td>Carbone</td>
+<td>24,62</td>
+</tr>
+<tr class="odd">
+<td>Petrolio</td>
+<td>18,43</td>
+</tr>
+<tr class="even">
+<td>Biomasse</td>
+<td>4,63</td>
+</tr>
+<tr class="odd">
+<td>Gas</td>
+<td>2,82</td>
+</tr>
+<tr class="even">
+<td>Idroelettrico</td>
+<td>1,3</td>
+</tr>
+<tr class="odd">
+<td>Eolico</td>
+<td>0,035</td>
+</tr>
+<tr class="even">
+<td><strong>Nucleare</strong></td>
+<td><strong>0,03</strong></td>
+</tr>
+<tr class="odd">
+<td>Solare</td>
+<td>0,019</td>
+</tr>
+</tbody>
+</table></div>
+
+
+<h3 id="298-perché-ci-si-può-fidare">29.8 Perché ci si può fidare</h3>
+
+
+<div class="box tip">
+<p>🧭 <strong>Valutazione.</strong> I numeri dicono che il nucleare è tra le fonti più sicure, alla pari di eolico e solare, e centinaia di volte più sicuro dei combustibili fossili. Non è un caso: ogni incidente ha cambiato le regole per tutti. Dopo Three Mile Island sono nati l'INPO e lo scambio dell'esperienza operativa; dopo Chernobyl si è capito che un reattore senza contenimento robusto e con coefficiente di vuoto positivo non va costruito (in Occidente non c'erano); dopo Fukushima sono arrivati gli stress test e i margini oltre il progetto. Le autorità di controllo sono indipendenti, l'IAEA fa revisioni tra pari, ogni componente ha una storia documentata (capitolo 9). Fidarsi non vuol dire rischio zero: i problemi aperti sono i costi e i tempi dei cantieri, la scelta dei depositi e la sicurezza in guerra. Sono problemi seri, ma diversi dalla paura di un'esplosione atomica, che una centrale non può produrre.</p>
+</div>
+
+
+</section>
+<section class="ch" id="30-nucleare-o-rinnovabili-il-confronto-dei-costi">
+<div class="ch-h"><span class="ch-n">30</span><h2>Nucleare o rinnovabili? Il confronto dei costi</h2></div>
+
+
+<p>Il capitolo 13 riporta i costi livellati (LCOE) delle diverse fonti. Questo capitolo li mette uno accanto all'altro con le altre voci che contano davvero: quanto produce un impianto in un anno, quanto dura, quanto ci vuole a costruirlo, dove vanno i soldi e quanto costa la rete che serve per usarlo.</p>
+
+
+<h3 id="301-il-costo-del-kwh-impianto-per-impianto">30.1 Il costo del kWh, impianto per impianto</h3>
+
+
+<p>✅ Secondo lo studio NEA/EPRI <em>The Costs of Generating Electricity 2025</em> (§13.1), il nucleare esistente con la vita allungata costa 39–64 USD/MWh, il nuovo nucleare "di serie" 56–87, i primi progetti 95–168, gli SMR 94–191; fotovoltaico 33–149, eolico a terra 36–141, idroelettrico 33–175. I campi sono larghi perché cambiano con il paese, il sole, il vento e il costo del denaro.</p>
+
+
+<p>⚠️ L'LCOE misura il costo di <strong>un impianto</strong>, non quello del <strong>sistema</strong>: non contiene gli accumuli, le reti e la riserva che servono quando il sole e il vento mancano.</p>
+
+
+<h3 id="302-le-differenze-che-llcoe-non-mostra">30.2 Le differenze che l'LCOE non mostra</h3>
+
+
+<div class="tbl"><table>
+<thead>
+<tr class="header">
+<th>Voce</th>
+<th>Nucleare</th>
+<th>Eolico a terra</th>
+<th>Fotovoltaico</th>
+<th>Fonte</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Fattore di capacità (Stati Uniti, 2024)</td>
+<td>90,8%</td>
+<td>34,3%</td>
+<td>23,2%</td>
+<td><a href="https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_6_07_b" rel="noopener" target="_blank">EIA, Electric Power Monthly, tab. 6.07.B</a></td>
+</tr>
+<tr class="even">
+<td>Durata ipotizzata nei calcoli NEA</td>
+<td>60 anni</td>
+<td>25 anni</td>
+<td>25 anni</td>
+<td><a href="https://www.oecd.org/content/dam/oecd/en/publications/reports/2019/01/the-costs-of-decarbonisation_g1g9f42f/9789264312180-en.pdf" rel="noopener" target="_blank">NEA, The Costs of Decarbonisation, 2019</a></td>
+</tr>
+<tr class="odd">
+<td>Tempo di costruzione ipotizzato</td>
+<td>7 anni</td>
+<td>1 anno</td>
+<td>1 anno</td>
+<td>stessa fonte</td>
+</tr>
+<tr class="even">
+<td>Quota dell'investimento sul costo di tutta la vita</td>
+<td>circa 70%</td>
+<td>circa 74%</td>
+<td>quasi 80%</td>
+<td>stessa fonte</td>
+</tr>
+<tr class="odd">
+<td>Costi di rete e di sistema (Finlandia, quota 10% → 30%)</td>
+<td>2,37 → 2,20 USD/MWh</td>
+<td>17,79 → 23,56</td>
+<td>46,67 → 54,22</td>
+<td><a href="https://oecd-nea.org/upload/docs/application/pdf/2019-12/7056-system-effects.pdf" rel="noopener" target="_blank">NEA, System Effects, 2012, tab. ES.2</a></td>
+</tr>
+</tbody>
+</table></div>
+
+
+<p>✅ <strong>La durata.</strong> Negli Stati Uniti la licenza di una centrale vale 40 anni e si rinnova di 20 anni alla volta (<a href="https://www.nrc.gov/licensing-applications/operating-reactor-licensing/reactor-license-renewal/reactor-license-renewal-process" rel="noopener" target="_blank">NRC</a>); alcune unità sono già autorizzate fino a 80 anni. Un impianto nucleare costruito oggi può quindi lavorare per due o tre "generazioni" di pannelli e pale.</p>
+
+
+<p>✅ <strong>I costi di sistema crescono con la quota di rinnovabili variabili.</strong> Nello studio NEA del 2019 il costo di sistema delle fonti variabili sale da circa 7 USD/MWh con una quota del 10% a 17,5 con il 30%, 30 con il 50% e circa 50 con il 75% (<a href="https://www.oecd.org/content/dam/oecd/en/publications/reports/2019/01/the-costs-of-decarbonisation_g1g9f42f/9789264312180-en.pdf" rel="noopener" target="_blank">NEA, 2019</a>; <a href="https://www.oecd-nea.org/upload/docs/application/pdf/2019-12/7335-system-costs-es.pdf" rel="noopener" target="_blank">sintesi</a>).</p>
+
+
+<p>✅ <strong>Il suolo.</strong> Per unità di elettricità il nucleare usa 50 volte meno suolo del carbone e da 18 a 27 volte meno del fotovoltaico a terra (<a href="https://ourworldindata.org/land-use-per-energy-source" rel="noopener" target="_blank">Our World in Data</a>). Il fotovoltaico sui tetti, invece, non consuma suolo nuovo.</p>
+
+
+<p>✅ <strong>La potenza non è l'energia.</strong> Servono quasi 800 turbine eoliche di taglia media per produrre in un anno quanto un reattore da 900 MW (<a href="https://climate.mit.edu/ask-mit/how-many-wind-turbines-would-it-take-equal-energy-output-one-typical-nuclear-reactor" rel="noopener" target="_blank">MIT Climate Portal</a>). La calcolatrice qui sotto rifà il conto.</p>
+
+
+<div class="calc-np" id="calc-np">
+<h4>Calcolatrice: quanta potenza rinnovabile per la stessa energia?</h4>
+<p class="calc-row"><label>Potenza nucleare (MW) <input id="cn-p" min="1" step="10" type="number" value="1000"/></label>
+<label>Fattore di capacità nucleare (%) <input id="cn-n" max="100" min="1" step="0.1" type="number" value="90.8"/></label>
+<label>Eolico (%) <input id="cn-w" max="100" min="1" step="0.1" type="number" value="34.3"/></label>
+<label>Fotovoltaico (%) <input id="cn-s" max="100" min="1" step="0.1" type="number" value="23.2"/></label></p>
+<div aria-live="polite" class="calc-out" id="cn-out"></div>
+<p class="fig-cap">Formula: E = P · CF · 8.760 h; potenza equivalente P' = E / (CF' · 8.760). I fattori di capacità predefiniti sono quelli degli Stati Uniti nel 2024 (EIA); in Italia il sole e il vento danno valori diversi: cambiali per provare. Il conto riguarda solo l'energia di un anno: non dice <em>quando</em> l'energia arriva, che è il problema degli accumuli e della rete.</p>
+</div>
+
+
+<script>
+(function(){
+  var ids=["cn-p","cn-n","cn-w","cn-s"], o=document.getElementById("cn-out");
+  function v(i){var x=parseFloat(document.getElementById(i).value);return isFinite(x)&&x>0?x:NaN;}
+  function f(x,d){return x.toLocaleString("it-IT",{maximumFractionDigits:d||0});}
+  function go(){
+    var P=v("cn-p"),n=v("cn-n")/100,w=v("cn-w")/100,s=v("cn-s")/100;
+    if(!(P&&n&&w&&s)){o.textContent="Inserisci valori positivi.";return;}
+    var E=P*n*8760; // MWh
+    o.innerHTML="<p><b>"+f(P)+" MW</b> di nucleare producono circa <b>"+f(E/1e6,2)+" TWh</b> in un anno.</p>"+
+      "<p>Per la stessa energia servono circa <b>"+f(E/(w*8760))+" MW di eolico</b> ("+f(n/w,1)+" volte) oppure <b>"+f(E/(s*8760))+" MW di fotovoltaico</b> ("+f(n/s,1)+" volte).</p>";
+  }
+  ids.forEach(function(i){document.getElementById(i).addEventListener("input",go);});
+  go();
+})();
+</script>
+
+
+<h3 id="303-pro-e-contro-in-breve">30.3 Pro e contro, in breve</h3>
+
+
+<div class="tbl"><table>
+<thead>
+<tr class="header">
+<th></th>
+<th>Nucleare</th>
+<th>Eolico e fotovoltaico</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Costruzione</strong></td>
+<td>Lunga (anni) e rischiosa per i primi di serie (§13.2); molto capitale fermo a lungo</td>
+<td>Rapida (mesi); moduli piccoli, rischio di cantiere basso</td>
+</tr>
+<tr class="even">
+<td><strong>Esercizio</strong></td>
+<td>Produce quasi sempre, a potenza programmabile; combustibile poco influente sul costo</td>
+<td>Costi d'esercizio bassi; produzione legata al meteo e all'ora</td>
+</tr>
+<tr class="odd">
+<td><strong>Manutenzione</strong></td>
+<td>Fermate programmate per la ricarica; personale molto qualificato; autorità di controllo</td>
+<td>Semplice; ricambi e pulizia; repowering a fine vita</td>
+</tr>
+<tr class="even">
+<td><strong>Durata</strong></td>
+<td>60 anni, fino a 80 con le estensioni</td>
+<td>25 anni nelle ipotesi NEA</td>
+</tr>
+<tr class="odd">
+<td><strong>Fine vita</strong></td>
+<td>Smantellamento e rifiuti da accantonare durante l'esercizio (§13.4, §29)</td>
+<td>Riciclo di pannelli e pale; volumi grandi ma non radioattivi</td>
+</tr>
+<tr class="even">
+<td><strong>Rete</strong></td>
+<td>Pochi grandi nodi; costi di sistema bassi</td>
+<td>Costi di sistema che crescono con la quota (§30.2)</td>
+</tr>
+<tr class="odd">
+<td><strong>Suolo</strong></td>
+<td>Minimo</td>
+<td>Molto, salvo tetti e aree già costruite</td>
+</tr>
+</tbody>
+</table></div>
+
+
+<h3 id="304-quando-conviene-luno-e-quando-laltro">30.4 Quando conviene l'uno e quando l'altro</h3>
+
+
+<div class="box tip">
+<p>🧭 <strong>Valutazione.</strong> Le fonti istituzionali non dicono "o l'uno o l'altro". La NEA (2019) indica come mix realistico per molti paesi OCSE il <strong>30–40% di eolico e solare</strong> e il <strong>40–60% di fonti programmabili a basse emissioni</strong>, come il nucleare o l'idroelettrico (<a href="https://www.oecd.org/content/dam/oecd/en/publications/reports/2019/01/the-costs-of-decarbonisation_g1g9f42f/9789264312180-en.pdf" rel="noopener" target="_blank">NEA, 2019</a>). Da qui, in pratica:</p>
+<ul>
+<li><strong>Conviene subito il rinnovabile</strong> quando serve energia pulita in fretta, la quota di sole e vento è ancora bassa, ci sono tetti e aree già costruite, e il problema è ridurre il gas nelle ore di sole e di vento.</li>
+<li><strong>Conviene il nucleare</strong> quando la quota di rinnovabili variabili è già alta e i costi di sistema salgono, quando serve energia stabile per l'industria o per il calore, quando il suolo è scarso (come in montagna e nelle valli alpine), e quando lo Stato può garantire un quadro stabile per decenni, perché il costo del denaro pesa più di tutto il resto (§13.4).</li>
+<li><strong>Conviene sempre</strong> allungare la vita delle centrali esistenti: è l'energia pulita che costa meno (§13.1).</li>
+</ul>
+<p>Il nucleare non sostituisce le rinnovabili: fa il lavoro che le rinnovabili da sole fanno male, cioè esserci anche di notte e senza vento.</p>
+</div>
 
 
 </section>

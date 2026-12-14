@@ -1,0 +1,69 @@
+/* aggiunte grafiche del manuale (schema per famiglie, taglie, linea del tempo, mappa, sezioni, schermi) */
+.fam{display:grid;gap:.8rem;margin:1rem 0 1.4rem}
+.fam-root{justify-self:center;font-weight:800;padding:.55rem 1.2rem;border-radius:999px;background:var(--accent);color:#fff;font-size:1rem}
+:root[data-theme="dark"] .fam-root{color:#0f1a2b}
+.fam-cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:.9rem}
+.fam-col{border:1px solid var(--line);border-radius:18px;padding:.9rem;background:var(--surface);box-shadow:var(--shadow);position:relative}
+.fam-col>h4{margin:0 0 .2rem;font-size:1.02rem}
+.fam-col>p{margin:0 0 .7rem;font-size:.85rem;color:var(--muted)}
+.fam-col.t{border-top:6px solid var(--a2)}.fam-col.v{border-top:6px solid var(--a5)}
+.fam-g{border-left:3px solid var(--line);padding:.1rem 0 .1rem .8rem;margin:.55rem 0}
+.fam-g b{display:block;font-size:.9rem}
+.fam-g small{color:var(--muted);font-size:.78rem}
+.fam-chips{display:flex;flex-wrap:wrap;gap:.35rem;margin-top:.35rem}
+.fam-chip{font-family:var(--mono);font-size:.74rem;padding:.2rem .55rem;border-radius:999px;border:1px solid var(--line);background:var(--soft)}
+.fam-chip i{font-style:normal;color:var(--muted)}
+.fam-chip.no{background:var(--a5s);border-color:transparent}
+.fam-size{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.6rem}
+.fam-size div{border-radius:14px;padding:.6rem .7rem;background:var(--a3s);text-align:center}
+.fam-size b{display:block}.fam-size span{font-size:.8rem;color:var(--muted)}
+@media(max-width:560px){.fam-size{grid-template-columns:1fr}}
+.tl{position:relative;margin:1.2rem 0 1.4rem;padding-left:1.6rem}
+.tl::before{content:"";position:absolute;left:.55rem;top:.3rem;bottom:.3rem;width:3px;border-radius:3px;background:linear-gradient(var(--a2),var(--accent),var(--a4))}
+.tl-i{position:relative;margin:0 0 .75rem;padding:.6rem .85rem;border:1px solid var(--line);border-radius:14px;background:var(--surface);box-shadow:var(--shadow)}
+.tl-i::before{content:"";position:absolute;left:-1.38rem;top:.9rem;width:.85rem;height:.85rem;border-radius:50%;background:var(--surface);border:3px solid var(--k,var(--accent))}
+.tl-y{font-family:var(--mono);font-weight:800;font-size:.85rem;color:var(--k,var(--accent));display:block}
+.tl-i p{margin:.15rem 0 0;font-size:.95rem}
+.tl-i.mondo{--k:var(--accent)}.tl-i.italia{--k:var(--a2);background:var(--a2s)}.tl-i.incidente{--k:var(--a5);background:var(--a5s)}.tl-i.futuro{--k:var(--a4);border-style:dashed}
+.tl-leg{display:flex;flex-wrap:wrap;gap:.8rem;font-size:.8rem;color:var(--muted);margin:.4rem 0 .6rem}
+.tl-leg span::before{content:"";display:inline-block;width:.7rem;height:.7rem;border-radius:50%;margin-right:.3rem;vertical-align:-1px;border:3px solid var(--k)}
+@media(min-width:900px){.tl{padding-left:0}.tl::before{left:50%;margin-left:-1.5px}.tl-i{width:calc(50% - 1.6rem)}.tl-i:nth-child(odd){margin-left:auto}.tl-i:nth-child(even)::before{left:auto;right:-2.08rem}.tl-i:nth-child(odd)::before{left:-2.08rem}}
+.fig-x{margin:1.2rem 0 1.6rem}
+.fig-x svg{display:block;width:100%;height:auto}
+.fig-x .ctr{display:flex;flex-wrap:wrap;gap:.4rem;margin:.2rem 0 .7rem}
+.fig-x .ctr button{font:700 .76rem var(--mono);padding:.35rem .75rem;border-radius:999px;border:1px solid var(--line);background:var(--surface);color:var(--ink);cursor:pointer}
+.fig-x .ctr button[aria-pressed="true"]{background:var(--accent);color:#fff;border-color:transparent}
+:root[data-theme="dark"] .fig-x .ctr button[aria-pressed="true"]{color:#0f1a2b}
+.fig-x .ctr label{font-size:.82rem;display:inline-flex;align-items:center;gap:.3rem;padding:.25rem .5rem;border:1px solid var(--line);border-radius:999px;background:var(--surface)}
+.svgt{font-family:var(--body);fill:var(--ink)}
+.svgm{font-family:var(--mono);fill:var(--muted)}
+.np-wrap{position:relative;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:var(--soft);touch-action:none}
+.np-wrap svg{cursor:grab}
+.np-wrap .ctry{fill:var(--surface);stroke:var(--line);stroke-width:.3}
+.np-tip{position:absolute;pointer-events:none;background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:.4rem .6rem;font-size:.8rem;box-shadow:var(--shadow);max-width:240px;display:none;z-index:2}
+.np-info{margin-top:.6rem;padding:.7rem .9rem;border:1px solid var(--line);border-radius:12px;background:var(--surface);font-size:.92rem;min-height:3rem}
+.np-info table{font-size:.82rem;margin-top:.4rem}
+.np-leg{display:flex;flex-wrap:wrap;gap:.6rem;font-size:.78rem;margin:.5rem 0}
+.np-leg span::before{content:"";display:inline-block;width:.7rem;height:.7rem;border-radius:50%;margin-right:.3rem;vertical-align:-1px;background:var(--k)}
+.sez{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));gap:.9rem;margin:1rem 0 1.4rem}
+.sez figure{margin:0}
+.sez h5{margin:.1rem 0 .4rem;font-size:.95rem}
+.sez p{font-size:.82rem;color:var(--muted);margin:.4rem 0 0}
+.rad canvas{display:block;width:100%;height:auto;border-radius:12px;background:var(--code)}
+.rad-out{font-family:var(--mono);font-size:.85rem;margin-top:.5rem}
+.rad-out b{color:var(--accent)}
+.box.marco{border-left:6px solid var(--a3);background:var(--a3s)}
+
+.calc-np{border:1px solid var(--line);border-radius:14px;padding:.9rem 1rem;background:var(--surface);margin:1rem 0}
+.calc-np h4{margin:0 0 .5rem}
+.calc-np .calc-row{display:grid;gap:.6rem;grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr))}
+.calc-np label{display:flex;flex-direction:column;gap:.2rem;font-size:.88rem;color:var(--muted)}
+.calc-np input{width:100%;font:inherit;color:var(--ink);padding:.35rem .5rem;border-radius:8px;border:1px solid var(--line);background:var(--soft,transparent)}
+.calc-out{border-left:3px solid var(--accent);padding:.2rem .8rem;margin:.6rem 0}
+.calc-out b{color:var(--accent)}
+.fig-x select{max-width:100%;min-width:0}
+.fig-x .ctr label{max-width:100%;min-width:0;flex-wrap:wrap}
+
+.sez-leg{margin:.3rem 0 .2rem;padding-left:1.4rem;font-size:.85rem;color:var(--muted)}
+.sez-leg li{margin:.1rem 0}
+.sez-leg i{display:inline-block;width:.75rem;height:.75rem;border-radius:3px;border:1px solid var(--line);margin-right:.35rem;vertical-align:-1px}
