@@ -1,0 +1,32 @@
+<h3 id="34-le-taglie-a-confronto">3.4 Le taglie a confronto: dalla palestra al grande sito</h3>
+<p>Il disegno mette in pianta, alla stessa scala, una palestra scolastica e gli impianti nucleari più piccoli e più grandi di cui i progettisti hanno pubblicato le misure. Con i pulsanti si cambia lo zoom: si parte dalla palestra e si allarga fino al sito di un SMR da 470 MWe.</p>
+<figure class="fig-x" id="fig-taglie">
+<div class="ctr" role="group" aria-label="Zoom del disegno"><button type="button" data-z="0" aria-pressed="true">La palestra e i microreattori</button><button type="button" data-z="1">Un SMR da 300 MWe</button><button type="button" data-z="2">Il sito più grande</button></div>
+<svg viewBox="0 0 420 340" style="color:var(--ink)" role="img" aria-labelledby="tg-t"><title id="tg-t">Pianta in scala di una palestra scolastica, di un microreattore, di un modulo NuScale, dell'edificio e del sito di un BWRX-300 e del sito di un Rolls-Royce SMR</title><g id="tg-g"></g></svg>
+<div class="np-leg" id="tg-leg"></div>
+<figcaption><b>Fig. 3.1 · Le impronte in pianta, alla stessa scala.</b> Palestra tipo A1 = 200 m² e tipo B1 = 600 m² (D.M. 18/12/1975, punto 3.5.1; il decreto dà le superfici, non le misure: nel disegno 20 × 10 m e 30 × 20 m). MARVEL (microreattore di ricerca da 15 kWe dell'Idaho National Laboratory): 8,9 m² (<a href="https://www.pnnl.gov/main/publications/external/technical_reports/PNNL-34156.pdf" target="_blank" rel="noopener">PNNL, 2023</a>). HOLOS-QUAD (10 MWe): 82 m², reattore in un container ISO più schermi esterni (<a href="https://aris.iaea.org/Publications/SMR_catalogue_2024.pdf" target="_blank" rel="noopener">catalogo SMR IAEA 2024</a>). Modulo NuScale (77 MWe): recipiente di contenimento di 4,6 m di diametro e 23,2 m di altezza (<a href="https://www.nuscalepower.com/hubfs/NPM-technical-specifications.pdf" target="_blank" rel="noopener">NuScale</a>). BWRX-300 (300 MWe): blocco degli edifici di circa 148 × 78 m e area recintata di 27.000 m² (<a href="https://aris.iaea.org/api/DSR/Download?DSRRequestId=60" target="_blank" rel="noopener">scheda ARIS IAEA</a>). Rolls-Royce SMR (fino a 470 MWe): sito dentro il terrapieno di 100.000 m², massimo 410 × 340 m (<a href="https://www.nrc.gov/docs/ML2521/ML25212A115.pdf" target="_blank" rel="noopener">Rolls-Royce SMR, documento all'NRC del 2025</a>). Le forme sono semplificate; le aree sono quelle delle fonti.</figcaption>
+</figure>
+<div class="box tip"><b>Ci sta in una palestra?</b><p>Il reattore sì, se è un <b>microreattore</b>: l'impronta di MARVEL o di HOLOS-QUAD è più piccola di una palestra tipo A1. Un SMR da 300 MWe invece no: solo il blocco degli edifici del BWRX-300 occupa circa 18 palestre tipo B1, e l'area recintata ne occupa 45. Il confronto serve a capire l'ordine di grandezza, non dice che un reattore si possa mettere in una scuola: anche il più piccolo ha bisogno di recinzione, sorveglianza, raffreddamento, collegamento alla rete e di un'autorizzazione che stabilisce le distanze. Per il BWRX-300 la zona di pianificazione delle emergenze coincide con il confine del sito, con un raggio di 0,35 km (<a href="https://www.gevernova.com/content/dam/gevernova-nuclear/global/en_us/documents/carbon-free-power/005N9751-BWRX-300-General-Description.pdf" target="_blank" rel="noopener">GE Vernova, descrizione generale rev. J, 2026</a>). Una grande centrale da 1.000 MWe e oltre occupa decine di ettari (§11).</p></div>
+<script>
+(function(){var g=document.getElementById('tg-g');if(!g)return;var NS='http://www.w3.org/2000/svg';
+/* misure in metri: [etichetta, larghezza, profondità, forma, colore] */
+var O=[["Palestra tipo A1 · 200 m²",20,10,"r","a3"],["Palestra tipo B1 · 600 m²",30,20,"r","a3"],["MARVEL · 8,9 m²",2.98,2.98,"r","a5"],["HOLOS-QUAD · 82 m²",9.06,9.06,"r","a5"],["Modulo NuScale · Ø 4,6 m",4.6,4.6,"c","a4"],["BWRX-300 · edifici 148 × 78 m",148,78,"r","accent"],["BWRX-300 · area recintata 27.000 m²",190,142.6,"r","accent"],["Rolls-Royce SMR · sito 100.000 m²",410,340,"r","a2"]];
+/* per ogni zoom: larghezza inquadrata in metri e posizione [x,y] in metri di ogni forma visibile */
+var Z=[{w:46,p:{0:[0,0],1:[0,13],2:[23,0],3:[28,0],4:[39,0]}},
+       {w:210,p:{6:[0,0],5:[21,32],1:[0,150],0:[34,150],3:[58,150],4:[71,150]}},
+       {w:640,p:{7:[0,0],6:[430,0],5:[451,32],1:[430,160]}}];
+function col(k){return getComputedStyle(document.documentElement).getPropertyValue('--'+k).trim()}
+function el(n,a,t){var e=document.createElementNS(NS,n);for(var k in a)e.setAttribute(k,a[k]);if(t)e.textContent=t;return e}
+var leg=document.getElementById('tg-leg');
+function draw(z){var Q=Z[z],sc=380/Q.w;g.innerHTML='';leg.innerHTML='';
+ Object.keys(Q.p).forEach(function(i){var o=O[i],X=20+Q.p[i][0]*sc,Y=36+Q.p[i][1]*sc,w=o[1]*sc,h=o[2]*sc,c=col(o[4]);
+  var f=o[3]=="c"?el('circle',{cx:X+w/2,cy:Y+h/2,r:Math.max(w/2,1)}):el('rect',{x:X,y:Y,width:Math.max(w,1.5),height:Math.max(h,1.5),rx:Math.min(3,w/6)});
+  f.setAttribute('fill',c);f.setAttribute('fill-opacity',(i==6||i==7)?.10:.4);f.setAttribute('stroke',c);f.setAttribute('stroke-width',1.3);if(i==6)f.setAttribute('stroke-dasharray','5 3');g.appendChild(f);
+  var li=document.createElement('span');li.style.setProperty('--k',c);li.textContent=o[0];leg.appendChild(li)});
+ var m=Q.w>300?100:Q.w>100?50:10;g.appendChild(el('line',{x1:20,y1:18,x2:20+m*sc,y2:18,stroke:'currentColor','stroke-width':2}));
+ g.appendChild(el('line',{x1:20,y1:13,x2:20,y2:23,stroke:'currentColor','stroke-width':2}));g.appendChild(el('line',{x1:20+m*sc,y1:13,x2:20+m*sc,y2:23,stroke:'currentColor','stroke-width':2}));
+ g.appendChild(el('text',{x:26+m*sc,y:22,'font-size':10,"class":"svgm"},m+' m'));}
+var bs=document.querySelectorAll('#fig-taglie button');bs.forEach(function(b){b.addEventListener('click',function(){bs.forEach(function(x){x.setAttribute('aria-pressed',x==b)});draw(+b.dataset.z)})});
+draw(0);new MutationObserver(function(){var a=document.querySelector('#fig-taglie button[aria-pressed="true"]');draw(+a.dataset.z)}).observe(document.documentElement,{attributes:true,attributeFilter:['data-theme']});
+})();
+</script>

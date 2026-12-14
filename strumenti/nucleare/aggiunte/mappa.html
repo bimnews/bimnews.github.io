@@ -1,0 +1,58 @@
+<h3 id="11-dove-sono-le-centrali">1.1 Dove sono le centrali: la mappa</h3>
+<p>Ogni punto è un sito con uno o più reattori; il colore indica la tipologia prevalente, la grandezza il numero di reattori. Con i filtri si scelgono gli stati (in esercizio, in costruzione, chiusi…); un clic su un punto mostra la scheda del sito. Si può ingrandire con i pulsanti o con la rotellina e spostare la mappa trascinandola.</p>
+<figure class="fig-x" id="np-map">
+<div class="ctr" role="group" aria-label="Filtri della mappa">
+<label><input type="checkbox" value="op" checked> In esercizio</label><label><input type="checkbox" value="uc" checked> In costruzione</label><label><input type="checkbox" value="pl"> Pianificati</label><label><input type="checkbox" value="so" checked> Esercizio sospeso</label><label><input type="checkbox" value="sh"> Chiusi</label>
+<button type="button" data-zm="1.6" aria-label="Ingrandisci">+</button><button type="button" data-zm="0.625" aria-label="Riduci">−</button><button type="button" data-zm="0" >Tutto il mondo</button><button type="button" data-eu>Europa</button>
+</div>
+<div class="np-wrap"><svg viewBox="0 0 720 350" role="img" aria-label="Mappa del mondo con le centrali nucleari"><g class="np-c"></g><g class="np-p"></g><g class="np-l"></g></svg><div class="np-tip"></div></div>
+<div class="np-leg" id="np-leg"></div>
+<div class="np-info" aria-live="polite">Seleziona un punto sulla mappa.</div>
+<figcaption><b>Fig. 1.1 · Le centrali nucleari nel mondo.</b> Dati: <a href="https://github.com/cristianst85/GeoNuclearData" target="_blank" rel="noopener">GeoNuclearData</a> (fonti WNA e IAEA PRIS), versione aggiornata al 3 marzo 2024, raggruppati per sito; coordinate approssimate. Lo stato dei singoli reattori può essere cambiato dopo quella data: per il dato aggiornato vale <a href="https://pris.iaea.org/pris/" target="_blank" rel="noopener">PRIS dell'IAEA</a>. Banca dati derivata distribuita con licenza <a href="https://opendatacommons.org/licenses/odbl/1-0/" target="_blank" rel="noopener">ODbL 1.0</a>. Confini dei paesi: la mappa di BIM News.</figcaption>
+</figure>
+<script type="application/json" id="np-data">{{CENTRALI}}</script>
+<script>
+(function(){var F=document.getElementById('np-map');if(!F)return;var NS='http://www.w3.org/2000/svg',svg=F.querySelector('svg'),gc=F.querySelector('.np-c'),gp=F.querySelector('.np-p'),gl=F.querySelector('.np-l'),tip=F.querySelector('.np-tip'),info=F.querySelector('.np-info');
+var D=JSON.parse(document.getElementById('np-data').textContent);
+var PAESI={"Argentina":"Argentina","Armenia":"Armenia","Austria":"Austria","Bangladesh":"Bangladesh","Belarus":"Bielorussia","Belgium":"Belgio","Brazil":"Brasile","Bulgaria":"Bulgaria","Canada":"Canada","China":"Cina","Czechia":"Cechia","Egypt":"Egitto","Finland":"Finlandia","France":"Francia","Germany":"Germania","Hungary":"Ungheria","India":"India","Indonesia":"Indonesia","Iran":"Iran","Italy":"Italia","Japan":"Giappone","Kazakhstan":"Kazakistan","Lithuania":"Lituania","Mexico":"Messico","Netherlands":"Paesi Bassi","Pakistan":"Pakistan","Romania":"Romania","Russia":"Russia","Slovakia":"Slovacchia","Slovenia":"Slovenia","South Africa":"Sudafrica","South Korea":"Corea del Sud","Spain":"Spagna","Sweden":"Svezia","Switzerland":"Svizzera","Taiwan":"Taiwan","Türkiye":"Turchia","Ukraine":"Ucraina","United Arab Emirates":"Emirati Arabi Uniti","United Kingdom":"Regno Unito","United States":"Stati Uniti"};
+var ST={op:"in esercizio",uc:"in costruzione",pl:"pianificato",so:"esercizio sospeso",sh:"chiuso"};
+var TIPI=[["PWR","PWR / VVER","accent",["PWR","APWR"]],["BWR","BWR","a2",["BWR","ABWR"]],["PHWR","Acqua pesante (PHWR)","a3",["PHWR","HWLWR","HWGCR","SGHWR"]],["GCR","Gas-grafite (Magnox, AGR)","a4",["GCR"]],["LWGR","RBMK (LWGR)","a5",["LWGR"]],["FBR","Veloci (FBR)","ink",["FBR"]],["HTGR","Alta temperatura (HTGR)","muted",["HTGR"]],["?","Altro o non indicato","line",["OCR","?"]]];
+function fam(t){for(var i=0;i<TIPI.length;i++)if(TIPI[i][3].indexOf(t)>=0)return i;return 7}
+function col(k){return getComputedStyle(document.documentElement).getPropertyValue('--'+k).trim()}
+/* proiezione Equal Earth, scala 130, traslazione (360,175): la stessa della mappa del sito */
+var A1=1.340264,A2=-0.081106,A3=0.000893,A4=0.003796,M=Math.sqrt(3)/2;
+function pr(la,lo){var p=la*Math.PI/180,l=lo*Math.PI/180,t=Math.asin(M*Math.sin(p)),t2=t*t,t6=t2*t2*t2;
+ var x=l*Math.cos(t)/(M*(A1+3*A2*t2+t6*(7*A3+9*A4*t2))),y=t*(A1+A2*t2+t6*(A3+A4*t2));return[360+130*x,175-130*y]}
+function el(n,a){var e=document.createElementNS(NS,n);for(var k in a)e.setAttribute(k,a[k]);return e}
+var vb=[0,0,720,350];function setVB(){svg.setAttribute('viewBox',vb.join(' '));draw()}
+function on(){return Array.prototype.filter.call(F.querySelectorAll('input:checked'),function(){return 1}).map(function(i){return i.value})}
+function draw(){var S=on(),k=720/vb[2];gp.innerHTML='';gl.innerHTML='';
+ D.forEach(function(s,ix){var r=s[4].filter(function(x){return S.indexOf(x[0])>=0});if(!r.length)return;
+  var c=[0,0,0,0,0,0,0,0];r.forEach(function(x){c[fam(x[1])]++});var f=c.indexOf(Math.max.apply(null,c));
+  var p=pr(s[2],s[3]),R=(1.3+1.1*Math.sqrt(r.length))/Math.sqrt(k);
+  var d=el('circle',{cx:p[0],cy:p[1],r:R,fill:col(TIPI[f][2]),'fill-opacity':.85,stroke:col('surface'),'stroke-width':.4/Math.sqrt(k),tabindex:0});d.dataset.i=ix;gp.appendChild(d);
+  if(k>=4){var t=el('text',{x:p[0]+R+1/k,y:p[1]+3/k,'font-size':8/k,"class":"svgt"});t.textContent=s[0]+' · '+TIPI[f][0];gl.appendChild(t)}});}
+function scheda(ix){var s=D[ix],S=on(),rows={};s[4].forEach(function(x){var k=x[0]+'|'+x[1]+'|'+x[2];rows[k]=rows[k]||[x[0],x[1],x[2],0,0];rows[k][3]++;rows[k][4]+=x[3]});
+ var h='<b>'+s[0]+'</b> · '+(PAESI[s[1]]||s[1])+'<table><tr><th>Stato</th><th>Tipo</th><th>Modello</th><th>Reattori</th><th>MWe</th></tr>';
+ Object.keys(rows).forEach(function(k){var r=rows[k];h+='<tr><td>'+ST[r[0]]+'</td><td>'+r[1]+'</td><td>'+(r[2]||'—')+'</td><td>'+r[3]+'</td><td>'+(r[4]?r[4].toLocaleString('it-IT'):'—')+'</td></tr>'});
+ info.innerHTML=h+'</table>'}
+gp.addEventListener('click',function(e){var i=e.target.dataset&&e.target.dataset.i;if(i!=null)scheda(+i)});
+gp.addEventListener('keydown',function(e){if(e.key=='Enter'&&e.target.dataset.i!=null)scheda(+e.target.dataset.i)});
+gp.addEventListener('pointermove',function(e){var i=e.target.dataset&&e.target.dataset.i;if(i==null){tip.style.display='none';return}var s=D[+i],b=F.querySelector('.np-wrap').getBoundingClientRect();tip.innerHTML='<b>'+s[0]+'</b><br>'+(PAESI[s[1]]||s[1])+' · '+s[4].length+' reattori';tip.style.display='block';tip.style.left=Math.min(e.clientX-b.left+12,b.width-170)+'px';tip.style.top=(e.clientY-b.top+12)+'px'});
+gp.addEventListener('pointerleave',function(){tip.style.display='none'});
+F.querySelectorAll('input').forEach(function(i){i.addEventListener('change',draw)});
+function zoom(f,cx,cy){if(!f){vb=[0,0,720,350];return setVB()}var w=Math.max(20,Math.min(720,vb[2]/f)),h=w*350/720;cx=cx==null?vb[0]+vb[2]/2:cx;cy=cy==null?vb[1]+vb[3]/2:cy;vb=[cx-w/2,cy-h/2,w,h];setVB()}
+F.querySelectorAll('[data-zm]').forEach(function(b){b.addEventListener('click',function(){zoom(+b.dataset.zm)})});
+F.querySelector('[data-eu]').addEventListener('click',function(){var a=pr(62,-12),b=pr(35,40);vb=[a[0],a[1],b[0]-a[0],(b[0]-a[0])*350/720];setVB()});
+svg.addEventListener('wheel',function(e){e.preventDefault();var r=svg.getBoundingClientRect(),cx=vb[0]+(e.clientX-r.left)/r.width*vb[2],cy=vb[1]+(e.clientY-r.top)/r.height*vb[3];zoom(e.deltaY<0?1.25:0.8,cx,cy)},{passive:false});
+var drag=null;svg.addEventListener('pointerdown',function(e){drag=[e.clientX,e.clientY,vb[0],vb[1]];svg.setPointerCapture(e.pointerId)});
+svg.addEventListener('pointermove',function(e){if(!drag)return;var r=svg.getBoundingClientRect();vb[0]=drag[2]-(e.clientX-drag[0])/r.width*vb[2];vb[1]=drag[3]-(e.clientY-drag[1])/r.height*vb[3];svg.setAttribute('viewBox',vb.join(' '))});
+svg.addEventListener('pointerup',function(){if(drag){drag=null;draw()}});
+var lg=document.getElementById('np-leg');TIPI.forEach(function(t){var s=document.createElement('span');s.style.setProperty('--k',col(t[2]));s.textContent=t[1];lg.appendChild(s)});
+draw();
+/* i confini dei paesi arrivano dalla mappa del sito (stesso dominio), solo quando la figura si avvicina */
+function carica(){fetch('../assets/mappa.svg').then(function(r){if(!r.ok)throw 0;return r.text()}).then(function(t){var d=new DOMParser().parseFromString(t,'image/svg+xml');d.querySelectorAll('path.ctry').forEach(function(p){var q=el('path',{d:p.getAttribute('d'),"class":"ctry"});gc.appendChild(q)})}).catch(function(){gc.appendChild(el('rect',{x:0,y:0,width:720,height:350,fill:'none',stroke:col('line')}))})}
+if('IntersectionObserver' in window){var io=new IntersectionObserver(function(e){if(e[0].isIntersecting){io.disconnect();carica()}},{rootMargin:'400px'});io.observe(F)}else carica();
+new MutationObserver(draw).observe(document.documentElement,{attributes:true,attributeFilter:['data-theme']});
+})();
+</script>
