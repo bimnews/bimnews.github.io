@@ -1,0 +1,4 @@
+v1884	Nuclear power plants: the manual
+v1885	How a nuclear power plant works and how it is designed, from reactor types to the concrete of the containment building, with the numbers on safety, waste and costs.
+v1886	Two parts and 28 chapters: design from site to commissioning, structural codes, quality and certification, inspections in different countries, the case of Italy; then the physics of the core, mix designs, the MIT lectures and the laws country by country. Every figure has its source and a reliability mark: verified, to be confirmed or opinion.
+v1887	<span class="tag ok">Published</span><a class="man-btn" href="manuali/centrali-nucleari.html">Read the manual</a><a class="man-btn ghost" href="manuali/centrali-nucleari.html#17-sezione-italia">The case of Italy</a>

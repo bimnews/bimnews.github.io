@@ -1,0 +1,4 @@
+v1884	원자력 발전소: 매뉴얼
+v1885	원자력 발전소가 어떻게 작동하고 어떻게 설계되는지: 원자로 유형부터 격납 건물의 콘크리트까지, 안전·폐기물·비용에 관한 수치와 함께.
+v1886	두 부분 28개 장: 부지 선정부터 시운전까지의 설계, 구조 기준, 품질과 인증, 나라별 검사, 이탈리아의 사례; 이어서 노심 물리, 콘크리트 배합, MIT 강의, 나라별 법률. 모든 수치에는 출처와 신뢰도 표시(검증됨, 확인 필요, 의견)가 붙어 있다.
+v1887	<span class="tag ok">게시됨</span><a class="man-btn" href="manuali/centrali-nucleari.html">매뉴얼 읽기</a><a class="man-btn ghost" href="manuali/centrali-nucleari.html#17-sezione-italia">이탈리아의 사례</a>

@@ -1,0 +1,4 @@
+v1884	Kernkraftwerke: das Handbuch
+v1885	Wie ein Kernkraftwerk funktioniert und wie es geplant wird, von den Reaktortypen bis zum Beton des Containments, mit den Zahlen zu Sicherheit, Abfällen und Kosten.
+v1886	Zwei Teile und 28 Kapitel: Planung vom Standort bis zur Inbetriebnahme, Tragwerksnormen, Qualität und Zertifizierungen, Kontrollen in verschiedenen Ländern, der Fall Italien; dann die Physik des Reaktorkerns, Betonrezepturen, die Vorlesungen des MIT und die Gesetze Land für Land. Jede Angabe hat ihre Quelle und ein Zuverlässigkeitszeichen: geprüft, noch zu bestätigen oder Meinung.
+v1887	<span class="tag ok">Veröffentlicht</span><a class="man-btn" href="manuali/centrali-nucleari.html">Handbuch lesen</a><a class="man-btn ghost" href="manuali/centrali-nucleari.html#17-sezione-italia">Der Fall Italien</a>

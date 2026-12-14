@@ -12318,5 +12318,33 @@
 "h": "<b>Computer</b> (Windows, Mac, Linux): apri il link con Chrome, Edge o Brave e clicca l'icona di installazione nella barra degli indirizzi, oppure apri il menu e scegli «Installa Japan Hero». Su Windows va bene anche Firefox, con il pulsante delle web app nella barra degli indirizzi. Su Mac con Safari: menu File, «Aggiungi al Dock». Opera, sul computer, non installa le app web: lì Japan Hero si usa nel browser, oppure si installa con uno dei browser indicati.",
 "tag": "LI",
 "id": "v1883"
+},
+{
+"k": "Centrali nucleari: il manuale",
+"m": "text",
+"h": "Centrali nucleari: il manuale",
+"tag": "H4",
+"id": "v1884"
+},
+{
+"k": "Come funziona e come si progetta una centrale nucleare, dalle tipologie di reattore al calcestruzzo dell'edificio di contenimento, con i numeri su sicurezza, rifiuti e costi.",
+"m": "text",
+"h": "Come funziona e come si progetta una centrale nucleare, dalle tipologie di reattore al calcestruzzo dell'edificio di contenimento, con i numeri su sicurezza, rifiuti e costi.",
+"tag": "P",
+"id": "v1885"
+},
+{
+"k": "Due parti e 28 capitoli: progettazione dal sito al collaudo, norme strutturali, qualità e certificazioni, controlli nei vari paesi, il caso Italia; poi la fisica del nocciolo, i mix design, le lezioni del MIT e le leggi paese per paese. Ogni dato ha la sua fonte e un segno di affidabilità: verificato, da confermare oppure opinione.",
+"m": "text",
+"h": "Due parti e 28 capitoli: progettazione dal sito al collaudo, norme strutturali, qualità e certificazioni, controlli nei vari paesi, il caso Italia; poi la fisica del nocciolo, i mix design, le lezioni del MIT e le leggi paese per paese. Ogni dato ha la sua fonte e un segno di affidabilità: verificato, da confermare oppure opinione.",
+"tag": "P",
+"id": "v1886"
+},
+{
+"k": "PubblicatoLeggi il manualeIl caso Italia",
+"m": "html",
+"h": "<span class=\"tag ok\">Pubblicato</span><a class=\"man-btn\" href=\"manuali/centrali-nucleari.html\">Leggi il manuale</a><a class=\"man-btn ghost\" href=\"manuali/centrali-nucleari.html#17-sezione-italia\">Il caso Italia</a>",
+"tag": "P",
+"id": "v1887"
 }
 ]

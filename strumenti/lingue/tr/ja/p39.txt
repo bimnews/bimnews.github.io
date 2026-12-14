@@ -1,0 +1,4 @@
+v1884	原子力発電所：マニュアル
+v1885	原子力発電所の仕組みと設計：炉型から格納容器のコンクリートまで、安全性・廃棄物・コストの数字とともに。
+v1886	2 部 28 章：立地から試運転までの設計、構造基準、品質と認証、国ごとの検査、イタリアの事例。続いて炉心の物理、コンクリートの配合、MIT の講義、国ごとの法律。各データには出典と信頼性の印（確認済み・要確認・意見）を付けている。
+v1887	<span class="tag ok">公開済み</span><a class="man-btn" href="manuali/centrali-nucleari.html">マニュアルを読む</a><a class="man-btn ghost" href="manuali/centrali-nucleari.html#17-sezione-italia">イタリアの事例</a>
