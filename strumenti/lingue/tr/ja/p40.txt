@@ -1,0 +1,1 @@
+v1888	<span class="tag ok">公開済み</span><a class="man-btn" href="manuali/centrali-nucleari.html">マニュアルを読む</a><a class="man-btn ghost" href="manuali/centrali-nucleari.html#17-sezione-italia">イタリアの事例</a><a class="man-btn ghost" href="manuali/centrali-nucleari-animazioni.html">インタラクティブ・ラボ</a>

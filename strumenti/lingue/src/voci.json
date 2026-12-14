@@ -12346,5 +12346,12 @@
 "h": "<span class=\"tag ok\">Pubblicato</span><a class=\"man-btn\" href=\"manuali/centrali-nucleari.html\">Leggi il manuale</a><a class=\"man-btn ghost\" href=\"manuali/centrali-nucleari.html#17-sezione-italia\">Il caso Italia</a>",
 "tag": "P",
 "id": "v1887"
+},
+{
+"k": "PubblicatoLeggi il manualeIl caso ItaliaIl laboratorio interattivo",
+"m": "html",
+"h": "<span class=\"tag ok\">Pubblicato</span><a class=\"man-btn\" href=\"manuali/centrali-nucleari.html\">Leggi il manuale</a><a class=\"man-btn ghost\" href=\"manuali/centrali-nucleari.html#17-sezione-italia\">Il caso Italia</a><a class=\"man-btn ghost\" href=\"manuali/centrali-nucleari-animazioni.html\">Il laboratorio interattivo</a>",
+"tag": "P",
+"id": "v1888"
 }
 ]
