@@ -1,0 +1,4 @@
+v1884	Centrales nucleares: el manual
+v1885	Cómo funciona y cómo se proyecta una central nuclear, de los tipos de reactor al hormigón del edificio de contención, con las cifras de seguridad, residuos y costes.
+v1886	Dos partes y 28 capítulos: proyecto del emplazamiento a la puesta en servicio, normas estructurales, calidad y certificaciones, controles en distintos países, el caso de Italia; después la física del núcleo, las dosificaciones del hormigón, las clases del MIT y las leyes país por país. Cada dato tiene su fuente y una marca de fiabilidad: verificado, por confirmar u opinión.
+v1887	<span class="tag ok">Publicado</span><a class="man-btn" href="manuali/centrali-nucleari.html">Leer el manual</a><a class="man-btn ghost" href="manuali/centrali-nucleari.html#17-sezione-italia">El caso de Italia</a>

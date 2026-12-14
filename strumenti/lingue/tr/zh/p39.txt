@@ -1,0 +1,4 @@
+v1884	核电站：手册
+v1885	核电站如何运行、如何设计：从反应堆类型到安全壳的混凝土，并附有安全、废物和成本的数据。
+v1886	两部分共 28 章：从选址到调试的设计、结构规范、质量与认证、各国的检查制度、意大利的情况；然后是堆芯物理、混凝土配合比、MIT 的课程以及各国的法律。每个数据都有来源和可靠性标记：已核实、待确认或观点。
+v1887	<span class="tag ok">已发布</span><a class="man-btn" href="manuali/centrali-nucleari.html">阅读手册</a><a class="man-btn ghost" href="manuali/centrali-nucleari.html#17-sezione-italia">意大利的情况</a>

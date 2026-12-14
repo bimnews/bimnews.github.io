@@ -1,0 +1,4 @@
+v1884	Centrales nucléaires : le manuel
+v1885	Comment fonctionne et comment se conçoit une centrale nucléaire, des types de réacteurs au béton du bâtiment de confinement, avec les chiffres sur la sûreté, les déchets et les coûts.
+v1886	Deux parties et 28 chapitres : la conception du site à la mise en service, les normes structurelles, la qualité et les certifications, les contrôles selon les pays, le cas de l'Italie ; puis la physique du cœur, les formulations de béton, les cours du MIT et les lois pays par pays. Chaque donnée a sa source et un signe de fiabilité : vérifiée, à confirmer ou opinion.
+v1887	<span class="tag ok">Publié</span><a class="man-btn" href="manuali/centrali-nucleari.html">Lire le manuel</a><a class="man-btn ghost" href="manuali/centrali-nucleari.html#17-sezione-italia">Le cas de l'Italie</a>

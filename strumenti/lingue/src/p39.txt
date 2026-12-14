@@ -1,0 +1,4 @@
+v1884	Centrali nucleari: il manuale
+v1885	Come funziona e come si progetta una centrale nucleare, dalle tipologie di reattore al calcestruzzo dell'edificio di contenimento, con i numeri su sicurezza, rifiuti e costi.
+v1886	Due parti e 28 capitoli: progettazione dal sito al collaudo, norme strutturali, qualità e certificazioni, controlli nei vari paesi, il caso Italia; poi la fisica del nocciolo, i mix design, le lezioni del MIT e le leggi paese per paese. Ogni dato ha la sua fonte e un segno di affidabilità: verificato, da confermare oppure opinione.
+v1887	<span class="tag ok">Pubblicato</span><a class="man-btn" href="manuali/centrali-nucleari.html">Leggi il manuale</a><a class="man-btn ghost" href="manuali/centrali-nucleari.html#17-sezione-italia">Il caso Italia</a>
