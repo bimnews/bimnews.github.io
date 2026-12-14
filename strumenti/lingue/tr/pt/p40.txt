@@ -1,0 +1,1 @@
+v1888	<span class="tag ok">Publicado</span><a class="man-btn" href="manuali/centrali-nucleari.html">Ler o manual</a><a class="man-btn ghost" href="manuali/centrali-nucleari.html#17-sezione-italia">O caso de Itália</a><a class="man-btn ghost" href="manuali/centrali-nucleari-animazioni.html">O laboratório interativo</a>

@@ -1,0 +1,1 @@
+v1888	<span class="tag ok">게시됨</span><a class="man-btn" href="manuali/centrali-nucleari.html">매뉴얼 읽기</a><a class="man-btn ghost" href="manuali/centrali-nucleari.html#17-sezione-italia">이탈리아의 사례</a><a class="man-btn ghost" href="manuali/centrali-nucleari-animazioni.html">인터랙티브 실험실</a>

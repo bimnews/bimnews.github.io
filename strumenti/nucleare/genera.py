@@ -12,9 +12,16 @@ md=re.sub(r'^> \*\*Come leggere questo documento\.\*\*.*?\n','',md,flags=re.M)
 md=re.sub(r'^## Indice\n.*?\n---\n','',md,flags=re.S|re.M)
 # riquadri di lavoro interno (una riga o più righe di blockquote)
 md=re.sub(r'^> \*\*Da approfondire[^\n]*\n(>[^\n]*\n)*','',md,flags=re.M)
-md=re.sub(r'^> 🎬[^\n]*\n','',md,flags=re.M)
-md=re.sub(r'^>\n> 🎬[^\n]*\n','',md,flags=re.M)
-md=re.sub(r'^> \*\*Allegato interattivo\.\*\*[^\n]*\n','',md,flags=re.M)
+# rimandi al laboratorio interattivo (strumenti/nucleare/animazioni.html → manuali/centrali-nucleari-animazioni.html)
+LAB={
+ '> 🎬 **Animazioni**: nella pagina interattiva, sezione "Le tipologie di impianto", ogni famiglia':'> 🎬 **Animazioni**: nel [laboratorio interattivo](centrali-nucleari-animazioni.html#tipologie), sezione «Le tipologie di impianto», ogni famiglia',
+ '> 🎬 **Animazioni collegate**: "Dentro il nocciolo" e "Una fissione al rallentatore" nella pagina interattiva.':'> 🎬 **Animazioni collegate**: [«Dentro il nocciolo»](centrali-nucleari-animazioni.html#nocciolo) e [«Una fissione al rallentatore»](centrali-nucleari-animazioni.html#fissione) nel laboratorio interattivo.',
+ '> 🎬 Il **laboratorio di cinetica** nella pagina interattiva permette':'> 🎬 Il [**laboratorio di cinetica**](centrali-nucleari-animazioni.html#cinetica) permette',
+ '> 🎬 **Grafici collegati**: sezione "I numeri del dibattito" nella pagina interattiva':'> 🎬 **Grafici collegati**: [«I numeri del dibattito»](centrali-nucleari-animazioni.html#grafici) nel laboratorio interattivo',
+}
+for a,b in LAB.items():
+    assert a in md, a; md=md.replace(a,b)
+md=re.sub(r'^> \*\*Allegato interattivo\.\*\*[^\n]*\n','> **Laboratorio interattivo.** I capitoli 3, 20 e 22 hanno una pagina compagna, il [laboratorio interattivo](centrali-nucleari-animazioni.html): la reazione a catena con barre di controllo e moderatore regolabili, la fissione passo per passo, gli schemi animati di sette tipologie di impianto (PWR, BWR, PHWR, HTGR, SFR, LFR, MSR), sei grafici sui numeri del dibattito e un laboratorio di cinetica (periodo del reattore, xeno dopo lo spegnimento, calore residuo, rallentamento dei neutroni).\n',md,flags=re.M)
 md=md.replace('# PARTE II — APPROFONDIMENTI (versione 2.0)','# Parte II — Approfondimenti')
 md=md.replace(' (video del canale, non trascritto)',' (video del canale)').replace(' (video \"Rubbiatron\" del canale, non trascritto)',' (video «Rubbiatron» del canale)')
 md=md.replace(', non trascritto)',')')
@@ -42,7 +49,7 @@ for bad in ['ts2.tech','uounhon4','18_nuclear_waste','vozpopuli.com','in questa 
 # registro: si tiene solo l'avvertenza
 md=re.sub(r'^## 29\. Registro aggiornamenti e trascrizioni\n.*?(?=^### Avvertenza)','',md,flags=re.S|re.M)
 md=md.replace('### Avvertenza','## Avvertenza')
-for bad in ['Da approfondire','pagina interattiva','prossime versioni','versioni precedenti','animazioni.html','non ho trovato']:
+for bad in ['Da approfondire','pagina interattiva','prossime versioni','versioni precedenti','non ho trovato']:
     assert bad not in md, bad
 html=subprocess.run(['pandoc','-f','gfm','-t','html5','--wrap=none'],input=md,capture_output=True,text=True,check=True).stdout
 S=BeautifulSoup(html,'html.parser')
@@ -75,4 +82,9 @@ for o in out:
 tpl=open(B+'/modello.html',encoding='utf-8').read()
 page=tpl.replace('{{TOC}}','\n'.join(toc)).replace('{{BODY}}',body)
 open(R+'/manuali/centrali-nucleari.html','w',encoding='utf-8').write(page)
+lab=open(B+'/animazioni.html',encoding='utf-8').read()
+k='<div class="kicker">BIM News · Manuale sulle centrali nucleari · allegato interattivo</div>'
+assert k in lab
+lab=lab.replace(k,'<div class="kicker"><a href="centrali-nucleari.html" style="color:inherit">← Centrali nucleari: il manuale</a> · laboratorio interattivo</div>')
+open(R+'/manuali/'+'centrali-nucleari-animazioni.html','w',encoding='utf-8').write(lab)
 print('scritto',len(page),'byte,',len([t for t in toc if 'href' in t]),'capitoli')
