@@ -2,6 +2,14 @@
 
 Resoconto di ogni aggiornamento del sito, il più recente in alto. In chat Marco riceve solo poche righe e il link a questa pagina.
 
+## 20/12/2026 · revisione 194 · Portfolio con la grafica delle altre schede e diviso in due
+
+- **Grafica:** tolto il vecchio riquadro `pf-hero` (titolo «Progetti» su fondo blu con disegno) e le schede `article.job` con la barra delle fasi. Ora il Portfolio è come «Nello studio», «MEP» e «Fuori dallo studio»: titolo «Portfolio», frase iniziale (`lead`), schede `st-item` numerate con l'etichetta dell'area sopra il titolo (`.pf-k`, nuova regola CSS) e lo stato in basso.
+- **Fasi:** al posto della barra Idea/Sviluppo/Test c'è solo la fase attuale come etichetta («Test»; per le verifiche da checklist «Sviluppo» e «Test»).
+- **Due linguette separate:** «Il mio lavoro» (4 voci) e «Progetti personali con Claude» (7 voci, 3 pubblicati), con lo stesso script delle altre sezioni (aggiunto `portfolio` all'elenco e le due icone in `IC`). Le schede con link (BIM News, FriendlyMath, Japan Hero) si aprono e si chiudono come le altre; quelle con solo «Work in progress» restano aperte.
+- **Traduzioni:** nessun testo nuovo, le voci esistenti si traducono già (provato in tedesco).
+- **Controlli:** Playwright a 1280 e 390 px, nessun errore JS, nessuno scorrimento orizzontale. Rigenerate le pagine per lingua.
+
 ## 14/12/2026 · revisione 193 · Centrali nucleari: manuale nascosto e ampliato
 
 - **Nascosto dal sito per la rilettura:** scheda `#prop-02` nascosta in «Le mie proposte», i due URL tolti da `sitemap.xml`, `noindex` sul manuale e sul laboratorio. Le pagine restano raggiungibili con il link diretto: https://bimnews.github.io/manuali/centrali-nucleari.html
