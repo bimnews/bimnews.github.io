@@ -7,7 +7,7 @@
 <title>BIM News · Marco Scigliuolo 主编的网站</title>
 <!-- hreflang:inizio --><link rel="canonical" href="https://bimnews.github.io/zh/"><link rel="alternate" hreflang="it" href="https://bimnews.github.io/"><link rel="alternate" hreflang="en" href="https://bimnews.github.io/en/"><link rel="alternate" hreflang="fr" href="https://bimnews.github.io/fr/"><link rel="alternate" hreflang="de" href="https://bimnews.github.io/de/"><link rel="alternate" hreflang="es" href="https://bimnews.github.io/es/"><link rel="alternate" hreflang="pt" href="https://bimnews.github.io/pt/"><link rel="alternate" hreflang="ru" href="https://bimnews.github.io/ru/"><link rel="alternate" hreflang="ar" href="https://bimnews.github.io/ar/"><link rel="alternate" hreflang="zh-Hans" href="https://bimnews.github.io/zh/"><link rel="alternate" hreflang="ja" href="https://bimnews.github.io/ja/"><link rel="alternate" hreflang="ko" href="https://bimnews.github.io/ko/"><link rel="alternate" hreflang="x-default" href="https://bimnews.github.io/"><!-- hreflang:fine -->
 <meta name="description" content="BIM News：从南蒂罗尔到全世界的 BIM 新闻，每周更新，附摘要和来源链接。地图、筛选、按月归档、BIM 简介和标准时间线。由 Marco Scigliuolo 主编。">
-<meta name="revisione" content="193 · 14/12/2026">
+<meta name="revisione" content="194 · 20/12/2026">
 <script>/* lingua del browser: regola di Marco (24/11/2026). Senza scelta salvata si usa la prima lingua del browser tra le 11 del sito; se nessuna è disponibile, l'inglese */window.BROWSER_LANG=(function(){var ok=["it","en","fr","de","es","pt","ru","ar","zh","ja","ko"],l=(navigator.languages&&navigator.languages.length?navigator.languages:[navigator.language||""]);for(var i=0;i<l.length;i++){var c=String(l[i]||"").toLowerCase().slice(0,2);if(ok.indexOf(c)>=0)return c}return "en"})();</script>
 <meta name="google-site-verification" content="bjOU_7z5lD6JSPxu8zu7hukgAVaRDDZoFKwbb3HMQpM">
 <meta name="color-scheme" content="dark light">
@@ -723,8 +723,8 @@ body{transition:background-color .3s}
 .pf-hero h3{margin:.3rem 0 .6rem;font-family:var(--display);font-weight:800;font-size:clamp(2.4rem,6vw,3.6rem);line-height:1;color:#fff}
 .pf-hero p{margin:0;font-size:1.08rem;color:#d3dbe6;max-width:30rem}
 .pf-hero .pf-art{--accent:var(--k-pf);--surface:#26405e;--muted:#8fa3bb;--il-b:#3d5f86;aspect-ratio:16/10;max-width:24rem;justify-self:end;width:100%}
-.pf-soon{border:1px dashed var(--accent);border-radius:var(--r);background:var(--surface);padding:1rem 1.2rem;color:var(--muted);margin:0}
-#portfolio>.sub-h{display:none}
+.pf-soon{margin:0 0 .8rem;font-family:var(--mono);font-size:.74rem;color:var(--muted);display:flex;gap:.5rem;align-items:center}
+.pf-k{display:block;font-family:var(--mono);font-size:.66rem;letter-spacing:.08em;text-transform:uppercase;color:var(--k-pf);margin:0 0 .15rem}
 @media (max-width:700px){.pf-hero{grid-template-columns:minmax(0,1fr);padding:1.4rem}.pf-hero .pf-art{order:-1;justify-self:center;max-width:16rem}}
 
 /* ===== prima pagina: facciata divisa, a sinistra le pagine, a destra la mappa ===== */
@@ -2601,42 +2601,38 @@ LINE  da (5,00 ; 0,00)  a (5,00 ; 0,30)   layer=MURI  colore=1</code></pre>
       </div>
       <div class="sub" id="portfolio">
         <h3 class="sub-h">Portfolio</h3>
-        <div class="pf-hero">
-          <div><span class="pf-kick">Il curatore · Portfolio</span><h3>Progetti</h3><p>Due parti: il mio lavoro, cioè i progetti a cui ho lavorato e quelli su cui sto lavorando adesso, e i progetti personali che costruisco con Claude, con il link per usarli o scaricarli quando sono pronti.</p></div>
-          <div class="pf-art"><svg class="il" viewBox="0 0 160 100" aria-hidden="true" focusable="false"><circle class="il-dec" cx="132" cy="20" r="11"/><circle class="il-ring" cx="22" cy="80" r="8"/><rect class="il-b" x="34" y="18" width="62" height="70" rx="5" transform="rotate(-9 65 53)"/><rect class="il-w" x="62" y="14" width="64" height="72" rx="5" transform="rotate(5 94 50)"/>
-<g transform="rotate(5 94 50)"><path class="il-l2" d="M74 74V42l20-14 20 14v32z"/><path class="il-l" d="M80 50h6v6h-6zM98 50h6v6h-6zM80 62h6v6h-6zM98 62h6v6h-6z"/><path class="il-y2" d="M90 74v-9h8v9"/><path class="il-dim" d="M72 80h44M72 78v4M116 78v4"/></g></svg></div>
-        </div>
+        <p class="lead">Due parti: il mio lavoro, cioè i progetti a cui ho lavorato e quelli su cui sto lavorando adesso, e i progetti personali che costruisco con Claude, con il link per usarli o scaricarli quando sono pronti.</p>
         <h4 class="cv-h">Il mio lavoro</h4>
         <p class="st-intro">I progetti a cui ho lavorato e quelli su cui sto lavorando adesso, con la fase in cui si trovano.</p>
-        <p class="pf-soon"><span class="tag">Work in progress</span> Le schede dei progetti sono in preparazione.</p>
-      <div class="wip">
-        <article class="job"><span class="label">Revit · dati</span><h3>Libreria di famiglie con struttura dati provinciale</h3><p>Famiglie con i parametri richiesti dalla Provincia di Bolzano. Sono già funzionanti, ma ci sto ancora lavorando: le sto testando e migliorando man mano.</p>
-          <ol class="phases ph3" aria-label="Fase attuale: test"><li class="done">Idea</li><li class="done">Sviluppo</li><li class="now">Test</li></ol></article>
-        <article class="job"><span class="label">AutoCAD · AutoLISP</span><h3>Automazione dei disegni</h3><p>Script per le operazioni ripetitive, a partire dalla gestione dei riferimenti esterni. Funzionano già e migliorano molto il lavoro; li affino di continuo, a piccoli passi, come nel kaizen.</p>
-          <ol class="phases ph3" aria-label="Fase attuale: test"><li class="done">Idea</li><li class="done">Sviluppo</li><li class="now">Test</li></ol></article>
-        <article class="job"><span class="label">Impianti elettrici</span><h3>Verifiche automatiche da checklist</h3><p>Dalla checklist di controllo a verifiche ripetibili sui progetti. Le sto ancora elaborando e intanto le sto testando.</p>
-          <ol class="phases ph3" aria-label="Fase attuale: sviluppo e test"><li class="done">Idea</li><li class="now">Sviluppo</li><li class="now">Test</li></ol></article>
-        <article class="job"><span class="label">Energia · CasaClima</span><h3>Dalle superfici del disegno al calcolo CasaClima</h3><p>Estrarre le superfici dai DWG e portarle nel foglio di calcolo senza ricopiarle a mano. Funziona già e ha ridotto sensibilmente il lavoro; restano da migliorare i dettagli.</p>
-          <ol class="phases ph3" aria-label="Fase attuale: test"><li class="done">Idea</li><li class="done">Sviluppo</li><li class="now">Test</li></ol></article>
+        <p class="st-wip pf-soon"><span class="tag">Work in progress</span> Le schede dei progetti sono in preparazione.</p>
+      <div class="st-list">
+        <article class="st-item"><span class="st-n">01</span><div><span class="pf-k">Revit · dati</span><h4>Libreria di famiglie con struttura dati provinciale</h4><p>Famiglie con i parametri richiesti dalla Provincia di Bolzano. Sono già funzionanti, ma ci sto ancora lavorando: le sto testando e migliorando man mano.</p>
+          <p class="st-wip"><span class="tag">Test</span></p></div></article>
+        <article class="st-item"><span class="st-n">02</span><div><span class="pf-k">AutoCAD · AutoLISP</span><h4>Automazione dei disegni</h4><p>Script per le operazioni ripetitive, a partire dalla gestione dei riferimenti esterni. Funzionano già e migliorano molto il lavoro; li affino di continuo, a piccoli passi, come nel kaizen.</p>
+          <p class="st-wip"><span class="tag">Test</span></p></div></article>
+        <article class="st-item"><span class="st-n">03</span><div><span class="pf-k">Impianti elettrici</span><h4>Verifiche automatiche da checklist</h4><p>Dalla checklist di controllo a verifiche ripetibili sui progetti. Le sto ancora elaborando e intanto le sto testando.</p>
+          <p class="st-wip"><span class="tag">Sviluppo</span> <span class="tag">Test</span></p></div></article>
+        <article class="st-item"><span class="st-n">04</span><div><span class="pf-k">Energia · CasaClima</span><h4>Dalle superfici del disegno al calcolo CasaClima</h4><p>Estrarre le superfici dai DWG e portarle nel foglio di calcolo senza ricopiarle a mano. Funziona già e ha ridotto sensibilmente il lavoro; restano da migliorare i dettagli.</p>
+          <p class="st-wip"><span class="tag">Test</span></p></div></article>
       </div>
         <h4 class="cv-h">Progetti personali con Claude</h4>
         <p class="st-intro">Siti, programmi e app che costruisco con Claude: per ognuno lo stato e, quando è pronto, il link per usarlo o scaricarlo.</p>
-      <div class="wip pf-pers">
-        <article class="job"><span class="label">Sito · rassegna</span><h3>BIM News</h3><p>La rassegna mondiale sul BIM che stai leggendo: notizie con la fonte, BIM Accademia, manuali e articoli, in 11 lingue.</p>
-          <p class="man-dl"><span class="tag ok">Pubblicato</span><a class="man-btn" href="#home">Vai alla home</a></p></article>
-        <article class="job"><span class="label">Matematica · sito</span><h3 translate="no">FriendlyMath</h3><p>La matematica per chiunque: un Libro con tutti gli argomenti, una Palestra di esercizi e un Cammino da eroe nel Regno di Numeria. Si adatta al modo di imparare di ciascuno, dalla dislessia all'ADHD alle semplici preferenze, e i dati restano sul dispositivo.</p>
-          <p class="man-dl"><span class="tag ok">Pubblicato</span><a class="man-btn" href="https://friendlymath.github.io/" target="_blank" rel="noopener">Apri il sito ↗</a><a class="man-btn ghost" href="https://friendlymath.github.io/studio/" target="_blank" rel="noopener">Il tuo modo di studiare ↗</a></p></article>
-        <article class="job"><span class="label">Musica · software</span><h3>Il software per l'effettistica</h3><p>Un software per gli effetti di chitarra e basso.</p>
-          <p class="st-wip"><span class="tag">Work in progress</span> In preparazione.</p></article>
-        <article class="job"><span class="label">Impianti · software</span><h3>Il software per disegnare gli impianti</h3><p>Uno strumento per disegnare gli impianti.</p>
-          <p class="st-wip"><span class="tag">Work in progress</span> In preparazione.</p></article>
-        <article class="job"><span class="label">Lingue · app</span><h3 translate="no">Japan Hero</h3><p>Il viaggio dal primo hiragana al JLPT N1: gratis, funziona anche senza connessione e non raccoglie dati.</p>
+      <div class="st-list pf-pers">
+        <article class="st-item"><span class="st-n">01</span><div><span class="pf-k">Sito · rassegna</span><h4>BIM News</h4><p>La rassegna mondiale sul BIM che stai leggendo: notizie con la fonte, BIM Accademia, manuali e articoli, in 11 lingue.</p>
+          <p class="man-dl"><span class="tag ok">Pubblicato</span><a class="man-btn" href="#home">Vai alla home</a></p></div></article>
+        <article class="st-item"><span class="st-n">02</span><div><span class="pf-k">Matematica · sito</span><h4 translate="no">FriendlyMath</h4><p>La matematica per chiunque: un Libro con tutti gli argomenti, una Palestra di esercizi e un Cammino da eroe nel Regno di Numeria. Si adatta al modo di imparare di ciascuno, dalla dislessia all'ADHD alle semplici preferenze, e i dati restano sul dispositivo.</p>
+          <p class="man-dl"><span class="tag ok">Pubblicato</span><a class="man-btn" href="https://friendlymath.github.io/" target="_blank" rel="noopener">Apri il sito ↗</a><a class="man-btn ghost" href="https://friendlymath.github.io/studio/" target="_blank" rel="noopener">Il tuo modo di studiare ↗</a></p></div></article>
+        <article class="st-item"><span class="st-n">03</span><div><span class="pf-k">Musica · software</span><h4>Il software per l'effettistica</h4><p>Un software per gli effetti di chitarra e basso.</p>
+          <p class="st-wip"><span class="tag">Work in progress</span> In preparazione.</p></div></article>
+        <article class="st-item"><span class="st-n">04</span><div><span class="pf-k">Impianti · software</span><h4>Il software per disegnare gli impianti</h4><p>Uno strumento per disegnare gli impianti.</p>
+          <p class="st-wip"><span class="tag">Work in progress</span> In preparazione.</p></div></article>
+        <article class="st-item"><span class="st-n">05</span><div><span class="pf-k">Lingue · app</span><h4 translate="no">Japan Hero</h4><p>Il viaggio dal primo hiragana al JLPT N1: gratis, funziona anche senza connessione e non raccoglie dati.</p>
           <p class="man-dl"><span class="tag ok">Pubblicato</span><a class="man-btn" href="https://japan-hero.marco-scigliuolo.workers.dev" target="_blank" rel="noopener">Apri l'app ↗</a></p>
-          <details class="wip-notes"><summary>Come installarla</summary><ul><li><b>Android</b> (telefono e tablet): apri il link con Chrome, tocca il menu ⋮ e scegli «Installa app» o «Aggiungi a schermata Home». Vanno bene anche gli altri browser che hanno questa voce nel menu, come Samsung Internet, Edge, Firefox o Opera: il nome del comando cambia un po' da browser a browser.</li><li><b>iPhone e iPad</b>: apri il link con Safari, tocca il pulsante Condividi e scegli «Aggiungi alla schermata Home». Da iOS 16.4 lo stesso comando c'è anche in Chrome ed Edge, sempre nel pulsante Condividi.</li><li><b>Computer</b> (Windows, Mac, Linux): apri il link con Chrome, Edge o Brave e clicca l'icona di installazione nella barra degli indirizzi, oppure apri il menu e scegli «Installa Japan Hero». Su Windows va bene anche Firefox, con il pulsante delle web app nella barra degli indirizzi. Su Mac con Safari: menu File, «Aggiungi al Dock». Opera, sul computer, non installa le app web: lì Japan Hero si usa nel browser, oppure si installa con uno dei browser indicati.</li><li>Dopo il primo avvio l'app si apre dalla sua icona, come le altre, e funziona anche offline.</li></ul></details></article>
-        <article class="job"><span class="label">BIM · software</span><h3>Il software BIM</h3><p>Un progetto sul BIM con strumenti liberi, per Revit e per Civil.</p>
-          <p class="st-wip"><span class="tag">Work in progress</span> In preparazione.</p></article>
-        <article class="job"><span class="label">Lingue · app</span><h3>L'app per il tedesco</h3><p>Un'app per studiare il tedesco.</p>
-          <p class="st-wip"><span class="tag">Work in progress</span> In preparazione.</p></article>
+          <details class="wip-notes"><summary>Come installarla</summary><ul><li><b>Android</b> (telefono e tablet): apri il link con Chrome, tocca il menu ⋮ e scegli «Installa app» o «Aggiungi a schermata Home». Vanno bene anche gli altri browser che hanno questa voce nel menu, come Samsung Internet, Edge, Firefox o Opera: il nome del comando cambia un po' da browser a browser.</li><li><b>iPhone e iPad</b>: apri il link con Safari, tocca il pulsante Condividi e scegli «Aggiungi alla schermata Home». Da iOS 16.4 lo stesso comando c'è anche in Chrome ed Edge, sempre nel pulsante Condividi.</li><li><b>Computer</b> (Windows, Mac, Linux): apri il link con Chrome, Edge o Brave e clicca l'icona di installazione nella barra degli indirizzi, oppure apri il menu e scegli «Installa Japan Hero». Su Windows va bene anche Firefox, con il pulsante delle web app nella barra degli indirizzi. Su Mac con Safari: menu File, «Aggiungi al Dock». Opera, sul computer, non installa le app web: lì Japan Hero si usa nel browser, oppure si installa con uno dei browser indicati.</li><li>Dopo il primo avvio l'app si apre dalla sua icona, come le altre, e funziona anche offline.</li></ul></details></div></article>
+        <article class="st-item"><span class="st-n">06</span><div><span class="pf-k">BIM · software</span><h4>Il software BIM</h4><p>Un progetto sul BIM con strumenti liberi, per Revit e per Civil.</p>
+          <p class="st-wip"><span class="tag">Work in progress</span> In preparazione.</p></div></article>
+        <article class="st-item"><span class="st-n">07</span><div><span class="pf-k">Lingue · app</span><h4>L'app per il tedesco</h4><p>Un'app per studiare il tedesco.</p>
+          <p class="st-wip"><span class="tag">Work in progress</span> In preparazione.</p></div></article>
       </div>
       </div>
       <div class="sub" id="studio">
@@ -3645,8 +3641,8 @@ addEventListener("resize",lines);wrap.addEventListener("scroll",lines);
 addEventListener("hashchange",function(){if(location.hash==="#mappa")setTimeout(lines,60)});if(location.hash==="#mappa")setTimeout(lines,60)})();
 
 // nello studio e fuori dallo studio: le sezioni diventano sottoschede, tutte visibili in alto
-window.tabSel={};["studio","mep","fuori"].forEach(function(bid){var box=document.getElementById(bid);if(!box)return;var hs=[].slice.call(box.querySelectorAll(":scope>h4.cv-h"));if(hs.length<2)return;
-var IC={"Riflessioni":'<circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.7.3-1 .9-1 1.6M12 17h.01"/>',"I problemi della progettazione":'<path d="M12 3l9 4.5-9 4.5-9-4.5z"/><path d="M3 12l9 4.5 9-4.5M3 16.5 12 21l9-4.5"/>',"Ottimizzazione per il BIM":'<path d="M13 2 4 14h7l-1 8 9-12h-7z"/>',"Ottimizzazione per AutoCAD":'<path d="M8 7 3 12l5 5M16 7l5 5-5 5M14 4l-4 16"/>',"I manuali di Claude":'<path d="M3 5.5c2.5-1 6-1 9 1 3-2 6.5-2 9-1v13c-2.5-1-6-1-9 1-3-2-6.5-2-9-1z"/><path d="M12 6.5v13"/>',"Passioni e riflessioni":'<path d="M9 18V5l11-2v13"/><circle cx="6.5" cy="18" r="2.5"/><circle cx="17.5" cy="16" r="2.5"/>',"Didattica":'<path d="M3 17h18v2.5H3z"/><path d="M5 17a7 7 0 0 1 14 0"/><path d="M10 10.3V7h4v3.3"/>',"Esempi":'<rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4V2.8h6V4M8.5 10h7M8.5 14h7M8.5 18h4"/>'};
+window.tabSel={};["portfolio","studio","mep","fuori"].forEach(function(bid){var box=document.getElementById(bid);if(!box)return;var hs=[].slice.call(box.querySelectorAll(":scope>h4.cv-h"));if(hs.length<2)return;
+var IC={"Riflessioni":'<circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.7.3-1 .9-1 1.6M12 17h.01"/>',"I problemi della progettazione":'<path d="M12 3l9 4.5-9 4.5-9-4.5z"/><path d="M3 12l9 4.5 9-4.5M3 16.5 12 21l9-4.5"/>',"Ottimizzazione per il BIM":'<path d="M13 2 4 14h7l-1 8 9-12h-7z"/>',"Ottimizzazione per AutoCAD":'<path d="M8 7 3 12l5 5M16 7l5 5-5 5M14 4l-4 16"/>',"I manuali di Claude":'<path d="M3 5.5c2.5-1 6-1 9 1 3-2 6.5-2 9-1v13c-2.5-1-6-1-9 1-3-2-6.5-2-9-1z"/><path d="M12 6.5v13"/>',"Passioni e riflessioni":'<path d="M9 18V5l11-2v13"/><circle cx="6.5" cy="18" r="2.5"/><circle cx="17.5" cy="16" r="2.5"/>',"Didattica":'<path d="M3 17h18v2.5H3z"/><path d="M5 17a7 7 0 0 1 14 0"/><path d="M10 10.3V7h4v3.3"/>',"Il mio lavoro":'<rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5h8v2M3 12h18"/>',"Progetti personali con Claude":'<path d="M12 3l2.6 5.6 6 .7-4.5 4.1 1.2 6L12 16.4 6.7 19.4l1.2-6L3.4 9.3l6-.7z"/>',"Esempi":'<rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4V2.8h6V4M8.5 10h7M8.5 14h7M8.5 18h4"/>'};
 var nav=document.createElement("div");nav.className="st-tabs";nav.setAttribute("role","tablist");nav.setAttribute("aria-label","Sezioni");hs[0].parentNode.insertBefore(nav,hs[0]);
 var panels=hs.map(function(h,k){var pn=document.createElement("div");pn.className="st-panel";pn.id=bid+"-pane-"+k;pn.setAttribute("role","tabpanel");h.parentNode.insertBefore(pn,h);
   var n=h;while(n&&!(n!==h&&n.matches&&n.matches("h4.cv-h"))){var nx=n.nextElementSibling;pn.appendChild(n);n=nx}
