@@ -2,6 +2,29 @@
 
 Resoconto di ogni aggiornamento del sito, il più recente in alto. In chat Marco riceve solo poche righe e il link a questa pagina.
 
+## 21/12/2026 · revisione 195 · rassegna 14–20/12
+
+- **Notizie pubblicate (10, n421–n430):**
+  - Italia: dossier della Camera sul regolamento UE degli appalti, soglia BIM europea (25 milioni, art. 65) a confronto con quella italiana (art. 43, oltre 2 milioni).
+  - Uzbekistan: memorandum con il Regno Unito su BIM e costruzioni digitali (firmato a novembre, annunciato il 15/12; giorno della firma non indicato, spiegato nel memo).
+  - Giappone: gruppo di lavoro MLIT, verso la verifica dei permessi di costruire sui file IFC dalla primavera 2029, con le questioni aperte (IDS, conservazione 15 anni).
+  - Perù: studio CAPECO, il 71,3% delle organizzazioni usa il BIM ma solo il 38,9% consegna in IFC.
+  - India: rapporto FICCI-KPMG che chiede uno standard BIM nazionale e permessi su modelli aperti (proposta, non atto).
+  - Germania: l'associazione dei costruttori di condotte (rbv) pubblica 20 schede sugli usi del BIM per le reti interrate.
+  - Brasile: Infra S.A. lancia «BIM em Movimento» per i progetti ferroviari pubblici (tag AI tolto: non è il tema principale).
+  - Cechia: guida dell'agenzia ČAS per gli enti pubblici prima dell'obbligo del 1/1/2027. **Data incerta:** i PDF riportano solo «dicembre 2026», usata la data dei file (memo).
+  - Svizzera: CRB e impresari costruttori (SBV) provano a usare i dati del modello per il preventivo.
+  - Cina · Ningxia (regione nuova sulla mappa): progettazione nativa in BIM per tutte le discipline e controllo modello-disegni nella verifica dei progetti.
+  - Nessuna notizia BIM & AI questa settimana.
+- **Scartate:** prezzario della Camera di Commercio di Milano in IFC (unica fonte il blog promozionale dell'editore), DIHCUBE 2.0 dell'ANCE (il comunicato non parla di BIM), rinnovo ISO 19650 delle ferrovie coreane (fatto minore), mozione PD sul BIM in consiglio provinciale di Bolzano (solo depositata), Duisburg (fuori settimana), annunci, webinar, prodotti e notizie già in archivio.
+- **Paesi cercati senza risultati validi:** Francia, Portogallo, Austria, Norvegia, Danimarca, Finlandia, Paesi Bassi, Polonia, Turchia, Croazia, Estonia, Ucraina, Singapore, Tailandia, Filippine, Emirati, Arabia Saudita, Qatar, Israele, Iran, Australia, Nuova Zelanda, Stati Uniti, Colombia, Messico, Uruguay, Ecuador, Sud Africa, Nigeria, Kenya, Egitto, Ruanda, Etiopia.
+- **Lingue in verifica provate, nessuna fonte valida:** afrikaans, irlandese (in Irlanda «BIM» è quasi sempre l'ente della pesca), kinyarwanda, lao, malgascio, marathi, somalo, yoruba, zulu. Con le settimane precedenti tutte le 34 lingue in verifica sono state provate almeno una volta senza esito: **da decidere** se toglierle dall'elenco o tenerle.
+- **BIM Accademia:** +20 articoli (ora 179), tutti del 2026, uno in portoghese; candidati di riserva nel file di lavoro della sessione (non nel repository).
+- **Agenda:** +11 (webinar JCITC su BIM/CIM 21/1; buildingSMART USA «openBIM Workflows» 2/2; BUILD DAY Ginevra 4/2; Cumbre AIE Medellín 10–12/2; convegno FLL Osnabrück 11–12/2; corso gratuito Scuola Edile di Bologna dal 18/2, solo per imprese dell'Emilia-Romagna; Ordine Architetti Brescia 24/2; webinar Promo PA dal 2/3; Baufachtagung Vienna 4/3; BIM-Tagung ÖPNV Braunschweig 16–17/3; BIM Globe Vienna 18/3).
+- **Scadenze:** +3 (Irlanda 1/1/2028, BIM anche sotto 1 milione; Kazakistan 1/1/2028 e 1/1/2030, ordine ministeriale 114/2026). Nessun rinvio: confermate Irlanda 2027 e la soglia spagnola; la circolare di Singapore (1/10/2027) oggi risponde 404, da ricontrollare.
+- **Video:** +6 (IBIMI sulla revisione della UNI 11337-7, Digital Building Permit Conference TUM, BIM nel governo delle Baleari, buildingSMART USA su AI e standard aperti, nima «One Voice» Conference, buildingSMART USA sull'IFC per i ponti); universitari +1 (Brilakis; l'altro era già presente); canale buildingSMART Italia.
+- **Controlli:** JSON validi, paesi e regioni sulla mappa, settimane, DOI unici; Playwright su home, BIM News, BIM & AI, Accademia, Agenda, Video, FAQ, Mappa senza errori JS; striscia della home intera a 1280×650.
+
 ## 20/12/2026 · revisione 194 · Portfolio con la grafica delle altre schede e diviso in due
 
 - **Grafica:** tolto il vecchio riquadro `pf-hero` (titolo «Progetti» su fondo blu con disegno) e le schede `article.job` con la barra delle fasi. Ora il Portfolio è come «Nello studio», «MEP» e «Fuori dallo studio»: titolo «Portfolio», frase iniziale (`lead`), schede `st-item` numerate con l'etichetta dell'area sopra il titolo (`.pf-k`, nuova regola CSS) e lo stato in basso.
