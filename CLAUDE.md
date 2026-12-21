@@ -220,6 +220,8 @@ Sito di Marco Scigliuolo (ingegnere civile, provincia di Bolzano), pubblicato co
 
 ## Fatto di recente
 
+- **21/12/2026, revisione 197:** Portfolio, scheda «Il software BIM»: nuova descrizione di Marco (strumento gratuito e didattico per imparare il metodo BIM, alternativa ai software BIM commerciali; tolto «Civil»). Traduzioni nel pacchetto `p42` (`strumenti/lingue/p42_software_bim.py`).
+
 - **21/12/2026, revisione 196 (richieste di Marco):** **feste eliminate** (vedi punto 2; il pulsante delle giornate ora ha solo la classe `.tech-chip`, senza alternanza). **Lingue «in verifica» non si cercano più:** nella FAQ restano come «Altre lingue nazionali», solo riferimento (testi nuovi nel pacchetto `p41`, `strumenti/lingue/p41_lingue_riferimento.py`); tolte da BIM News (resta l'elenco delle 42 lingue, conteggio «42 lingue»); `strumenti/task-settimanale.md` aggiornato.
 
 - **21/12/2026, revisione 195 (rassegna 14–20/12, prima nella sessione `session_01RJqKKJtAKKN5UyqUw6WiNp`):** 10 notizie n421–n430 (Italia soglia UE, Uzbekistan, Giappone permessi su IFC, Perù, India, Germania rbv, Brasile Infra S.A., Cechia data incerta, Svizzera CRB, Cina · Ningxia); BIM Accademia 179; agenda +11, scadenze +3 (Irlanda 2028, Kazakistan 2028 e 2030), video +6, universitari +1, canale buildingSMART Italia. Tutte le 34 lingue in verifica provate senza esito: tolte dalla ricerca in revisione 196. Circolare di Singapore (scadenza 1/10/2027) in 404.

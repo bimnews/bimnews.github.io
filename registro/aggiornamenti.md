@@ -2,6 +2,10 @@
 
 Resoconto di ogni aggiornamento del sito, il più recente in alto. In chat Marco riceve solo poche righe e il link a questa pagina.
 
+## 21/12/2026 · revisione 197 · descrizione del software BIM
+
+- **Portfolio → Progetti personali con Claude, scheda «Il software BIM»:** la descrizione ora è «Uno strumento gratuito e didattico per imparare il metodo BIM, a disposizione di tutti. Un'alternativa ai maggiori software BIM in commercio.» (tolto il riferimento a Revit e Civil; aggiunta una virgola dopo «BIM» per la lettura). Tradotta nelle 10 lingue (pacchetto p42), provata in italiano e tedesco, nessun errore.
+
 ## 21/12/2026 · revisione 196 · feste eliminate, lingue in verifica solo come riferimento
 
 - **Animazioni stagionali eliminate** (richiesta di Marco): tolti dal sito il codice e gli stili di tutte le feste (Natale, Hanukkah, Capodanno lunare, Ramadan, Eid, Pasqua, Vesak, Diwali) e l'anteprima `?stagione=`. Il pulsante delle giornate mondiali della tecnologia resta e funziona come prima (provato con `?giornata=10-14`).
