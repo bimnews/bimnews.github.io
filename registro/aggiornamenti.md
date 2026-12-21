@@ -2,6 +2,12 @@
 
 Resoconto di ogni aggiornamento del sito, il più recente in alto. In chat Marco riceve solo poche righe e il link a questa pagina.
 
+## 21/12/2026 · revisione 196 · feste eliminate, lingue in verifica solo come riferimento
+
+- **Animazioni stagionali eliminate** (richiesta di Marco): tolti dal sito il codice e gli stili di tutte le feste (Natale, Hanukkah, Capodanno lunare, Ramadan, Eid, Pasqua, Vesak, Diwali) e l'anteprima `?stagione=`. Il pulsante delle giornate mondiali della tecnologia resta e funziona come prima (provato con `?giornata=10-14`).
+- **Lingue in verifica:** non si cercano più nella rassegna settimanale. Nella FAQ l'elenco resta con il titolo «Altre lingue nazionali (34)» e la frase «Sono elencate solo come riferimento: la ricerca delle notizie non le usa»; corrette anche l'introduzione e «Come avete scelto queste lingue?». In BIM News resta solo l'elenco delle 42 lingue della ricerca. Testi tradotti nelle 10 lingue (pacchetto p41). Istruzioni della rassegna aggiornate.
+- **Controlli:** nessun errore JavaScript; home a 1280×650 con la striscia degli eventi intera; nessuno sbordamento a 390 px; FAQ in tedesco tradotta.
+
 ## 21/12/2026 · revisione 195 · rassegna 14–20/12
 
 - **Notizie pubblicate (10, n421–n430):**
