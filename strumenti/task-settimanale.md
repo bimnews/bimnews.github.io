@@ -61,10 +61,8 @@ Sono scritti anche sul sito, nel riquadro «Come scegliamo le notizie» e nel pa
 ## Ricerca
 
 - **Cerca in profondità nella lingua locale di ogni paese.**
-  - **Lingue della ricerca e lingue in verifica:** sono quelle elencate nella FAQ del sito, domanda «In che lingue cercate le notizie?» (sezione `#faq` di `index.html`, elenchi `lg-yes` e `lg-test`). Usa quegli elenchi, sono la fonte unica.
-  - Cerca le lingue in verifica a rotazione:
-    - quando una lingua in verifica porta almeno una fonte valida, spostala tra le lingue della ricerca nella FAQ, modificando a mano gli elenchi `lg-yes` e `lg-test` di `index.html` (i conteggi tra parentesi nei titoli si aggiornano da soli; aggiorna anche le liste in `strumenti/faq.py`, ma NON lanciarlo: è vecchio e cancella parti di `index.html`);
-    - se dopo ricerche serie non porta nulla, dillo nel riepilogo.
+  - **Lingue della ricerca:** sono quelle dell'elenco `lg-yes` nella FAQ del sito, domanda «In che lingue cercate le notizie?» (sezione `#faq` di `index.html`): è la fonte unica.
+  - **Altre lingue nazionali** (elenco `lg-test`, un tempo «lingue in verifica»): dal 21/12/2026 restano nella FAQ solo come riferimento (decisione di Marco). NON cercarle e non spostarle tra gli elenchi.
   - Usa ricerche web e apri le pagine per leggere l'articolo e la sua data.
 - **Fonti utili di partenza (non esclusive):**
   - Italia: bimportale.com/news, ibimi.it/news, biblus.acca.it, lavoripubblici.it, ance.it, notizie della Provincia di Bolzano, suedtirolnews.it;
@@ -89,7 +87,7 @@ Sono scritti anche sul sito, nel riquadro «Come scegliamo le notizie» e nel pa
 
 ## Niente frasi sul nostro lavoro
 
-il sito è un posto pubblico. Non scrivere nelle pagine frasi che raccontano i nostri processi interni o i lavori futuri («altri paesi arriveranno con la ricerca a tappeto», «la aggiungeremo quando arriverà», «non abbiamo ancora trovato…», «la mappa cresce con la ricerca…»). Si scrive solo quello che è vero oggi per chi legge. Così si risparmiano anche traduzioni inutili. Restano ammesse le parti volute da Marco: le schede «Work in progress» del curatore, la FAQ su come si aggiorna il sito e le lingue «in verifica». Vale per notizie, agenda, video, BIM Accademia, ogni testo aggiunto alle pagine e anche per il memo `m`, che sul sito si vede: nel memo niente «ho indicato», «data letta sulla pagina», «non sono riuscito», «valutare se tenerla»; solo il fatto utile a chi legge (per esempio «La pagina non riporta il giorno: la data indicata è il 1° marzo»). Le valutazioni su che cosa tenere vanno nel riepilogo per Marco, non nel memo.
+il sito è un posto pubblico. Non scrivere nelle pagine frasi che raccontano i nostri processi interni o i lavori futuri («altri paesi arriveranno con la ricerca a tappeto», «la aggiungeremo quando arriverà», «non abbiamo ancora trovato…», «la mappa cresce con la ricerca…»). Si scrive solo quello che è vero oggi per chi legge. Così si risparmiano anche traduzioni inutili. Restano ammesse le parti volute da Marco: le schede «Work in progress» del curatore, la FAQ su come si aggiorna il sito e l'elenco di riferimento «Altre lingue nazionali». Vale per notizie, agenda, video, BIM Accademia, ogni testo aggiunto alle pagine e anche per il memo `m`, che sul sito si vede: nel memo niente «ho indicato», «data letta sulla pagina», «non sono riuscito», «valutare se tenerla»; solo il fatto utile a chi legge (per esempio «La pagina non riporta il giorno: la data indicata è il 1° marzo»). Le valutazioni su che cosa tenere vanno nel riepilogo per Marco, non nel memo.
 
 ## Formato delle notizie
 
@@ -228,7 +226,6 @@ Se non c'è tempo, segnalalo nel riepilogo.
 Il resoconto completo va in cima a `registro/aggiornamenti.md` (titolo «GG/MM/AAAA · revisione N · rassegna GG–GG/MM»), nello stesso commit della rassegna, e contiene:
 - le notizie pubblicate (titolo breve, nazione o area, se è anche BIM & AI);
 - i paesi nuovi sulla mappa e i paesi cercati senza risultati;
-- le lingue in verifica provate e l'esito;
 - eventi, webinar e scadenze aggiunti o cambiati;
 - quanti articoli sono entrati in BIM Accademia;
 - i video aggiunti;
