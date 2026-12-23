@@ -1,0 +1,3 @@
+v1902	Musica · app
+v1903	Accordi, accordatore e suoni per oltre cento strumenti musicali. Per chi suona con gli amici e per chi studia musica a casa: gratis, in 11 lingue, funziona anche senza connessione e non raccoglie dati.
+v1904	<b>Computer</b> (Windows, Mac, Linux): apri il link con Chrome, Edge o Brave e clicca l'icona di installazione nella barra degli indirizzi, oppure apri il menu e scegli «Installa Omnijam». Su Windows va bene anche Firefox, con il pulsante delle web app nella barra degli indirizzi. Su Mac con Safari: menu File, «Aggiungi al Dock». Opera, sul computer, non installa le app web: lì Omnijam si usa nel browser, oppure si installa con uno dei browser indicati.

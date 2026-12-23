@@ -1,5 +1,5 @@
 v1868	最初のひらがなから JLPT N1 までの旅。無料で、オフラインでも使え、データを集めない。
-v1869	<span class="tag ok">公開済み</span><a class="man-btn" href="https://japan-hero.marco-scigliuolo.workers.dev" target="_blank" rel="noopener">アプリを開く ↗</a>
+v1869	アプリを開く ↗
 v1870	インストール方法
 v1871	<b>Android</b>（スマートフォンとタブレット）：Chrome でリンクを開き、⋮ メニューからアプリのインストール、またはホーム画面への追加を選ぶ。
 v1872	<b>iPhone と iPad</b>：Safari でリンクを開き、共有ボタンから「ホーム画面に追加」を選ぶ。

@@ -1,0 +1,3 @@
+v1902	Musik · App
+v1903	Akkorde, Stimmgerät und Klänge für über hundert Musikinstrumente. Für alle, die mit Freunden spielen, und für alle, die zu Hause Musik lernen: kostenlos, in 11 Sprachen, funktioniert auch offline und sammelt keine Daten.
+v1904	<b>Computer</b> (Windows, Mac, Linux): Link in Chrome, Edge oder Brave öffnen und auf das Installationssymbol in der Adressleiste klicken oder im Menü Omnijam installieren. Unter Windows geht auch Firefox, mit der Web-App-Schaltfläche in der Adressleiste. Auf dem Mac mit Safari: Menü Ablage, „Zum Dock hinzufügen“. Opera installiert auf dem Computer keine Web-Apps: dort Omnijam im Browser nutzen oder mit einem der genannten Browser installieren.
