@@ -2,6 +2,15 @@
 
 Resoconto di ogni aggiornamento del sito, il più recente in alto. In chat Marco riceve solo poche righe e il link a questa pagina.
 
+## 23/12/2026 · revisione 198 · Bauheld, English Trip e Omnijam nel Portfolio
+
+- **Portfolio → Progetti personali con Claude**, tre schede di app pubblicate, tutte con «Apri l'app ↗» e provate dal vivo (pagina 200, service worker, nessun cookie, nessuna richiesta ad altri domini):
+  - **07 Bauheld** (al posto di «L'app per il tedesco»), https://bauheld.marco-scigliuolo.workers.dev, con le istruzioni d'installazione di Japan Hero. Nell'elenco delle stanze aggiunte «edificio» e «riunione»: l'app ne ha 11, il testo ne nominava 9. Pacchetto p43.
+  - **08 English Trip**, https://english-trip.marco-scigliuolo.workers.dev/, con il secondo pulsante «Come installarla ↗» che porta alla pagina d'installazione dell'app (`#/installa`). Le «otto tappe» sono il molo di partenza più le 7 città: scritto così. Pacchetto p44.
+  - **09 Omnijam** (Musica · app), https://omnijam.marco-scigliuolo.workers.dev, con le istruzioni d'installazione di Japan Hero. Verificati sull'app: 11 lingue dell'interfaccia, 66 suoni, informativa «nessun dato personale». Il numero «oltre cento strumenti» viene dalla descrizione dell'app stessa e non è stato contato uno per uno. «Il software per l'effettistica» resta una scheda a parte, non toccata. Pacchetto p45.
+- **Corretto un errore delle traduzioni:** nelle 10 lingue diverse dall'italiano il pulsante di Bauheld portava a Japan Hero (il motore sostituiva il blocco con lo stesso testo «Pubblicato · Apri l'app» usando il link di Japan Hero). Ora «Apri l'app ↗» si traduce come testo semplice e ogni scheda tiene il suo link; provato in italiano, inglese, tedesco, giapponese e arabo. Tradotto anche il pulsante di English Trip, che restava in italiano.
+- **Arabo:** nelle schede del Portfolio il triangolo di apertura copriva la prima parola dell'etichetta (per esempio «لغات» in Japan Hero); ora l'etichetta lascia lo spazio al triangolo. Schede provate su telefono (390 px) e computer: si aprono e si chiudono, nessuno sbordo, nessun errore.
+
 ## 21/12/2026 · revisione 197 · descrizione del software BIM
 
 - **Portfolio → Progetti personali con Claude, scheda «Il software BIM»:** la descrizione ora è «Uno strumento gratuito e didattico per imparare il metodo BIM, a disposizione di tutti. Un'alternativa ai maggiori software BIM in commercio.» (tolto il riferimento a Revit e Civil; aggiunta una virgola dopo «BIM» per la lettura). Tradotta nelle 10 lingue (pacchetto p42), provata in italiano e tedesco, nessun errore.

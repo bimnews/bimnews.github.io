@@ -1,0 +1,3 @@
+v1902	Music · app
+v1903	Chords, a tuner and sounds for more than a hundred musical instruments. For people who play with friends and for people who study music at home: free, in 11 languages, it also works offline and collects no data.
+v1904	<b>Computer</b> (Windows, Mac, Linux): open the link in Chrome, Edge or Brave and click the install icon in the address bar, or open the menu and choose to install Omnijam. On Windows, Firefox works too, with the web apps button in the address bar. On a Mac with Safari: File menu, «Add to Dock». Opera on the computer does not install web apps: there, use Omnijam in the browser or install it with one of the browsers above.

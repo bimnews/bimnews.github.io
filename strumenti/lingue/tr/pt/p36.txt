@@ -1,5 +1,5 @@
 v1868	A viagem do primeiro hiragana ao JLPT N1: grátis, funciona também sem ligação e não recolhe dados.
-v1869	<span class="tag ok">Publicado</span><a class="man-btn" href="https://japan-hero.marco-scigliuolo.workers.dev" target="_blank" rel="noopener">Abrir a app ↗</a>
+v1869	Abrir a app ↗
 v1870	Como instalar
 v1871	<b>Android</b> (telemóvel e tablet): abre o link no Chrome, toca no menu ⋮ e escolhe a opção para instalar a app ou adicioná-la ao ecrã principal.
 v1872	<b>iPhone e iPad</b>: abre o link no Safari, toca no botão Partilhar e escolhe «Adicionar ao ecrã principal».

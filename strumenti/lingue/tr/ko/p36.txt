@@ -1,5 +1,5 @@
 v1868	첫 히라가나부터 JLPT N1까지의 여정: 무료이고, 오프라인에서도 작동하며, 데이터를 수집하지 않는다.
-v1869	<span class="tag ok">게시됨</span><a class="man-btn" href="https://japan-hero.marco-scigliuolo.workers.dev" target="_blank" rel="noopener">앱 열기 ↗</a>
+v1869	앱 열기 ↗
 v1870	설치 방법
 v1871	<b>Android</b>(휴대폰과 태블릿): Chrome으로 링크를 열고 ⋮ 메뉴에서 앱 설치 또는 홈 화면에 추가를 고른다.
 v1872	<b>iPhone과 iPad</b>: Safari로 링크를 열고 공유 버튼을 눌러 ‘홈 화면에 추가’를 고른다.

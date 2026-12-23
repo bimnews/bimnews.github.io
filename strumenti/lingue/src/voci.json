@@ -12215,10 +12215,10 @@
 "id": "v1868"
 },
 {
-"k": "PubblicatoApri l'app ↗",
-"m": "html",
-"h": "<span class=\"tag ok\">Pubblicato</span><a class=\"man-btn\" href=\"https://japan-hero.marco-scigliuolo.workers.dev\" target=\"_blank\" rel=\"noopener\">Apri l'app ↗</a>",
-"tag": "P",
+"k": "Apri l'app ↗",
+"m": "text",
+"h": "Apri l'app ↗",
+"tag": "A",
 "id": "v1869"
 },
 {
@@ -12388,5 +12388,82 @@
 "h": "Uno strumento gratuito e didattico per imparare il metodo BIM, a disposizione di tutti. Un'alternativa ai maggiori software BIM in commercio.",
 "tag": "P",
 "id": "v1893"
+},
+{
+"k": "Un'app gratuita per imparare il tedesco tecnico dell'edilizia e degli impianti, pensata per chi lavora in Alto Adige.",
+"m": "text",
+"h": "Un'app gratuita per imparare il tedesco tecnico dell'edilizia e degli impianti, pensata per chi lavora in Alto Adige.",
+"tag": "P",
+"id": "v1894"
+},
+{
+"k": "11 stanze tematiche (cartiglio, fasi di progetto, edificio, strutture, elettrico, termosanitario, antincendio, CasaClima, cantiere, BIM, riunione) con oltre 300 termini, ognuno con articolo e plurale, e ripasso a intervalli. Gli errori finiscono in una stanza apposta per ripassarli. Si installa dal browser su telefono, tablet e PC, funziona offline e non usa né account né cookie.",
+"m": "text",
+"h": "11 stanze tematiche (cartiglio, fasi di progetto, edificio, strutture, elettrico, termosanitario, antincendio, CasaClima, cantiere, BIM, riunione) con oltre 300 termini, ognuno con articolo e plurale, e ripasso a intervalli. Gli errori finiscono in una stanza apposta per ripassarli. Si installa dal browser su telefono, tablet e PC, funziona offline e non usa né account né cookie.",
+"tag": "P",
+"id": "v1895"
+},
+{
+"k": "Computer (Windows, Mac, Linux): apri il link con Chrome, Edge o Brave e clicca l'icona di installazione nella barra degli indirizzi, oppure apri il menu e scegli «Installa Bauheld». Su Windows va bene anche Firefox, con il pulsante delle web app nella barra degli indirizzi. Su Mac con Safari: menu File, «Aggiungi al Dock». Opera, sul computer, non installa le app web: lì Bauheld si usa nel browser, oppure si installa con uno dei browser indicati.",
+"m": "html",
+"h": "<b>Computer</b> (Windows, Mac, Linux): apri il link con Chrome, Edge o Brave e clicca l'icona di installazione nella barra degli indirizzi, oppure apri il menu e scegli «Installa Bauheld». Su Windows va bene anche Firefox, con il pulsante delle web app nella barra degli indirizzi. Su Mac con Safari: menu File, «Aggiungi al Dock». Opera, sul computer, non installa le app web: lì Bauheld si usa nel browser, oppure si installa con uno dei browser indicati.",
+"tag": "P",
+"id": "v1896"
+},
+{
+"k": "Un'app gratuita per passare dal B1 al B2 nel parlato e nell'ascolto: un viaggio da Londra a Tokyo, una tappa alla volta. Senza account e senza pubblicità, funziona anche offline. Si installa su telefono, tablet e computer, anche Apple.",
+"m": "text",
+"h": "Un'app gratuita per passare dal B1 al B2 nel parlato e nell'ascolto: un viaggio da Londra a Tokyo, una tappa alla volta. Senza account e senza pubblicità, funziona anche offline. Si installa su telefono, tablet e computer, anche Apple.",
+"tag": "P",
+"id": "v1897"
+},
+{
+"k": "È pensata per chi capisce l'inglese ma fa fatica a parlarlo. Il viaggio ha otto tappe: si parte dal molo, poi Londra, New York, Dublino, Edimburgo, Sydney, Singapore e infine Tokyo. Ogni città allena una situazione concreta: presentarsi, chiedere e risolvere, raccontare, dire la propria opinione, spiegare un problema tecnico in una riunione di cantiere, affrontare un colloquio o una negoziazione con colleghi di altri paesi.",
+"m": "text",
+"h": "È pensata per chi capisce l'inglese ma fa fatica a parlarlo. Il viaggio ha otto tappe: si parte dal molo, poi Londra, New York, Dublino, Edimburgo, Sydney, Singapore e infine Tokyo. Ogni città allena una situazione concreta: presentarsi, chiedere e risolvere, raccontare, dire la propria opinione, spiegare un problema tecnico in una riunione di cantiere, affrontare un colloquio o una negoziazione con colleghi di altri paesi.",
+"tag": "P",
+"id": "v1898"
+},
+{
+"k": "Ogni tappa parte da un dialogo da ascoltare, mostra le strutture che servono e poi chiede di parlare. Il ripasso è a intervalli e propone ogni giorno solo le frasi da riprendere. Ci sono anche gli «Specchi», i falsi amici che ingannano gli italiani (eventually, actually, consistent), e una Palestra vocale per allenarsi a colloqui, riunioni e telefonate.",
+"m": "text",
+"h": "Ogni tappa parte da un dialogo da ascoltare, mostra le strutture che servono e poi chiede di parlare. Il ripasso è a intervalli e propone ogni giorno solo le frasi da riprendere. Ci sono anche gli «Specchi», i falsi amici che ingannano gli italiani (eventually, actually, consistent), e una Palestra vocale per allenarsi a colloqui, riunioni e telefonate.",
+"tag": "P",
+"id": "v1899"
+},
+{
+"k": "Non chiede registrazione, non usa cookie e tiene i dati solo sul dispositivo. Il feedback con l'intelligenza artificiale è facoltativo: si usa con una chiave personale e il costo è a carico di chi la usa. L'app non sostituisce la conversazione con le persone, ma prepara ad affrontarla.",
+"m": "text",
+"h": "Non chiede registrazione, non usa cookie e tiene i dati solo sul dispositivo. Il feedback con l'intelligenza artificiale è facoltativo: si usa con una chiave personale e il costo è a carico di chi la usa. L'app non sostituisce la conversazione con le persone, ma prepara ad affrontarla.",
+"tag": "P",
+"id": "v1900"
+},
+{
+"k": "Come installarla ↗",
+"m": "text",
+"h": "Come installarla ↗",
+"tag": "P",
+"id": "v1901"
+},
+{
+"k": "Musica · app",
+"m": "text",
+"h": "Musica · app",
+"tag": "P",
+"id": "v1902"
+},
+{
+"k": "Accordi, accordatore e suoni per oltre cento strumenti musicali. Per chi suona con gli amici e per chi studia musica a casa: gratis, in 11 lingue, funziona anche senza connessione e non raccoglie dati.",
+"m": "text",
+"h": "Accordi, accordatore e suoni per oltre cento strumenti musicali. Per chi suona con gli amici e per chi studia musica a casa: gratis, in 11 lingue, funziona anche senza connessione e non raccoglie dati.",
+"tag": "P",
+"id": "v1903"
+},
+{
+"k": "Computer (Windows, Mac, Linux): apri il link con Chrome, Edge o Brave e clicca l'icona di installazione nella barra degli indirizzi, oppure apri il menu e scegli «Installa Omnijam». Su Windows va bene anche Firefox, con il pulsante delle web app nella barra degli indirizzi. Su Mac con Safari: menu File, «Aggiungi al Dock». Opera, sul computer, non installa le app web: lì Omnijam si usa nel browser, oppure si installa con uno dei browser indicati.",
+"m": "html",
+"h": "<b>Computer</b> (Windows, Mac, Linux): apri il link con Chrome, Edge o Brave e clicca l'icona di installazione nella barra degli indirizzi, oppure apri il menu e scegli «Installa Omnijam». Su Windows va bene anche Firefox, con il pulsante delle web app nella barra degli indirizzi. Su Mac con Safari: menu File, «Aggiungi al Dock». Opera, sul computer, non installa le app web: lì Omnijam si usa nel browser, oppure si installa con uno dei browser indicati.",
+"tag": "P",
+"id": "v1904"
 }
 ]
