@@ -2,6 +2,13 @@
 
 Resoconto di ogni aggiornamento del sito, il più recente in alto. In chat Marco riceve solo poche righe e il link a questa pagina.
 
+## 24/12/2026 · revisione 199 · Archimede BIM, beta pubblica
+
+- **Portfolio → Progetti personali con Claude, scheda 06:** «Il software BIM» (Work in progress) diventa **Archimede BIM**, con il testo dell'annuncio della beta: programma BIM per Windows, gratuito, licenza MPL-2.0, in italiano, inglese e tedesco; cosa fa già (modellazione, IFC/IDS/BCF, nuvole di punti, DWG, lavoro in team, nodi, assistente AI) e le avvertenze (beta, programma non firmato, aggiornamenti automatici). Etichetta «Beta», pulsanti «Scarica la beta ↗» (release più recente, oggi v0.2.0 del 24/12/2026, verificata aperta) e «Segnalazioni e idee ↗» (issues del repository delle release).
+- **«Open source» tolto:** il codice sorgente non è pubblico, quindi la scheda scrive solo «gratuito, con licenza MPL-2.0». Se il codice verrà aperto si può aggiungere.
+- Archimede BIM non entra in BIM News: le regole escludono i lanci di prodotti.
+- Tradotta nelle 10 lingue (pacchetto p46, solo voci di testo, così i link non si scambiano), provata in italiano, inglese, tedesco, giapponese e arabo, su computer e telefono: si apre e si chiude, nessuno sbordo, nessun errore.
+
 ## 23/12/2026 · revisione 198 · Bauheld, English Trip e Omnijam nel Portfolio
 
 - **Portfolio → Progetti personali con Claude**, tre schede di app pubblicate, tutte con «Apri l'app ↗» e provate dal vivo (pagina 200, service worker, nessun cookie, nessuna richiesta ad altri domini):

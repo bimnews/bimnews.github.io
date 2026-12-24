@@ -1,0 +1,7 @@
+v1905	Un logiciel BIM pour Windows, gratuit, sous licence MPL-2.0, en italien, anglais et allemand. Il s'adresse à ceux qui travaillent avec l'IFC et veulent un outil sans abonnement. La première bêta publique est disponible.
+v1906	Il fait déjà la modélisation architecturale, structurelle (avec le modèle analytique) et des installations ; il gère l'IFC, les paramètres partagés, le contrôle IDS, les remarques BCF et les nomenclatures modifiables.
+v1907	Il lit les nuages de points E57, LAS/LAZ, PLY et XYZ, avec un nettoyage guidé, la classification des sols, plafonds, murs, terrain et végétation et la proposition de murs et d'ouvertures à partir du relevé. Il importe les DWG via un convertisseur externe, permet le travail en équipe sur un dossier partagé et propose la programmation visuelle par nœuds et un assistant IA au choix, même local.
+v1908	C'est une bêta : utilisez-la sur des copies de vos projets. Le logiciel n'est pas encore signé numériquement, Windows affiche donc un avertissement à l'installation : continuez avec « Informations complémentaires › Exécuter quand même ». Les mises à jour arrivent automatiquement. Tout retour, même critique, est le bienvenu.
+v1909	Bêta
+v1910	Télécharger la bêta ↗
+v1911	Signalements et idées ↗

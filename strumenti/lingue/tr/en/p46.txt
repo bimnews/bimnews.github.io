@@ -1,0 +1,7 @@
+v1905	A BIM program for Windows, free, under the MPL-2.0 licence, in Italian, English and German. It is meant for people who work with IFC and want a tool without subscriptions. The first public beta is available.
+v1906	It already handles architectural, structural (with the analytical model) and building services modelling; it supports IFC, shared parameters, IDS checking, BCF issues and editable schedules.
+v1907	It reads E57, LAS/LAZ, PLY and XYZ point clouds, with guided cleaning, classification of floors, ceilings, walls, terrain and vegetation, and walls and openings proposed from the survey. It imports DWG through an external converter, allows teamwork on a shared folder and has node-based visual programming and an AI assistant of your choice, local ones included.
+v1908	It is a beta: use it on copies of your projects. The program is not yet digitally signed, so Windows shows a warning during installation: continue with «More info › Run anyway». Updates arrive automatically. Every piece of feedback, critical too, is welcome.
+v1909	Beta
+v1910	Download the beta ↗
+v1911	Issues and ideas ↗
