@@ -1,0 +1,53 @@
+{
+"Un programma BIM per Windows, gratuito, con licenza MPL-2.0, in italiano, inglese e tedesco. È pensato per chi lavora con l'IFC e vuole uno strumento senza abbonamenti. È disponibile la prima beta pubblica.": [
+"A BIM program for Windows, free, under the MPL-2.0 licence, in Italian, English and German. It is meant for people who work with IFC and want a tool without subscriptions. The first public beta is available.",
+"Un logiciel BIM pour Windows, gratuit, sous licence MPL-2.0, en italien, anglais et allemand. Il s'adresse à ceux qui travaillent avec l'IFC et veulent un outil sans abonnement. La première bêta publique est disponible.",
+"Ein BIM-Programm für Windows, kostenlos, unter der Lizenz MPL-2.0, auf Italienisch, Englisch und Deutsch. Es ist für alle gedacht, die mit IFC arbeiten und ein Werkzeug ohne Abo wollen. Die erste öffentliche Beta ist verfügbar.",
+"Un programa BIM para Windows, gratuito, con licencia MPL-2.0, en italiano, inglés y alemán. Está pensado para quien trabaja con IFC y quiere una herramienta sin suscripciones. Ya está disponible la primera beta pública.",
+"Um programa BIM para Windows, gratuito, com licença MPL-2.0, em italiano, inglês e alemão. É pensado para quem trabalha com IFC e quer uma ferramenta sem assinaturas. Já está disponível a primeira beta pública.",
+"BIM-программа для Windows, бесплатная, под лицензией MPL-2.0, на итальянском, английском и немецком. Она для тех, кто работает с IFC и хочет инструмент без подписки. Доступна первая публичная бета-версия.",
+"برنامج BIM لنظام Windows، مجاني، بترخيص MPL-2.0، بالإيطالية والإنجليزية والألمانية. صُمِّم لمن يعمل بصيغة IFC ويريد أداة بلا اشتراكات. أول نسخة تجريبية عامة متاحة الآن.",
+"一款适用于 Windows 的 BIM 软件，免费，采用 MPL-2.0 许可证，支持意大利语、英语和德语。它面向使用 IFC、希望摆脱订阅的人。首个公开测试版现已发布。",
+"Windows 用の BIM ソフトで、無料、MPL-2.0 ライセンス、イタリア語・英語・ドイツ語に対応。IFC を扱い、サブスクリプションなしの道具を求める人のためのものです。最初の公開ベータ版が利用できます。",
+"Windows용 BIM 프로그램으로, 무료이며 MPL-2.0 라이선스이고 이탈리아어, 영어, 독일어를 지원합니다. IFC로 작업하며 구독 없는 도구를 원하는 사람을 위한 것입니다. 첫 공개 베타가 나왔습니다."
+],
+"Fa già la modellazione architettonica, strutturale (con il modello analitico) e degli impianti; gestisce IFC, parametri condivisi, controllo IDS, segnalazioni BCF e abachi modificabili.": [
+"It already handles architectural, structural (with the analytical model) and building services modelling; it supports IFC, shared parameters, IDS checking, BCF issues and editable schedules.",
+"Il fait déjà la modélisation architecturale, structurelle (avec le modèle analytique) et des installations ; il gère l'IFC, les paramètres partagés, le contrôle IDS, les remarques BCF et les nomenclatures modifiables.",
+"Es kann bereits Architektur, Tragwerk (mit Analysemodell) und Gebäudetechnik modellieren; es unterstützt IFC, gemeinsam genutzte Parameter, IDS-Prüfung, BCF-Meldungen und bearbeitbare Bauteillisten.",
+"Ya hace modelado arquitectónico, estructural (con el modelo analítico) y de instalaciones; gestiona IFC, parámetros compartidos, control IDS, incidencias BCF y tablas editables.",
+"Já faz a modelação arquitetónica, estrutural (com o modelo analítico) e das instalações; gere IFC, parâmetros partilhados, verificação IDS, ocorrências BCF e mapas editáveis.",
+"Он уже умеет архитектурное, конструктивное (с аналитической моделью) и инженерное моделирование; поддерживает IFC, общие параметры, проверку IDS, замечания BCF и редактируемые спецификации.",
+"يقوم بالفعل بالنمذجة المعمارية والإنشائية (مع النموذج التحليلي) ونمذجة التجهيزات؛ ويدعم IFC والمعاملات المشتركة وفحص IDS وملاحظات BCF والجداول القابلة للتعديل.",
+"它已经能进行建筑、结构（含分析模型）和机电建模；支持 IFC、共享参数、IDS 检查、BCF 问题和可编辑明细表。",
+"建築、構造（解析モデル付き）、設備のモデリングがすでにでき、IFC、共有パラメータ、IDS チェック、BCF の指摘、編集可能な集計表に対応しています。",
+"건축, 구조(해석 모델 포함), 설비 모델링을 이미 할 수 있고, IFC, 공유 매개변수, IDS 검사, BCF 이슈, 편집 가능한 일람표를 지원합니다."
+],
+"Legge le nuvole di punti E57, LAS/LAZ, PLY e XYZ, con la pulizia guidata, la classificazione di pavimenti, soffitti, pareti, terreno e vegetazione e la proposta di muri e aperture dal rilievo. Importa i DWG tramite un convertitore esterno, permette il lavoro in team su una cartella condivisa e ha la programmazione visuale a nodi e un assistente AI a scelta, anche locale.": [
+"It reads E57, LAS/LAZ, PLY and XYZ point clouds, with guided cleaning, classification of floors, ceilings, walls, terrain and vegetation, and walls and openings proposed from the survey. It imports DWG through an external converter, allows teamwork on a shared folder and has node-based visual programming and an AI assistant of your choice, local ones included.",
+"Il lit les nuages de points E57, LAS/LAZ, PLY et XYZ, avec un nettoyage guidé, la classification des sols, plafonds, murs, terrain et végétation et la proposition de murs et d'ouvertures à partir du relevé. Il importe les DWG via un convertisseur externe, permet le travail en équipe sur un dossier partagé et propose la programmation visuelle par nœuds et un assistant IA au choix, même local.",
+"Es liest Punktwolken in E57, LAS/LAZ, PLY und XYZ, mit geführter Bereinigung, Klassifizierung von Böden, Decken, Wänden, Gelände und Vegetation und Vorschlägen für Wände und Öffnungen aus der Aufnahme. DWG importiert es über einen externen Konverter, es erlaubt Teamarbeit in einem gemeinsamen Ordner und hat visuelle Programmierung mit Knoten und einen KI-Assistenten nach Wahl, auch lokal.",
+"Lee nubes de puntos E57, LAS/LAZ, PLY y XYZ, con limpieza guiada, clasificación de suelos, techos, paredes, terreno y vegetación y propuesta de muros y huecos a partir del levantamiento. Importa DWG mediante un conversor externo, permite el trabajo en equipo en una carpeta compartida y tiene programación visual por nodos y un asistente de IA a elegir, también local.",
+"Lê nuvens de pontos E57, LAS/LAZ, PLY e XYZ, com limpeza guiada, classificação de pavimentos, tetos, paredes, terreno e vegetação e proposta de paredes e vãos a partir do levantamento. Importa DWG através de um conversor externo, permite o trabalho em equipa numa pasta partilhada e tem programação visual por nós e um assistente de IA à escolha, também local.",
+"Читает облака точек E57, LAS/LAZ, PLY и XYZ, с пошаговой очисткой, классификацией полов, потолков, стен, рельефа и растительности и предложением стен и проёмов по данным съёмки. Импортирует DWG через внешний конвертер, позволяет командную работу в общей папке, есть визуальное программирование узлами и ИИ-ассистент на выбор, в том числе локальный.",
+"يقرأ سحب النقاط بصيغ E57 وLAS/LAZ وPLY وXYZ، مع تنظيف موجَّه وتصنيف للأرضيات والأسقف والجدران والتضاريس والنباتات، واقتراح جدران وفتحات من المسح. يستورد ملفات DWG عبر محوّل خارجي، ويتيح العمل الجماعي في مجلد مشترك، وفيه برمجة مرئية بالعُقد ومساعد ذكاء اصطناعي من اختيارك، حتى محلي.",
+"可读取 E57、LAS/LAZ、PLY 和 XYZ 点云，提供引导式清理，可对地面、天花、墙体、地形和植被进行分类，并根据测量结果建议墙体和洞口。通过外部转换器导入 DWG，支持在共享文件夹中协同工作，并提供节点式可视化编程和可自选的 AI 助手（也可本地运行）。",
+"E57、LAS/LAZ、PLY、XYZ の点群を読み込み、ガイド付きのクリーニング、床・天井・壁・地形・植生の分類、計測データからの壁と開口の提案ができます。DWG は外部コンバーターで取り込み、共有フォルダーでのチーム作業、ノードによるビジュアルプログラミング、選べる AI アシスタント（ローカルも可）があります。",
+"E57, LAS/LAZ, PLY, XYZ 점군을 읽고, 안내에 따른 정리, 바닥·천장·벽·지형·식생 분류, 측량 데이터에서 벽과 개구부 제안을 지원합니다. DWG는 외부 변환기로 가져오고, 공유 폴더에서 팀 작업이 가능하며, 노드 기반 비주얼 프로그래밍과 선택 가능한 AI 도우미(로컬 포함)가 있습니다."
+],
+"È una beta: va usata su copie dei progetti. Il programma non è ancora firmato digitalmente, quindi Windows mostra un avviso all'installazione: si prosegue con «Ulteriori informazioni › Esegui comunque». Gli aggiornamenti arrivano in automatico. Ogni riscontro, anche critico, è benvenuto.": [
+"It is a beta: use it on copies of your projects. The program is not yet digitally signed, so Windows shows a warning during installation: continue with «More info › Run anyway». Updates arrive automatically. Every piece of feedback, critical too, is welcome.",
+"C'est une bêta : utilisez-la sur des copies de vos projets. Le logiciel n'est pas encore signé numériquement, Windows affiche donc un avertissement à l'installation : continuez avec « Informations complémentaires › Exécuter quand même ». Les mises à jour arrivent automatiquement. Tout retour, même critique, est le bienvenu.",
+"Es ist eine Beta: nur mit Kopien der Projekte verwenden. Das Programm ist noch nicht digital signiert, daher zeigt Windows bei der Installation eine Warnung: weiter mit „Weitere Informationen › Trotzdem ausführen“. Updates kommen automatisch. Jede Rückmeldung, auch kritische, ist willkommen.",
+"Es una beta: úsala con copias de los proyectos. El programa todavía no está firmado digitalmente, así que Windows muestra un aviso al instalarlo: se sigue con «Más información › Ejecutar de todas formas». Las actualizaciones llegan solas. Cualquier opinión, también crítica, es bienvenida.",
+"É uma beta: usa-a em cópias dos projetos. O programa ainda não está assinado digitalmente, por isso o Windows mostra um aviso na instalação: continua-se com «Mais informações › Executar mesmo assim». As atualizações chegam automaticamente. Qualquer opinião, também crítica, é bem-vinda.",
+"Это бета-версия: используйте её на копиях проектов. Программа ещё не подписана цифровой подписью, поэтому Windows показывает предупреждение при установке: продолжите через «Подробнее › Выполнить в любом случае». Обновления приходят автоматически. Любой отзыв, даже критический, приветствуется.",
+"إنها نسخة تجريبية: استخدمها على نسخ من المشاريع. البرنامج غير موقَّع رقميًا بعد، لذلك يعرض Windows تحذيرًا عند التثبيت: تابع عبر «مزيد من المعلومات › التشغيل على أي حال». تصل التحديثات تلقائيًا. كل ملاحظة، حتى الناقدة، مرحَّب بها.",
+"这是测试版：请在项目副本上使用。程序尚未进行数字签名，因此安装时 Windows 会显示警告：点击“更多信息 › 仍要运行”继续。更新会自动推送。欢迎任何反馈，包括批评。",
+"ベータ版なので、プロジェクトのコピーで使ってください。まだデジタル署名がないため、インストール時に Windows が警告を表示します。「詳細情報 › 実行」で進めてください。更新は自動で届きます。批判も含め、どんな感想も歓迎です。",
+"베타 버전이므로 프로젝트 사본에서 사용하세요. 아직 디지털 서명이 없어 설치할 때 Windows가 경고를 표시합니다. '추가 정보 › 실행'으로 진행하면 됩니다. 업데이트는 자동으로 받습니다. 비판을 포함해 어떤 의견이든 환영합니다."
+],
+"Beta": ["Beta","Bêta","Beta","Beta","Beta","Бета","تجريبي","测试版","ベータ","베타"],
+"Scarica la beta ↗": ["Download the beta ↗","Télécharger la bêta ↗","Beta herunterladen ↗","Descargar la beta ↗","Descarregar a beta ↗","Скачать бету ↗","تنزيل النسخة التجريبية ↗","下载测试版 ↗","ベータ版をダウンロード ↗","베타 다운로드 ↗"],
+"Segnalazioni e idee ↗": ["Issues and ideas ↗","Signalements et idées ↗","Meldungen und Ideen ↗","Incidencias e ideas ↗","Problemas e ideias ↗","Замечания и идеи ↗","البلاغات والأفكار ↗","问题与建议 ↗","不具合報告とアイデア ↗","문제 신고와 아이디어 ↗"]
+}

@@ -12465,5 +12465,54 @@
 "h": "<b>Computer</b> (Windows, Mac, Linux): apri il link con Chrome, Edge o Brave e clicca l'icona di installazione nella barra degli indirizzi, oppure apri il menu e scegli «Installa Omnijam». Su Windows va bene anche Firefox, con il pulsante delle web app nella barra degli indirizzi. Su Mac con Safari: menu File, «Aggiungi al Dock». Opera, sul computer, non installa le app web: lì Omnijam si usa nel browser, oppure si installa con uno dei browser indicati.",
 "tag": "P",
 "id": "v1904"
+},
+{
+"k": "Un programma BIM per Windows, gratuito, con licenza MPL-2.0, in italiano, inglese e tedesco. È pensato per chi lavora con l'IFC e vuole uno strumento senza abbonamenti. È disponibile la prima beta pubblica.",
+"m": "text",
+"h": "Un programma BIM per Windows, gratuito, con licenza MPL-2.0, in italiano, inglese e tedesco. È pensato per chi lavora con l'IFC e vuole uno strumento senza abbonamenti. È disponibile la prima beta pubblica.",
+"tag": "P",
+"id": "v1905"
+},
+{
+"k": "Fa già la modellazione architettonica, strutturale (con il modello analitico) e degli impianti; gestisce IFC, parametri condivisi, controllo IDS, segnalazioni BCF e abachi modificabili.",
+"m": "text",
+"h": "Fa già la modellazione architettonica, strutturale (con il modello analitico) e degli impianti; gestisce IFC, parametri condivisi, controllo IDS, segnalazioni BCF e abachi modificabili.",
+"tag": "P",
+"id": "v1906"
+},
+{
+"k": "Legge le nuvole di punti E57, LAS/LAZ, PLY e XYZ, con la pulizia guidata, la classificazione di pavimenti, soffitti, pareti, terreno e vegetazione e la proposta di muri e aperture dal rilievo. Importa i DWG tramite un convertitore esterno, permette il lavoro in team su una cartella condivisa e ha la programmazione visuale a nodi e un assistente AI a scelta, anche locale.",
+"m": "text",
+"h": "Legge le nuvole di punti E57, LAS/LAZ, PLY e XYZ, con la pulizia guidata, la classificazione di pavimenti, soffitti, pareti, terreno e vegetazione e la proposta di muri e aperture dal rilievo. Importa i DWG tramite un convertitore esterno, permette il lavoro in team su una cartella condivisa e ha la programmazione visuale a nodi e un assistente AI a scelta, anche locale.",
+"tag": "P",
+"id": "v1907"
+},
+{
+"k": "È una beta: va usata su copie dei progetti. Il programma non è ancora firmato digitalmente, quindi Windows mostra un avviso all'installazione: si prosegue con «Ulteriori informazioni › Esegui comunque». Gli aggiornamenti arrivano in automatico. Ogni riscontro, anche critico, è benvenuto.",
+"m": "text",
+"h": "È una beta: va usata su copie dei progetti. Il programma non è ancora firmato digitalmente, quindi Windows mostra un avviso all'installazione: si prosegue con «Ulteriori informazioni › Esegui comunque». Gli aggiornamenti arrivano in automatico. Ogni riscontro, anche critico, è benvenuto.",
+"tag": "P",
+"id": "v1908"
+},
+{
+"k": "Beta",
+"m": "text",
+"h": "Beta",
+"tag": "P",
+"id": "v1909"
+},
+{
+"k": "Scarica la beta ↗",
+"m": "text",
+"h": "Scarica la beta ↗",
+"tag": "P",
+"id": "v1910"
+},
+{
+"k": "Segnalazioni e idee ↗",
+"m": "text",
+"h": "Segnalazioni e idee ↗",
+"tag": "P",
+"id": "v1911"
 }
 ]
