@@ -1,0 +1,6 @@
+v1912	A virtual guitar pedalboard, free and open source, for Windows: plug your guitar into the audio interface and play through the computer. The first public beta is available.
+v1913	There are 23 pedals, from compressor to reverb, with amps and cabinets already included. You add, move and connect them as you like, one after another in a row or in a grid with parallel paths. You start from 23 ready-made chains, 15 of them arranged by musical genre, and save your own in 32 slots.
+v1914	It is also made for learning: every pedal has an “i” button that explains what it does and how to set it, and a guided tour shows how to use the program. If you already have amp captures (NAM) and cabinet responses (IR), you can load them. There is also a VST3 plugin for recording software.
+v1915	It is a beta and has not been thoroughly tested yet: keep the volume low the first time you start it. The interface is in Italian. You need a 64-bit Windows computer and an audio interface, preferably with its own ASIO driver. The program is not digitally signed, so Windows may show a warning during installation: continue with “More info › Run anyway”.
+v1916	To update it, just open “Altro › Aggiornamenti”: the program looks for the latest version, downloads it and starts the installation. All feedback, including criticism, is welcome.
+v1917	Source code ↗
