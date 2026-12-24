@@ -2,6 +2,11 @@
 
 Resoconto di ogni aggiornamento del sito, il più recente in alto. In chat Marco riceve solo poche righe e il link a questa pagina.
 
+## 24/12/2026 · nessuna revisione · Nuova sessione per la rassegna settimanale
+
+- La rassegna del lunedì passa a una conversazione nuova («BIM News rassegna settimanale»), con un task nuovo alla stessa ora: primo giro lunedì 28/12/2026 alle 0:13 (ora di Roma). Il task precedente resta disattivato.
+- Scrittura sul repository provata e riuscita. Il sito non cambia; aggiornata solo la sezione «Attività programmate» di `CLAUDE.md`.
+
 ## 24/12/2026 · revisione 200 · Pedal Lab, beta pubblica
 
 - **Portfolio → Progetti personali con Claude, scheda 03:** «Il software per l'effettistica» (Work in progress) diventa **Pedal Lab**: pedaliera virtuale per chitarra, gratuita e open source (AGPLv3), per Windows. Cosa contiene, cosa serve per usarla, le avvertenze (beta non ancora provata a fondo, interfaccia in italiano, programma non firmato) e come si aggiorna dal programma.
