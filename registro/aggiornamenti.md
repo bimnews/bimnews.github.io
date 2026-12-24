@@ -2,6 +2,13 @@
 
 Resoconto di ogni aggiornamento del sito, il più recente in alto. In chat Marco riceve solo poche righe e il link a questa pagina.
 
+## 24/12/2026 · revisione 200 · Pedal Lab, beta pubblica
+
+- **Portfolio → Progetti personali con Claude, scheda 03:** «Il software per l'effettistica» (Work in progress) diventa **Pedal Lab**: pedaliera virtuale per chitarra, gratuita e open source (AGPLv3), per Windows. Cosa contiene, cosa serve per usarla, le avvertenze (beta non ancora provata a fondo, interfaccia in italiano, programma non firmato) e come si aggiorna dal programma.
+- **Pulsanti:** «Scarica la beta ↗» scarica sempre l'ultima versione (`releases/latest/download/PedalLab-Setup.exe`), quindi a ogni nuova versione il sito non va toccato; «Segnalazioni e idee ↗» e «Codice sorgente ↗» portano al repository.
+- Come Archimede BIM, non entra in BIM News: le regole escludono i lanci di prodotti.
+- Tradotta nelle 10 lingue (pacchetto p47, solo voci di testo).
+
 ## 24/12/2026 · revisione 199 · Archimede BIM, beta pubblica
 
 - **Portfolio → Progetti personali con Claude, scheda 06:** «Il software BIM» (Work in progress) diventa **Archimede BIM**, con il testo dell'annuncio della beta: programma BIM per Windows, gratuito, licenza MPL-2.0, in italiano, inglese e tedesco; cosa fa già (modellazione, IFC/IDS/BCF, nuvole di punti, DWG, lavoro in team, nodi, assistente AI) e le avvertenze (beta, programma non firmato, aggiornamenti automatici). Etichetta «Beta», pulsanti «Scarica la beta ↗» (release più recente, oggi v0.2.0 del 24/12/2026, verificata aperta) e «Segnalazioni e idee ↗» (issues del repository delle release).
