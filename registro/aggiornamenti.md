@@ -2,6 +2,11 @@
 
 Resoconto di ogni aggiornamento del sito, il più recente in alto. In chat Marco riceve solo poche righe e il link a questa pagina.
 
+## 24/12/2026 · revisione 201 · Portfolio, tolta la scheda del software per gli impianti
+
+- **Portfolio → Progetti personali con Claude:** tolta per ora la scheda 04 «Il software per disegnare gli impianti». Le schede ora sono 8: 04 Japan Hero, 05 Archimede BIM, 06 Bauheld, 07 English Trip, 08 Omnijam.
+- Tolta in tutte le lingue; le traduzioni restano conservate, così si può rimettere in fretta.
+
 ## 24/12/2026 · nessuna revisione · Nuova sessione per la rassegna settimanale
 
 - La rassegna del lunedì passa a una conversazione nuova («BIM News rassegna settimanale»), con un task nuovo alla stessa ora: primo giro lunedì 28/12/2026 alle 0:13 (ora di Roma). Il task precedente resta disattivato.
