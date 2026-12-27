@@ -10,6 +10,7 @@ Resoconto di ogni aggiornamento del sito, il più recente in alto. In chat Marco
 - **Dizionario dei dati pubblici, versione 0.2:** restano i 28 parametri nazionali; tolti l'estensione provinciale (8 parametri), il capitolo che la spiegava e quello sulla famiglia «Punto luce» bilingue. Rifatti Excel, JSON e IDS.
 - **Altri manuali:** checklist BIM-MEP, Property Set (con il file di esempio e il PDF), i-project (con il PDF), famiglie Revit, georeferenziazione, convertitore, esodo e sette articoli dei «Problemi della progettazione». Nell'articolo Zen tolta la parte sulla Riforma Abitare.
 - **Rimasti:** dove lavori e il tuo percorso nel Profilo, lo scautismo e il kung fu, le competenze e il progetto CasaClima, il paragrafo sui prezzi delle case a Bolzano nell'articolo Zen, le due notizie di BIM News sull'Alto Adige e i due eventi di Bolzano in agenda.
+- **Taglio del sito (deciso il 27/12/2026):** più generico, un confronto tra l'Italia e il resto del mondo. Le due notizie e i due eventi restano.
 - **Da ora in poi:** la regola vale anche per la rassegna settimanale, che non cerca più tra le fonti della provincia.
 
 ## 24/12/2026 · revisione 201 · Portfolio, tolta la scheda del software per gli impianti

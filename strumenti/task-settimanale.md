@@ -36,7 +36,7 @@ Ogni settimana aggiorna anche BIM Accademia, l'agenda, le scadenze normative e i
 
 ## Criteri di selezione
 
-- **Niente Alto Adige né norme provinciali (Marco, 27/12/2026):** nei testi del sito e nei manuali niente riferimenti che facciano ruotare tutto attorno all'Alto Adige, e niente parametri, strutture dati o leggi provinciali: si usano norme nazionali o internazionali ed esempi neutri.
+- **Niente Alto Adige né norme provinciali (Marco, 27/12/2026):** nei testi del sito e nei manuali niente riferimenti che facciano ruotare tutto attorno all'Alto Adige, e niente parametri, strutture dati o leggi provinciali: si usano norme nazionali o internazionali ed esempi neutri. Il taglio del sito è generico: un confronto tra l'Italia e il resto del mondo. Una notizia locale entra solo se ha un contributo concreto al BIM, come per qualsiasi altra regione.
 
 Sono scritti anche sul sito, nel riquadro «Come scegliamo le notizie» e nel paragrafo sull'inclusività: rispettali.
 
