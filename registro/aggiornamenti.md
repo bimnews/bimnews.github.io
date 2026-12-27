@@ -2,6 +2,25 @@
 
 Resoconto di ogni aggiornamento del sito, il più recente in alto. In chat Marco riceve solo poche righe e il link a questa pagina.
 
+## 28/12/2026 · revisione 203 · rassegna 21–27/12
+
+Settimana di Natale: poche notizie, tutte con la fonte aperta e letta.
+
+- **5 notizie nuove:**
+  - Italia: la UNI 11337-14, sulla gestione informativa digitale nei contratti pubblici, è in inchiesta pubblica finale fino al 15 febbraio 2027.
+  - Giappone: strategia digitale per tutta la vita degli edifici; confermata per la primavera 2029 la verifica dei permessi sui dati IFC.
+  - Cina: più BIM e norme per la costruzione intelligente tra le priorità del 2027.
+  - Turchia: permessi di costruire elettronici dal 1° luglio 2027.
+  - Corea del Sud: progetto esecutivo tutto in BIM per il quartiere pubblico di Hwaseong Jinan.
+- **BIM Accademia:** 20 articoli nuovi (199 in tutto), da Messico, Perù, Malesia, Indonesia, Turchia, Spagna, Italia e altri paesi.
+- **Agenda:** 4 appuntamenti (conferenze gratuite a Hannover, corso gratuito a Tokyo, Construction Summit di Amburgo, DCS Assembly di Dubai). **Scadenze:** il 15 febbraio 2027 per commentare la UNI 11337-14. **Video:** 6 webinar italiani di buildingSMART Italia e ASSOBIM.
+- **Da sapere:**
+  - Giappone: la pagina del ministero non riporta il giorno di pubblicazione; ho usato il 25 dicembre, data dell'elenco dei membri. È spiegato nella scheda.
+  - Turchia: il testo in Gazzetta ufficiale non cita il BIM; il collegamento lo riporta l'agenzia DHA. È spiegato nella scheda, e per questo non è tra le scadenze.
+  - Cina: il sito del ministero non rispondeva; le fonti sono due testate che riportano la conferenza.
+  - UNI 11337-14: la fonte è BibLus, non la scheda UNI.
+- **Cercati senza notizie valide della settimana:** Germania, Austria, Svizzera, Francia, Paesi Bassi, paesi nordici e baltici, Polonia, Cechia, Slovenia, Croazia, Serbia, Romania, Ucraina, Russia, Portogallo, Spagna, Regno Unito, Stati Uniti, Canada, Australia, Nuova Zelanda, Brasile, Cile, Perù, India, Vietnam, Taiwan, Hong Kong, Singapore, Sud-est asiatico, Kazakistan, Uzbekistan, paesi del Golfo, Africa orientale, occidentale e meridionale.
+
 ## 27/12/2026 · revisione 202 · Via l'Alto Adige e le norme provinciali
 
 - **Home, BIM News e risultati di Google:** «dall'Alto Adige al mondo» diventa «da tutto il mondo», in tutte le 11 lingue.
