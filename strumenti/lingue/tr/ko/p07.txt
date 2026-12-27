@@ -106,5 +106,5 @@ v0595	<span class="tag">Work in progress</span> 게시를 준비하고 있습니
 v0596	Revit 매개변수 매뉴얼: 식별, 분류, BIM 차원
 v0597	Revit에서 BIM 객체를 식별하고 분류하고 치수를 정하는 매개변수.
 v0598	Revit에서 IFC 내보내기용 Property Sets
-v0599	발주처가 요구하는 매개변수(예: 주 데이터 구조의 매개변수)를 IFC에 담는 방법. Property Sets 파일 문법, 매개변수 세 개만 쓴 예시, Revit 내보내기 설정을 단계별로, 마지막 점검표와 함께.
+v0599	발주처가 요구하는 매개변수를 IFC에 담는 방법. Property Sets 파일 문법, 매개변수 세 개만 쓴 예시, Revit 내보내기 설정을 단계별로, 마지막 점검표와 함께.
 v0600	<span class="tag ok">게시됨</span><a class="man-btn" href="manuali/property-set-ifc-revit.html">온라인으로 읽기</a><a class="man-btn ghost" href="manuali/property-set-ifc-revit.pdf" download="">PDF</a><a class="man-btn ghost" href="manuali/revit/Pset_esempio.txt" download="">예시 파일 .txt</a>

@@ -25,7 +25,7 @@ v0024	Pick a country on the map or type it above
 v0025	<b>Essential version:</b> the interactive map (about 380 KB) is not downloaded. You can filter the news with «Geographic area», or
 v0026	Load the map
 v0027	Borders: Natural Earth (public domain); Italian regions: ISTAT, processed by openpolis (CC BY); globe: world-atlas and d3-geo (ISC licence), cities from Natural Earth.
-v0028	BIM news from South Tyrol to the rest of the world, collected every week, each with a link to the source.
+v0028	BIM news from all over the world, collected every week, each with a link to the source.
 v0029	What BIM News is, and what it is not
 v0030	<b class="si">It is</b> a collection of information that aims to spread BIM culture across the construction world, and also the curator's personal blog: a small library to read and learn.
 v0031	<b class="no">It is not</b> a social network to moderate, nor a place to post opinions: for discussion, we meet later on <a href="https://www.linkedin.com/in/marco-scigliuolo/" target="_blank" rel="noopener">LinkedIn ↗</a>.

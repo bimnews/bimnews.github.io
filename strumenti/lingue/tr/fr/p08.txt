@@ -10,7 +10,7 @@ v0609	Les contrôles à effectuer sur une maquette des installations.
 v0610	Aide-mémoire de démarrage d'un projet MEP
 v0611	Ce qu'il faut préparer au début d'un projet d'installations techniques.
 v0612	Conception électrique avec i-project
-v0613	Le flux de travail complet pour concevoir une installation électrique avec i-project de Schneider Electric, en neuf phases : les données à demander avant de dessiner, le dessin en CAO, les réglages du programme, tableaux et départs, les calculs avec formules et exemples numériques, que faire quand une vérification ne passe pas, schémas, métré avec le bordereau de prix provincial et une liste de contrôle finale. Avec des schémas dessinés exprès, les normes de référence (CEI 64-8, 9e édition) et les sources.
+v0613	Le flux de travail complet pour concevoir une installation électrique avec i-project de Schneider Electric, en neuf phases : les données à demander avant de dessiner, le dessin en CAO, les réglages du programme, tableaux et départs, les calculs avec formules et exemples numériques, que faire quand une vérification ne passe pas, schémas, métré avec le bordereau de prix et une liste de contrôle finale. Avec des schémas dessinés exprès, les normes de référence (CEI 64-8, 9e édition) et les sources.
 v0614	<span class="tag ok">Publié</span><a class="man-btn" href="manuali/progettazione-elettrica-iproject.html">Lire en ligne</a><a class="man-btn ghost" href="manuali/progettazione-elettrica-iproject.pdf" download="">Télécharger le PDF · 30 pages</a>
 v0615	Guide de la conception incendie
 v0616	Un parcours guidé dans la conception de la sécurité incendie.
@@ -24,8 +24,8 @@ v0623	Des idées concrètes pour améliorer la façon de concevoir, de construir
 v0624	Travail en cours : les premières propositions sont en préparation. Pour en discuter, on se retrouve sur <a href="https://www.linkedin.com/in/marco-scigliuolo/" target="_blank" rel="noopener">LinkedIn ↗</a>.
 v0625	Travaux en cours
 v0626	Ce sur quoi je travaille en ce moment, avec l'étape où il en est. Les fiches se mettent à jour au fur et à mesure.
-v0627	Bibliothèque de familles avec la structure de données provinciale
-v0628	Familles avec les paramètres exigés par la Province de Bolzano. Elles fonctionnent déjà, mais j'y travaille encore : je les teste et je les améliore au fur et à mesure.
+v0627	Bibliothèque de familles avec la structure de données du maître d'ouvrage
+v0628	Familles avec les paramètres exigés par le maître d'ouvrage public. Elles fonctionnent déjà, mais j'y travaille encore : je les teste et je les améliore au fur et à mesure.
 v0629	Idée
 v0630	Développement
 v0631	Test

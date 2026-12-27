@@ -25,7 +25,7 @@ v0024	Choisissez un pays sur la carte ou tapez-le ci-dessus
 v0025	<b>Version essentielle :</b> la carte interactive (environ 380 Ko) n'est pas téléchargée. Vous pouvez filtrer les actualités par « Zone géographique », ou
 v0026	Charger la carte
 v0027	Frontières : Natural Earth (domaine public) ; régions italiennes : ISTAT, traitement openpolis (CC BY) ; globe : world-atlas et d3-geo (licence ISC), villes de Natural Earth.
-v0028	Les actualités du BIM, du Haut-Adige au reste du monde, recueillies chaque semaine, chacune avec le lien vers la source.
+v0028	Les actualités du BIM dans le monde entier, recueillies chaque semaine, chacune avec le lien vers la source.
 v0029	Ce qu'est BIM News, et ce qu'il n'est pas
 v0030	<b class="si">C'est</b> un recueil d'informations qui veut aider à diffuser la culture du BIM dans le monde de la construction, et aussi le blog personnel du curateur : une petite bibliothèque où lire et s'informer.
 v0031	<b class="no">Ce n'est pas</b> un réseau social à modérer, ni un lieu pour exprimer des opinions : pour en discuter, on se retrouve ensuite sur <a href="https://www.linkedin.com/in/marco-scigliuolo/" target="_blank" rel="noopener">LinkedIn ↗</a>.

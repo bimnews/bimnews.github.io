@@ -10,7 +10,7 @@ v0609	Die Prüfungen an einem Haustechnikmodell.
 v0610	Merkblatt zum Start eines MEP-Projekts
 v0611	Was man zu Beginn einer Haustechnikplanung vorbereitet.
 v0612	Elektroplanung mit i-project
-v0613	Der vollständige Ablauf, um eine Elektroanlage mit i-project von Schneider Electric zu planen, in neun Phasen: die Daten, die man vor dem Zeichnen erfragt, die Zeichnung im CAD, die Programmeinstellungen, Verteiler und Verbraucher, die Berechnungen mit Formeln und Zahlenbeispielen, was zu tun ist, wenn ein Nachweis nicht besteht, Schaltpläne, Kostenermittlung mit dem Preisverzeichnis der Provinz und eine abschließende Checkliste. Mit eigens gezeichneten Schemata, den Bezugsnormen (CEI 64-8, 9. Ausgabe) und den Quellen.
+v0613	Der vollständige Ablauf, um eine Elektroanlage mit i-project von Schneider Electric zu planen, in neun Phasen: die Daten, die man vor dem Zeichnen erfragt, die Zeichnung im CAD, die Programmeinstellungen, Verteiler und Verbraucher, die Berechnungen mit Formeln und Zahlenbeispielen, was zu tun ist, wenn ein Nachweis nicht besteht, Schaltpläne, Kostenermittlung mit dem Preisverzeichnis und eine abschließende Checkliste. Mit eigens gezeichneten Schemata, den Bezugsnormen (CEI 64-8, 9. Ausgabe) und den Quellen.
 v0614	<span class="tag ok">Veröffentlicht</span><a class="man-btn" href="manuali/progettazione-elettrica-iproject.html">Online lesen</a><a class="man-btn ghost" href="manuali/progettazione-elettrica-iproject.pdf" download="">PDF herunterladen · 30 Seiten</a>
 v0615	Leitfaden zur Brandschutzplanung
 v0616	Ein geführter Weg durch die Brandschutzplanung.
@@ -24,8 +24,8 @@ v0623	Konkrete Ideen, um die Art zu verbessern, wie man mit BIM plant, baut und 
 v0624	Work in progress: Die ersten Vorschläge sind in Vorbereitung. Zur Diskussion trifft man sich auf <a href="https://www.linkedin.com/in/marco-scigliuolo/" target="_blank" rel="noopener">LinkedIn ↗</a>.
 v0625	Work in progress
 v0626	Woran ich gerade arbeite, mit der jeweiligen Phase. Die Karten werden laufend aktualisiert.
-v0627	Familienbibliothek mit der Datenstruktur der Provinz
-v0628	Familien mit den von der Provinz Bozen verlangten Parametern. Sie funktionieren bereits, aber ich arbeite noch daran: Ich teste und verbessere sie nach und nach.
+v0627	Familienbibliothek mit der Datenstruktur des Auftraggebers
+v0628	Familien mit den vom öffentlichen Auftraggeber verlangten Parametern. Sie funktionieren bereits, aber ich arbeite noch daran: Ich teste und verbessere sie nach und nach.
 v0629	Idee
 v0630	Entwicklung
 v0631	Test

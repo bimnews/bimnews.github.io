@@ -25,7 +25,7 @@ v0024	Elige un país en el mapa o escríbelo arriba
 v0025	<b>Versión esencial:</b> el mapa interactivo (unos 380 KB) no se descarga. Puedes filtrar las noticias con «Zona geográfica», o bien
 v0026	Cargar el mapa
 v0027	Fronteras: Natural Earth (dominio público); regiones italianas: ISTAT, elaboración de openpolis (CC BY); globo: world-atlas y d3-geo (licencia ISC), ciudades de Natural Earth.
-v0028	Las novedades BIM del Alto Adigio al resto del mundo, recogidas cada semana, cada una con el enlace a la fuente.
+v0028	Las novedades BIM de todo el mundo, recogidas cada semana, cada una con el enlace a la fuente.
 v0029	Qué es BIM News y qué no es
 v0030	<b class="si">Es</b> un recopilador de información que quiere ayudar a difundir la cultura del BIM en el mundo de la construcción y, a la vez, el blog personal del curador: una pequeña biblioteca donde leer e informarse.
 v0031	<b class="no">No es</b> una red social que moderar ni un lugar para expresar opiniones: para debatir nos encontramos, más adelante, en <a href="https://www.linkedin.com/in/marco-scigliuolo/" target="_blank" rel="noopener">LinkedIn ↗</a>.

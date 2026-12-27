@@ -10,7 +10,7 @@ v0609	Los controles que hay que hacer en un modelo de instalaciones.
 v0610	Recordatorio de inicio de proyecto MEP
 v0611	Qué preparar al principio de un proyecto de instalaciones.
 v0612	Diseño eléctrico con i-project
-v0613	El flujo de trabajo completo para proyectar una instalación eléctrica con i-project de Schneider Electric, en nueve fases: los datos que hay que pedir antes de dibujar, el dibujo en CAD, los ajustes del programa, cuadros y receptores, los cálculos con fórmulas y ejemplos numéricos, qué hacer cuando una comprobación no pasa, esquemas, presupuesto con el banco de precios provincial y una lista de comprobación final. Con esquemas dibujados a propósito, las normas de referencia (CEI 64-8, 9.ª edición) y las fuentes.
+v0613	El flujo de trabajo completo para proyectar una instalación eléctrica con i-project de Schneider Electric, en nueve fases: los datos que hay que pedir antes de dibujar, el dibujo en CAD, los ajustes del programa, cuadros y receptores, los cálculos con fórmulas y ejemplos numéricos, qué hacer cuando una comprobación no pasa, esquemas, presupuesto con el banco de precios y una lista de comprobación final. Con esquemas dibujados a propósito, las normas de referencia (CEI 64-8, 9.ª edición) y las fuentes.
 v0614	<span class="tag ok">Publicado</span><a class="man-btn" href="manuali/progettazione-elettrica-iproject.html">Leer en línea</a><a class="man-btn ghost" href="manuali/progettazione-elettrica-iproject.pdf" download="">Descargar el PDF · 30 páginas</a>
 v0615	Guía de proyecto de protección contra incendios
 v0616	Un recorrido guiado por el proyecto de protección contra incendios.
@@ -24,8 +24,8 @@ v0623	Ideas concretas para mejorar la forma en que se proyecta, se construye y s
 v0624	Work in progress: las primeras propuestas están en preparación. Para debatirlas, nos encontramos en <a href="https://www.linkedin.com/in/marco-scigliuolo/" target="_blank" rel="noopener">LinkedIn ↗</a>.
 v0625	Work in progress
 v0626	Aquello en lo que estoy trabajando ahora, con la fase en que se encuentra. Las fichas se actualizan sobre la marcha.
-v0627	Biblioteca de familias con la estructura de datos provincial
-v0628	Familias con los parámetros que exige la Provincia de Bolzano. Ya funcionan, pero sigo trabajando en ellas: las estoy probando y mejorando poco a poco.
+v0627	Biblioteca de familias con la estructura de datos del promotor
+v0628	Familias con los parámetros que exige el promotor público. Ya funcionan, pero sigo trabajando en ellas: las estoy probando y mejorando poco a poco.
 v0629	Idea
 v0630	Desarrollo
 v0631	Prueba

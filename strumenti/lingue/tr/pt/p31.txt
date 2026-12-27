@@ -56,7 +56,7 @@ v1819	11 · O gêmeo digital: gêmeo ou retrato?
 v1820	O dado acionou a decisão
 v1821	Monitorada e mesmo assim desabou
 v1822	Monitoramento proposto e adiado
-v1823	No Alto Ádige
+v1823	Em Itália
 v1824	Protótipo
 v1825	Experimentação 2026
 v1826	Primeiro o sistema, depois a tecnologia

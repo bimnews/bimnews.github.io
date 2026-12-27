@@ -56,7 +56,7 @@ v1819	11 · Il digital twin: gemello o ritratto?
 v1820	Il dato ha fatto scattare la decisione
 v1821	Monitorata, eppure crollata
 v1822	Monitoraggio proposto e rinviato
-v1823	In Alto Adige
+v1823	In Italia
 v1824	Prototipo
 v1825	Sperimentazione 2026
 v1826	Prima il sistema, poi la tecnologia

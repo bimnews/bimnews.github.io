@@ -189,9 +189,9 @@
 "id": "v0027"
 },
 {
-"k": "Le novità BIM dall'Alto Adige al resto del mondo, raccolte ogni settimana, ognuna con il link alla fonte.",
+"k": "Le novità BIM da tutto il mondo, raccolte ogni settimana, ognuna con il link alla fonte.",
 "m": "text",
-"h": "Le novità BIM dall'Alto Adige al resto del mondo, raccolte ogni settimana, ognuna con il link alla fonte.",
+"h": "Le novità BIM da tutto il mondo, raccolte ogni settimana, ognuna con il link alla fonte.",
 "tag": "P",
 "id": "v0028"
 },
@@ -4186,9 +4186,9 @@
 "id": "v0598"
 },
 {
-"k": "Come portare nell'IFC i parametri richiesti dal committente, per esempio quelli della struttura dati provinciale: la sintassi del file dei Property Set, un esempio con soli tre parametri e la configurazione di export di Revit passo per passo, con la checklist finale.",
+"k": "Come portare nell'IFC i parametri richiesti dal committente: la sintassi del file dei Property Set, un esempio con soli tre parametri e la configurazione di export di Revit passo per passo, con la checklist finale.",
 "m": "text",
-"h": "Come portare nell'IFC i parametri richiesti dal committente, per esempio quelli della struttura dati provinciale: la sintassi del file dei Property Set, un esempio con soli tre parametri e la configurazione di export di Revit passo per passo, con la checklist finale.",
+"h": "Come portare nell'IFC i parametri richiesti dal committente: la sintassi del file dei Property Set, un esempio con soli tre parametri e la configurazione di export di Revit passo per passo, con la checklist finale.",
 "tag": "P",
 "id": "v0599"
 },
@@ -4284,9 +4284,9 @@
 "id": "v0612"
 },
 {
-"k": "Il workflow completo per progettare un impianto elettrico con i-project di Schneider Electric, in nove fasi: i dati da chiedere prima di disegnare, il disegno in CAD, le impostazioni del programma, quadri e utenze, i calcoli con formule ed esempi numerici, che cosa fare quando una verifica non passa, schemi, computo con l'elenco prezzi provinciale e una checklist finale. Con schemi disegnati apposta, le norme di riferimento (CEI 64-8, 9ª edizione) e le fonti.",
+"k": "Il workflow completo per progettare un impianto elettrico con i-project di Schneider Electric, in nove fasi: i dati da chiedere prima di disegnare, il disegno in CAD, le impostazioni del programma, quadri e utenze, i calcoli con formule ed esempi numerici, che cosa fare quando una verifica non passa, schemi, computo con il prezzario e una checklist finale. Con schemi disegnati apposta, le norme di riferimento (CEI 64-8, 9ª edizione) e le fonti.",
 "m": "text",
-"h": "Il workflow completo per progettare un impianto elettrico con i-project di Schneider Electric, in nove fasi: i dati da chiedere prima di disegnare, il disegno in CAD, le impostazioni del programma, quadri e utenze, i calcoli con formule ed esempi numerici, che cosa fare quando una verifica non passa, schemi, computo con l'elenco prezzi provinciale e una checklist finale. Con schemi disegnati apposta, le norme di riferimento (CEI 64-8, 9ª edizione) e le fonti.",
+"h": "Il workflow completo per progettare un impianto elettrico con i-project di Schneider Electric, in nove fasi: i dati da chiedere prima di disegnare, il disegno in CAD, le impostazioni del programma, quadri e utenze, i calcoli con formule ed esempi numerici, che cosa fare quando una verifica non passa, schemi, computo con il prezzario e una checklist finale. Con schemi disegnati apposta, le norme di riferimento (CEI 64-8, 9ª edizione) e le fonti.",
 "tag": "P",
 "id": "v0613"
 },
@@ -4382,16 +4382,16 @@
 "id": "v0626"
 },
 {
-"k": "Libreria di famiglie con struttura dati provinciale",
+"k": "Libreria di famiglie con la struttura dati del committente",
 "m": "text",
-"h": "Libreria di famiglie con struttura dati provinciale",
+"h": "Libreria di famiglie con la struttura dati del committente",
 "tag": "H3",
 "id": "v0627"
 },
 {
-"k": "Famiglie con i parametri richiesti dalla Provincia di Bolzano. Sono già funzionanti, ma ci sto ancora lavorando: le sto testando e migliorando man mano.",
+"k": "Famiglie con i parametri richiesti dal committente pubblico. Sono già funzionanti, ma ci sto ancora lavorando: le sto testando e migliorando man mano.",
 "m": "text",
-"h": "Famiglie con i parametri richiesti dalla Provincia di Bolzano. Sono già funzionanti, ma ci sto ancora lavorando: le sto testando e migliorando man mano.",
+"h": "Famiglie con i parametri richiesti dal committente pubblico. Sono già funzionanti, ma ci sto ancora lavorando: le sto testando e migliorando man mano.",
 "tag": "P",
 "id": "v0628"
 },
@@ -10962,9 +10962,9 @@
 "id": "v1689"
 },
 {
-"k": "Codici che esistono già (CUP, ISTAT, IPA, ISO 3166-2), prima le proprietà standard di IFC e poi quelle nuove, una scheda per ogni parametro e requisiti che i software controllano da soli (IDS). Con un prototipo da consultare, l'estensione della Provincia di Bolzano, una famiglia MEP vera e una domanda: e il resto del mondo?",
+"k": "Codici che esistono già (CUP, ISTAT, IPA, ISO 3166-2), prima le proprietà standard di IFC e poi quelle nuove, una scheda per ogni parametro e requisiti che i software controllano da soli (IDS). Con un prototipo da consultare e una domanda: e il resto del mondo?",
 "m": "text",
-"h": "Codici che esistono già (CUP, ISTAT, IPA, ISO 3166-2), prima le proprietà standard di IFC e poi quelle nuove, una scheda per ogni parametro e requisiti che i software controllano da soli (IDS). Con un prototipo da consultare, l'estensione della Provincia di Bolzano, una famiglia MEP vera e una domanda: e il resto del mondo?",
+"h": "Codici che esistono già (CUP, ISTAT, IPA, ISO 3166-2), prima le proprietà standard di IFC e poi quelle nuove, una scheda per ogni parametro e requisiti che i software controllano da soli (IDS). Con un prototipo da consultare e una domanda: e il resto del mondo?",
 "tag": "P",
 "id": "v1690"
 },
@@ -11032,9 +11032,9 @@
 "id": "v1699"
 },
 {
-"k": "Poi, locale per locale, gli accorgimenti da prevedere; le vie d'esodo, i materiali e che cosa vuol dire davvero REI; infine la mappa del workflow che lega l'antincendio agli impianti e ai dati del modello, dai parametri all'IFC. Segue le norme italiane, con quelle provinciali dell'Alto Adige, e dà il riferimento preciso per ogni valore.",
+"k": "Poi, locale per locale, gli accorgimenti da prevedere; le vie d'esodo, i materiali e che cosa vuol dire davvero REI; infine la mappa del workflow che lega l'antincendio agli impianti e ai dati del modello, dai parametri all'IFC. Segue le norme italiane e dà il riferimento preciso per ogni valore.",
 "m": "text",
-"h": "Poi, locale per locale, gli accorgimenti da prevedere; le vie d'esodo, i materiali e che cosa vuol dire davvero REI; infine la mappa del workflow che lega l'antincendio agli impianti e ai dati del modello, dai parametri all'IFC. Segue le norme italiane, con quelle provinciali dell'Alto Adige, e dà il riferimento preciso per ogni valore.",
+"h": "Poi, locale per locale, gli accorgimenti da prevedere; le vie d'esodo, i materiali e che cosa vuol dire davvero REI; infine la mappa del workflow che lega l'antincendio agli impianti e ai dati del modello, dai parametri all'IFC. Segue le norme italiane e dà il riferimento preciso per ogni valore.",
 "tag": "P",
 "id": "v1700"
 },
@@ -11893,9 +11893,9 @@
 "id": "v1822"
 },
 {
-"k": "In Alto Adige",
+"k": "In Italia",
 "m": "text",
-"h": "In Alto Adige",
+"h": "In Italia",
 "tag": "SPAN",
 "id": "v1823"
 },
@@ -11963,9 +11963,9 @@
 "id": "v1832"
 },
 {
-"k": "Una riflessione lunga e critica: Ise e Renzo Piano, Okakura e Tanizaki, Heidegger e Bachelard, le eredità e le disuguaglianze, Bolzano e Vienna, il decreto Salva-casa e la città dei 15 minuti. Con le norme, dai diritti umani alla Riforma Abitare 2025 dell'Alto Adige, e la mia tesi: ricostruire, progettando sapendo che ogni edificio finirà.",
+"k": "Una riflessione lunga e critica: Ise e Renzo Piano, Okakura e Tanizaki, Heidegger e Bachelard, le eredità e le disuguaglianze, Vienna, il decreto Salva-casa e la città dei 15 minuti. Con le norme, dai diritti umani alla Costituzione, e la mia tesi: ricostruire, progettando sapendo che ogni edificio finirà.",
 "m": "text",
-"h": "Una riflessione lunga e critica: Ise e Renzo Piano, Okakura e Tanizaki, Heidegger e Bachelard, le eredità e le disuguaglianze, Bolzano e Vienna, il decreto Salva-casa e la città dei 15 minuti. Con le norme, dai diritti umani alla Riforma Abitare 2025 dell'Alto Adige, e la mia tesi: ricostruire, progettando sapendo che ogni edificio finirà.",
+"h": "Una riflessione lunga e critica: Ise e Renzo Piano, Okakura e Tanizaki, Heidegger e Bachelard, le eredità e le disuguaglianze, Vienna, il decreto Salva-casa e la città dei 15 minuti. Con le norme, dai diritti umani alla Costituzione, e la mia tesi: ricostruire, progettando sapendo che ogni edificio finirà.",
 "tag": "P",
 "id": "v1833"
 },
@@ -12390,9 +12390,9 @@
 "id": "v1893"
 },
 {
-"k": "Un'app gratuita per imparare il tedesco tecnico dell'edilizia e degli impianti, pensata per chi lavora in Alto Adige.",
+"k": "Un'app gratuita per imparare il tedesco tecnico dell'edilizia e degli impianti, pensata per chi lavora anche in tedesco.",
 "m": "text",
-"h": "Un'app gratuita per imparare il tedesco tecnico dell'edilizia e degli impianti, pensata per chi lavora in Alto Adige.",
+"h": "Un'app gratuita per imparare il tedesco tecnico dell'edilizia e degli impianti, pensata per chi lavora anche in tedesco.",
 "tag": "P",
 "id": "v1894"
 },

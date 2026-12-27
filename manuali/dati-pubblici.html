@@ -63,11 +63,9 @@
     <li><a href="#c2">2 · La proposta</a></li>
     <li><a href="#c3">3 · Il prototipo</a></li>
     <li><a href="#c4">4 · Com'è fatta una scheda</a></li>
-    <li><a href="#c5">5 · Bolzano come estensione</a></li>
-    <li><a href="#c6">6 · Una famiglia MEP</a></li>
-    <li><a href="#c7">7 · E il resto del mondo?</a></li>
-    <li><a href="#c8">8 · Le obiezioni</a></li>
-    <li><a href="#c9">9 · Scarica</a></li>
+    <li><a href="#c5">5 · E il resto del mondo?</a></li>
+    <li><a href="#c6">6 · Le obiezioni</a></li>
+    <li><a href="#c7">7 · Scarica</a></li>
     <li><a href="#fonti">Fonti</a></li>
   </ol>
 </nav>
@@ -77,7 +75,7 @@
     <span class="kick">Le mie proposte · Proposta 1</span>
     <h1>Un dizionario nazionale dei dati BIM pubblici</h1>
     <p>Ogni committente pubblico chiede i suoi parametri, con i suoi nomi. Propongo un nucleo comune per tutta l'Italia, con le estensioni di regioni ed enti agganciate sopra, scritto in un formato che i software leggono e controllano da soli. Qui sotto c'è anche un prototipo da consultare.</p>
-    <div class="meta"><span class="pill">Prototipo 0.1</span><span class="pill" id="pill-n">36 parametri</span><span class="pill">IFC 4.3 · IDS 1.0</span><span class="pill">JSON · Excel · IDS</span></div>
+    <div class="meta"><span class="pill">Prototipo 0.2</span><span class="pill" id="pill-n">28 parametri</span><span class="pill">IFC 4.3 · IDS 1.0</span><span class="pill">JSON · Excel · IDS</span></div>
   </div>
   <svg viewBox="0 0 360 240" role="img" aria-label="Tre livelli: il nucleo nazionale, sopra le estensioni regionali, sopra i parametri di progetto">
     <rect x="10" y="10" width="340" height="220" rx="22" style="fill:var(--surface);stroke:var(--line)"/>
@@ -85,9 +83,9 @@
       <rect x="40" y="160" width="280" height="44" rx="10" style="fill:var(--accent)"/>
       <text x="180" y="187" text-anchor="middle" style="fill:var(--surface)">IT · nucleo nazionale</text>
       <rect x="70" y="106" width="100" height="40" rx="10" style="fill:var(--a5s);stroke:var(--a5)"/>
-      <text x="120" y="130" text-anchor="middle" style="fill:var(--a5)">IT-BZ</text>
+      <text x="120" y="130" text-anchor="middle" style="fill:var(--a5)">IT-25</text>
       <rect x="190" y="106" width="100" height="40" rx="10" style="fill:var(--a5s);stroke:var(--a5);stroke-dasharray:4 3"/>
-      <text x="240" y="130" text-anchor="middle" style="fill:var(--a5)">IT-25 …</text>
+      <text x="240" y="130" text-anchor="middle" style="fill:var(--a5)">IT-72 …</text>
       <rect x="95" y="54" width="170" height="38" rx="10" style="fill:var(--a4s);stroke:var(--a4)"/>
       <text x="180" y="77" text-anchor="middle" style="fill:var(--a4)">progetto</text>
       <text x="180" y="36" text-anchor="middle" style="fill:var(--muted);font-weight:400;font-size:10px">IFC · bSDD · IDS</text>
@@ -98,7 +96,7 @@
 <section class="ch" id="c1">
   <div class="ch-h"><span class="ch-n">1</span><h2>Il problema</h2></div>
   <p class="lead">In Italia ogni committente pubblico che chiede il BIM scrive la sua struttura dati: quali parametri, con quali nomi, con quali valori. Chi progetta per più enti rifà ogni volta famiglie, template e mappature.</p>
-  <p>Gli esempi sono pubblici. La Provincia autonoma di Bolzano consegna agli affidatari una propria struttura dati con le schede informative, e nel 2026 ha presentato una guida e una piattaforma comuni per gli enti pubblici del territorio (programma BIM4PAB). Rete Ferroviaria Italiana ha pubblicato il suo «Modello Dati RFI» nel dizionario internazionale di buildingSMART. buildingSMART Italia ha pubblicato lì un dizionario per i sistemi di rivelazione e allarme incendio. Sono lavori seri, ma ognuno parla la sua lingua: lo stesso dato, per esempio il codice di un locale, ha un nome diverso in ogni capitolato.</p>
+  <p>Gli esempi sono pubblici. Rete Ferroviaria Italiana ha pubblicato il suo «Modello Dati RFI» nel dizionario internazionale di buildingSMART. buildingSMART Italia ha pubblicato lì un dizionario per i sistemi di rivelazione e allarme incendio. Sono lavori seri, ma ognuno parla la sua lingua: lo stesso dato, per esempio il codice di un locale, ha un nome diverso in ogni capitolato.</p>
   <p>Il costo lo pagano tutti. Gli studi traducono a mano i parametri da un ente all'altro. Gli enti piccoli, che non hanno un BIM manager, non sanno da dove partire. I dati consegnati non si possono confrontare tra un'opera e l'altra, nemmeno dentro la stessa regione. E tra trent'anni, quando quei modelli serviranno per la manutenzione, nessuno ricorderà che cosa voleva dire una sigla.</p>
 </section>
 
@@ -106,14 +104,14 @@
   <div class="ch-h"><span class="ch-n">2</span><h2>La proposta</h2></div>
   <p class="lead">Non tutti i parametri, ma un nucleo minimo uguale per tutta l'Italia, con le estensioni agganciate sopra.</p>
   <div class="lv3">
-    <div><b>Nucleo nazionale (IT)</b><small>Pochi parametri che servono a ogni opera pubblica: chi è il committente, dov'è l'opera, che cosa contiene, chi ha installato che cosa. Uguali da Bolzano a Palermo.</small></div>
-    <div><b>Estensioni di regioni, province ed enti (IT-BZ, IT-25…)</b><small>Quello che serve a un territorio o a un ente in più. Non sostituiscono il nucleo: lo completano, e dove dicono la stessa cosa lo dichiarano.</small></div>
+    <div><b>Nucleo nazionale (IT)</b><small>Pochi parametri che servono a ogni opera pubblica: chi è il committente, dov'è l'opera, che cosa contiene, chi ha installato che cosa. Uguali da nord a sud.</small></div>
+    <div><b>Estensioni di regioni, province ed enti (IT-25, IT-72…)</b><small>Quello che serve a un territorio o a un ente in più. Non sostituiscono il nucleo: lo completano, e dove dicono la stessa cosa lo dichiarano.</small></div>
     <div><b>Parametri di progetto</b><small>Quello che serve solo a quell'opera, scritto nel capitolato informativo.</small></div>
   </div>
   <p>Le regole che seguirei sono cinque.</p>
-  <p><b>1. Usare prima quello che esiste già.</b> Per identificare un progetto c'è il CUP (L. 3/2003, art. 11); per il comune, il codice ISTAT; per l'ente, il codice IPA; per la regione o la provincia, il codice ISO 3166-2 (IT-BZ, IT-25…), che segue lo stesso sistema in tutto il mondo. Non serve inventare un «codice regione»: basta scrivere quelli ufficiali, con la data dell'elenco usato, perché i codici cambiano (le province sarde, per esempio, sono state riordinate e i loro comuni rinumerati).</p>
+  <p><b>1. Usare prima quello che esiste già.</b> Per identificare un progetto c'è il CUP (L. 3/2003, art. 11); per il comune, il codice ISTAT; per l'ente, il codice IPA; per la regione o la provincia, il codice ISO 3166-2 (IT-25, IT-72…), che segue lo stesso sistema in tutto il mondo. Non serve inventare un «codice regione»: basta scrivere quelli ufficiali, con la data dell'elenco usato, perché i codici cambiano (le province sarde, per esempio, sono state riordinate e i loro comuni rinumerati).</p>
   <p><b>2. Dentro IFC, prima le proprietà standard.</b> Anno di costruzione, numero di piani, accessibilità di un locale, produttore, numero di serie, data di installazione: buildingSMART li ha già definiti nei Pset standard. Un parametro nazionale nuovo si crea solo quando IFC non ha niente, in un property set con il prefisso <code>IT_</code> (il prefisso <code>Pset_</code> è riservato a buildingSMART).</p>
-  <p><b>3. Ogni parametro è una scheda,</b> con un codice univoco, i nomi nelle lingue che servono (in Alto Adige almeno italiano e tedesco), la definizione, il tipo di dato, l'unità, i valori ammessi, la mappatura IFC, la fase in cui si compila e chi lo compila. È il metodo della ISO 23386 per i dizionari di proprietà collegati tra loro.</p>
+  <p><b>3. Ogni parametro è una scheda,</b> con un codice univoco, i nomi nelle lingue che servono (nei territori bilingui, tutte quelle ufficiali), la definizione, il tipo di dato, l'unità, i valori ammessi, la mappatura IFC, la fase in cui si compila e chi lo compila. È il metodo della ISO 23386 per i dizionari di proprietà collegati tra loro.</p>
   <p><b>4. I requisiti si controllano da soli.</b> Lo stesso contenuto si scarica in IDS (Information Delivery Specification), lo standard di buildingSMART approvato il 1° giugno 2024: un file che i programmi di controllo leggono per dire, oggetto per oggetto, che cosa manca.</p>
   <p><b>5. Un custode pubblico e le versioni.</b> Un dizionario senza chi lo mantiene invecchia in due anni. Servono un ente responsabile, un numero di versione, le richieste di modifica aperte a tutti e i parametri deprecati segnati come tali, non cancellati.</p>
   <div class="box tip"><b>Capitolato prima del pGI</b><p>Lo standard va messo nel capitolato informativo, cioè nella richiesta del committente. Il piano di gestione informativa è la risposta dell'affidatario: se il capitolato ha sezioni e requisiti codificati, il pGI si allinea da solo.</p></div>
@@ -121,13 +119,12 @@
 
 <section class="ch" id="c3">
   <div class="ch-h"><span class="ch-n">3</span><h2>Il prototipo</h2></div>
-  <p class="lead">Un primo nucleo di 28 parametri e l'estensione di Bolzano ricostruita dagli estratti pubblici. Cerca per nome, in italiano, tedesco o inglese, per codice o per nome IFC.</p>
+  <p class="lead">Un primo nucleo di 28 parametri. Cerca per nome, in italiano, tedesco o inglese, per codice o per nome IFC.</p>
   <form class="dp-bar" role="search" id="dp-form">
     <label for="q" style="position:absolute;left:-9999px">Cerca nel dizionario</label>
     <input id="q" type="search" placeholder="es. locale, CUP, Raumnummer, Pset_SpaceCommon…" autocomplete="off" spellcheck="false">
     <button class="btn" type="submit">Cerca</button>
   </form>
-  <div class="dp-f" id="f-lv"><span>Livello</span><button type="button" data-v="" aria-pressed="true">Tutti</button><button type="button" data-v="IT" aria-pressed="false">Nucleo IT</button><button type="button" data-v="IT-BZ" aria-pressed="false">Estensione IT-BZ</button></div>
   <div class="dp-f" id="f-g"><span>Gruppo</span><button type="button" data-v="" aria-pressed="true">Tutti</button></div>
   <div class="dp-f" id="f-f"><span>Fase</span><button type="button" data-v="" aria-pressed="true">Tutte</button><button type="button" data-v="PFTE" aria-pressed="false">PFTE</button><button type="button" data-v="PE" aria-pressed="false">Esecutivo</button><button type="button" data-v="AB" aria-pressed="false">As built</button><button type="button" data-v="GES" aria-pressed="false">Gestione</button></div>
   <div class="dp-res">
@@ -150,67 +147,37 @@
     <tr><td>Mappatura IFC</td><td>Dove sta il dato nel file IFC.</td><td><code>Pset_SpaceCommon.HandicapAccessible</code></td></tr>
     <tr><td>Fasi</td><td>Da quale fase è richiesto (PFTE, esecutivo, as built, gestione).</td><td>PFTE</td></tr>
     <tr><td>Chi lo compila</td><td>Ente, coordinatore BIM, progettista, impresa.</td><td>Impresa</td></tr>
-    <tr><td>Equivalente</td><td>Per le estensioni: il parametro del nucleo che dice la stessa cosa.</td><td><code>IT-BZ.SPC.002 → IT.SPC.001</code></td></tr>
-    <tr><td>Versione e stato</td><td>Quando è nato, se è ancora valido.</td><td>0.1 · proposta</td></tr>
+    <tr><td>Equivalente</td><td>Per le estensioni: il parametro del nucleo che dice la stessa cosa.</td><td>Vuoto nel nucleo</td></tr>
+    <tr><td>Versione e stato</td><td>Quando è nato, se è ancora valido.</td><td>0.2 · proposta</td></tr>
   </table></div>
 </section>
 
 <section class="ch" id="c5">
-  <div class="ch-h"><span class="ch-n">5</span><h2>Bolzano come estensione</h2></div>
-  <p class="lead">La struttura dati completa della Provincia non è pubblica: il capitolato informativo dice che sarà condivisa con l'affidatario. Pubblici sono gli estratti nelle tabelle del capitolato, ed è da lì che viene l'estensione IT-BZ del prototipo.</p>
-  <p>Gli otto parametri degli estratti mostrano bene come funzionerebbe l'aggancio. Il <b>codice vano</b> (Raumkodex) e il <b>codice livello</b> (Kodex Ebene) dicono la stessa cosa del codice del locale e del codice del piano del nucleo: nell'estensione restano con i loro nomi, ma dichiarano l'equivalente. <b>Disciplina, unità tecnologiche e classi di elementi tecnici</b> sono tre livelli di un'unica classificazione ad albero: in IFC diventano un riferimento di classificazione, non tre parametri di testo. Il <b>codice DIN277</b> è a sua volta una classificazione, e nel dizionario internazionale di buildingSMART esiste già un dizionario delle destinazioni d'uso secondo la DIN 277-2.</p>
-  <p>Due parametri, infine, raccontano i limiti dei parametri di testo. Il <b>materiale del telaio</b> in IFC si associa all'oggetto come materiale. Il <b>numero di ante</b> invece in IFC non esiste come numero: c'è solo il tipo di suddivisione della finestra (anta singola, doppia, tripla). Qui un parametro dell'estensione serve davvero.</p>
-  <p><button type="button" class="btn ghost" id="go-bz">Mostra l'estensione IT-BZ nel prototipo</button></p>
-</section>
-
-<section class="ch" id="c6">
-  <div class="ch-h"><span class="ch-n">6</span><h2>Una famiglia MEP</h2></div>
-  <p class="lead">Una famiglia vera, dalla mia libreria MEP con la struttura dati della Provincia: il punto luce <b>15.08.02.02_Punto luce</b>, tipo «da 0 a 5m». Ha 16 parametri di dato. Di questi, 14 hanno già un posto in IFC.</p>
-  <p>I nomi dei parametri sono bilingui, tedesco e italiano nello stesso nome, perché in Alto Adige un modello deve parlare tutte e due le lingue. La tabella mostra, per ciascuno, dove andrebbe con il nucleo nazionale e le sue estensioni.</p>
-  <div class="tbl"><table>
-    <tr><th>Parametro nella famiglia</th><th>Valore nel tipo</th><th>Dove va in IFC</th></tr>
-    <tr><td>1-Fachbereich_Disciplina</td><td>7_ELEKTROANLAGEN_IMPIANTI ELETTRICI</td><td rowspan="3"><span class="badge b-rel">classificazione</span> Un solo riferimento di classificazione, <code>7.1.9</code>, nella struttura dati della Provincia: i due livelli superiori si ricavano dall'albero, non si ricopiano. Estensione <code>IT-BZ.ELM.001–003</code>, equivalente nel nucleo <code>IT.ELM.001</code>.</td></tr>
-    <tr><td>2-Technologische Einheiten_Unità tecnologiche</td><td>7.1_Elektroanlage_Impianto elettrico</td></tr>
-    <tr><td>3-Klassen der technischen Elemente_Classi degli elementi tecnici</td><td>7.1.9_Beleuchtungsanlagen_Corpi illuminanti</td></tr>
-    <tr><td>Kodex Ebene_Codice livello</td><td>—</td><td><span class="badge b-rel">relazione</span> L'oggetto è contenuto nel piano (<code>IfcRelContainedInSpatialStructure</code>); il codice del piano è uno solo, sul piano (<code>IT.STO.001</code>).</td></tr>
-    <tr><td>Nomen_Nome</td><td>—</td><td><span class="badge b-std">standard IFC</span> Attributo <code>Name</code>, che ogni oggetto IFC ha già.</td></tr>
-    <tr><td>Typologie_Tipologia</td><td>—</td><td><span class="badge b-std">standard IFC</span> Se indica il tipo di prodotto, in IFC c'è l'oggetto tipo (<code>IfcJunctionBoxType</code>) con il suo nome, condiviso da tutti gli esemplari.</td></tr>
-    <tr><td>Material_Materiale</td><td>—</td><td><span class="badge b-rel">materiale</span> Materiale associato all'oggetto (<code>IfcRelAssociatesMaterial</code>).</td></tr>
-    <tr><td>Breite_Larghezza · Länge_Lunghezza · Höhe_Altezza</td><td>0.0</td><td><span class="badge b-std">standard IFC</span> Quantità <code>Qto_JunctionBoxBaseQuantities</code>: Width, Length, Height, calcolate dalla geometria. Per le misure nominali del prodotto: <code>Pset_JunctionBoxTypeCommon</code> NominalWidth, NominalLength, NominalHeight.</td></tr>
-    <tr><td>Dicke_Spessore · Durchmesser_Perimetro · Oberfläche_Area · Volumen_Volume</td><td>0.0</td><td><span class="badge b-std">geometria</span> Si ricavano dalla forma dell'oggetto. Il nome tedesco «Durchmesser» vuol dire diametro, quello italiano dice perimetro: con una definizione unica nel dizionario il dubbio non nasce.</td></tr>
-    <tr><td>Bestandsaufnahme_Consistenza · Beschreibung der Bestandsaufnahme_Descrizione della consistenza</td><td>—</td><td><span class="badge b-bz">estensione IT-BZ</span> Campi propri della struttura dati provinciale, senza un equivalente diretto in IFC: restano nell'estensione, in un property set <code>IT_BZ_…</code>.</td></tr>
-  </table></div>
-  <p>Restano fuori dal conto cinque voci che non sono dati da consegnare: il vincolo «Prospetto di default» (1000.0), che serve a Revit per posizionare l'oggetto, e i quattro parametri di esportazione IFC.</p>
-  <div class="box tip"><b>La classe IFC</b><p>La famiglia esce come <code>IfcJunctionBox</code> con tipo <code>NOTDEFINED</code>, cioè «sottotipo non ancora deciso». Per un punto luce lo schema IFC 4.3 offre <code>POWER</code> (scatola per l'energia, l'alternativa è <code>DATA</code>): scriverlo in IfcExportType rende il dato più preciso. La scheda è nella <a href="libreria-ifc.html#ifc=IfcJunctionBox.POWER">libreria IFC 4.3</a>.</p></div>
-  <p>I dati che il nucleo chiede per la gestione (produttore, modello, numero di serie, data di installazione, codice del bene) non sono nella famiglia, ed è giusto così: li compila l'impresa nel modello as built, quando il prodotto è scelto e montato.</p>
-</section>
-
-<section class="ch" id="c7">
-  <div class="ch-h"><span class="ch-n">7</span><h2>E il resto del mondo?</h2></div>
+  <div class="ch-h"><span class="ch-n">5</span><h2>E il resto del mondo?</h2></div>
   <p class="lead">Un unico database mondiale sarebbe un'utopia. Una rete di dizionari nazionali collegati tra loro, invece, esiste già in parte.</p>
   <p>Il buildingSMART Data Dictionary (bSDD) è un servizio gratuito di buildingSMART International che ospita dizionari pubblicati da organizzazioni indipendenti: classificazioni internazionali, standard nazionali, accordi di singole aziende. Applica i concetti della ISO 12006-3, della ISO 23386 e della ISO 23387, e le sue definizioni si possono richiamare dai modelli IFC e dai file IDS. Il 19 novembre 2026 elencava 445 dizionari, tra versioni attive, in prova e ritirate.</p>
   <p>Alcuni paesi ci sono arrivati per strade diverse. In Germania il BIM-Portal del governo federale gestisce proprietà e gruppi di proprietà uniformi per le gare pubbliche, mantenuti da un ufficio coordinato dallo Stato, e genera da lì i requisiti informativi del committente. Nei Paesi Bassi la BIM basis ILS è un elenco breve di accordi minimi per scambiare i modelli, a cui aderiscono committenti, studi e imprese. Dall'Italia, nel bSDD, ci sono già il modello dati di RFI e il dizionario di buildingSMART Italia sui sistemi di rivelazione incendi.</p>
-  <p>Il pezzo che manca è il collegamento. Se ogni paese pubblica il suo nucleo nello stesso formato, una proprietà italiana può dichiarare di essere equivalente a una tedesca o olandese, come nel prototipo l'estensione di Bolzano dichiara l'equivalente nel nucleo italiano. Il codice ISO 3166-2 fa da indirizzo comune: IT-BZ, DE-BY, NL-NH. Sui prodotti, l'Unione europea va già in questa direzione con il passaporto digitale dei prodotti del regolamento (UE) 2024/1781.</p>
+  <p>Il pezzo che manca è il collegamento. Se ogni paese pubblica il suo nucleo nello stesso formato, una proprietà italiana può dichiarare di essere equivalente a una tedesca o olandese. Il codice ISO 3166-2 fa da indirizzo comune: IT-25, DE-BY, NL-NH. Sui prodotti, l'Unione europea va già in questa direzione con il passaporto digitale dei prodotti del regolamento (UE) 2024/1781.</p>
   <p>Quindi non un mega-database, ma tanti dizionari piccoli, ciascuno con il suo custode, che si riconoscono tra loro. È meno affascinante di un archivio unico, ma regge.</p>
 </section>
 
-<section class="ch" id="c8">
-  <div class="ch-h"><span class="ch-n">8</span><h2>Le obiezioni</h2></div>
-  <p><b>«Le regioni e le province autonome hanno già i loro standard.»</b> Il nucleo non li sostituisce: chiede solo di dichiarare quali parametri dicono la stessa cosa. Bolzano terrebbe nomi e struttura, e guadagnerebbe la compatibilità con il resto d'Italia.</p>
+<section class="ch" id="c6">
+  <div class="ch-h"><span class="ch-n">6</span><h2>Le obiezioni</h2></div>
+  <p><b>«Le regioni e le province autonome hanno già i loro standard.»</b> Il nucleo non li sostituisce: chiede solo di dichiarare quali parametri dicono la stessa cosa. Ogni ente terrebbe nomi e struttura, e guadagnerebbe la compatibilità con il resto d'Italia.</p>
   <p><b>«Ci si è già provato.»</b> Il progetto INNOVance voleva creare la prima banca dati nazionale con tutte le informazioni tecniche, scientifiche ed economiche delle costruzioni. La lezione che ne traggo è sul perimetro: un dizionario di tutto è troppo grande per essere mantenuto. Un nucleo di poche decine di parametri sì.</p>
   <p><b>«Chi paga la manutenzione?»</b> È la domanda giusta, e senza risposta la proposta non sta in piedi. Il costo di un piccolo ufficio che mantiene il nucleo è da confrontare con quello dei tanti studi che rifanno le stesse mappature a ogni gara.</p>
   <p><b>«Le lingue.»</b> Un dizionario con nomi ufficiali in più lingue evita le traduzioni fatte all'ultimo momento, che in un territorio bilingue sono una fonte continua di errori nei capitolati, nei cartigli e nei modelli.</p>
 </section>
 
-<section class="ch" id="c9">
-  <div class="ch-h"><span class="ch-n">9</span><h2>Scarica</h2></div>
+<section class="ch" id="c7">
+  <div class="ch-h"><span class="ch-n">7</span><h2>Scarica</h2></div>
   <p>Il prototipo è gratuito e si può usare liberamente. È una proposta di BIM News, non uno standard né un documento ufficiale.</p>
-  <div class="dl"><a class="btn" href="dati-pubblici/dizionario-dati-pubblici.xlsx" download>Excel</a><a class="btn ghost" href="dati-pubblici/dizionario.json" download>JSON</a><a class="btn ghost" href="dati-pubblici/IT-nucleo.ids" download>IDS · nucleo IT</a><a class="btn ghost" href="dati-pubblici/IT-BZ-estensione.ids" download>IDS · estensione IT-BZ</a></div>
+  <div class="dl"><a class="btn" href="dati-pubblici/dizionario-dati-pubblici.xlsx" download>Excel</a><a class="btn ghost" href="dati-pubblici/dizionario.json" download>JSON</a><a class="btn ghost" href="dati-pubblici/IT-nucleo.ids" download>IDS · nucleo IT</a></div>
   <div class="tbl"><table>
     <tr><th>File</th><th>Che cosa contiene</th></tr>
     <tr><td>Excel</td><td>Foglio «Leggimi» e foglio «Parametri», una riga per parametro con tutti i campi della scheda. È una tabella: si filtra dalle intestazioni.</td></tr>
     <tr><td>JSON</td><td>Gli stessi dati per chi scrive script (Dynamo, Python, pyRevit).</td></tr>
-    <tr><td>IDS</td><td>I requisiti in formato IDS 1.0, uno per il nucleo e uno per l'estensione, da aprire in un programma di controllo dei modelli. I parametri che sono relazioni (locale di appartenenza, materiale) e il sistema di riferimento restano solo nel dizionario. Le classificazioni sono richieste senza fissare il sistema, che il nucleo lascia da scegliere.</td></tr>
+    <tr><td>IDS</td><td>I requisiti del nucleo in formato IDS 1.0, da aprire in un programma di controllo dei modelli. I parametri che sono relazioni (per esempio il locale di appartenenza) e il sistema di riferimento restano solo nel dizionario. Le classificazioni sono richieste senza fissare il sistema, che il nucleo lascia da scegliere.</td></tr>
   </table></div>
   <div class="box tip"><b>Come sono stati controllati</b><p>Ogni mappatura IFC è stata confrontata con lo schema IFC 4.3 ADD2 (ISO 16739-1:2024) e con i modelli di property set distribuiti con IfcOpenShell 0.9: entità, attributi, property set, nomi e tipi delle proprietà. I file IDS sono stati riletti con lo schema XSD ufficiale e provati su un modello IFC di prova.</p></div>
 </section>
@@ -218,8 +185,6 @@
 <section class="ch" id="fonti">
   <div class="ch-h"><span class="ch-n">≡</span><h2>Fonti</h2></div>
   <ul class="src">
-    <li><a href="https://news.provincia.bz.it/it/news/building-information-modeling-la-provincia-definisce-gli-standard" rel="noopener">Provincia autonoma di Bolzano, «Building Information Modeling: la Provincia definisce gli standard», 13/04/2026</a></li>
-    <li><a href="https://concorsiawn.it/uploads/concorsi/scuola-fallmerayer-bressanone/documentazione-di-gara/capitolato-informativo-ci-bim.00.pdf" rel="noopener">Provincia autonoma di Bolzano, capitolato informativo della gara per la scuola Fallmerayer di Bressanone (PDF), §2.6 e §2.7, tabelle 5–7</a></li>
     <li><a href="https://www.opencup.gov.it/portale/web/opencup/cos-%C3%A8-il-cup" rel="noopener">OpenCUP, «Cos'è il CUP»</a></li>
     <li><a href="https://www.istat.it/classificazione/codici-dei-comuni-delle-province-e-delle-regioni/" rel="noopener">ISTAT, codici statistici delle unità amministrative territoriali</a></li>
     <li><a href="https://indicepa.gov.it/ipa-dati/dataset/enti" rel="noopener">IndicePA, dataset «Enti» (campo Codice_IPA)</a></li>
@@ -288,11 +253,10 @@ function card(c,quiet){
 }
 $("dp-list").addEventListener("click",function(e){var b=e.target.closest("button[data-c]");if(b)card(b.dataset.c)});
 $("dp-card").addEventListener("click",function(e){var b=e.target.closest("button[data-eq]");if(!b)return;
-  S.lv="";[].forEach.call($("f-lv").querySelectorAll("button"),function(x){x.setAttribute("aria-pressed",x.dataset.v===""?"true":"false")});draw();card(b.dataset.eq)});
+  draw();card(b.dataset.eq)});
 $("dp-form").addEventListener("submit",function(e){e.preventDefault();S.q=$("q").value.trim();draw()});
 $("q").addEventListener("input",function(){S.q=this.value.trim();draw()});
-$("go-bz").addEventListener("click",function(){var b=$("f-lv").querySelector('[data-v="IT-BZ"]');b.click();$("c3").scrollIntoView({behavior:"smooth"})});
-pick("f-lv","lv");pick("f-g","g");pick("f-f","f");
+pick("f-g","g");pick("f-f","f");
 fetch("dati-pubblici/dizionario.json",{cache:"no-cache"}).then(function(r){return r.json()}).then(function(d){
   D=d;ALL=d.parametri;ALL.forEach(function(p){BY[p.code]=p});
   $("pill-n").textContent=ALL.length+" parametri";

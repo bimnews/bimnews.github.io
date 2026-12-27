@@ -106,5 +106,5 @@ v0595	<span class="tag">Work in progress</span> 公開を準備中です。
 v0596	Revit パラメーターマニュアル：識別、分類、BIM の次元
 v0597	Revit で BIM オブジェクトを識別、分類、寸法づけするためのパラメーター。
 v0598	Revit からの IFC 書き出し用 Property Sets
-v0599	発注者が求めるパラメーター（たとえば県のデータ構造のもの）を IFC に持ち込む方法。Property Sets ファイルの書き方、パラメーター三つだけの例、Revit の書き出し設定を一歩ずつ、最後のチェックリストつきで。
+v0599	発注者が求めるパラメーターを IFC に持ち込む方法。Property Sets ファイルの書き方、パラメーター三つだけの例、Revit の書き出し設定を一歩ずつ、最後のチェックリストつきで。
 v0600	<span class="tag ok">公開済み</span><a class="man-btn" href="manuali/property-set-ifc-revit.html">オンラインで読む</a><a class="man-btn ghost" href="manuali/property-set-ifc-revit.pdf" download="">PDF</a><a class="man-btn ghost" href="manuali/revit/Pset_esempio.txt" download="">サンプルファイル .txt</a>

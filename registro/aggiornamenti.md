@@ -2,6 +2,16 @@
 
 Resoconto di ogni aggiornamento del sito, il più recente in alto. In chat Marco riceve solo poche righe e il link a questa pagina.
 
+## 27/12/2026 · revisione 202 · Via l'Alto Adige e le norme provinciali
+
+- **Home, BIM News e risultati di Google:** «dall'Alto Adige al mondo» diventa «da tutto il mondo», in tutte le 11 lingue.
+- **Schede del curatore:** famiglie Revit, Property Set, i-project, antincendio, dizionario dei dati, articolo Zen e Bauheld non citano più la provincia.
+- **Guida antincendio:** segue solo le norme italiane. Tolta l'opzione «Alto Adige»; resta un avviso che alcune regioni e province autonome hanno regole proprie, da chiedere all'ufficio competente. Senza, chi la usa per un edificio in quelle zone avrebbe indicazioni sbagliate.
+- **Dizionario dei dati pubblici, versione 0.2:** restano i 28 parametri nazionali; tolti l'estensione provinciale (8 parametri), il capitolo che la spiegava e quello sulla famiglia «Punto luce» bilingue. Rifatti Excel, JSON e IDS.
+- **Altri manuali:** checklist BIM-MEP, Property Set (con il file di esempio e il PDF), i-project (con il PDF), famiglie Revit, georeferenziazione, convertitore, esodo e sette articoli dei «Problemi della progettazione». Nell'articolo Zen tolta la parte sulla Riforma Abitare.
+- **Rimasti:** dove lavori e il tuo percorso nel Profilo, lo scautismo e il kung fu, le competenze e il progetto CasaClima, il paragrafo sui prezzi delle case a Bolzano nell'articolo Zen, le due notizie di BIM News sull'Alto Adige e i due eventi di Bolzano in agenda.
+- **Da ora in poi:** la regola vale anche per la rassegna settimanale, che non cerca più tra le fonti della provincia.
+
 ## 24/12/2026 · revisione 201 · Portfolio, tolta la scheda del software per gli impianti
 
 - **Portfolio → Progetti personali con Claude:** tolta per ora la scheda 04 «Il software per disegnare gli impianti». Le schede ora sono 8: 04 Japan Hero, 05 Archimede BIM, 06 Bauheld, 07 English Trip, 08 Omnijam.

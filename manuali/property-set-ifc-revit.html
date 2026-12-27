@@ -31,7 +31,7 @@
   <div>
     <span class="kick">I manuali di BIM News · Nello studio</span>
     <h1>Property Set per l'export IFC da Revit</h1>
-    <p>Come far arrivare nell'IFC i parametri che il committente chiede, per esempio quelli della struttura dati della Provincia di Bolzano, con un file di testo e una configurazione di export.</p>
+    <p>Come far arrivare nell'IFC i parametri che il committente chiede, con un file di testo e una configurazione di export.</p>
     <div class="meta"><span class="pill">guida generica</span><span class="pill">esempio con 3 parametri</span><span class="pill">file .txt scaricabile</span><span class="pill">Revit 2026</span><span class="pill">Edizione novembre 2026</span></div>
   </div>
   <svg viewBox="0 0 360 240" role="img" aria-label="Illustrazione: un parametro di Revit che diventa una proprietà IFC">
@@ -39,7 +39,7 @@
     <g transform="translate(34 50)"><rect class="s-w" width="120" height="140" rx="10"/><rect class="s-a" width="120" height="26" rx="10"/><text class="s-tw" x="60" y="18" text-anchor="middle">Revit</text>
       <text class="s-tm" x="12" y="50">Muro base</text><rect class="s-3s" x="10" y="62" width="100" height="22" rx="5"/><text class="s-tm" x="16" y="77">Unità tecnol.</text><rect class="s-3s" x="10" y="90" width="100" height="22" rx="5"/><text class="s-tm" x="16" y="105">Contrassegno</text></g>
     <g transform="translate(206 50)"><rect class="s-w" width="120" height="140" rx="10"/><rect class="s-2" width="120" height="26" rx="10"/><text class="s-tw" x="60" y="18" text-anchor="middle">IFC</text>
-      <text class="s-tm" x="12" y="50">IfcWall</text><text class="s-tm" x="12" y="70">PBZ_Esempio</text><rect class="s-2s" x="10" y="80" width="100" height="22" rx="5"/><text class="s-tm" x="16" y="95">UnitaTecnol.</text><rect class="s-2s" x="10" y="106" width="100" height="22" rx="5"/><text class="s-tm" x="16" y="121">Contrassegno</text></g>
+      <text class="s-tm" x="12" y="50">IfcWall</text><text class="s-tm" x="12" y="70">ENTE_Esempio</text><rect class="s-2s" x="10" y="80" width="100" height="22" rx="5"/><text class="s-tm" x="16" y="95">UnitaTecnol.</text><rect class="s-2s" x="10" y="106" width="100" height="22" rx="5"/><text class="s-tm" x="16" y="121">Contrassegno</text></g>
     <path d="M156 120h46" style="fill:none;stroke:var(--accent);stroke-width:2.4" marker-end="url(#ar)"/><text class="s-tm" x="160" y="110">.txt</text>
   </svg>
 </header>
@@ -100,16 +100,16 @@
 
 <section class="ch" id="c4">
   <div class="ch-h"><span class="ch-n">4</span><h2>Un esempio con tre parametri</h2></div>
-  <p>Un set con tre proprietà, applicato a muri e solai: un parametro della struttura dati provinciale, il contrassegno di Revit e un parametro Sì/No. Il nome del set e i nomi delle proprietà IFC sono di esempio: sostituiscili con quelli richiesti dal capitolato informativo.</p>
+  <p>Un set con tre proprietà, applicato a muri e solai: un parametro della struttura dati del committente, il contrassegno di Revit e un parametro Sì/No. Il nome del set e i nomi delle proprietà IFC sono di esempio: sostituiscili con quelli richiesti dal capitolato informativo.</p>
   <p class="codecap">Versione leggibile: ⇥ indica un TAB</p>
 <pre><code><span class="c"># Esempio · UTF-8 · campi separati da TAB</span>
-PropertySet:<span class="n">⇥</span>PBZ_Esempio<span class="n">⇥</span>I<span class="n">⇥</span>IfcWall, IfcWallType, IfcSlab, IfcSlabType
-<span class="n">⇥</span>UnitaTecnologica<span class="n">⇥</span>Text<span class="n">⇥</span>2-Technologische Einheiten_Unitá tecnologiche
+PropertySet:<span class="n">⇥</span>ENTE_Esempio<span class="n">⇥</span>I<span class="n">⇥</span>IfcWall, IfcWallType, IfcSlab, IfcSlabType
+<span class="n">⇥</span>UnitaTecnologica<span class="n">⇥</span>Text<span class="n">⇥</span>2-Unità tecnologica
 <span class="n">⇥</span>Contrassegno<span class="n">⇥</span>Text<span class="n">⇥</span>BuiltInParameter.ALL_MODEL_MARK
-<span class="n">⇥</span>Portante<span class="n">⇥</span>Boolean<span class="n">⇥</span>PBZ_Portante</code></pre>
+<span class="n">⇥</span>Portante<span class="n">⇥</span>Boolean<span class="n">⇥</span>ENTE_Portante</code></pre>
   <div class="noprint" style="margin:.4rem 0 1rem"><a class="btn" href="revit/Pset_esempio.txt" download>Scarica il file con i TAB veri</a></div>
   <ul>
-    <li>La prima proprietà ha un nome di parametro bilingue, con spazi e un accento: va bene, perché il separatore è solo il TAB. Basta però uno spazio in coda, invisibile, per rompere la corrispondenza.</li>
+    <li>La prima proprietà ha un nome di parametro con uno spazio e un accento: va bene, perché il separatore è solo il TAB. Basta però uno spazio in coda, invisibile, per rompere la corrispondenza.</li>
     <li><code>BuiltInParameter.ALL_MODEL_MARK</code> richiama il Contrassegno con il suo nome interno, indipendente dalla lingua di Revit.</li>
     <li><code>Boolean</code> corrisponde ai parametri Sì/No.</li>
     <li><code>IfcWallType</code> e <code>IfcSlabType</code> servono solo se tra i parametri ce ne sono di tipo.</li>
