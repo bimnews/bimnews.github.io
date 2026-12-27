@@ -56,7 +56,7 @@ v1819	11 · The digital twin: twin or portrait?
 v1820	The data triggered the decision
 v1821	Monitored, yet it collapsed
 v1822	Monitoring proposed and postponed
-v1823	In South Tyrol
+v1823	In Italy
 v1824	Prototype
 v1825	2026 trial
 v1826	System first, then technology

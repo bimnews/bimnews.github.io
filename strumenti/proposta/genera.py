@@ -5,7 +5,6 @@ Genera, da questi dati:
   manuali/dati-pubblici/dizionario.json
   manuali/dati-pubblici/dizionario-dati-pubblici.xlsx
   manuali/dati-pubblici/IT-nucleo.ids        (requisiti controllabili, buildingSMART IDS 1.0)
-  manuali/dati-pubblici/IT-BZ-estensione.ids
 
 Controlla ogni mappatura IFC sullo schema IFC 4.3 ADD2 (IfcOpenShell 0.9):
 entità, attributi, Pset e proprietà standard devono esistere.
@@ -18,18 +17,17 @@ import json, os, re, sys
 QUI = os.path.dirname(os.path.abspath(__file__))
 SITO = os.path.normpath(os.path.join(QUI, "..", ".."))
 OUT = os.path.join(SITO, "manuali", "dati-pubblici")
-VERSIONE = "0.1"
-DATA = "2026-11-19"
+VERSIONE = "0.2"
+DATA = "2026-12-27"
 
 # ---------------------------------------------------------------------------
 # Livelli
 LIVELLI = {
     "IT":    {"it": "Nucleo nazionale (proposta)", "de": "Nationaler Kern (Vorschlag)", "en": "National core (proposal)"},
-    "IT-BZ": {"it": "Estensione Provincia di Bolzano (dal capitolato pubblico)", "de": "Erweiterung Provinz Bozen (aus den öffentlichen AIA)", "en": "Bolzano Province extension (from the public EIR)"},
 }
 GRUPPI = {
     "PRJ": "Progetto e territorio", "BLD": "Edificio", "STO": "Piani", "SPC": "Locali",
-    "ELM": "Tutti gli elementi tecnici", "WIN": "Finestre",
+    "ELM": "Tutti gli elementi tecnici",
 }
 FASI = {"PFTE": "Progetto di fattibilità tecnico-economica", "PE": "Progetto esecutivo",
         "AB": "Come costruito (as built)", "GES": "Gestione"}
@@ -55,19 +53,19 @@ par(code="IT.PRJ.001", lv="IT", g="PRJ", it="Codice unico di progetto (CUP)", de
     m=("cpset", "IT_Progetto", "CUP"), f=["PFTE"], chi="Ente", src="L. 3/2003, art. 11 · opencup.gov.it", url="https://www.opencup.gov.it/portale/web/opencup/cos-%C3%A8-il-cup")
 par(code="IT.PRJ.002", lv="IT", g="PRJ", it="Codice IPA dell'ente", de="IPA-Code der Körperschaft", en="Public body code (IPA)",
     d="Il codice che identifica l'ente proprietario nell'Indice dei domicili digitali delle pubbliche amministrazioni (IPA). Dice di chi è l'opera senza scrivere il nome a mano.",
-    t="IfcIdentifier", u="", v="codice IPA esistente", rx="", ex="p_bz (Provincia autonoma di Bolzano)", ent="IfcProject",
+    t="IfcIdentifier", u="", v="codice IPA esistente", rx="", ex="c_f205 (Comune di Milano)", ent="IfcProject",
     m=("cpset", "IT_Progetto", "CodiceIPA"), f=["PFTE"], chi="Ente", src="IndicePA, dataset «Enti», campo Codice_IPA", url="https://indicepa.gov.it/ipa-dati/dataset/enti")
 par(code="IT.PRJ.003", lv="IT", g="PRJ", it="Comune (codice ISTAT)", de="Gemeinde (ISTAT-Kennziffer)", en="Municipality (ISTAT code)",
     d="Il codice ISTAT a 6 cifre del comune in cui si trova l'opera: le prime tre indicano la provincia. Esiste già, è pubblico e copre tutto il territorio.",
-    t="IfcIdentifier", u="", v="6 cifre", rx="[0-9]{6}", ex="021008 (Bolzano)", ent="IfcSite",
+    t="IfcIdentifier", u="", v="6 cifre", rx="[0-9]{6}", ex="015146 (Milano)", ent="IfcSite",
     m=("cpset", "IT_Localizzazione", "ComuneISTAT"), f=["PFTE"], chi="Ente", src="ISTAT, codici statistici delle unità amministrative territoriali", url="https://www.istat.it/classificazione/codici-dei-comuni-delle-province-e-delle-regioni/")
 par(code="IT.PRJ.004", lv="IT", g="PRJ", it="Data dell'elenco ISTAT usato", de="Stand des ISTAT-Verzeichnisses", en="ISTAT list date",
     d="I codici dei comuni cambiano (fusioni, nuove province): senza la data dell'elenco un codice di oggi può indicare un altro comune tra dieci anni.",
     t="IfcDate", u="", v="data AAAA-MM-GG", rx="", ex="2026-01-01", ent="IfcSite",
     m=("cpset", "IT_Localizzazione", "ElencoISTAT"), f=["PFTE"], chi="Ente", src="ISTAT (le variazioni sono pubblicate nella stessa pagina)", url="https://www.istat.it/classificazione/codici-dei-comuni-delle-province-e-delle-regioni/")
 par(code="IT.PRJ.005", lv="IT", g="PRJ", it="Suddivisione ISO 3166-2", de="Gebietseinheit ISO 3166-2", en="ISO 3166-2 subdivision",
-    d="Il codice internazionale della regione o provincia (IT-BZ, IT-25…). È lo stesso sistema in tutti i paesi: è il ponte tra un dizionario italiano e quelli degli altri paesi.",
-    t="IfcIdentifier", u="", v="codice ISO 3166-2", rx="IT-[A-Z0-9]{2}", ex="IT-BZ", ent="IfcSite",
+    d="Il codice internazionale della regione o provincia (IT-25, IT-72…). È lo stesso sistema in tutti i paesi: è il ponte tra un dizionario italiano e quelli degli altri paesi.",
+    t="IfcIdentifier", u="", v="codice ISO 3166-2", rx="IT-[A-Z0-9]{2}", ex="IT-25", ent="IfcSite",
     m=("cpset", "IT_Localizzazione", "ISO3166_2"), f=["PFTE"], chi="Ente", src="ISO 3166-2:IT", url="https://www.iso.org/obp/ui/#iso:code:3166:IT")
 par(code="IT.PRJ.006", lv="IT", g="PRJ", it="Sistema di riferimento (EPSG)", de="Koordinatenreferenzsystem (EPSG)", en="Coordinate reference system (EPSG)",
     d="Il sistema di coordinate in cui il modello è georeferenziato. In IFC 4 e 4.3 è il nome del sistema proiettato; in IFC 2x3 va nei Pset aggiuntivi (vedi l'articolo sulla georeferenziazione).",
@@ -166,42 +164,6 @@ par(code="IT.ELM.009", lv="IT", g="ELM", it="Durata della garanzia", de="Gewähr
     t="IfcDuration", u="durata ISO 8601", v="", rx="", ex="P2Y (2 anni)", ent="IfcElement",
     m=("pset", "Pset_Warranty", "WarrantyPeriod"), f=["AB"], chi="Impresa", src="IFC 4.3, Pset_Warranty", url="https://ifc43-docs.standards.buildingsmart.org/IFC/RELEASE/IFC4x3/HTML/lexical/Pset_Warranty.htm")
 
-# ---- Estensione Provincia di Bolzano (estratti pubblici del capitolato informativo) ----
-CI_URL = "https://concorsiawn.it/uploads/concorsi/scuola-fallmerayer-bressanone/documentazione-di-gara/capitolato-informativo-ci-bim.00.pdf"
-CI = "Provincia autonoma di Bolzano, capitolato informativo (gara scuola Fallmerayer, Bressanone), tabelle 6 e 7 (estratti pubblici)"
-par(code="IT-BZ.SPC.001", lv="IT-BZ", g="SPC", it="Codice livello", de="Kodex Ebene", en="Storey code",
-    d="Codice del piano a cui è collegato il locale (dal capitolato). In IFC il locale appartiene al piano con una relazione: il codice si legge dal piano (codice del piano del nucleo) senza ricopiarlo nel locale.",
-    t="IfcIdentifier", u="", v="", rx="", ex="OG1", ent="IfcSpace",
-    m=("rel", "IfcRelAggregates", ""), f=["PFTE"], chi="Progettista", src=CI, url=CI_URL, eq="IT.STO.001")
-par(code="IT-BZ.SPC.002", lv="IT-BZ", g="SPC", it="Codice vano", de="Raumkodex", en="Room code",
-    d="Codice che identifica ciascun vano (dal capitolato). Coincide con il codice del locale del nucleo.",
-    t="IfcLabel", u="", v="", rx="", ex="108", ent="IfcSpace",
-    m=("attr", "IfcSpace", "Name"), f=["PFTE"], chi="Progettista", src=CI, url=CI_URL, eq="IT.SPC.001")
-par(code="IT-BZ.SPC.003", lv="IT-BZ", g="SPC", it="Codice DIN277", de="Kodex DIN277", en="DIN 277 use code",
-    d="Codice di destinazione d'uso del locale secondo le regole di gestione dei locali del committente (dal capitolato). È una classificazione: si collega come riferimento, e nel bSDD esiste già un dizionario delle destinazioni d'uso secondo la DIN 277-2.",
-    t="IfcIdentifier", u="", v="classificazione DIN 277", rx="", ex="5.2", ent="IfcSpace",
-    m=("class", "IfcClassificationReference", "Identification"), f=["PFTE"], chi="Progettista", src=CI, url=CI_URL, eq="IT.SPC.003")
-par(code="IT-BZ.ELM.001", lv="IT-BZ", g="ELM", it="Disciplina", de="Fachbereich", en="Discipline",
-    d="Primo livello della struttura dati del committente (dal capitolato).",
-    t="IfcIdentifier", u="", v="struttura dati del committente", rx="", ex="5_Aperture", ent="IfcElement",
-    m=("class", "IfcClassificationReference", "Identification"), f=["PFTE"], chi="Progettista", src=CI, url=CI_URL, eq="IT.ELM.001")
-par(code="IT-BZ.ELM.002", lv="IT-BZ", g="ELM", it="Unità tecnologiche", de="Technologische Einheiten", en="Technological units",
-    d="Secondo livello della struttura dati del committente (dal capitolato).",
-    t="IfcIdentifier", u="", v="struttura dati del committente", rx="", ex="5.1_Serramenti", ent="IfcElement",
-    m=("class", "IfcClassificationReference", "Identification"), f=["PFTE"], chi="Progettista", src=CI, url=CI_URL, eq="IT.ELM.001")
-par(code="IT-BZ.ELM.003", lv="IT-BZ", g="ELM", it="Classi di elementi tecnici", de="Klassen der technischen Elemente", en="Technical element classes",
-    d="Terzo livello della struttura dati del committente (dal capitolato). I tre livelli sono un'unica classificazione ad albero.",
-    t="IfcIdentifier", u="", v="struttura dati del committente", rx="", ex="5.1.2_Finestre", ent="IfcElement",
-    m=("class", "IfcClassificationReference", "Identification"), f=["PFTE"], chi="Progettista", src=CI, url=CI_URL, eq="IT.ELM.001")
-par(code="IT-BZ.WIN.001", lv="IT-BZ", g="WIN", it="Materiale telaio", de="Material des Rahmens", en="Frame material",
-    d="Materiale di cui è composto il telaio della finestra (dal capitolato). In IFC il materiale si associa all'oggetto, non si scrive in un parametro di testo.",
-    t="IfcLabel", u="", v="", rx="", ex="Legno", ent="IfcWindow",
-    m=("mat", "IfcRelAssociatesMaterial", ""), f=["PE"], chi="Progettista", src=CI, url=CI_URL)
-par(code="IT-BZ.WIN.002", lv="IT-BZ", g="WIN", it="Nr. ante", de="Anz. Flügel", en="Number of sashes",
-    d="Numero di ante della finestra (dal capitolato). IFC descrive la suddivisione con l'attributo PartitioningType (anta singola, doppia, tripla…), ma non ha un numero intero di ante: qui serve un parametro dell'estensione.",
-    t="IfcCountMeasure", u="", v="intero", rx="", ex="2", ent="IfcWindow",
-    m=("cpset", "IT_BZ_Finestra", "NumeroAnte"), f=["PE"], chi="Progettista", src=CI, url=CI_URL)
-
 # ---------------------------------------------------------------------------
 def verifica():
     import ifcopenshell.util.pset as PS
@@ -259,7 +221,7 @@ def scrivi_xlsx():
     wb = Workbook(); ws = wb.active; ws.title = "Leggimi"
     righe = [["Dizionario dei dati BIM pubblici · prototipo " + VERSIONE + " · " + DATA],
              ["Proposta di BIM News (https://bimnews.github.io/), non è uno standard né un documento ufficiale."],
-             ["Livelli: IT = nucleo nazionale proposto; IT-BZ = estensione della Provincia di Bolzano, ricostruita solo dagli estratti pubblici del capitolato informativo."],
+             ["Livelli: IT = nucleo nazionale proposto. Le estensioni di regioni ed enti si aggiungono con il loro codice ISO 3166-2."],
              ["Mappatura IFC: controllata sullo schema IFC 4.3 ADD2 (ISO 16739-1:2024) con IfcOpenShell. I property set con prefisso IT_ sono proposti qui: Pset_ è riservato a buildingSMART."],
              ["Fasi: PFTE = progetto di fattibilità tecnico-economica; PE = progetto esecutivo; AB = come costruito; GES = gestione."],
              ["I file .ids nella stessa cartella contengono gli stessi requisiti in formato IDS 1.0 (buildingSMART), leggibili dai programmi di controllo dei modelli."]]
@@ -301,8 +263,7 @@ def scrivi_ids():
     from ifctester import ids
     global ELEMENTI
     ELEMENTI = elementi_concreti()
-    for lv, nome, file in (("IT", "Nucleo nazionale dei dati BIM pubblici (proposta)", "IT-nucleo.ids"),
-                           ("IT-BZ", "Estensione Provincia di Bolzano (dagli estratti pubblici del capitolato)", "IT-BZ-estensione.ids")):
+    for lv, nome, file in (("IT", "Nucleo nazionale dei dati BIM pubblici (proposta)", "IT-nucleo.ids"),):
         doc = ids.Ids(title=nome, version=VERSIONE, date=DATA,
                       description="Prototipo di BIM News, non è uno standard. https://bimnews.github.io/",
                       purpose="Proposta", milestone="")
@@ -339,4 +300,4 @@ if __name__ == "__main__":
     if e:
         print("ERRORI:"); [print(" -", x) for x in e]; sys.exit(1)
     scrivi_json(); scrivi_xlsx(); scrivi_ids()
-    print("OK:", len(P), "parametri;", sum(1 for p in P if p["lv"] == "IT"), "nel nucleo,", sum(1 for p in P if p["lv"] == "IT-BZ"), "nell'estensione IT-BZ")
+    print("OK:", len(P), "parametri;")

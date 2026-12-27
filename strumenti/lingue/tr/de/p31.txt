@@ -56,7 +56,7 @@ v1819	11 · Der digitale Zwilling: Zwilling oder Porträt?
 v1820	Der Messwert löste die Entscheidung aus
 v1821	Überwacht und doch eingestürzt
 v1822	Überwachung vorgeschlagen und verschoben
-v1823	In Südtirol
+v1823	In Italien
 v1824	Prototyp
 v1825	Erprobung 2026
 v1826	Erst das System, dann die Technik

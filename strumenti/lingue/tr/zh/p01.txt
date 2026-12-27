@@ -25,7 +25,7 @@ v0024	在地图上选择一个国家，或在上方输入
 v0025	<b>精简版：</b>不下载交互式地图（约 380 KB）。你可以按「地理区域」筛选新闻，或者
 v0026	加载地图
 v0027	边界：Natural Earth（公共领域）；意大利各大区：ISTAT，openpolis 处理（CC BY）；地球仪：world-atlas 和 d3-geo（ISC 许可），城市数据来自 Natural Earth。
-v0028	从南蒂罗尔到世界各地的 BIM 新动态，每周汇集，每条都附有来源链接。
+v0028	来自世界各地的 BIM 新动态，每周汇集，每条都附有来源链接。
 v0029	BIM News 是什么，不是什么
 v0030	<b class="si">它是</b>一个信息汇集平台，希望帮助在建筑行业传播 BIM 文化，同时也是策划人的个人博客：一座可以阅读和了解信息的小图书馆。
 v0031	<b class="no">它不是</b>需要管理的社交网络，也不是发表意见的地方：讨论之后可以在 <a href="https://www.linkedin.com/in/marco-scigliuolo/" target="_blank" rel="noopener">LinkedIn ↗</a> 上进行。

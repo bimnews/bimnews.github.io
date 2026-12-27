@@ -25,7 +25,7 @@ v0024	Scegli un paese sulla mappa o scrivilo qui sopra
 v0025	<b>Versione essenziale:</b> la mappa interattiva (circa 380 KB) non viene scaricata. Puoi filtrare le notizie con «Area geografica», oppure
 v0026	Carica la mappa
 v0027	Confini: Natural Earth (pubblico dominio); regioni italiane: ISTAT, elaborazione openpolis (CC BY); globo: world-atlas e d3-geo (licenza ISC), città da Natural Earth.
-v0028	Le novità BIM dall'Alto Adige al resto del mondo, raccolte ogni settimana, ognuna con il link alla fonte.
+v0028	Le novità BIM da tutto il mondo, raccolte ogni settimana, ognuna con il link alla fonte.
 v0029	Che cos'è BIM News, e che cosa non è
 v0030	<b class="si">È</b> un raccoglitore di informazioni che vuole aiutare a diffondere la cultura del BIM nel mondo delle costruzioni, e insieme il blog personale del curatore: una piccola biblioteca dove leggere e informarsi.
 v0031	<b class="no">Non è</b> un social network da moderare né un luogo in cui esprimere opinioni: per discutere ci si ritrova, in un secondo momento, su <a href="https://www.linkedin.com/in/marco-scigliuolo/" target="_blank" rel="noopener">LinkedIn ↗</a>.

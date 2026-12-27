@@ -106,5 +106,5 @@ v0595	<span class="tag">Work in progress</span> النشر قيد الإعداد
 v0596	دليل معاملات Revit: التعريف والتصنيف وأبعاد BIM
 v0597	المعاملات اللازمة لتعريف عناصر BIM في Revit وتصنيفها وتحديد أبعادها.
 v0598	Property Sets لتصدير IFC من Revit
-v0599	كيف تنقل إلى IFC المعاملات التي يطلبها المالك، مثل معاملات هيكل البيانات الخاص بالمقاطعة: صيغة ملف Property Sets، ومثال بثلاثة معاملات فقط، وإعداد التصدير في Revit خطوة بخطوة، مع قائمة التحقق النهائية.
+v0599	كيف تنقل إلى IFC المعاملات التي يطلبها المالك: صيغة ملف Property Sets، ومثال بثلاثة معاملات فقط، وإعداد التصدير في Revit خطوة بخطوة، مع قائمة التحقق النهائية.
 v0600	<span class="tag ok">منشور</span><a class="man-btn" href="manuali/property-set-ifc-revit.html">اقرأ على الإنترنت</a><a class="man-btn ghost" href="manuali/property-set-ifc-revit.pdf" download="">PDF</a><a class="man-btn ghost" href="manuali/revit/Pset_esempio.txt" download="">ملف مثال ‎.txt</a>

@@ -26,16 +26,16 @@ TIT = {
  "ko": "BIM News · Marco Scigliuolo가 운영하는 사이트",
 }
 DES = {
- "en": "BIM News: BIM news from South Tyrol to the rest of the world, every week, with summaries and links to the sources. Map, filters, monthly archive, BIM in brief and the timeline of standards. Curated by Marco Scigliuolo.",
- "fr": "BIM News : l'actualité du BIM, du Haut-Adige au reste du monde, chaque semaine, avec des résumés et les liens vers les sources. Carte, filtres, archives par mois, le BIM en bref et la chronologie des normes. Par Marco Scigliuolo.",
- "de": "BIM News: BIM-Nachrichten von Südtirol bis in die ganze Welt, jede Woche, mit Zusammenfassungen und Links zu den Quellen. Karte, Filter, Monatsarchiv, BIM kurz erklärt und die Zeitleiste der Normen. Von Marco Scigliuolo.",
- "es": "BIM News: las novedades del BIM desde el Alto Adigio al resto del mundo, cada semana, con resúmenes y enlaces a las fuentes. Mapa, filtros, archivo por mes, el BIM en breve y la cronología de las normas. A cargo de Marco Scigliuolo.",
- "pt": "BIM News: as novidades do BIM do Alto Ádige ao resto do mundo, todas as semanas, com resumos e links para as fontes. Mapa, filtros, arquivo por mês, o BIM em resumo e a linha do tempo das normas. Por Marco Scigliuolo.",
- "ru": "BIM News: новости BIM от Южного Тироля до всего мира, каждую неделю, с кратким изложением и ссылками на источники. Карта, фильтры, архив по месяцам, коротко о BIM и хронология стандартов. Автор — Марко Шильуоло.",
- "ar": "BIM News: أخبار نمذجة معلومات البناء (BIM) من جنوب تيرول إلى بقية العالم، كل أسبوع، مع ملخصات وروابط إلى المصادر. خريطة ومرشحات وأرشيف شهري ونبذة عن BIM والجدول الزمني للمعايير. بإشراف ماركو شيليولو.",
- "zh": "BIM News：从南蒂罗尔到全世界的 BIM 新闻，每周更新，附摘要和来源链接。地图、筛选、按月归档、BIM 简介和标准时间线。由 Marco Scigliuolo 主编。",
- "ja": "BIM News：南チロルから世界まで、毎週のBIMニュースを要約と出典リンク付きで。地図、フィルター、月別アーカイブ、BIMの概要、規格の年表。編集：Marco Scigliuolo。",
- "ko": "BIM News: 남티롤에서 전 세계까지 매주 BIM 소식을 요약과 출처 링크와 함께 전합니다. 지도, 필터, 월별 보관함, BIM 개요와 표준 연표. Marco Scigliuolo 운영.",
+ "en": "BIM News: BIM news from all over the world, every week, with summaries and links to the sources. Map, filters, monthly archive, BIM in brief and the timeline of standards. Curated by Marco Scigliuolo.",
+ "fr": "BIM News : l'actualité du BIM dans le monde entier, chaque semaine, avec des résumés et les liens vers les sources. Carte, filtres, archives par mois, le BIM en bref et la chronologie des normes. Par Marco Scigliuolo.",
+ "de": "BIM News: BIM-Nachrichten aus der ganzen Welt, jede Woche, mit Zusammenfassungen und Links zu den Quellen. Karte, Filter, Monatsarchiv, BIM kurz erklärt und die Zeitleiste der Normen. Von Marco Scigliuolo.",
+ "es": "BIM News: las novedades del BIM de todo el mundo, cada semana, con resúmenes y enlaces a las fuentes. Mapa, filtros, archivo por mes, el BIM en breve y la cronología de las normas. A cargo de Marco Scigliuolo.",
+ "pt": "BIM News: as novidades do BIM de todo o mundo, todas as semanas, com resumos e links para as fontes. Mapa, filtros, arquivo por mês, o BIM em resumo e a linha do tempo das normas. Por Marco Scigliuolo.",
+ "ru": "BIM News: новости BIM со всего мира, каждую неделю, с кратким изложением и ссылками на источники. Карта, фильтры, архив по месяцам, коротко о BIM и хронология стандартов. Автор — Марко Шильуоло.",
+ "ar": "BIM News: أخبار نمذجة معلومات البناء (BIM) من جميع أنحاء العالم، كل أسبوع، مع ملخصات وروابط إلى المصادر. خريطة ومرشحات وأرشيف شهري ونبذة عن BIM والجدول الزمني للمعايير. بإشراف ماركو شيليولو.",
+ "zh": "BIM News：来自世界各地的 BIM 新闻，每周更新，附摘要和来源链接。地图、筛选、按月归档、BIM 简介和标准时间线。由 Marco Scigliuolo 主编。",
+ "ja": "BIM News：世界各地の、毎週のBIMニュースを要約と出典リンク付きで。地図、フィルター、月別アーカイブ、BIMの概要、規格の年表。編集：Marco Scigliuolo。",
+ "ko": "BIM News: 전 세계의 BIM 소식을 매주 요약과 출처 링크와 함께 전합니다. 지도, 필터, 월별 보관함, BIM 개요와 표준 연표. Marco Scigliuolo 운영.",
 }
 
 

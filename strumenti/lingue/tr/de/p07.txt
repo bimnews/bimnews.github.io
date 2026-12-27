@@ -106,5 +106,5 @@ v0595	<span class="tag">Work in progress</span> Veröffentlichung in Vorbereitun
 v0596	Handbuch Revit-Parameter: Identifikation, Klassifizierung und BIM-Dimensionen
 v0597	Die Parameter, um BIM-Objekte in Revit zu identifizieren, zu klassifizieren und zu dimensionieren.
 v0598	Property Sets für den IFC-Export aus Revit
-v0599	Wie man die vom Bauherrn verlangten Parameter in die IFC bringt, etwa die der Datenstruktur der Provinz: die Syntax der Property-Set-Datei, ein Beispiel mit nur drei Parametern und die Exporteinstellungen von Revit Schritt für Schritt, mit der abschließenden Checkliste.
+v0599	Wie man die vom Bauherrn verlangten Parameter in die IFC bringt: die Syntax der Property-Set-Datei, ein Beispiel mit nur drei Parametern und die Exporteinstellungen von Revit Schritt für Schritt, mit der abschließenden Checkliste.
 v0600	<span class="tag ok">Veröffentlicht</span><a class="man-btn" href="manuali/property-set-ifc-revit.html">Online lesen</a><a class="man-btn ghost" href="manuali/property-set-ifc-revit.pdf" download="">PDF</a><a class="man-btn ghost" href="manuali/revit/Pset_esempio.txt" download="">Beispieldatei .txt</a>

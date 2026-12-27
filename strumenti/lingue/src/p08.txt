@@ -10,7 +10,7 @@ v0609	I controlli da fare su un modello degli impianti.
 v0610	Promemoria avvio progetto MEP
 v0611	Che cosa preparare all'inizio di un progetto impiantistico.
 v0612	Progettazione elettrica con i-project
-v0613	Il workflow completo per progettare un impianto elettrico con i-project di Schneider Electric, in nove fasi: i dati da chiedere prima di disegnare, il disegno in CAD, le impostazioni del programma, quadri e utenze, i calcoli con formule ed esempi numerici, che cosa fare quando una verifica non passa, schemi, computo con l'elenco prezzi provinciale e una checklist finale. Con schemi disegnati apposta, le norme di riferimento (CEI 64-8, 9ª edizione) e le fonti.
+v0613	Il workflow completo per progettare un impianto elettrico con i-project di Schneider Electric, in nove fasi: i dati da chiedere prima di disegnare, il disegno in CAD, le impostazioni del programma, quadri e utenze, i calcoli con formule ed esempi numerici, che cosa fare quando una verifica non passa, schemi, computo con il prezzario e una checklist finale. Con schemi disegnati apposta, le norme di riferimento (CEI 64-8, 9ª edizione) e le fonti.
 v0614	<span class="tag ok">Pubblicato</span><a class="man-btn" href="manuali/progettazione-elettrica-iproject.html">Leggi online</a><a class="man-btn ghost" href="manuali/progettazione-elettrica-iproject.pdf" download="">Scarica il PDF · 30 pagine</a>
 v0615	Guida alla progettazione antincendio
 v0616	Un percorso guidato nella progettazione antincendio.
@@ -24,8 +24,8 @@ v0623	Idee concrete per migliorare il modo in cui si progetta, si costruisce e s
 v0624	Work in progress: le prime proposte sono in preparazione. Per discuterne, ci si ritrova su <a href="https://www.linkedin.com/in/marco-scigliuolo/" target="_blank" rel="noopener">LinkedIn ↗</a>.
 v0625	Work in progress
 v0626	Quello su cui sto lavorando adesso, con la fase in cui si trova. Le schede si aggiornano man mano.
-v0627	Libreria di famiglie con struttura dati provinciale
-v0628	Famiglie con i parametri richiesti dalla Provincia di Bolzano. Sono già funzionanti, ma ci sto ancora lavorando: le sto testando e migliorando man mano.
+v0627	Libreria di famiglie con la struttura dati del committente
+v0628	Famiglie con i parametri richiesti dal committente pubblico. Sono già funzionanti, ma ci sto ancora lavorando: le sto testando e migliorando man mano.
 v0629	Idea
 v0630	Sviluppo
 v0631	Test

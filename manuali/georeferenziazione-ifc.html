@@ -110,7 +110,7 @@
 
 <section class="ch" id="c2">
   <div class="ch-h"><span class="ch-n">2</span><h2>Perché i modelli non coincidono</h2></div>
-  <p class="lead">Ogni software BIM disegna in un sistema di coordinate suo, piccolo e comodo. La mappa (il rilievo, il catasto, la cartografia) usa coordinate enormi: a Bolzano, in UTM, circa 680 000 m verso est e 5 150 000 m verso nord. Georeferenziare vuol dire dichiarare come si passa dall'uno all'altro.</p>
+  <p class="lead">Ogni software BIM disegna in un sistema di coordinate suo, piccolo e comodo. La mappa (il rilievo, il catasto, la cartografia) usa coordinate enormi: nel punto di esempio di questo articolo, in UTM, circa 680 000 m verso est e 5 150 000 m verso nord. Georeferenziare vuol dire dichiarare come si passa dall'uno all'altro.</p>
   <p>Per farlo bastano poche informazioni, ma tutte devono essere giuste e lette allo stesso modo da chi esporta e da chi importa:</p>
   <div class="grid3">
     <div class="card"><h4>Dove</h4><p>Le coordinate reali (Est, Nord, quota) di un punto del modello, e quale punto: origine interna, punto base, punto di rilievo.</p></div>
@@ -140,7 +140,7 @@
     <tr><td>Unità di misura</td><td>Sì</td><td>Un fattore fisso: 1000 tra mm e m, 304,8 tra piedi e mm. Ma bisogna sapere in quale unità il software legge il numero.</td></tr>
     <tr><td>Punto di riferimento</td><td>Sì, se si sa quale</td><td>Origine interna, punto base, punto di rilievo: valori giusti assegnati al punto sbagliato danno una traslazione.</td></tr>
     <tr><td>Verso dell'angolo</td><td>Sì, se si conosce la convenzione</td><td>Antiorario o orario, dall'asse X o dall'asse Y: un segno sbagliato ruota il modello del doppio dell'angolo.</td></tr>
-    <tr><td>Nord di rete o geografico</td><td>Sì, con le formule della proiezione</td><td>In Alto Adige circa 1,7°: a 100 m dall'origine sono circa 3 m.</td></tr>
+    <tr><td>Nord di rete o geografico</td><td>Sì, con le formule della proiezione</td><td>Nel punto di esempio circa 1,7°: a 100 m dall'origine sono circa 3 m.</td></tr>
     <tr><td>Scala della carta e della quota</td><td>Sì</td><td>Pochi centimetri per chilometro: conta per opere lunghe, poco per un edificio.</td></tr>
     <tr><td>Coordinate troppo grandi</td><td>No, è un limite numerico</td><td>Geometria a 5 000 km dall'origine: molti programmi perdono precisione. Si risolve tenendo il modello vicino all'origine e affidando le coordinate reali alla georeferenziazione.</td></tr>
   </table></div>
@@ -224,7 +224,7 @@
   <div class="ch-h"><span class="ch-n">7</span><h2>Nord di rete, nord geografico e scala</h2></div>
   <p>Le coordinate UTM stanno su una carta piana; la Terra no. Ne vengono due effetti, piccoli ma calcolabili con esattezza dalle formule della proiezione (Krüger, nella forma di Karney).</p>
   <h3>La convergenza dei meridiani</h3>
-  <p>Il nord della griglia UTM (nord di rete) coincide con il nord geografico solo sul meridiano centrale del fuso: 9° E per il fuso 32. A est di quel meridiano il nord geografico è ruotato verso ovest. Per il punto di esempio E = 680 000 m, N = 5 150 000 m (EPSG:25832, nei dintorni di Bolzano) la convergenza vale <b>1,7009°</b>, cioè 1° 42′ 03″. Su 100 m sono quasi 3 m di spostamento laterale.</p>
+  <p>Il nord della griglia UTM (nord di rete) coincide con il nord geografico solo sul meridiano centrale del fuso: 9° E per il fuso 32. A est di quel meridiano il nord geografico è ruotato verso ovest. Per il punto di esempio E = 680 000 m, N = 5 150 000 m (EPSG:25832) la convergenza vale <b>1,7009°</b>, cioè 1° 42′ 03″. Su 100 m sono quasi 3 m di spostamento laterale.</p>
   <p>Conta per IFC 2x3: TrueNorth è il nord geografico. Se un programma ci scrive il nord di rete, chi legge il file come previsto dallo standard ruota il modello di 1,7°.</p>
   <h3>Il fattore di scala</h3>
   <p>Una distanza misurata sul terreno e la stessa distanza sulla carta UTM non coincidono. Nello stesso punto, a 250 m di quota:</p>

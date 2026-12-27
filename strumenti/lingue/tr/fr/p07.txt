@@ -106,5 +106,5 @@ v0595	<span class="tag">Work in progress</span> Publication en préparation.
 v0596	Manuel des paramètres Revit : identification, classification et dimensions BIM
 v0597	Les paramètres pour identifier, classer et dimensionner les objets BIM dans Revit.
 v0598	Property Sets pour l'export IFC depuis Revit
-v0599	Comment faire passer dans l'IFC les paramètres demandés par le maître d'ouvrage, par exemple ceux de la structure de données provinciale : la syntaxe du fichier des Property Sets, un exemple avec seulement trois paramètres et la configuration d'export de Revit pas à pas, avec la liste de contrôle finale.
+v0599	Comment faire passer dans l'IFC les paramètres demandés par le maître d'ouvrage : la syntaxe du fichier des Property Sets, un exemple avec seulement trois paramètres et la configuration d'export de Revit pas à pas, avec la liste de contrôle finale.
 v0600	<span class="tag ok">Publié</span><a class="man-btn" href="manuali/property-set-ifc-revit.html">Lire en ligne</a><a class="man-btn ghost" href="manuali/property-set-ifc-revit.pdf" download="">PDF</a><a class="man-btn ghost" href="manuali/revit/Pset_esempio.txt" download="">Fichier d'exemple .txt</a>

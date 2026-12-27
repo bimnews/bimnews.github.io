@@ -25,7 +25,7 @@ v0024	지도에서 나라를 고르거나 위에 입력하세요
 v0025	<b>간편 버전:</b> 인터랙티브 지도(약 380 KB)를 내려받지 않습니다. 「지역」으로 뉴스를 걸러 보거나
 v0026	지도 불러오기
 v0027	국경: Natural Earth(퍼블릭 도메인), 이탈리아 주: ISTAT, openpolis 가공(CC BY), 지구본: world-atlas 및 d3-geo(ISC 라이선스), 도시는 Natural Earth.
-v0028	남티롤에서 세계 곳곳까지, 매주 모은 BIM 소식. 각 소식에는 출처 링크가 있습니다.
+v0028	세계 곳곳에서 매주 모은 BIM 소식. 각 소식에는 출처 링크가 있습니다.
 v0029	BIM News는 무엇이고 무엇이 아닌가
 v0030	<b class="si">이것은</b> 건설 분야에 BIM 문화를 널리 알리고자 하는 정보 모음이자, 운영자의 개인 블로그입니다. 읽고 배울 수 있는 작은 도서관입니다.
 v0031	<b class="no">이것은</b> 관리가 필요한 소셜 네트워크도, 의견을 밝히는 곳도 아닙니다. 토론은 나중에 <a href="https://www.linkedin.com/in/marco-scigliuolo/" target="_blank" rel="noopener">LinkedIn ↗</a>에서 합니다.

@@ -10,7 +10,7 @@ v0609	The checks to carry out on a building services model.
 v0610	MEP project kick-off reminder
 v0611	What to prepare at the start of a building services project.
 v0612	Electrical design with i-project
-v0613	The complete workflow for designing an electrical installation with Schneider Electric's i-project, in nine phases: the data to ask for before drawing, the CAD drawing, the program settings, switchboards and loads, the calculations with formulas and numerical examples, what to do when a check fails, diagrams, the bill of quantities with the provincial price list and a final checklist. With purpose-drawn diagrams, the reference standards (CEI 64-8, 9th edition) and the sources.
+v0613	The complete workflow for designing an electrical installation with Schneider Electric's i-project, in nine phases: the data to ask for before drawing, the CAD drawing, the program settings, switchboards and loads, the calculations with formulas and numerical examples, what to do when a check fails, diagrams, the bill of quantities with the price list and a final checklist. With purpose-drawn diagrams, the reference standards (CEI 64-8, 9th edition) and the sources.
 v0614	<span class="tag ok">Published</span><a class="man-btn" href="manuali/progettazione-elettrica-iproject.html">Read online</a><a class="man-btn ghost" href="manuali/progettazione-elettrica-iproject.pdf" download="">Download the PDF · 30 pages</a>
 v0615	Fire safety design guide
 v0616	A guided path through fire safety design.
@@ -24,8 +24,8 @@ v0623	Concrete ideas to improve the way we design, build and manage with BIM: pr
 v0624	Work in progress: the first proposals are being prepared. To discuss them, we meet on <a href="https://www.linkedin.com/in/marco-scigliuolo/" target="_blank" rel="noopener">LinkedIn ↗</a>.
 v0625	Work in progress
 v0626	What I am working on now, with the stage it has reached. The cards are updated as things progress.
-v0627	Family library with the provincial data structure
-v0628	Families with the parameters required by the Province of Bolzano. They already work, but I am still working on them: I am testing and improving them step by step.
+v0627	Family library with the client's data structure
+v0628	Families with the parameters required by the public client. They already work, but I am still working on them: I am testing and improving them step by step.
 v0629	Idea
 v0630	Development
 v0631	Testing

@@ -106,5 +106,5 @@ v0595	<span class="tag">Work in progress</span> 准备发布中。
 v0596	Revit 参数手册：标识、分类与 BIM 维度
 v0597	在 Revit 中用于标识、分类和确定 BIM 对象尺寸的参数。
 v0598	从 Revit 导出 IFC 的 Property Sets
-v0599	如何把业主要求的参数（例如省级数据结构中的参数）带入 IFC：Property Sets 文件的语法、一个只有三个参数的示例、逐步讲解 Revit 的导出设置，并附最终检查清单。
+v0599	如何把业主要求的参数带入 IFC：Property Sets 文件的语法、一个只有三个参数的示例、逐步讲解 Revit 的导出设置，并附最终检查清单。
 v0600	<span class="tag ok">已发布</span><a class="man-btn" href="manuali/property-set-ifc-revit.html">在线阅读</a><a class="man-btn ghost" href="manuali/property-set-ifc-revit.pdf" download="">PDF</a><a class="man-btn ghost" href="manuali/revit/Pset_esempio.txt" download="">示例文件 .txt</a>

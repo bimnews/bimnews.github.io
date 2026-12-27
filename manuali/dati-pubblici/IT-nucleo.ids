@@ -2,9 +2,9 @@
 <ids xmlns="http://standards.buildingsmart.org/IDS" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://standards.buildingsmart.org/IDS http://standards.buildingsmart.org/IDS/1.0/ids.xsd">
     <info>
         <title>Nucleo nazionale dei dati BIM pubblici (proposta)</title>
-        <version>0.1</version>
+        <version>0.2</version>
         <description>Prototipo di BIM News, non è uno standard. https://bimnews.github.io/</description>
-        <date>2026-11-19</date>
+        <date>2026-12-27</date>
         <purpose>Proposta</purpose>
     </info>
     <specifications>
@@ -94,7 +94,7 @@
                 </property>
             </requirements>
         </specification>
-        <specification name="IT.PRJ.005 · Suddivisione ISO 3166-2" ifcVersion="IFC4X3_ADD2" identifier="IT.PRJ.005" description="Il codice internazionale della regione o provincia (IT-BZ, IT-25…). È lo stesso sistema in tutti i paesi: è il ponte tra un dizionario italiano e quelli degli altri paesi.">
+        <specification name="IT.PRJ.005 · Suddivisione ISO 3166-2" ifcVersion="IFC4X3_ADD2" identifier="IT.PRJ.005" description="Il codice internazionale della regione o provincia (IT-25, IT-72…). È lo stesso sistema in tutti i paesi: è il ponte tra un dizionario italiano e quelli degli altri paesi.">
             <applicability minOccurs="0" maxOccurs="unbounded">
                 <entity>
                     <name>
