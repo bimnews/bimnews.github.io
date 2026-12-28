@@ -5,9 +5,10 @@ Ogni pagina è una copia di index.html con: lang, titolo e descrizione nella lin
 delle traduzioni parte subito in quella lingua), percorsi resi assoluti (/assets/…), link canonical e hreflang.
 In index.html (italiano) aggiunge gli stessi hreflang tra i marcatori <!-- hreflang:inizio --> e <!-- hreflang:fine -->,
 e rifà sitemap.xml con le alternative per lingua.
-Da rilanciare DOPO OGNI modifica di index.html:  python3 strumenti/lingue/pagine.py
+Alla fine richiama strumenti/pagine_notizie.py (pagine statiche in /notizie/).
+Da rilanciare DOPO OGNI modifica di index.html o di assets/notizie.json:  python3 strumenti/lingue/pagine.py
 """
-import os, re
+import os, re, sys
 R = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", ".."))
 SITE = "https://bimnews.github.io/"
 L = ["it", "en", "fr", "de", "es", "pt", "ru", "ar", "zh", "ja", "ko"]
@@ -78,6 +79,9 @@ def main():
     s = re.sub(r"(<urlset[^>]*>)", r"\1" + home.replace("\\", "\\\\"), s, count=1)
     open(sp, "w", encoding="utf-8").write(s)
     print("pagine:", ", ".join("/%s/" % l for l in L[1:]))
+    sys.path.insert(0, os.path.join(R, "strumenti"))
+    import pagine_notizie
+    pagine_notizie.main()
 
 
 if __name__ == "__main__":
