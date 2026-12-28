@@ -5,7 +5,7 @@ Ogni pagina è una copia di index.html con: lang, titolo e descrizione nella lin
 delle traduzioni parte subito in quella lingua), percorsi resi assoluti (/assets/…), link canonical e hreflang.
 In index.html (italiano) aggiunge gli stessi hreflang tra i marcatori <!-- hreflang:inizio --> e <!-- hreflang:fine -->,
 e rifà sitemap.xml con le alternative per lingua.
-Alla fine richiama strumenti/pagine_notizie.py (pagine statiche in /notizie/).
+Alla fine richiama strumenti/pagine_notizie.py (pagine statiche in /notizie/) e strumenti/seo_manuali.py (title e canonical dei manuali).
 Da rilanciare DOPO OGNI modifica di index.html o di assets/notizie.json:  python3 strumenti/lingue/pagine.py
 """
 import os, re, sys
@@ -80,8 +80,9 @@ def main():
     open(sp, "w", encoding="utf-8").write(s)
     print("pagine:", ", ".join("/%s/" % l for l in L[1:]))
     sys.path.insert(0, os.path.join(R, "strumenti"))
-    import pagine_notizie
+    import pagine_notizie, seo_manuali
     pagine_notizie.main()
+    seo_manuali.main()
 
 
 if __name__ == "__main__":
