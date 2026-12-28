@@ -3527,8 +3527,8 @@ document.querySelectorAll("#chi-sono .st-item").forEach(function(it){var d=it.ch
   var more=document.createElement("div"),inner=document.createElement("div");more.className="st-more";more.id="acc-"+(++k);more.appendChild(inner);
   while(intro.nextSibling)inner.appendChild(intro.nextSibling);d.appendChild(more);
   if(books.length){var c=document.createElement("span");c.className="acc-count";c.textContent="· "+books.length+(books.length>1?" schede":" scheda");intro.appendChild(c)}
-  // minuti di lettura alla fine dell'articolo (circa 200 parole al minuto, contate sul testo italiano)
-  var nw=(d.textContent.match(/\S+/g)||[]).length,rt=document.createElement("p");rt.className="st-rt";rt.dataset.min=Math.max(1,Math.round(nw/200));inner.appendChild(rt);
+  // minuti di lettura alla fine dell'articolo (circa 200 parole al minuto, contate sul testo italiano: nelle pagine in lingua il numero arriva da pretraduci.js, data-nw)
+  var nw=+it.dataset.nw||(d.textContent.match(/\S+/g)||[]).length,rt=document.createElement("p");rt.className="st-rt";rt.dataset.min=Math.max(1,Math.round(nw/200));inner.appendChild(rt);
   h.classList.add("acc-head");intro.classList.add("acc-head");it.classList.add("acc");
   var b=btn(h.textContent,more.id);it.appendChild(b);wire(it,b,[h,intro,it.children[0]],more);
   books.forEach(function(bk){var t=bk.querySelector("h5"),body=bk.querySelector(".book-body");if(!t)return;body.id=body.id||"acc-"+(++k);

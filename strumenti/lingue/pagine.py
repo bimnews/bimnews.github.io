@@ -5,11 +5,12 @@ Ogni pagina è una copia di index.html con: lang, titolo e descrizione nella lin
 delle traduzioni parte subito in quella lingua), percorsi resi assoluti (/assets/…), link canonical e hreflang.
 In index.html (italiano) aggiunge gli stessi hreflang tra i marcatori <!-- hreflang:inizio --> e <!-- hreflang:fine -->,
 più Open Graph e JSON-LD tra <!-- social:inizio --> e <!-- social:fine -->.
+Poi strumenti/lingue/pretraduci.js scrive le traduzioni nell'HTML (testo leggibile senza JavaScript).
 Alla fine richiama strumenti/pagine_notizie.py (pagine statiche in /notizie/) e strumenti/seo_manuali.py (title e canonical dei manuali)
 e strumenti/sitemap.py (sitemap.xml, con lastmod che cambia solo se cambia il contenuto).
 Da rilanciare DOPO OGNI modifica di index.html o di assets/notizie.json:  python3 strumenti/lingue/pagine.py
 """
-import html, json, os, re, sys
+import html, json, os, re, subprocess, sys
 R = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", ".."))
 SITE = "https://bimnews.github.io/"
 L = ["it", "en", "fr", "de", "es", "pt", "ru", "ar", "zh", "ja", "ko"]
@@ -85,6 +86,8 @@ def main():
         x = re.sub(r"""(["'(])privacy\.html""", r"\1/privacy.html", x)
         os.makedirs(os.path.join(R, l), exist_ok=True)
         open(os.path.join(R, l, "index.html"), "w", encoding="utf-8").write(x)
+    # traduzioni scritte direttamente nell'HTML: se fallisce, lo script si ferma qui
+    subprocess.run(["node", os.path.join(R, "strumenti", "lingue", "pretraduci.js")] + L[1:], check=True)
     print("pagine:", ", ".join("/%s/" % l for l in L[1:]))
     sys.path.insert(0, os.path.join(R, "strumenti"))
     import pagine_notizie, seo_manuali, sitemap
