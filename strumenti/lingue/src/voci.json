@@ -12556,5 +12556,82 @@
 "h": "Codice sorgente ↗",
 "tag": "P",
 "id": "v1917"
+},
+{
+"k": "Gioco didattico · Appalti",
+"m": "text",
+"h": "Gioco didattico · Appalti",
+"tag": "P",
+"id": "v1918"
+},
+{
+"k": "Un gioco di ruolo a capitoli per imparare il diritto degli appalti italiano, costruito come il viaggio dell'eroe: si parte dal tetto di un vicino, con il Codice civile, e si sale verso le grandi opere pubbliche (D.Lgs. 36/2023).",
+"m": "text",
+"h": "Un gioco di ruolo a capitoli per imparare il diritto degli appalti italiano, costruito come il viaggio dell'eroe: si parte dal tetto di un vicino, con il Codice civile, e si sale verso le grandi opere pubbliche (D.Lgs. 36/2023).",
+"tag": "P",
+"id": "v1919"
+},
+{
+"k": "Ogni scelta ha conseguenze su budget, tempi e reputazione, e rimanda al testo di legge. Ci sono anche la città interattiva, la biblioteca normativa, la mappa mentale e i paralleli storici, da Hammurabi ai censori romani.",
+"m": "text",
+"h": "Ogni scelta ha conseguenze su budget, tempi e reputazione, e rimanda al testo di legge. Ci sono anche la città interattiva, la biblioteca normativa, la mappa mentale e i paralleli storici, da Hammurabi ai censori romani.",
+"tag": "P",
+"id": "v1920"
+},
+{
+"k": "Sono giocabili i primi tre capitoli su nove. È uno strumento di studio, non una consulenza legale; le norme sono verificate al 28/12/2026. Il gioco è in italiano, si apre nel browser e funziona anche su tablet Android e iPad, dove si può aggiungere come icona alla schermata Home. I progressi restano nel browser.",
+"m": "text",
+"h": "Sono giocabili i primi tre capitoli su nove. È uno strumento di studio, non una consulenza legale; le norme sono verificate al 28/12/2026. Il gioco è in italiano, si apre nel browser e funziona anche su tablet Android e iPad, dove si può aggiungere come icona alla schermata Home. I progressi restano nel browser.",
+"tag": "P",
+"id": "v1921"
+},
+{
+"k": "Gioca ↗",
+"m": "text",
+"h": "Gioca ↗",
+"tag": "P",
+"id": "v1922"
+},
+{
+"k": "Chimica · app",
+"m": "text",
+"h": "Chimica · app",
+"tag": "P",
+"id": "v1923"
+},
+{
+"k": "La tavola periodica a memoria: i 118 elementi con il codice fonetico dei numeri, storielle visive e pochi minuti di ripasso al giorno.",
+"m": "text",
+"h": "La tavola periodica a memoria: i 118 elementi con il codice fonetico dei numeri, storielle visive e pochi minuti di ripasso al giorno.",
+"tag": "P",
+"id": "v1924"
+},
+{
+"k": "Ogni numero atomico diventa una parola-immagine grazie al codice fonetico (26 = noce), e una breve storia la lega all'elemento: si schiaccia la noce con un ferro di cavallo, ed ecco il ferro. Un ripasso a ripetizione dilazionata propone ogni giorno le carte da rinfrescare. Un secondo livello aggiunge gli stati di ossidazione.",
+"m": "text",
+"h": "Ogni numero atomico diventa una parola-immagine grazie al codice fonetico (26 = noce), e una breve storia la lega all'elemento: si schiaccia la noce con un ferro di cavallo, ed ecco il ferro. Un ripasso a ripetizione dilazionata propone ogni giorno le carte da rinfrescare. Un secondo livello aggiunge gli stati di ossidazione.",
+"tag": "P",
+"id": "v1925"
+},
+{
+"k": "Ci sono la tabella del codice fonetico con il convertitore tra parole e numeri, la tavola periodica completa, che può nascondere i numeri per mettersi alla prova, una flashcard illustrata per ogni elemento e le curiosità su dove si usa ciascuno. L'app è in italiano, e il codice si basa sui suoni delle parole italiane.",
+"m": "text",
+"h": "Ci sono la tabella del codice fonetico con il convertitore tra parole e numeri, la tavola periodica completa, che può nascondere i numeri per mettersi alla prova, una flashcard illustrata per ogni elemento e le curiosità su dove si usa ciascuno. L'app è in italiano, e il codice si basa sui suoni delle parole italiane.",
+"tag": "P",
+"id": "v1926"
+},
+{
+"k": "Crediti: illustrazioni Fluent Emoji (Microsoft, MIT) e OpenMoji (CC BY-SA 4.0); dati sugli stati di ossidazione da pymatgen (MIT).",
+"m": "text",
+"h": "Crediti: illustrazioni Fluent Emoji (Microsoft, MIT) e OpenMoji (CC BY-SA 4.0); dati sugli stati di ossidazione da pymatgen (MIT).",
+"tag": "P",
+"id": "v1927"
+},
+{
+"k": "Computer (Windows, Mac, Linux): apri il link con Chrome, Edge o Brave e clicca l'icona di installazione nella barra degli indirizzi, oppure apri il menu e scegli «Installa Mnemoleev». Su Windows va bene anche Firefox, con il pulsante delle web app nella barra degli indirizzi. Su Mac con Safari: menu File, «Aggiungi al Dock». Opera, sul computer, non installa le app web: lì Mnemoleev si usa nel browser, oppure si installa con uno dei browser indicati.",
+"m": "html",
+"h": "<b>Computer</b> (Windows, Mac, Linux): apri il link con Chrome, Edge o Brave e clicca l'icona di installazione nella barra degli indirizzi, oppure apri il menu e scegli «Installa Mnemoleev». Su Windows va bene anche Firefox, con il pulsante delle web app nella barra degli indirizzi. Su Mac con Safari: menu File, «Aggiungi al Dock». Opera, sul computer, non installa le app web: lì Mnemoleev si usa nel browser, oppure si installa con uno dei browser indicati.",
+"tag": "P",
+"id": "v1928"
 }
 ]

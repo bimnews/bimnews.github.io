@@ -1,0 +1,5 @@
+v1918	Lernspiel · Vergaberecht
+v1919	Ein Rollenspiel in Kapiteln, um das italienische Bauvertrags- und Vergaberecht zu lernen, aufgebaut wie die Heldenreise: Es beginnt mit dem Dach eines Nachbarn und dem Zivilgesetzbuch und führt hinauf zu den großen öffentlichen Bauwerken (gesetzesvertretendes Dekret 36/2023).
+v1920	Jede Entscheidung wirkt sich auf Budget, Zeit und Ruf aus und verweist auf den Gesetzestext. Dazu gibt es die interaktive Stadt, die Bibliothek der Vorschriften, die Mindmap und historische Parallelen, von Hammurabi bis zu den römischen Zensoren.
+v1921	Spielbar sind die ersten drei von neun Kapiteln. Es ist ein Lernwerkzeug, keine Rechtsberatung; die Vorschriften sind auf dem Stand vom 28.12.2026 geprüft. Das Spiel ist auf Italienisch, öffnet sich im Browser und läuft auch auf Android-Tablets und iPads, wo man es als Symbol zum Startbildschirm hinzufügen kann. Der Spielstand bleibt im Browser.
+v1922	Spielen ↗

@@ -1,0 +1,5 @@
+v1918	Juego didáctico · Contratación pública
+v1919	Un juego de rol por capítulos para aprender el derecho italiano de los contratos de obras, construido como el viaje del héroe: se empieza por el tejado de un vecino, con el Código Civil, y se sube hacia las grandes obras públicas (Decreto Legislativo 36/2023).
+v1920	Cada elección tiene consecuencias en el presupuesto, los plazos y la reputación, y remite al texto de la ley. También están la ciudad interactiva, la biblioteca normativa, el mapa mental y los paralelismos históricos, de Hammurabi a los censores romanos.
+v1921	Se pueden jugar los tres primeros capítulos de nueve. Es una herramienta de estudio, no asesoramiento jurídico; las normas están verificadas a 28/12/2026. El juego está en italiano, se abre en el navegador y funciona también en tabletas Android y iPad, donde se puede añadir como icono a la pantalla de inicio. El progreso se queda en el navegador.
+v1922	Jugar ↗
