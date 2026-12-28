@@ -1,0 +1,6 @@
+v1923	Chemistry · app
+v1924	The periodic table by heart: the 118 elements with the phonetic number code, visual stories and a few minutes of review a day.
+v1925	Each atomic number becomes a picture word through the phonetic code (26 = “noce”, Italian for walnut), and a short story ties it to the element: you crack the walnut with a horseshoe, and there is iron. Spaced repetition brings up each day the cards that need refreshing. A second level adds oxidation states.
+v1926	It includes the phonetic code table with a converter between words and numbers, the complete periodic table, which can hide the numbers so you can test yourself, an illustrated flashcard for each element and facts about where each one is used. The app is in Italian, and the code is based on the sounds of Italian words.
+v1927	Credits: illustrations from Fluent Emoji (Microsoft, MIT) and OpenMoji (CC BY-SA 4.0); oxidation state data from pymatgen (MIT).
+v1928	<b>Computer</b> (Windows, Mac, Linux): open the link in Chrome, Edge or Brave and click the install icon in the address bar, or open the menu and choose to install Mnemoleev. On Windows, Firefox works too, with the web apps button in the address bar. On a Mac with Safari: File menu, «Add to Dock». Opera on the computer does not install web apps: there, use Mnemoleev in the browser or install it with one of the browsers above.

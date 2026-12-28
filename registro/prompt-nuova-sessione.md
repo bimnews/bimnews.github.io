@@ -3,7 +3,7 @@
 Da incollare in una nuova conversazione di Claude Code (cloud), con il repository `bimnews/bimnews.github.io` selezionato.
 
 ```
-Lavoriamo sul sito BIM News (repository bimnews/bimnews.github.io, pubblicato da main su https://bimnews.github.io/). Questa sessione sostituisce la precedente (session_01RJqKKJtAKKN5UyqUw6WiNp, il cui task settimanale trig_01XQB8JHUAYkkCj4d54n9U6a è DISATTIVATO dal 24/12/2026).
+Lavoriamo sul sito BIM News (repository bimnews/bimnews.github.io, pubblicato da main su https://bimnews.github.io/). Questa sessione sostituisce la precedente (session_01RJqKKKfgWnj7HponBQVcHe, il cui task settimanale trig_01MimRuFJK8Uyw3j6bukEwQM è DISATTIVATO dal 28/12/2026).
 
 1. Collega il repository in scrittura: add_repo bimnews/bimnews.github.io con access "push" (e, solo se servono figure animate, anche bimnews/figure). Poi `git fetch origin main`, riparti da main aggiornato e fai la prova di push: `git push --dry-run origin HEAD:refs/heads/prova-accesso-rassegna`. Se è rifiutata, fermati e dimmi l'errore.
 2. Leggi CLAUDE.md (stato, regole fisse, come si pubblica) e la skill .claude/skills/aggiornamento-bim-news/SKILL.md: valgono sempre.
@@ -13,5 +13,6 @@ Lavoriamo sul sito BIM News (repository bimnews/bimnews.github.io, pubblicato da
 4. Aggiorna in CLAUDE.md la sezione «Attività programmate» con l'id della nuova sessione e del nuovo task, pubblica su main (PR e squash) e dimmi in due righe che è tutto pronto.
 
 Lavori in sospeso, solo quando lo dico io: grafica (la testata compatta proposta il 24/12/2026 è accantonata, non riproporla finché non ho le idee chiare); manuale delle centrali nucleari da rendere visibile dopo la mia rilettura (togliere hidden da #prop-02, rimettere i due URL in sitemap.xml, togliere i noindex).
+Portfolio: le schede 09 «Il viaggio del RUP» e 10 «Mnemoleev» sono della revisione 204–205; quando ti dico che il gioco del RUP ha capitoli nuovi, aggiorna la scheda (oggi dice «i primi tre capitoli su nove»).
 Rispondimi in italiano, dammi del tu, riepiloghi brevi con il link https://github.com/bimnews/bimnews.github.io/blob/main/registro/aggiornamenti.md
 ```

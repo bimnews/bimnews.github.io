@@ -2,6 +2,12 @@
 
 Resoconto di ogni aggiornamento del sito, il più recente in alto. In chat Marco riceve solo poche righe e il link a questa pagina.
 
+## 28/12/2026 · revisione 205 · Portfolio, «Mnemoleev»
+
+- **Portfolio → Progetti personali con Claude:** nuova scheda 10 «Mnemoleev», l'app per imparare a memoria la tavola periodica, con «Apri l'app», le istruzioni per installarla e i crediti. Tradotta nelle 11 lingue.
+- **La tua email non è nella scheda:** sul sito compare solo nell'informativa privacy, per scelta contro lo spam, e le altre schede non indicano l'autore.
+- **Rassegna settimanale:** il task di questa sessione è disattivato (28/12/2026), in vista della sessione nuova. Il prompt per aprirla è in `registro/prompt-nuova-sessione.md`. Finché la nuova sessione non crea il suo task, la rassegna non parte: il prossimo giro sarebbe lunedì 4 gennaio.
+
 ## 28/12/2026 · revisione 204 · Portfolio, «Il viaggio del RUP»
 
 - **Portfolio → Progetti personali con Claude:** nuova scheda 09 «Il viaggio del RUP», gioco didattico sugli appalti, con il pulsante «Gioca» che lo apre in una nuova scheda. Tradotta nelle 11 lingue.
