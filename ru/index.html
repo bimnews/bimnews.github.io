@@ -7,8 +7,8 @@
 <title>BIM News · Сайт Марко Шильуоло</title>
 <!-- hreflang:inizio --><link rel="canonical" href="https://bimnews.github.io/ru/"><link rel="alternate" hreflang="it" href="https://bimnews.github.io/"><link rel="alternate" hreflang="en" href="https://bimnews.github.io/en/"><link rel="alternate" hreflang="fr" href="https://bimnews.github.io/fr/"><link rel="alternate" hreflang="de" href="https://bimnews.github.io/de/"><link rel="alternate" hreflang="es" href="https://bimnews.github.io/es/"><link rel="alternate" hreflang="pt" href="https://bimnews.github.io/pt/"><link rel="alternate" hreflang="ru" href="https://bimnews.github.io/ru/"><link rel="alternate" hreflang="ar" href="https://bimnews.github.io/ar/"><link rel="alternate" hreflang="zh-Hans" href="https://bimnews.github.io/zh/"><link rel="alternate" hreflang="ja" href="https://bimnews.github.io/ja/"><link rel="alternate" hreflang="ko" href="https://bimnews.github.io/ko/"><link rel="alternate" hreflang="x-default" href="https://bimnews.github.io/"><!-- hreflang:fine -->
 <meta name="description" content="BIM News: новости BIM со всего мира, каждую неделю, с кратким изложением и ссылками на источники. Карта, фильтры, архив по месяцам, коротко о BIM и хронология стандартов. Автор — Марко Шильуоло.">
-<meta name="revisione" content="205 · 28/12/2026">
-<script>/* lingua del browser: regola di Marco (24/11/2026). Senza scelta salvata si usa la prima lingua del browser tra le 11 del sito; se nessuna è disponibile, l'inglese */window.BROWSER_LANG=(function(){var ok=["it","en","fr","de","es","pt","ru","ar","zh","ja","ko"],l=(navigator.languages&&navigator.languages.length?navigator.languages:[navigator.language||""]);for(var i=0;i<l.length;i++){var c=String(l[i]||"").toLowerCase().slice(0,2);if(ok.indexOf(c)>=0)return c}return "en"})();</script>
+<meta name="revisione" content="206 · 28/12/2026">
+<script>/* regola di Marco (28/12/2026): "/" è sempre in italiano e ogni lingua resta fissa sul suo indirizzo, senza cambi automatici. La lingua del browser serve solo all'avviso #lg-av: la prima tra le 11 del sito, altrimenti l'inglese */window.BROWSER_LANG=(function(){var ok=["it","en","fr","de","es","pt","ru","ar","zh","ja","ko"],l=(navigator.languages&&navigator.languages.length?navigator.languages:[navigator.language||""]);for(var i=0;i<l.length;i++){var c=String(l[i]||"").toLowerCase().slice(0,2);if(ok.indexOf(c)>=0)return c}return "en"})();</script>
 <meta name="google-site-verification" content="bjOU_7z5lD6JSPxu8zu7hukgAVaRDDZoFKwbb3HMQpM">
 <meta name="color-scheme" content="dark light">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='14' fill='none' stroke='%232f6db5' stroke-width='3'/%3E%3Ctext x='16' y='22' font-family='Arial' font-weight='700' font-size='16' text-anchor='middle' fill='%232f6db5'%3EM%3C/text%3E%3C/svg%3E">
@@ -1889,6 +1889,8 @@ section:has(>.pg-hero)>.content{position:relative;z-index:1}
 /* avviso: traduzione fatta con AI (solo nelle lingue diverse dall'italiano) */
 .ai-tr{max-width:var(--maxw,1280px);margin:.5rem auto 0;padding:.35rem 1rem;font:500 .8rem/1.35 var(--sans,system-ui);color:var(--muted);text-align:center;border:1px dashed var(--line);border-radius:999px;width:fit-content}
 .ai-tr::before{content:"ⓘ ";opacity:.8}
+.ai-tr[hidden]{display:none}
+.lg-av a{color:inherit}.lg-av button{font:inherit;font-size:1rem;line-height:1;background:none;border:0;color:inherit;cursor:pointer;padding:.3rem .2rem .3rem .6rem}
 @media (min-width:900px){html[data-view="home"] .ai-tr{position:absolute;right:1rem;margin:.45rem 0 0;z-index:6;background:var(--paper)}}
 .insp-list{margin:.2rem 0 .6rem;padding-left:1.1rem;display:grid;gap:.25rem}
 .insp-list a{font-weight:600}
@@ -1932,6 +1934,7 @@ section:has(>.pg-hero)>.content{position:relative;z-index:1}
 </header>
 
 <div class="ai-tr" id="ai-tr" translate="no" role="note" hidden></div>
+<div class="ai-tr lg-av" id="lg-av" translate="no" role="note" data-nosnippet hidden><a href="/en/"></a><button type="button">×</button></div>
 <main class="wrap" id="top">
   <div class="hero">
     <div class="hero-text">
@@ -3076,7 +3079,7 @@ new MutationObserver(acc).observe(root,{attributes:true,attributeFilter:["data-v
 // il tasto Home ricarica tutto il sito, così si vedono sempre gli ultimi aggiornamenti
 document.addEventListener("click",function(e){var a=e.target.closest("a.brand,#home-link");if(!a||e.button||e.ctrlKey||e.metaKey||e.shiftKey||e.altKey)return;
   e.preventDefault();try{history.scrollRestoration="manual";history.replaceState(null,"",location.pathname+"#home")}catch(x){}location.reload()});
-fetch("/assets/notizie.json",{cache:"no-cache"}).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(d){ARTS=d.arts;WEEKS=d.weeks;/* notizie in inglese nelle lingue diverse dall'italiano (campi te/xe) */var L=window.BROWSER_LANG||"it";try{L=window.PAGE_LANG||localStorage.getItem("lingua")||L}catch(e){}window.NEWS_L=L;/* regola di Marco: in italiano t/x; nella lingua della fonte (lo) tl/xl; altrimenti inglese te/xe */if(L!=="it")ARTS.forEach(function(a){if(a.lo===L&&a.tl){a.t=a.tl;a.x=a.xl;a.tlang=L}else if(a.te){a.t=a.te;a.x=a.xe;a.tlang="en"}});addEventListener("lingua",function(){var l=(document.documentElement.lang||"it").slice(0,2);if(l!==window.NEWS_L)location.reload()});__boot();acc()}).catch(fail)})();
+fetch("/assets/notizie.json",{cache:"no-cache"}).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(d){ARTS=d.arts;WEEKS=d.weeks;/* notizie in inglese nelle lingue diverse dall'italiano (campi te/xe) */var L=window.PAGE_LANG||"it";window.NEWS_L=L;/* regola di Marco: in italiano t/x; nella lingua della fonte (lo) tl/xl; altrimenti inglese te/xe */if(L!=="it")ARTS.forEach(function(a){if(a.lo===L&&a.tl){a.t=a.tl;a.x=a.xl;a.tlang=L}else if(a.te){a.t=a.te;a.x=a.xe;a.tlang="en"}});addEventListener("lingua",function(){var l=(document.documentElement.lang||"it").slice(0,2);if(l!==window.NEWS_L)location.reload()});__boot();acc()}).catch(fail)})();
 function __boot(){
 /* Notizie vere: sintesi scritte da noi, link alla fonte. Raggruppate per settimana ISO. */
 var AREE={europa:"Europa",asia:"Asia",africa:"Africa",america:"America",oceania:"Oceania",mondo:"Globale"};
@@ -3990,9 +3993,15 @@ function apply(lang,inc){busy=true;pend=false;if(!(inc&&lang===cur))restore();cu
     mo.takeRecords();busy=false;if(pend){pend=false;clearTimeout(tm);tm=setTimeout(function(){apply(cur,true)},60)}})}
 // le scritte che cambiano da sole vengono ritradotte
 var tm=0,mo=new MutationObserver(function(){if(cur==="it")return;if(busy){pend=true;return}clearTimeout(tm);tm=setTimeout(function(){apply(cur,true)},60)});mo.observe(document.body,{childList:true,characterData:true,subtree:true});
-/* pagine per lingua (/en/, /de/…): la lingua della pagina vale prima della scelta salvata; cambiando lingua si va alla sua pagina */
-sel.addEventListener("change",function(){store("lingua",sel.value);if(window.PAGE_LANG){location.href=(sel.value==="it"?"/":"/"+sel.value+"/")+location.hash;return}apply(sel.value)});
-var saved=window.PAGE_LANG||load("lingua")||window.BROWSER_LANG;if(saved&&saved!=="it"&&sel.querySelector('option[value="'+saved+'"]'))setTimeout(function(){apply(saved)},0)})();
+/* pagine per lingua (/en/, /de/…): la lingua dipende solo dall'indirizzo; cambiando lingua si va alla sua pagina. «lingua» si salva solo per non mostrare l'avviso a chi ha già scelto */
+sel.addEventListener("change",function(){store("lingua",sel.value);location.href=(sel.value==="it"?"/":"/"+sel.value+"/")+location.hash});
+addEventListener("pageshow",function(){sel.value=window.PAGE_LANG||"it"});
+var saved=window.PAGE_LANG;if(saved&&saved!=="it"&&sel.querySelector('option[value="'+saved+'"]'))setTimeout(function(){apply(saved)},0);
+// avviso nella home italiana: esiste la versione nella lingua del browser; si chiude e non torna
+(function(){var b=document.getElementById("lg-av"),l=window.BROWSER_LANG;if(!b||window.PAGE_LANG||l==="it"||load("lingua")==="it")return;
+var M={en:["This site is also available in English","Close"],fr:["Ce site est aussi disponible en français","Fermer"],de:["Diese Website gibt es auch auf Deutsch","Schließen"],es:["Este sitio también está disponible en español","Cerrar"],pt:["Este site também está disponível em português","Fechar"],ru:["Этот сайт доступен и на русском языке","Закрыть"],ar:["هذا الموقع متاح أيضًا بالعربية","إغلاق"],zh:["本网站也提供中文版","关闭"],ja:["このサイトには日本語版もあります","閉じる"],ko:["이 사이트는 한국어로도 볼 수 있습니다","닫기"]}[l];if(!M)return;
+b.lang=l==="zh"?"zh-Hans":l;b.dir=l==="ar"?"rtl":"ltr";var a=b.querySelector("a"),x=b.querySelector("button");a.textContent=M[0];a.hreflang=b.lang;function to(){a.href="/"+l+"/"+location.hash}to();addEventListener("hashchange",to);x.setAttribute("aria-label",M[1]);x.title=M[1];
+x.addEventListener("click",function(){store("lingua","it");b.hidden=true});b.hidden=false})()})();
 </script>
 <style>
 /* giornate della tecnologia: pulsante in alto a destra sulla mappa della home */
