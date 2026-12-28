@@ -51,6 +51,7 @@ def testa(titolo, desc, url, css, stile):
 <meta property="og:title" content="{e(titolo.replace(' | BIM News', ''))}">
 <meta property="og:description" content="{e(desc)}">
 <meta property="og:url" content="{url}">
+<meta property="og:image" content="{SITE}assets/og.jpg">
 <link rel="stylesheet" href="{css}manuali/manuale.css">
 <script>try{{var t=localStorage.getItem("tema-2026");if(t)document.documentElement.dataset.theme=t}}catch(e){{}}</script>
 <style>

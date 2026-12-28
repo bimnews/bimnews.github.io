@@ -4,11 +4,12 @@
 Ogni pagina è una copia di index.html con: lang, titolo e descrizione nella lingua, window.PAGE_LANG (il motore
 delle traduzioni parte subito in quella lingua), percorsi resi assoluti (/assets/…), link canonical e hreflang.
 In index.html (italiano) aggiunge gli stessi hreflang tra i marcatori <!-- hreflang:inizio --> e <!-- hreflang:fine -->,
-e rifà sitemap.xml con le alternative per lingua.
-Alla fine richiama strumenti/pagine_notizie.py (pagine statiche in /notizie/) e strumenti/seo_manuali.py (title e canonical dei manuali).
+più Open Graph e JSON-LD tra <!-- social:inizio --> e <!-- social:fine -->.
+Alla fine richiama strumenti/pagine_notizie.py (pagine statiche in /notizie/) e strumenti/seo_manuali.py (title e canonical dei manuali)
+e strumenti/sitemap.py (sitemap.xml, con lastmod che cambia solo se cambia il contenuto).
 Da rilanciare DOPO OGNI modifica di index.html o di assets/notizie.json:  python3 strumenti/lingue/pagine.py
 """
-import os, re, sys
+import html, json, os, re, sys
 R = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", ".."))
 SITE = "https://bimnews.github.io/"
 L = ["it", "en", "fr", "de", "es", "pt", "ru", "ar", "zh", "ja", "ko"]
@@ -48,18 +49,34 @@ def tags(self_l):
     out = ['<link rel="canonical" href="%s">' % url(self_l)]
     for l in L:
         out.append('<link rel="alternate" hreflang="%s" href="%s">' % (HL.get(l, l), url(l)))
-    out.append('<link rel="alternate" hreflang="x-default" href="%s">' % SITE)
+    out.append('<link rel="alternate" hreflang="x-default" href="%s">' % url("en"))
     return "<!-- hreflang:inizio -->" + "".join(out) + "<!-- hreflang:fine -->"
+
+
+# Open Graph e JSON-LD: solo dati già presenti nel sito
+OGL = {"it": "it_IT", "en": "en_US", "fr": "fr_FR", "de": "de_DE", "es": "es_ES", "pt": "pt_PT", "ru": "ru_RU", "ar": "ar_AR", "zh": "zh_CN", "ja": "ja_JP", "ko": "ko_KR"}
+PERSONA = {"@type": "Person", "@id": SITE + "#marco-scigliuolo", "name": "Marco Scigliuolo", "jobTitle": "Ingegnere civile", "url": SITE + "#chi-sono", "sameAs": ["https://www.linkedin.com/in/marco-scigliuolo/"]}
+SITO = {"@type": "WebSite", "@id": SITE + "#sito", "name": "BIM News", "url": SITE, "inLanguage": [HL.get(l, l) for l in L], "editor": {"@id": PERSONA["@id"]}}
+
+
+def social(l, des):
+    e = lambda s: html.escape(s, quote=True)
+    m = [("og:type", "website"), ("og:site_name", "BIM News"), ("og:locale", OGL[l]), ("og:title", TIT[l]), ("og:description", html.unescape(des)), ("og:url", url(l)),
+         ("og:image", SITE + "assets/og.jpg"), ("og:image:width", "1200"), ("og:image:height", "630")]
+    ld = json.dumps({"@context": "https://schema.org", "@graph": [dict(SITO, description=html.unescape(des)), PERSONA]}, ensure_ascii=False, separators=(",", ":"))
+    return "<!-- social:inizio -->" + "".join('<meta property="%s" content="%s">' % (k, e(v)) for k, v in m) + '<meta name="twitter:card" content="summary_large_image"><script type="application/ld+json">' + ld + "</script><!-- social:fine -->"
 
 
 def main():
     p = os.path.join(R, "index.html")
     h = open(p, encoding="utf-8").read()
     h = re.sub(r"<!-- hreflang:inizio -->.*?<!-- hreflang:fine -->\n?", "", h, flags=re.S)
-    h = h.replace("</title>", "</title>\n" + tags("it"), 1)
+    h = re.sub(r"<!-- social:inizio -->.*?<!-- social:fine -->\n?", "", h, flags=re.S)
+    des = re.search(r'<meta name="description" content="([^"]*)">', h)[1]
+    h = h.replace("</title>", "</title>\n" + tags("it") + "\n" + social("it", des), 1)
     open(p, "w", encoding="utf-8").write(h)
     for l in L[1:]:
-        x = h.replace(tags("it"), tags(l))
+        x = h.replace(tags("it"), tags(l)).replace(social("it", des), social(l, DES[l]))
         x = x.replace('<html lang="it">', '<html lang="%s">' % HL.get(l, l), 1)
         x = re.sub(r"<title>.*?</title>", "<title>%s</title>" % TIT[l], x, count=1, flags=re.S)
         x = re.sub(r'<meta name="description" content="[^"]*">', '<meta name="description" content="%s">' % DES[l], x, count=1)
@@ -68,21 +85,12 @@ def main():
         x = re.sub(r"""(["'(])privacy\.html""", r"\1/privacy.html", x)
         os.makedirs(os.path.join(R, l), exist_ok=True)
         open(os.path.join(R, l, "index.html"), "w", encoding="utf-8").write(x)
-    # sitemap: la home con le alternative, poi le altre pagine come prima
-    sp = os.path.join(R, "sitemap.xml")
-    s = open(sp, encoding="utf-8").read()
-    s = re.sub(r"\s*<url><loc>%s(?:[a-z]{2}/)?</loc>.*?</url>" % re.escape(SITE), "", s, flags=re.S)
-    alt = "".join('<xhtml:link rel="alternate" hreflang="%s" href="%s"/>' % (HL.get(l, l), url(l)) for l in L) + '<xhtml:link rel="alternate" hreflang="x-default" href="%s"/>' % SITE
-    home = "".join("\n  <url><loc>%s</loc>%s</url>" % (url(l), alt) for l in L)
-    if "xmlns:xhtml" not in s:
-        s = s.replace('xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"', 'xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml"', 1)
-    s = re.sub(r"(<urlset[^>]*>)", r"\1" + home.replace("\\", "\\\\"), s, count=1)
-    open(sp, "w", encoding="utf-8").write(s)
     print("pagine:", ", ".join("/%s/" % l for l in L[1:]))
     sys.path.insert(0, os.path.join(R, "strumenti"))
-    import pagine_notizie, seo_manuali
+    import pagine_notizie, seo_manuali, sitemap
     pagine_notizie.main()
     seo_manuali.main()
+    sitemap.main(L, HL, url)
 
 
 if __name__ == "__main__":

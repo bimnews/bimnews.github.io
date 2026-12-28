@@ -1,12 +1,12 @@
 #!/usr/bin/env python3
-"""Dati per i motori di ricerca nei manuali (manuali/*.html): title, canonical, «Manuali affini».
+"""Dati per i motori di ricerca nei manuali (manuali/*.html): title, canonical, Open Graph, JSON-LD, «Manuali affini».
 Nelle figure (manuali/figure/) mette noindex: si leggono dentro i manuali.
 È la fonte unica dei title: si cambiano qui (TITOLI), non nelle pagine né nei generatori delle serie.
 Si può rilanciare quante volte si vuole. Lo richiamano strumenti/lingue/pagine.py e i generatori delle serie;
 da solo:  python3 strumenti/seo_manuali.py
-Un manuale nuovo va aggiunto a TITOLI (e ad AFFINI se non ha già link ad altri manuali).
+Un manuale nuovo va aggiunto a TITOLI e PUBBLICATI (e ad AFFINI se non ha già link ad altri manuali).
 """
-import glob, html, os, re
+import glob, html, json, os, re
 R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITE = "https://bimnews.github.io/"
 M = os.path.join(R, "manuali")
@@ -57,6 +57,17 @@ TITOLI = {
  "problemi-11-cantiere-gestione": "As-built e gestione dell'opera: i dati BIM a fine lavori",
  "problemi-12-ruoli": "Ruoli BIM: BIM Manager, Coordinator e UNI 11337-7",
 }
+# data di prima pubblicazione (primo commit della pagina)
+PUBBLICATI = {k: d for d, ks in {
+ "2026-11-11": "property-set-ifc-revit dynamo-sostituzione-ifc autocad-2026-xrif-stampa linguaggi-di-programmazione progettazione-elettrica-iproject",
+ "2026-11-18": "georeferenziazione-ifc convertitore-georeferenziazione",
+ "2026-11-19": "ifc-da-zero libreria-ifc",
+ "2026-11-20": "famiglie-revit checklist-bim-mep dati-pubblici antincendio",
+ "2026-11-22": "termosanitario-01-fabbisogno termosanitario-02-linea-d-azione termosanitario-03-generazione termosanitario-04-accumulo termosanitario-05-distribuzione termosanitario-06-emissione termosanitario-07-regolazione termosanitario-08-acqua-calda termosanitario-09-idrico termosanitario-10-scarichi termosanitario-11-nel-modello",
+ "2026-12-02": "antincendio-mondo-01-esodo antincendio-mondo-02-resistenza antincendio-mondo-03-estintori antincendio-mondo-04-segnali-luci antincendio-mondo-05-stazioni antincendio-mondo-06-impianti antincendio-mondo-07-protezioni",
+ "2026-12-06": "futuro-edilizia-zen",
+ "2026-12-07": "problemi-01-coordinamento problemi-02-requisiti problemi-03-tempi problemi-04-esistente problemi-05-interoperabilita problemi-06-acdat problemi-07-modelli-vuoti problemi-08-verifiche problemi-09-costi problemi-10-sicurezza problemi-11-cantiere-gestione problemi-12-ruoli",
+}.items() for k in ks.split()}
 # manuali che non rimandano ad altri manuali, o quasi: il testo del link è l'h1 della pagina di arrivo
 AFFINI = {
  "ifc-da-zero": ["libreria-ifc", "georeferenziazione-ifc", "property-set-ifc-revit"],
@@ -101,7 +112,19 @@ def manuale(k):
 
 
 def testa(k, s):
-    return '<link rel="canonical" href="%smanuali/%s.html">' % (SITE, k)
+    u = "%smanuali/%s.html" % (SITE, k)
+    des = html.unescape(re.search(r'<meta name="description" content="([^"]*)">', s)[1])
+    q = lambda x: html.escape(x, quote=True)
+    m = [("og:type", "article"), ("og:site_name", "BIM News"), ("og:locale", "it_IT"), ("og:title", TITOLI[k]), ("og:description", des), ("og:url", u), ("og:image", SITE + "assets/og.jpg")]
+    # niente «author»: molti testi sono scritti con Claude; Marco è il curatore, quindi «editor»
+    ld = {"@context": "https://schema.org", "@type": "WebApplication" if k == "convertitore-georeferenziazione" else "Article"}
+    if ld["@type"] == "Article":
+        ld.update(headline=h1(k), description=des, inLanguage="it", datePublished=PUBBLICATI[k], mainEntityOfPage=u, image=SITE + "assets/og.jpg",
+                  editor={"@type": "Person", "name": "Marco Scigliuolo", "url": SITE + "#chi-sono"}, isPartOf={"@type": "WebSite", "name": "BIM News", "url": SITE})
+    else:
+        ld.update(name=h1(k), description=des, inLanguage="it", url=u, applicationCategory="UtilitiesApplication", operatingSystem="Web", isAccessibleForFree=True)
+    return ('<link rel="canonical" href="%s">' % u + "".join('<meta property="%s" content="%s">' % (a, q(b)) for a, b in m)
+            + '<script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/") + "</script>")
 
 
 def main():
