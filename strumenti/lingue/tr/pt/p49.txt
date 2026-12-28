@@ -1,0 +1,5 @@
+v1918	Jogo didático · Contratação pública
+v1919	Um jogo de papéis em capítulos para aprender o direito italiano das empreitadas e da contratação pública, construído como a viagem do herói: começa-se pelo telhado de um vizinho, com o Código Civil, e sobe-se até às grandes obras públicas (Decreto Legislativo 36/2023).
+v1920	Cada escolha tem consequências no orçamento, nos prazos e na reputação, e remete para o texto da lei. Há também a cidade interativa, a biblioteca de legislação, o mapa mental e os paralelos históricos, de Hamurábi aos censores romanos.
+v1921	Podem jogar-se os três primeiros de nove capítulos. É uma ferramenta de estudo, não aconselhamento jurídico; as normas foram verificadas em 28/12/2026. O jogo está em italiano, abre no navegador e funciona também em tablets Android e iPad, onde se pode adicionar como ícone ao ecrã principal. O progresso fica no navegador.
+v1922	Jogar ↗

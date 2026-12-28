@@ -1,0 +1,5 @@
+v1918	Gioco didattico · Appalti
+v1919	Un gioco di ruolo a capitoli per imparare il diritto degli appalti italiano, costruito come il viaggio dell'eroe: si parte dal tetto di un vicino, con il Codice civile, e si sale verso le grandi opere pubbliche (D.Lgs. 36/2023).
+v1920	Ogni scelta ha conseguenze su budget, tempi e reputazione, e rimanda al testo di legge. Ci sono anche la città interattiva, la biblioteca normativa, la mappa mentale e i paralleli storici, da Hammurabi ai censori romani.
+v1921	Sono giocabili i primi tre capitoli su nove. È uno strumento di studio, non una consulenza legale; le norme sono verificate al 28/12/2026. Il gioco è in italiano, si apre nel browser e funziona anche su tablet Android e iPad, dove si può aggiungere come icona alla schermata Home. I progressi restano nel browser.
+v1922	Gioca ↗

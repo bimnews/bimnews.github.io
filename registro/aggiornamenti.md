@@ -2,6 +2,12 @@
 
 Resoconto di ogni aggiornamento del sito, il più recente in alto. In chat Marco riceve solo poche righe e il link a questa pagina.
 
+## 28/12/2026 · revisione 204 · Portfolio, «Il viaggio del RUP»
+
+- **Portfolio → Progetti personali con Claude:** nuova scheda 09 «Il viaggio del RUP», gioco didattico sugli appalti, con il pulsante «Gioca» che lo apre in una nuova scheda. Tradotta nelle 11 lingue.
+- **Senza link al codice:** il repository del gioco è privato, chi clicca troverebbe un errore.
+- **Diverso dalla descrizione di partenza:** nel gioco online si giocano i primi tre capitoli su nove, e la scheda lo dice; Brunelleschi non è citato perché nel gioco ancora non c'è. Da aggiornare quando arrivano i capitoli nuovi.
+
 ## 28/12/2026 · revisione 203 · rassegna 21–27/12
 
 Settimana di Natale: poche notizie, tutte con la fonte aperta e letta.

@@ -1,0 +1,5 @@
+v1918	Educational game · Public procurement
+v1919	A role-playing game in chapters for learning Italian construction contract and procurement law, built like the hero's journey: it starts with a neighbour's roof and the Civil Code, and climbs towards major public works (Legislative Decree 36/2023).
+v1920	Every choice affects budget, time and reputation, and points to the text of the law. There are also an interactive city, a library of legislation, a mind map and historical parallels, from Hammurabi to the Roman censors.
+v1921	The first three of nine chapters can be played. It is a study tool, not legal advice; the legislation was checked on 28 December 2026. The game is in Italian, opens in the browser and also works on Android tablets and iPads, where it can be added as an icon to the Home Screen. Progress stays in the browser.
+v1922	Play ↗

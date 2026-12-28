@@ -1,0 +1,5 @@
+v1918	Jeu éducatif · Marchés publics
+v1919	Un jeu de rôle en chapitres pour apprendre le droit italien des marchés de travaux, construit comme le voyage du héros : on part du toit d'un voisin, avec le Code civil, et on monte vers les grands ouvrages publics (décret législatif 36/2023).
+v1920	Chaque choix a des conséquences sur le budget, les délais et la réputation, et renvoie au texte de loi. Il y a aussi la ville interactive, la bibliothèque des textes, la carte mentale et des parallèles historiques, de Hammurabi aux censeurs romains.
+v1921	Les trois premiers chapitres sur neuf sont jouables. C'est un outil d'étude, pas un conseil juridique ; les textes ont été vérifiés le 28/12/2026. Le jeu est en italien, s'ouvre dans le navigateur et fonctionne aussi sur tablette Android et iPad, où l'on peut l'ajouter comme icône à l'écran d'accueil. La progression reste dans le navigateur.
+v1922	Jouer ↗
