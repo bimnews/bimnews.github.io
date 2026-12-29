@@ -100,3 +100,8 @@ if __name__ == '__main__':
         n = int(f[:2]); slug = SERIE[n - 1][1]
         open(os.path.join(R, 'manuali', file_of(n, slug)), 'w', encoding='utf-8').write(pagina(n, slug, meta, corpo))
         print('scritto', file_of(n, slug))
+    # title, canonical, affini e dati per i motori di ricerca (i title stanno in strumenti/seo_manuali.py)
+    import sys
+    sys.path.insert(0, os.path.join(R, 'strumenti'))
+    import seo_manuali
+    seo_manuali.main()

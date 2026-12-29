@@ -22,7 +22,7 @@ Fonte delle regole: `CLAUDE.md` (stato, decisioni, regole fisse) e, per la rasse
 1. `git fetch origin main` e riparti da main aggiornato.
 2. Fai la modifica. Dati delle notizie solo con script (`strumenti/add_news.py`). Testi nuovi del sito: pacchetto di traduzione `strumenti/lingue/pNN_*.py`, `extract.js` (server su 8765), `compila.py`.
 3. Aumenta la revisione `<meta name="revisione" content="N · GG/MM/AAAA">` (controlla l'ultima su main: altre sessioni possono averla già usata).
-4. Dopo ogni modifica di `index.html`: `python3 strumenti/lingue/pagine.py` (per ultimo).
+4. Dopo ogni modifica di `index.html`, di `assets/notizie.json` o di un manuale: `python3 strumenti/lingue/pagine.py` (per ultimo). Genera pagine in lingua, `/notizie/`, dati SEO dei manuali e `sitemap.xml`. Un manuale nuovo va prima aggiunto a `TITOLI` e `PUBBLICATI` in `strumenti/seo_manuali.py`.
 5. Controlla con Playwright su `python3 -m http.server 8765`: nessun errore JS, viste toccate a posto, telefono senza scorrimento orizzontale, `#fc-strip` intera a 1280×650 se tocchi la home.
 6. Pubblica: lavoro normale = ramo, PR con `gh api`, merge squash; rassegna settimanale = commit diretto su main.
 7. Aggiorna `CLAUDE.md` (stato dei lavori) e il registro (sotto).

@@ -105,3 +105,8 @@ if __name__ == '__main__':
     s = re.sub(r'<nav class="pn noprint".*?</nav>\n?', '', s, flags=re.S)
     s = s.replace('  <p class="foot">BIM News · L\'impianto termosanitario', prev_next(1) + '\n  <p class="foot">BIM News · L\'impianto termosanitario')
     open(p1, 'w', encoding='utf-8').write(s)
+    # title, canonical, affini e dati per i motori di ricerca (i title stanno in strumenti/seo_manuali.py)
+    import sys
+    sys.path.insert(0, os.path.join(R, 'strumenti'))
+    import seo_manuali
+    seo_manuali.main()

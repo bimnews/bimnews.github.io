@@ -2,6 +2,33 @@
 
 Resoconto di ogni aggiornamento del sito, il più recente in alto. In chat Marco riceve solo poche righe e il link a questa pagina.
 
+## 29/12/2026 · revisione 206 · SEO
+
+- **Home:** `/` è sempre in italiano, qualunque sia la lingua del browser o quella salvata. Chi usa un'altra lingua vede un avviso richiudibile con il link alla sua versione; il selettore porta a `/en/`, `/de/` e così via. Sostituisce la regola del 24/11.
+- **Notizie:** nuove pagine leggibili senza JavaScript, solo in italiano, con le 141 notizie del 2026: indice `/notizie/`, quattro periodi (gennaio–marzo, aprile–giugno, luglio–settembre, ottobre) e una pagina a settimana dal 2 novembre. Link nel piè di pagina. I vecchi indirizzi con `#` funzionano. La rassegna settimanale genera la pagina nuova da sola.
+- **Manuali:** title nuovi e canonical nei 44 manuali pubblicati, «Manuali affini» in 14. Le 27 figure animate isolate hanno `noindex`: si leggono dentro i manuali.
+- **Quattro title diversi dalla tabella approvata**, perché il termine non era nel testo della pagina:
+  - `dati-pubblici`: «Parametri BIM per committenti pubblici: dizionario, IFC e IDS» (invece di «opere pubbliche»);
+  - `termosanitario-01`: «Fabbisogno e carico termico: calcolo per l'impianto»;
+  - `problemi-08`: «Verifiche normative in BIM: i controlli automatici» (tolto «code checking»);
+  - `problemi-11`: «As-built e gestione dell'opera: i dati BIM a fine lavori» (tolto «facility management»).
+- **Rifiniture:** un solo h1 in home, Open Graph con un'immagine del globo, dati strutturati (WebSite e Person in home, Article nei manuali; il convertitore è indicato come applicazione web). Nei manuali sei indicato come curatore e non come autore, perché molti testi sono scritti con Claude. `x-default` punta a `/en/`.
+- **Sitemap:** 69 indirizzi; la data cambia solo quando cambia il contenuto.
+- **Versioni in lingua:** le traduzioni ora sono scritte nell'HTML delle 10 pagine, non più aggiunte solo dal JavaScript.
+- **Tolte** cinque schermate di prova (`om_*.png`) rimaste nella cartella principale.
+- **Da fare in Search Console:** inviare di nuovo `sitemap.xml`, poi chiedere l'indicizzazione di questi indirizzi, dal più importante:
+  1. https://bimnews.github.io/
+  2. https://bimnews.github.io/notizie/
+  3. https://bimnews.github.io/notizie/2026-12-21/
+  4. https://bimnews.github.io/notizie/2026-12-14/
+  5. https://bimnews.github.io/manuali/ifc-da-zero.html
+  6. https://bimnews.github.io/manuali/libreria-ifc.html
+  7. https://bimnews.github.io/manuali/property-set-ifc-revit.html
+  8. https://bimnews.github.io/manuali/georeferenziazione-ifc.html
+  9. https://bimnews.github.io/manuali/convertitore-georeferenziazione.html
+  10. https://bimnews.github.io/en/
+- **Non verificabile da qui:** come Google leggerà le pagine e quando le indicizzerà.
+
 ## 28/12/2026 · revisione 205 · Portfolio, «Mnemoleev»
 
 - **Portfolio → Progetti personali con Claude:** nuova scheda 10 «Mnemoleev», l'app per imparare a memoria la tavola periodica, con «Apri l'app», le istruzioni per installarla e i crediti. Tradotta nelle 11 lingue.

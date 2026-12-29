@@ -212,6 +212,7 @@ Se non c'è tempo, segnalalo nel riepilogo.
   - in `#bim-accademia` il contatore `#ac-count` mostra il nuovo totale.
 - **Se le verifiche falliscono,** correggi; se non riesci, non pubblicare e spiegalo nel riepilogo.
 - **Pagine per lingua (dal 30/11/2026):** dopo OGNI modifica di `index.html` (agenda, scadenze, video, FAQ, revisione) rilancia `python3 strumenti/lingue/pagine.py`: rigenera `/en/`, `/fr/` … `/ko/` (copie di `index.html` con lingua, titolo, descrizione e `hreflang`) e la home in `sitemap.xml`. Fallo per ultimo, dopo aver aggiornato la revisione, e metti nel commit anche le cartelle delle lingue. Non modificare a mano i file `<lingua>/index.html`.
+- **Pagine statiche delle notizie (dal 28/12/2026):** lo stesso comando genera anche `/notizie/` e la pagina della settimana (`/notizie/AAAA-MM-GG/`, solo in italiano) da `assets/notizie.json`, con i link alla settimana prima e dopo, scrive le traduzioni nelle pagine in lingua e rifà `sitemap.xml`. Metti nel commit anche `notizie/`, `sitemap.xml` e `strumenti/sitemap-stato.json`, controlla che la pagina nuova mostri tutte le notizie della settimana e non modificarla a mano.
 - **Revisione:** aggiorna il tag `<meta name="revisione" content="N · GG/MM/AAAA">` nella testa di `index.html`: incrementa N e metti la data di oggi.
 - **`CLAUDE.md`:** aggiorna la sezione «Fatto di recente» con una riga sulla settimana.
 
