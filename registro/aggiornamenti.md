@@ -2,7 +2,7 @@
 
 Resoconto di ogni aggiornamento del sito, il più recente in alto. In chat Marco riceve solo poche righe e il link a questa pagina.
 
-## 28/12/2026 · revisione 206 · SEO
+## 29/12/2026 · revisione 206 · SEO
 
 - **Home:** `/` è sempre in italiano, qualunque sia la lingua del browser o quella salvata. Chi usa un'altra lingua vede un avviso richiudibile con il link alla sua versione; il selettore porta a `/en/`, `/de/` e così via. Sostituisce la regola del 24/11.
 - **Notizie:** nuove pagine leggibili senza JavaScript, solo in italiano, con le 141 notizie del 2026: indice `/notizie/`, quattro periodi (gennaio–marzo, aprile–giugno, luglio–settembre, ottobre) e una pagina a settimana dal 2 novembre. Link nel piè di pagina. I vecchi indirizzi con `#` funzionano. La rassegna settimanale genera la pagina nuova da sola.

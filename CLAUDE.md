@@ -70,7 +70,7 @@ Sito di Marco Scigliuolo (ingegnere civile), pubblicato con GitHub Pages dal bra
 
 - **16/11/2026:** aggiunti `robots.txt` e `sitemap.xml` (home, manuali HTML, privacy). Le viste con `#` non sono pagine per Google: si indicizza solo la home.
 - **16/11/2026, revisione 130–131:** inserito il tag di verifica di Marco (`google-site-verification`, nella testa di `index.html`, accanto alla revisione): NON toglierlo. In revisione 131 il codice è stato sostituito con quello giusto del metodo «Tag HTML» (`bjOU_7z5…`): il primo (`Dn1I…`) era il record DNS, che su github.io non si può usare. Il 16/11/2026 Marco ha verificato la proprietà e inviato `sitemap.xml` (7 URL, tutti 200). Subito dopo l'invio Search Console può scrivere «Impossibile recuperare»: è normale nelle prime ore; se resta così per più giorni, ricontrollare.
-- **28/12/2026, revisione 206: lavoro SEO chiesto da Marco.** Tutto parte da `python3 strumenti/lingue/pagine.py` (da lanciare dopo ogni modifica di `index.html` o di `assets/notizie.json`), che in ordine:
+- **29/12/2026, revisione 206: lavoro SEO chiesto da Marco.** Tutto parte da `python3 strumenti/lingue/pagine.py` (da lanciare dopo ogni modifica di `index.html` o di `assets/notizie.json`), che in ordine:
   1. scrive canonical, `hreflang`, Open Graph e JSON-LD (WebSite e Person, senza email) e genera le 10 pagine in lingua;
   2. con `strumenti/lingue/pretraduci.js` (serve Playwright) scrive le traduzioni nell'HTML, leggibili senza JavaScript: legge le regole dal motore di `index.html`; `data-nw` conserva le parole italiane per i minuti di lettura;
   3. con `strumenti/pagine_notizie.py` genera `/notizie/` (indice), quattro periodi del 2026 (`GRUPPI`: gennaio–marzo, aprile–giugno, luglio–settembre, ottobre) e una pagina a settimana dal 2/11/2026, solo in italiano; i link `#settimana-…` restano validi;
@@ -231,7 +231,7 @@ Sito di Marco Scigliuolo (ingegnere civile), pubblicato con GitHub Pages dal bra
 
 ## Fatto di recente
 
-- **28/12/2026, revisione 206: SEO** (dettagli in «Google (Search Console)»): `/` sempre in italiano con avviso `#lg-av`, pagine statiche in `/notizie/`, title e canonical dei 44 manuali, un solo `h1` in home, Open Graph e JSON-LD, sitemap automatica, HTML già tradotto nelle 10 lingue. Tolte dalla radice cinque schermate di prova (`om_*.png`).
+- **29/12/2026, revisione 206: SEO** (dettagli in «Google (Search Console)»): `/` sempre in italiano con avviso `#lg-av`, pagine statiche in `/notizie/`, title e canonical dei 44 manuali, un solo `h1` in home, Open Graph e JSON-LD, sitemap automatica, HTML già tradotto nelle 10 lingue. Tolte dalla radice cinque schermate di prova (`om_*.png`).
 
 - **28/12/2026, revisione 205:** Portfolio, nuova scheda **10 «Mnemoleev»** (tavola periodica a memoria, https://mnemoleev.marco-scigliuolo.workers.dev), stesso formato di Omnijam con le istruzioni d'installazione. Niente immagine (le altre schede non ne hanno) e niente email dell'autore (sul sito solo in `privacy.html`). Traduzioni nel pacchetto p50 (`p50_mnemoleev.py`, testi in `p50_testi.json`).
 
